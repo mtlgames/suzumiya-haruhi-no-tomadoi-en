@@ -63,3 +63,51 @@ def test_pixel_lint(tmp_path):
         text.write_text("header\nid\ta\tjp\t"+value+"\n")
         with pytest.raises(ValueError,match="exceeds"):
             marker.check_widths(text,boxes)
+
+
+def test_mixed_placements():
+    def records(path):
+        return json.loads((ROOT/"script"/(path+".json")).read_text(encoding="utf8"))
+
+    for version in ("good", "bad"):
+        rows = records(f"minigame/srpg/{version}/srpg_sysdata.bin")
+        menu = {r["ptr"][1]//4:r for r in rows if r["box"]=="srpg_menu"}
+        for i in (24,25):
+            assert marker.sprite_budget(menu[i], "srpg_menu") == 3
+        assert menu[45]["jp"] == "［　　］"
+        assert list(latin.tokens(marker.marker(menu[45], "srpg_menu", 45))) == [
+            "[ ", "  ", "  ", "] "]
+        names = [r for r in rows if r["box"]=="srpg_name" and 33<=r["ptr"][1]//4<=42]
+        assert len(names)==10
+        assert all(marker.sprite_budget(r,"srpg_name")==2 for r in names)
+    footer = [r for r in records("worktbl/workwin2.bin") if r["jp"]=="発生中の効果"]
+    assert len(footer)==2
+    assert all(marker.sprite_budget(r,r["box"])==7 for r in footer)
+    profiles = [r for r in records("minigame/lslg/lslg.bin") if r["box"]=="lslg_profile"]
+    assert len(profiles)==66 and sum(map(marker.in_scope,profiles))==36
+    assert [marker.sprite_budget(r,r["box"]) for r in profiles if marker.in_scope(r)] == [
+        9,5,9,9,9,9]*6
+    tasks = records("worktbl/worklist.bin")
+    assert sum(r["box"]=="work_name" and r["status"]!="data" for r in tasks)==1253
+    assert {r["box"] for r in tasks if marker.in_scope(r)} == {
+        "work_long", "work_short", "work_notice"}
+
+
+def test_timed_narration_uses_lower_box():
+    with (ROOT/"rom/Suzumiya Haruhi no Tomadoi (Japan).iso").open("rb") as src:
+        disc = extract.Disc(src)
+        for event, count in ((10,5),(140,1)):
+            path = f"event/ev{event:06}.bin"
+            rows = json.loads((ROOT/"script"/(path+".json")).read_text(encoding="utf8"))
+            voices = [r for r in rows if r.get("speaker")=="Narration"]
+            assert len(voices)==count
+            data = disc.read(path)
+            code = insert.leaf(data,(0,))
+            assert insert.leaf(insert.patch(data,rows,{}),(0,)) == code
+            changes = {r["id"]:latin.Atlas().encode("Hello") for r in voices}
+            patched = insert.leaf(insert.patch(data,rows,changes),(0,))
+            expected = bytearray(code)
+            struct.pack_into("<6H", expected, voices[0]["pc"]-20,0x1c,6,1,0,0,0)
+            for r in voices:
+                struct.pack_into("<H",expected,r["pc"]+4,0)
+            assert patched == expected

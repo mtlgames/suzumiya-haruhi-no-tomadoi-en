@@ -34,11 +34,32 @@ def leaf(data, bank):
     return data
 
 
+def narration(code, rows):
+    """Bring the voice-only lines into Kyon's box, preserving their timed waits."""
+    result = bytearray(code)
+    for r in rows:
+        pc = r["pc"]
+        if struct.unpack_from("<4H", code, pc) != (0,4,12,r["ptr"][1]//4):
+            raise ValueError(f'{r["id"]}: unexpected narrator instruction')
+        struct.pack_into("<H", result, pc+4, 0)
+    # Both scenes position their first voice balloon at (-500,-500). A one
+    # frame wait takes the same command space and leaves the cursor alone.
+    anchor = rows[0]["pc"] - 20
+    if struct.unpack_from("<6H", code, anchor) != (0x91,6,0xfe0c,0xfe0c,3,0):
+        raise ValueError("unexpected narration position")
+    struct.pack_into("<6H", result, anchor, 0x1c,6,1,0,0,0)
+    return bytes(result)
+
+
 def patch(data, rows, encoded):
     banks = defaultdict(list)
     for row in rows:
         banks[tuple(row["bank"])].append(row)
     changes = {}
+    voices = [r for r in rows if r.get("speaker") == "Narration" and
+              r["id"].startswith(("event/ev000010.bin:", "event/ev000140.bin:"))]
+    if any(r["id"] in encoded for r in voices):
+        changes[(0,)] = narration(leaf(data,(0,)), voices)
     for bank, items in banks.items():
         old = leaf(data, bank)
         if "ptr" in items[0]:

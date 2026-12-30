@@ -15,12 +15,16 @@ BRANCHES = {
     "yuki": ("combat", "cross 90 right 100 circle 160 down 100 circle 200", 60),
     "menu": ("yuki", "cross 100 up circle 160 up*4 100 circle 250 circle 180 circle 200", 80),
     "duel": ("menu", "up 100 circle 100 circle 100 circle 200 circle*7 1900", 60),
+    # Stop tapping before the animation begins. Another tap skips the .btl lines.
+    "showdown": ("menu", "up 100 circle 100 circle 100 circle 200 circle*3/70 circle 2758", 80),
     "cal": ("schedule", "circle*20/34 86 down 38 circle 48", 50),
     "plan": ("cal", "down circle down circle down right circle down circle down right circle down down circle 240 up circle 300", 100),
     "phone": ("plan", "cross 40 up*2 circle 70 right*3 circle 100 down*4 circle 150 up circle 180 circle*6", 100),
     "week": ("phone", "circle 100 down*2 circle 140 up 100 circle 300 circle*35", 100),
     "fri": ("week", "circle 60 down*4 90 circle 100 right 100 circle 160 down*2 100 circle 120 up 80 circle 200 circle*48", 120),
     "talk": ("fri", "circle 60 circle 70 circle*65 420", 180),
+    "bio": ("week", "circle 60 down*4 90 circle 100 right 100 circle 160 down*2 100 circle 120 up 80 circle 898", 100),
+    "venue": ("week", "circle 60 down*4 90 circle 100 right 100 circle 160 down*2 100 circle 120 up 80 circle 898", 100),
 }
 
 
@@ -63,6 +67,12 @@ ROUTES = {
     "boardplay": ("mg_board_good", 4500, "520 start 120 start 180 circle*10/55 270 down 90 circle 320 circle*18/55"),
     "introtext": ("ev_prologue", 3200, "420 circle 100 circle 100 circle"),
     "voice": ("ev_000140", 3900, "450 circle*10/146"),
+    "voiceover": ("ev_000140", 2750, "450 circle*23/60"),
+    "prologue": ("ev_000010", 3150, ""),
+    "roll": ("mg_lslg_good", 3000, "520 start 120 start 320 circle"),
+    "summary": ("weekly_result", 1200, "500 circle"),
+    "memo": ("worktable", 1950, "440 circle*2/90 220 right*4/1"),
+    "catalog": ("worktable", 1950, "440 circle*2/90 220 right*4/1"),
     "assign": ("worktable", 2700, "440 circle*2/90 220 up right*2/1 120 circle 180 down 150 circle 220 circle"),
     "stats": ("weekly_result", 2350, "580 circle 100 circle 120 right 100 circle 120 down 120 circle"),
     "strategy": ("mg_srpg_good", 10500, MINI+" start 150 circle*60/30 start 160 circle*60/30"),
@@ -97,6 +107,8 @@ def run(name, scene, frames, after, iso, out, interval=100, extra=()):
             raise ValueError(f"{state}: regenerate from cold boot after rebuilding")
         args = args[:8] + ["--state-in", str(out/scene[1:]/"end.p2s"),
                             "--route-str", after, "--shot-every", str(interval), *extra]
+    # The longest cold boots can take over 30 minutes on a busy shared host.
+    args.extend(["--timeout", "5400" if frames >= 7000 else "1800"])
     print(name, flush=True)
     for attempt in range(2):
         proc = subprocess.run(args, cwd=ROOT)
@@ -107,6 +119,49 @@ def run(name, scene, frames, after, iso, out, interval=100, extra=()):
             proc.check_returncode()
 
 
+def proof(opts):
+    """Regenerate the measurement shots, including all parent states."""
+    settings = dict(bio=("LOVE=243","AT=1580"), venue=("LOVE=244",),
+                    summary=("RESULT=1",), memo=("BOARD=1",), catalog=("BOARD=2",),
+                    roll=("ROLL=1",), voiceover=("NARRATE=1",), prologue=("NARRATE=1",))
+
+    def capture(name):
+        extra = []
+        if name in settings:
+            extra.extend(["--script","tools/debug/measure.lua"])
+            for setting in settings[name]:
+                extra.extend(["--var",setting])
+        if name == "paneltest":
+            extra.extend(["--script","tools/debug/layout.lua","--var","SEED=1"])
+        if name in BRANCHES or name in ("grid","schedule"):
+            extra.extend(["--state-out",str(opts.out/name/"end.p2s")])
+        if name in BRANCHES:
+            parent, sequence, interval = BRANCHES[name]
+            run(name,"@"+parent,0,buttons(sequence),opts.iso,opts.out,interval,extra)
+        else:
+            interval = 300 if name in ("grid","schedule") else 100
+            run(name,*ROUTES[name],opts.iso,opts.out,interval,extra)
+        if name == "savefile":
+            subprocess.run([sys.executable,"-X","utf8","tools/debug/browser.py"],check=True)
+
+    def chain(names):
+        for name in names.split():
+            capture(name)
+
+    if opts.out != Path("work/qa/marker") or opts.iso != "build/haruhi_marker.iso":
+        raise ValueError("--proof uses the marker build and default output")
+    jobs = ["grid combat unit yuki menu showdown", "schedule cal plan phone week fri bio venue",
+            "tasklist", "prologue", "voiceover", "savefile", "memo", "catalog", "summary",
+            "roll", "rpgfight", "retrofight", "dialogue", "bubble", "field", "options", "eye",
+            "credits", "card", "help", "intro", "board", "profile", "task", "srpg", "paneltest"]
+    with ThreadPoolExecutor(opts.jobs) as pool:
+        list(pool.map(chain, jobs))
+    subprocess.run([sys.executable,"-X","utf8","tools/skill.py","emu.py",opts.iso,
+                    "--out", str(opts.out/"torture"),"--script","tools/debug/viewer.lua",
+                    "--var",f"PLAYLIST=[[{(opts.out/'playlist.tsv').resolve().as_posix()}]]",
+                    "--frames","1600","--timeout","1800"],check=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("routes", nargs="*")
@@ -115,12 +170,16 @@ if __name__ == "__main__":
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--interval", type=int, default=100)
     parser.add_argument("--states", action="store_true")
+    parser.add_argument("--proof", action="store_true")
     parser.add_argument("--branch", nargs="+", choices=list(BRANCHES),
                         help="play in order after running grid or schedule with --states")
     parser.add_argument("--custom", nargs=3, metavar=("SCENE", "FRAMES", "AFTER"))
     parser.add_argument("--script", action="append", default=[])
     parser.add_argument("--var", action="append", default=[])
     opts = parser.parse_args()
+    if opts.proof:
+        proof(opts)
+        sys.exit(0)
     if opts.custom:
         (key,) = opts.routes
         scene, frame, after = opts.custom

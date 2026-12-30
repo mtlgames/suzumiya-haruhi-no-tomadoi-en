@@ -20,6 +20,21 @@ FOX = "The quick brown fox jumps over the lazy dog.  MW 0123456789!"
 TORTURE = "".join(map(chr, range(32, 127))) + "  End"
 
 
+def in_scope(row):
+    """Keep the extraction lossless, including unused fields and reserves."""
+    if row["status"] == "data":
+        return False
+    if row["box"] == "board" and row["jp"] == "予備":
+        return False
+    if row["box"] == "work_name":
+        # Internal event titles. Both worktable and result use +0x20, never +8.
+        return False
+    if row["box"] == "lslg_profile" and 32 <= row["offset"] < 192:
+        # 0x2839e0 skips the five stats between phone number and zodiac.
+        return False
+    return True
+
+
 def group(r):
     box = r["box"]
     if box == "mc_screen":
@@ -43,11 +58,11 @@ def group(r):
     return box
 
 
-# Trial sizes, in native two-letter sprites.
+# Whole native sprites. Narrower placements are in sprite_budget.
 SIZES = dict(dialogue=31, narration=31, bubble=12, choice=22,
              rpg_text=23, retro_text=22, srpg_dialogue=18, tutorial_prompt=15,
              lslg_text=23, pslg_text=16, credits=10, mg_credits=24,
-             work_menu=9, work_hint=29, work_detail=29, work_name=9,
+             work_menu=9, work_hint=29, work_detail=29,
              work_short=19, work_long=29, work_notice=25, tutorial=30,
              result_name=9, option=26, panel=29, place=3, eyecatch=24,
              mc_dialog=28, mc_screen=7, slot=3, clock=2, save_title=8,
@@ -60,8 +75,16 @@ SIZES = dict(dialogue=31, narration=31, bubble=12, choice=22,
 
 def sprite_budget(row, key):
     width = SIZES[key]
+    if key == "lslg_profile" and row["offset"] == 192:
+        return 5  # Zodiac centered on x520, inset from 473..568
+    if key in ("work_hint", "work_detail") and row["jp"] == "発生中の効果":
+        return 7  # 38..164 before the effect badge at 171
     if key == "srpg_menu":
         i = row["ptr"][1]//4
+        if i == 45:
+            return 4  # The middle two sprites hold the selected skill name.
+        if i in (24,25):
+            return 3  # support row, three adjacent strings
         if 36 <= i <= 41 or i in (28,52) or 82 <= i <= 92:
             return 1
         if 10 <= i <= 15 or i in (26,27,42,43,44,46,48,50,51) or 66 <= i <= 69:
@@ -69,7 +92,7 @@ def sprite_budget(row, key):
     if key == "srpg_name":
         i = row["ptr"][1]//4
         if 33 <= i <= 42:
-            return 3
+            return 2  # Also drawn at x151..187 within menu[45].
         if 12 <= i <= 32:
             return 6
         if 96 <= i <= 100:
@@ -83,6 +106,8 @@ def sprite_budget(row, key):
 
 def marker(row, key, index):
     width = sprite_budget(row, key)
+    if key == "srpg_menu" and row["ptr"][1] == 45*4:
+        return "[     ] "
     if key == "save_title":
         return "MARK0001"
     if key == "clock":
@@ -126,7 +151,7 @@ def plan():
         path = f.relative_to(ROOT/"script").as_posix()[:-5]
         sources[path] = rows
         for r in rows:
-            if r["status"] == "data" or (r["box"] == "board" and r["jp"] == "予備"):
+            if not in_scope(r):
                 continue
             key = group(r)
             value = marker(r, key, counts[key])
@@ -145,7 +170,7 @@ def plan():
         en = value.replace("{br}", r"\n").replace("{target}", target)
         jp = r["jp"].replace("{br}", r"\n").replace("{target}", "Ｍ"*(4 if key == "rpg_retro_attack" else 8))
         report.append("\t".join((r["id"], key, jp, en)))
-    if len(encoded) != 40973:
+    if len(encoded) != 39690:
         raise ValueError("unexpected translation scope")
     OUT.mkdir(exist_ok=True, parents=True)
     (OUT/"text.tsv").write_text("\n".join(report)+"\n", encoding="utf8")
@@ -185,6 +210,14 @@ def check():
     for i in range(3):
         if not (OUT/f"torture/v{i+1:04}_probe{i}.png").is_file():
             sys.exit(f"missing glyph probe {i}")
+    evidence = [OUT/f"torture/v{i+1:04}_probe{i}.png" for i in range(3)]
+    evidence.extend([OUT/"savefile/memcard1.ps2", OUT/"showdown/f000240.png",
+                     OUT/"tasklist/f002200.png", OUT/"prologue/f001000.png"])
+    for row in (ROOT/"docs/boxes.tsv").read_text(encoding="utf8").splitlines()[1:]:
+        evidence.append(ROOT/row.split("\t")[3])
+    for shot in evidence:
+        if not shot.is_file() or shot.stat().st_mtime < ISO.stat().st_mtime:
+            sys.exit(f"missing or stale proof {shot}: run tools/debug/tour.py --proof")
     subprocess.run([sys.executable, "-X", "utf8", "tools/smoke.py", ISO], cwd=ROOT, check=True)
     check_widths(OUT/"text.tsv", ROOT/"docs/boxes.tsv")
     return subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "boxes.py",
@@ -207,7 +240,9 @@ def check_widths(text, boxes):
             continue  # boxes.py will list missing groups
         width, count, advance = windows[key]
         rows = en.split(r"\n")
-        if len(rows)>count or any((len(s)+1)//2*advance>width for s in rows):
+        # The BIOS consumes one full SJIS character per letter of the title.
+        cells = [len(s) if key == "save_title" else (len(s)+1)//2 for s in rows]
+        if len(rows)>count or max(cells)*advance>width:
             raise ValueError(f"{name} exceeds {key} ({width}px x {count})")
 
 
