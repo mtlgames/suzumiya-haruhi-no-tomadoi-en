@@ -17,13 +17,13 @@ Read files in parts (Read with offset/limit, 60 lines at a time); a whole read o
   ("Did you choose?" / "Did it work?"): translate each on its own.
 - A `-` row is context only (translated elsewhere, English after `=` if it exists). Don't output it.
 - box is empty for main text (Kyon's box at the bottom) and speech bubbles; otherwise choice, work_short, board, ...
-- room is about how many characters fit: 139 for the bottom box, 81 for a bubble. Bubbles are small: be short and natural, drop filler
+- room is about how many characters fit: 140 for the bottom box, 81 for a bubble. Bubbles are small: be short and natural, drop filler
   before meaning. Japanese that takes three bubble lines usually needs a tight English sentence.
 - An empty speaker is a choice, a caption or a system text.
 
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
 `number<TAB>English`, every numbered row once, same order. Plain ASCII: straight quotes, `...`, `--`; only the event boxes also have ♪.
-Write no line breaks: the build wraps. `\n` forces a break and is needed only where the Japanese lists things on two lines (menus, retro RPG).
+Write no line breaks: the build wraps. `\n` forces a break and is needed only where a menu text lists separate things on two lines.
 
 ## Validate
 `python -X utf8 tools/batches.py check <batch>` until it prints OK. One line: `python -X utf8 tools/batches.py fit b012:45 "text"`.
@@ -38,9 +38,12 @@ would be wrong English, keep the wrong check out of your way by reporting `CHECK
   same box as in the Japanese. The game stops his lips when a line opens with `(`.
 - Quotes: 「」 and “” -> `"..."`, 『』 -> `'...'` for titles and quoted words. In the love simulation (015) 『...』 is speech: write it as `"..."`.
   In the strategy RPG and the retro RPG `ハルヒ『...』` is a name label: write `Haruhi: ...` without quotes (Kyon, Mikuru, Nagato, Koizumi,
-  Tsuruya-san, Asakura, ...). Indents of the retro RPG go away.
+  Tsuruya-san, Asakura, ...). Indents of the retro RPG go away; its broken 8-bit labels stay broken: なか＾と -> `Nakato:`, こいすみ ->
+  `Koisumi:`. It has no final periods. “...” inside 『...』 becomes `"'...'"`.
 - ……… -> `...`; never more than one `...` in a row. ！？ -> `!?`. ―― and ーーー -> `--` or a stretched word. ～ -> a stretched word or nothing, not `~`.
-- American spelling. Numbers in digits where the Japanese has a count or a time ("4 weeks", "8:30"), words in idioms.
+- American spelling. Digits for measured things and times ("4 weeks", "8:30", "500 G"), words for small counts of people and in idioms ("the three of us").
+- Model of the voices, finished and approved: `work/tl/b032.out.tsv` rows 1-33 (Haruhi and Kyon), `b017.out.tsv` rows 1-22 (love simulation),
+  `b008.out.tsv` rows 1-23 (RPG), beside the same-numbered rows of the `.tsv`.
 - Honorifics stay (-san, -kun, -chan, -senpai); given name first (Haruhi Suzumiya). Haruhi says "Koizumi-kun", "Mikuru-chan", "Yuki". お兄ちゃん/お父様/団長 become words (Big Brother, Father, Chief).
 - Never abbreviate a name or a term to make it fit: rephrase the line. If it still loses meaning, report `LONG: number - what was lost`.
 - `{target}` is filled with a character's name by the game. Copy it once, with no suffix glued on and no a/an before it.

@@ -1,0 +1,378 @@
+number	files	width	height	group	keep
+0001	title/bumper.bin[1]	640	448	title	
+0002	title/title_asakura.bin[0] title/title_haruhi.bin[0] title/title_koizumi.bin[0] title/title_mikuru.bin[0] title/title_nagato.bin[0] title/title_taniguchi.bin[0] title/title_turuya.bin[0]	1024	512	title	
+0003	title/title_asakura.bin[2]	640	448	title	
+0004	title/title_haruhi.bin[2]	640	448	title	
+0005	title/title_koizumi.bin[2]	640	448	title	
+0006	title/title_mikuru.bin[2]	640	448	title	
+0007	title/title_nagato.bin[2]	640	448	title	
+0008	title/title_taniguchi.bin[2]	640	448	title	
+0009	title/title_turuya.bin[2]	640	448	title	
+0010	memorycard/mc_dialog.bin[0]	256	256	options	
+0011	memorycard/mc_screen.bin.gzx[0]	896	512	options	
+0012	title/initwin.bin[0]	1024	256	options	
+0013	title/optiontex.bin[0]	1024	512	options	
+0014	title/progconf.bin[0]	1024	256	options	
+0015	title/gallery.dat[0]	768	960	gallery	
+0016	title/gallery.dat[19]	768	832	gallery	
+0017	title/gallery.dat[1]	768	832	gallery	
+0018	title/gallery.dat[20]	128	320	gallery	
+0019	title/gallery.dat[21]	256	192	gallery	
+0020	title/gallery.dat[2]	768	448	gallery	
+0021	event/evsys.dat[2][0]	512	320	plates	
+0022	minigame/common/str_sprite.tm2	128	192	plates	
+0023	minigame/rpg/bad.bin[2][0][0]	512	128	plates	
+0024	minigame/rpg/bad.bin[3][1][0]	640	320	plates	
+0025	minigame/rpg/good.bin[2][0][0]	512	192	plates	
+0026	minigame/rpg/good.bin[3][1][0]	768	384	plates	
+0027	ev_data/ev_status.bin[0]	640	640	interval	
+0028	eyecatch/ec_data.bin.gzx[0]	640	448	interval	
+0029	eyecatch/ec_data.bin.gzx[1]	512	320	interval	
+0030	ev_data/mood.bin[0][0] ev_data/mood.bin[6][0] ev_data/mood.bin[7][0] ev_data/mood.bin[10][0] ev_data/mood.bin[11][0]	256	384	mood	
+0031	ev_data/mood.bin[12][0]	128	128	mood	
+0032	ev_data/mood.bin[1][0]	256	384	mood	
+0033	ev_data/mood.bin[2][0]	256	384	mood	
+0034	ev_data/mood.bin[3][0]	256	384	mood	
+0035	ev_data/mood.bin[4][0]	256	384	mood	
+0036	ev_data/mood.bin[5][0]	256	384	mood	
+0037	ev_data/mood.bin[8][0]	256	384	mood	
+0038	ev_data/mood.bin[9][0]	256	384	mood	
+0039	panel/01_attend.bin[0]	256	256	panel	
+0040	panel/02_motivate.bin[0]	256	128	panel	
+0041	panel/03_progress.bin[0]	256	64	panel	
+0042	panel/04_mood.bin[0]	256	128	panel	
+0043	panel/05_task.bin[0]	896	960	panel	
+0044	panel/06_entry.bin[0]	384	640	panel	
+0045	panel/07_complete.bin[0]	384	768	panel	
+0046	result/rsltmain.bin[10]	768	256	result	
+0047	result/rsltmain.bin[4]	1024	512	result	
+0048	result/rsltmain.bin[6] worktbl/wttsklst.bin[10]	512	512	result	
+0049	result/rsltmain.bin[8]	640	256	result	
+0050	result/rsltpanel.bin[0]	768	640	result	
+0051	result/rsltprog.bin[0]	768	448	result	
+0052	worktbl/wtmain.bin[0]	640	512	worktable	
+0053	worktbl/wtmain.bin[10]	1024	512	worktable	
+0054	worktbl/wtmain.bin[12]	512	512	worktable	
+0055	worktbl/wtmain.bin[14]	512	512	worktable	
+0056	worktbl/wtmain.bin[16]	512	512	worktable	
+0057	worktbl/wtmain.bin[18]	256	256	worktable	
+0058	worktbl/wtmain.bin[20]	256	192	worktable	
+0059	worktbl/wtmain.bin[22]	1024	512	worktable	
+0060	worktbl/wtmain.bin[24]	1024	512	worktable	
+0061	worktbl/wtmain.bin[26]	1024	512	worktable	
+0062	worktbl/wtmain.bin[28]	256	128	worktable	
+0063	worktbl/wtmain.bin[2]	128	64	worktable	
+0064	worktbl/wtmain.bin[30]	256	128	worktable	
+0065	worktbl/wtmain.bin[32]	512	256	worktable	
+0066	worktbl/wtmain.bin[34]	384	256	worktable	
+0067	worktbl/wtmain.bin[36]	256	256	worktable	
+0068	worktbl/wtmain.bin[38]	512	512	worktable	
+0069	worktbl/wtmain.bin[4]	256	256	worktable	
+0070	worktbl/wtmain.bin[6]	1024	512	worktable	
+0071	worktbl/wtmain.bin[8]	1024	512	worktable	
+0072	worktbl/ynwin.bin[0]	512	128	worktable	
+0073	worktbl/wttsklst.bin[0]	512	512	tasklist	
+0074	worktbl/wttsklst.bin[12]	384	128	tasklist	
+0075	worktbl/wttsklst.bin[14]	1024	128	tasklist	
+0076	worktbl/wttsklst.bin[16]	512	512	tasklist	
+0077	worktbl/wttsklst.bin[2]	256	128	tasklist	
+0078	worktbl/wttsklst.bin[4]	1024	128	tasklist	
+0079	worktbl/wttsklst.bin[6]	256	128	tasklist	
+0080	worktbl/wttsklst.bin[8]	384	512	tasklist	
+0081	sprite/sprite00100.sgs[0]	256	320	sprites	
+0082	sprite/sprite10000.sgs[0]	512	512	sprites	
+0083	sprite/sprite10100.sgs[0]	512	512	sprites	
+0084	sprite/sprite10200.sgs[0]	512	512	sprites	
+0085	sprite/sprite10300.sgs[0]	512	512	sprites	
+0086	sprite/sprite10400.sgs[0]	512	512	sprites	
+0087	sprite/sprite10500.sgs[0]	512	512	sprites	
+0088	sprite/sprite10900.sgs[0]	1024	512	sprites	
+0089	sprite/sprite12000.sgs[0]	256	960	sprites	
+0090	sprite/sprite12100.sgs[0]	256	832	sprites	
+0091	sprite/sprite12500.sgs[0]	256	320	sprites	
+0092	sprite/sprite15000.sgs[0]	128	256	sprites	
+0093	sprite/sprite15100.sgs[0]	128	256	sprites	
+0094	sprite/sprite20200.sgs[0]	1024	512	sprites	
+0095	sprite/sprite20300.sgs[0]	1024	512	sprites	
+0096	minigame/board/board_bt.dat[1]	768	512	board	
+0097	minigame/board/board_bt_b.dat[1]	768	512	board	
+0098	minigame/board/board_place.dat[0]	256	384	board	
+0099	minigame/board/board_place.dat[1]	1024	448	board	
+0100	minigame/board/board_place.dat[2]	384	512	board	
+0101	minigame/board/board_place.dat[5]	896	576	board	
+0102	minigame/board/board_place.dat[8]	384	64	board	
+0103	minigame/board/board_place_b.dat[0]	256	384	board	
+0104	minigame/board/board_place_b.dat[1]	1024	448	board	
+0105	minigame/board/board_place_b.dat[2]	384	512	board	
+0106	minigame/board/board_place_b.dat[5]	896	576	board	
+0107	minigame/board/board_place_b.dat[8]	384	64	board	
+0108	minigame/board/board_result.dat[0]	1024	704	board	
+0109	minigame/board/board_result_b.dat[0]	768	576	board	
+0110	minigame/card/battle_reg_bad.zlb[17][0]	768	384	card	
+0111	minigame/card/battle_reg_bad.zlb[3][0]	896	896	card	
+0112	minigame/card/battle_reg_bad.zlb[4][0]	1024	512	card	
+0113	minigame/card/battle_reg_bad.zlb[5][0]	1024	832	card	
+0114	minigame/card/battle_reg_bad.zlb[6][0]	1024	1024	card	
+0115	minigame/card/battle_reg_bad.zlb[7][0]	1024	1024	card	
+0116	minigame/card/battle_reg_bad.zlb[8][0]	896	1024	card	
+0117	minigame/card/battle_reg_good.zlb[17][0]	768	384	card	
+0118	minigame/card/battle_reg_good.zlb[3][0]	896	896	card	
+0119	minigame/card/battle_reg_good.zlb[4][0]	1024	512	card	
+0120	minigame/card/battle_reg_good.zlb[5][0]	1024	832	card	
+0121	minigame/card/battle_reg_good.zlb[6][0]	1024	1024	card	
+0122	minigame/card/battle_reg_good.zlb[7][0]	1024	1024	card	
+0123	minigame/card/battle_reg_good.zlb[8][0]	896	1024	card	
+0124	minigame/card/title_bad.bin[0]	768	704	card	
+0125	minigame/card/title_good.bin[0]	768	704	card	
+0126	minigame/lslg/lslg.bin[0][0]	512	576	lovesim	
+0127	minigame/lslg/lslg.bin[1][0]	384	640	lovesim	
+0128	minigame/lslg/lslg.bin[2][0]	640	832	lovesim	
+0129	minigame/lslg/lslg.bin[5][0]	256	832	lovesim	
+0130	minigame/lslg/lslg.bin[7][0]	640	64	lovesim	
+0131	minigame/lslg/title.bin[1]	640	448	lovesim	
+0132	2dbg/bg331.ebg[0] 2dbg/bg331.ebg[2] minigame/pslg/good/pslg_data0.bin[14][0] minigame/pslg/good/pslg_data1.bin[14][0] minigame/pslg/good/pslg_data2.bin[14][0]	640	448	raising	
+0133	minigame/pslg/bad/pslg_data.bin[0]	256	128	raising	
+0134	minigame/pslg/bad/pslg_data.bin[10]	512	128	raising	
+0135	minigame/pslg/bad/pslg_data.bin[11]	128	64	raising	
+0136	minigame/pslg/bad/pslg_data.bin[12]	128	64	raising	
+0137	minigame/pslg/bad/pslg_data.bin[13]	512	192	raising	
+0138	minigame/pslg/bad/pslg_data.bin[14][0]	640	448	raising	
+0139	minigame/pslg/bad/pslg_data.bin[14][1]	640	448	raising	
+0140	minigame/pslg/bad/pslg_data.bin[14][2]	640	448	raising	
+0141	minigame/pslg/bad/pslg_data.bin[15][0] minigame/pslg/bad/pslg_data.bin[15][1] minigame/pslg/bad/pslg_data.bin[15][2] minigame/pslg/bad/pslg_data.bin[15][3] minigame/pslg/bad/pslg_data.bin[15][4] minigame/pslg/bad/pslg_data.bin[15][19] minigame/pslg/bad/pslg_data.bin[15][20] minigame/pslg/bad/pslg_data.bin[15][21] minigame/pslg/bad/pslg_data.bin[15][22] minigame/pslg/bad/pslg_data.bin[15][23]	384	448	raising	
+0142	minigame/pslg/bad/pslg_data.bin[15][10] minigame/pslg/bad/pslg_data.bin[15][11] minigame/pslg/bad/pslg_data.bin[15][12] minigame/pslg/bad/pslg_data.bin[15][13] minigame/pslg/bad/pslg_data.bin[15][14] minigame/pslg/bad/pslg_data.bin[15][29] minigame/pslg/bad/pslg_data.bin[15][30] minigame/pslg/bad/pslg_data.bin[15][31] minigame/pslg/bad/pslg_data.bin[15][32] minigame/pslg/bad/pslg_data.bin[15][33]	256	448	raising	
+0143	minigame/pslg/bad/pslg_data.bin[15][15]	256	448	raising	
+0144	minigame/pslg/bad/pslg_data.bin[15][16]	384	448	raising	
+0145	minigame/pslg/bad/pslg_data.bin[15][17]	384	448	raising	
+0146	minigame/pslg/bad/pslg_data.bin[15][18]	384	448	raising	
+0147	minigame/pslg/bad/pslg_data.bin[15][5] minigame/pslg/bad/pslg_data.bin[15][6] minigame/pslg/bad/pslg_data.bin[15][7] minigame/pslg/bad/pslg_data.bin[15][8] minigame/pslg/bad/pslg_data.bin[15][9] minigame/pslg/bad/pslg_data.bin[15][24] minigame/pslg/bad/pslg_data.bin[15][25] minigame/pslg/bad/pslg_data.bin[15][26] minigame/pslg/bad/pslg_data.bin[15][27] minigame/pslg/bad/pslg_data.bin[15][28]	384	448	raising	
+0148	minigame/pslg/bad/pslg_data.bin[16][0][1]	128	128	raising	
+0149	minigame/pslg/bad/pslg_data.bin[16][1][1]	128	128	raising	
+0150	minigame/pslg/bad/pslg_data.bin[16][2][1]	128	128	raising	
+0151	minigame/pslg/bad/pslg_data.bin[16][3][1]	128	128	raising	
+0152	minigame/pslg/bad/pslg_data.bin[16][4][1]	128	128	raising	
+0153	minigame/pslg/bad/pslg_data.bin[16][5][1]	128	128	raising	
+0154	minigame/pslg/bad/pslg_data.bin[16][6][1]	128	128	raising	
+0155	minigame/pslg/bad/pslg_data.bin[16][7][1]	128	128	raising	
+0156	minigame/pslg/bad/pslg_data.bin[16][8][1]	128	128	raising	
+0157	minigame/pslg/bad/pslg_data.bin[16][9][1]	128	128	raising	
+0158	minigame/pslg/bad/pslg_data.bin[17]	640	128	raising	
+0159	minigame/pslg/bad/pslg_data.bin[18]	384	192	raising	
+0160	minigame/pslg/bad/pslg_data.bin[19]	256	192	raising	
+0161	minigame/pslg/bad/pslg_data.bin[1]	256	128	raising	
+0162	minigame/pslg/bad/pslg_data.bin[2]	128	64	raising	
+0163	minigame/pslg/bad/pslg_data.bin[3]	256	192	raising	
+0164	minigame/pslg/bad/pslg_data.bin[4]	256	256	raising	
+0165	minigame/pslg/bad/pslg_data.bin[5]	256	384	raising	
+0166	minigame/pslg/bad/pslg_data.bin[6]	256	384	raising	
+0167	minigame/pslg/bad/pslg_data.bin[7]	256	192	raising	
+0168	minigame/pslg/bad/pslg_data.bin[8]	256	384	raising	
+0169	minigame/pslg/bad/pslg_data.bin[9]	256	320	raising	
+0170	minigame/pslg/bad/pslg_title00.bin[1]	640	448	raising	
+0171	minigame/pslg/bad/pslg_title01.bin[1]	640	448	raising	
+0172	minigame/pslg/bad/pslg_title02.bin[1]	640	448	raising	
+0173	minigame/pslg/good/pslg_data0.bin[0] minigame/pslg/good/pslg_data1.bin[0] minigame/pslg/good/pslg_data2.bin[0]	256	256	raising	
+0174	minigame/pslg/good/pslg_data0.bin[10] minigame/pslg/good/pslg_data1.bin[10] minigame/pslg/good/pslg_data2.bin[10]	512	448	raising	
+0175	minigame/pslg/good/pslg_data0.bin[11] minigame/pslg/good/pslg_data1.bin[11] minigame/pslg/good/pslg_data2.bin[11]	256	256	raising	
+0176	minigame/pslg/good/pslg_data0.bin[12] minigame/pslg/good/pslg_data1.bin[12] minigame/pslg/good/pslg_data2.bin[12]	384	192	raising	
+0177	minigame/pslg/good/pslg_data0.bin[13] minigame/pslg/good/pslg_data1.bin[13] minigame/pslg/good/pslg_data2.bin[13]	256	320	raising	
+0178	minigame/pslg/good/pslg_data0.bin[14][1] minigame/pslg/good/pslg_data1.bin[14][1] minigame/pslg/good/pslg_data2.bin[14][1]	640	448	raising	
+0179	minigame/pslg/good/pslg_data0.bin[14][2]	640	448	raising	
+0180	minigame/pslg/good/pslg_data0.bin[15][0] minigame/pslg/good/pslg_data1.bin[15][0] minigame/pslg/good/pslg_data2.bin[15][0]	384	448	raising	
+0181	minigame/pslg/good/pslg_data0.bin[15][10] minigame/pslg/good/pslg_data1.bin[15][10] minigame/pslg/good/pslg_data2.bin[15][10]	256	448	raising	
+0182	minigame/pslg/good/pslg_data0.bin[15][11] minigame/pslg/good/pslg_data0.bin[15][30] minigame/pslg/good/pslg_data1.bin[15][11] minigame/pslg/good/pslg_data1.bin[15][30] minigame/pslg/good/pslg_data2.bin[15][11] minigame/pslg/good/pslg_data2.bin[15][30]	256	448	raising	
+0183	minigame/pslg/good/pslg_data0.bin[15][12] minigame/pslg/good/pslg_data0.bin[15][31] minigame/pslg/good/pslg_data1.bin[15][12] minigame/pslg/good/pslg_data1.bin[15][31] minigame/pslg/good/pslg_data2.bin[15][12] minigame/pslg/good/pslg_data2.bin[15][31]	256	448	raising	
+0184	minigame/pslg/good/pslg_data0.bin[15][13] minigame/pslg/good/pslg_data0.bin[15][32] minigame/pslg/good/pslg_data1.bin[15][13] minigame/pslg/good/pslg_data1.bin[15][32] minigame/pslg/good/pslg_data2.bin[15][13] minigame/pslg/good/pslg_data2.bin[15][32]	256	448	raising	
+0185	minigame/pslg/good/pslg_data0.bin[15][14] minigame/pslg/good/pslg_data0.bin[15][33] minigame/pslg/good/pslg_data1.bin[15][14] minigame/pslg/good/pslg_data1.bin[15][33] minigame/pslg/good/pslg_data2.bin[15][14] minigame/pslg/good/pslg_data2.bin[15][33]	256	448	raising	
+0186	minigame/pslg/good/pslg_data0.bin[15][15] minigame/pslg/good/pslg_data1.bin[15][15] minigame/pslg/good/pslg_data2.bin[15][15]	256	448	raising	
+0187	minigame/pslg/good/pslg_data0.bin[15][16] minigame/pslg/good/pslg_data1.bin[15][16] minigame/pslg/good/pslg_data2.bin[15][16]	384	448	raising	
+0188	minigame/pslg/good/pslg_data0.bin[15][17] minigame/pslg/good/pslg_data1.bin[15][17] minigame/pslg/good/pslg_data2.bin[15][17]	384	448	raising	
+0189	minigame/pslg/good/pslg_data0.bin[15][18] minigame/pslg/good/pslg_data1.bin[15][18] minigame/pslg/good/pslg_data2.bin[15][18]	384	448	raising	
+0190	minigame/pslg/good/pslg_data0.bin[15][19] minigame/pslg/good/pslg_data1.bin[15][19] minigame/pslg/good/pslg_data2.bin[15][19]	384	448	raising	
+0191	minigame/pslg/good/pslg_data0.bin[15][1] minigame/pslg/good/pslg_data0.bin[15][20] minigame/pslg/good/pslg_data1.bin[15][1] minigame/pslg/good/pslg_data1.bin[15][20] minigame/pslg/good/pslg_data2.bin[15][1] minigame/pslg/good/pslg_data2.bin[15][20]	384	448	raising	
+0192	minigame/pslg/good/pslg_data0.bin[15][24] minigame/pslg/good/pslg_data1.bin[15][24] minigame/pslg/good/pslg_data2.bin[15][24]	384	448	raising	
+0193	minigame/pslg/good/pslg_data0.bin[15][29] minigame/pslg/good/pslg_data1.bin[15][29] minigame/pslg/good/pslg_data2.bin[15][29]	256	448	raising	
+0194	minigame/pslg/good/pslg_data0.bin[15][2] minigame/pslg/good/pslg_data0.bin[15][21] minigame/pslg/good/pslg_data1.bin[15][2] minigame/pslg/good/pslg_data1.bin[15][21] minigame/pslg/good/pslg_data2.bin[15][2] minigame/pslg/good/pslg_data2.bin[15][21]	384	448	raising	
+0195	minigame/pslg/good/pslg_data0.bin[15][3] minigame/pslg/good/pslg_data0.bin[15][22] minigame/pslg/good/pslg_data1.bin[15][3] minigame/pslg/good/pslg_data1.bin[15][22] minigame/pslg/good/pslg_data2.bin[15][3] minigame/pslg/good/pslg_data2.bin[15][22]	384	448	raising	
+0196	minigame/pslg/good/pslg_data0.bin[15][4] minigame/pslg/good/pslg_data0.bin[15][23] minigame/pslg/good/pslg_data1.bin[15][4] minigame/pslg/good/pslg_data1.bin[15][23] minigame/pslg/good/pslg_data2.bin[15][4] minigame/pslg/good/pslg_data2.bin[15][23]	384	448	raising	
+0197	minigame/pslg/good/pslg_data0.bin[15][5] minigame/pslg/good/pslg_data1.bin[15][5] minigame/pslg/good/pslg_data2.bin[15][5]	384	448	raising	
+0198	minigame/pslg/good/pslg_data0.bin[15][6] minigame/pslg/good/pslg_data0.bin[15][25] minigame/pslg/good/pslg_data1.bin[15][6] minigame/pslg/good/pslg_data1.bin[15][25] minigame/pslg/good/pslg_data2.bin[15][6] minigame/pslg/good/pslg_data2.bin[15][25]	384	448	raising	
+0199	minigame/pslg/good/pslg_data0.bin[15][7] minigame/pslg/good/pslg_data0.bin[15][26] minigame/pslg/good/pslg_data1.bin[15][7] minigame/pslg/good/pslg_data1.bin[15][26] minigame/pslg/good/pslg_data2.bin[15][7] minigame/pslg/good/pslg_data2.bin[15][26]	384	448	raising	
+0200	minigame/pslg/good/pslg_data0.bin[15][8] minigame/pslg/good/pslg_data0.bin[15][27] minigame/pslg/good/pslg_data1.bin[15][8] minigame/pslg/good/pslg_data1.bin[15][27] minigame/pslg/good/pslg_data2.bin[15][8] minigame/pslg/good/pslg_data2.bin[15][27]	384	448	raising	
+0201	minigame/pslg/good/pslg_data0.bin[15][9] minigame/pslg/good/pslg_data0.bin[15][28] minigame/pslg/good/pslg_data1.bin[15][9] minigame/pslg/good/pslg_data1.bin[15][28] minigame/pslg/good/pslg_data2.bin[15][9] minigame/pslg/good/pslg_data2.bin[15][28]	384	448	raising	
+0202	minigame/pslg/good/pslg_data0.bin[16][0][1] minigame/pslg/good/pslg_data1.bin[16][0][1] minigame/pslg/good/pslg_data2.bin[16][0][1]	256	704	raising	
+0203	minigame/pslg/good/pslg_data0.bin[16][1][1] minigame/pslg/good/pslg_data1.bin[16][1][1] minigame/pslg/good/pslg_data2.bin[16][1][1]	256	704	raising	
+0204	minigame/pslg/good/pslg_data0.bin[16][2][1] minigame/pslg/good/pslg_data1.bin[16][2][1] minigame/pslg/good/pslg_data2.bin[16][2][1]	256	704	raising	
+0205	minigame/pslg/good/pslg_data0.bin[16][3][1] minigame/pslg/good/pslg_data1.bin[16][3][1] minigame/pslg/good/pslg_data2.bin[16][3][1]	256	576	raising	
+0206	minigame/pslg/good/pslg_data0.bin[16][4][1] minigame/pslg/good/pslg_data1.bin[16][4][1] minigame/pslg/good/pslg_data2.bin[16][4][1]	256	512	raising	
+0207	minigame/pslg/good/pslg_data0.bin[16][5][1] minigame/pslg/good/pslg_data1.bin[16][5][1] minigame/pslg/good/pslg_data2.bin[16][5][1]	256	768	raising	
+0208	minigame/pslg/good/pslg_data0.bin[16][6][1] minigame/pslg/good/pslg_data1.bin[16][6][1] minigame/pslg/good/pslg_data2.bin[16][6][1]	256	704	raising	
+0209	minigame/pslg/good/pslg_data0.bin[16][7][1] minigame/pslg/good/pslg_data1.bin[16][7][1] minigame/pslg/good/pslg_data2.bin[16][7][1]	256	576	raising	
+0210	minigame/pslg/good/pslg_data0.bin[16][8][1] minigame/pslg/good/pslg_data1.bin[16][8][1] minigame/pslg/good/pslg_data2.bin[16][8][1]	256	768	raising	
+0211	minigame/pslg/good/pslg_data0.bin[16][9][1] minigame/pslg/good/pslg_data1.bin[16][9][1] minigame/pslg/good/pslg_data2.bin[16][9][1]	256	704	raising	
+0212	minigame/pslg/good/pslg_data0.bin[17] minigame/pslg/good/pslg_data1.bin[17] minigame/pslg/good/pslg_data2.bin[17]	384	128	raising	
+0213	minigame/pslg/good/pslg_data0.bin[18] minigame/pslg/good/pslg_data1.bin[18] minigame/pslg/good/pslg_data2.bin[18]	384	192	raising	
+0214	minigame/pslg/good/pslg_data0.bin[19] minigame/pslg/good/pslg_data1.bin[19] minigame/pslg/good/pslg_data2.bin[19]	256	256	raising	
+0215	minigame/pslg/good/pslg_data0.bin[1] minigame/pslg/good/pslg_data1.bin[1] minigame/pslg/good/pslg_data2.bin[1]	256	256	raising	
+0216	minigame/pslg/good/pslg_data0.bin[2] minigame/pslg/good/pslg_data1.bin[2] minigame/pslg/good/pslg_data2.bin[2]	384	192	raising	
+0217	minigame/pslg/good/pslg_data0.bin[3] minigame/pslg/good/pslg_data1.bin[3] minigame/pslg/good/pslg_data2.bin[3]	256	320	raising	
+0218	minigame/pslg/good/pslg_data0.bin[4] minigame/pslg/good/pslg_data1.bin[4] minigame/pslg/good/pslg_data2.bin[4]	256	384	raising	
+0219	minigame/pslg/good/pslg_data0.bin[5] minigame/pslg/good/pslg_data1.bin[5] minigame/pslg/good/pslg_data2.bin[5]	384	384	raising	
+0220	minigame/pslg/good/pslg_data0.bin[6] minigame/pslg/good/pslg_data1.bin[6] minigame/pslg/good/pslg_data2.bin[6]	512	320	raising	
+0221	minigame/pslg/good/pslg_data0.bin[7] minigame/pslg/good/pslg_data1.bin[7] minigame/pslg/good/pslg_data2.bin[7]	512	128	raising	
+0222	minigame/pslg/good/pslg_data0.bin[8] minigame/pslg/good/pslg_data1.bin[8] minigame/pslg/good/pslg_data2.bin[8]	384	320	raising	
+0223	minigame/pslg/good/pslg_data0.bin[9] minigame/pslg/good/pslg_data1.bin[9] minigame/pslg/good/pslg_data2.bin[9]	256	448	raising	
+0224	minigame/pslg/good/pslg_data1.bin[14][2]	640	448	raising	
+0225	minigame/pslg/good/pslg_data2.bin[14][2]	640	448	raising	
+0226	minigame/pslg/good/pslg_title00.bin[1]	640	448	raising	
+0227	minigame/pslg/good/pslg_title01.bin[1]	640	448	raising	
+0228	minigame/pslg/good/pslg_title02.bin[1]	640	448	raising	
+0229	minigame/board/board_bt.dat[0] minigame/board/board_bt_b.dat[0] minigame/card/bumper.bin minigame/lslg/title.bin[0] minigame/pslg/bad/pslg_title00.bin[0] minigame/pslg/bad/pslg_title01.bin[0] minigame/pslg/bad/pslg_title02.bin[0] minigame/pslg/good/pslg_title00.bin[0] minigame/pslg/good/pslg_title01.bin[0] minigame/pslg/good/pslg_title02.bin[0] minigame/rpg/bad.bin[0][0] minigame/rpg/good.bin[0][0] minigame/srpg/bad/srpg_title.bin[0] minigame/srpg/good/srpg_title.bin[0] minigame/srpg/good/srpg_title_b.bin[0]	640	448	strategy	
+0230	minigame/srpg/bad/srpg_btl_sprt.tm2.gzx	640	256	strategy	
+0231	minigame/srpg/bad/srpg_maptitle.tm2.gzx	640	448	strategy	
+0232	minigame/srpg/bad/srpg_title.bin[1]	640	448	strategy	
+0233	minigame/srpg/good/srpg_btl_sprt.tm2.gzx	640	256	strategy	
+0234	minigame/srpg/good/srpg_maptitle.tm2.gzx	640	448	strategy	
+0235	minigame/srpg/good/srpg_maptitle_b.tm2.gzx	640	448	strategy	
+0236	minigame/srpg/good/srpg_title.bin[1]	640	448	strategy	
+0237	minigame/srpg/good/srpg_title_b.bin[1]	640	448	strategy	
+0238	tutorial/00000.tm2	640	448	tutorial	
+0239	tutorial/00001.tm2	640	448	tutorial	
+0240	tutorial/00002.tm2	640	448	tutorial	
+0241	tutorial/00003.tm2	640	448	tutorial	
+0242	tutorial/00004.tm2	640	448	tutorial	
+0243	tutorial/00005.tm2	640	448	tutorial	
+0244	tutorial/00006.tm2	640	448	tutorial	
+0245	tutorial/00007.tm2	640	448	tutorial	
+0246	tutorial/00008.tm2	640	448	tutorial	
+0247	tutorial/00009.tm2	640	448	tutorial	
+0248	tutorial/00010.tm2	640	448	tutorial	
+0249	tutorial/00011.tm2	640	448	tutorial	
+0250	tutorial/00012.tm2	640	448	tutorial	
+0251	tutorial/00013.tm2	640	448	tutorial	
+0252	tutorial/00014.tm2	640	448	tutorial	
+0253	tutorial/00015.tm2	640	448	tutorial	
+0254	tutorial/00016.tm2	640	448	tutorial	
+0255	tutorial/10000.tm2	640	448	tutorial	
+0256	tutorial/10001.tm2	640	448	tutorial	
+0257	tutorial/10002.tm2	640	448	tutorial	
+0258	tutorial/10003.tm2	640	448	tutorial	
+0259	tutorial/10004.tm2	640	448	tutorial	
+0260	tutorial/10005.tm2	640	448	tutorial	
+0261	tutorial/10100.tm2	448	304	tutorial	
+0262	tutorial/10101.tm2	448	304	tutorial	
+0263	tutorial/20000.tm2	640	448	tutorial	
+0264	tutorial/20001.tm2	640	448	tutorial	
+0265	tutorial/20002.tm2	640	448	tutorial	
+0266	tutorial/20003.tm2	640	448	tutorial	
+0267	tutorial/20004.tm2	640	448	tutorial	
+0268	tutorial/20005.tm2	640	448	tutorial	
+0269	tutorial/20006.tm2	640	448	tutorial	
+0270	tutorial/20007.tm2	640	448	tutorial	
+0271	tutorial/20008.tm2	640	448	tutorial	
+0272	tutorial/20009.tm2	640	448	tutorial	
+0273	tutorial/20010.tm2	640	448	tutorial	
+0274	tutorial/20011.tm2	640	448	tutorial	
+0275	tutorial/20012.tm2	640	448	tutorial	
+0276	tutorial/20013.tm2	640	448	tutorial	
+0277	tutorial/20014.tm2	640	448	tutorial	
+0278	tutorial/20015.tm2	640	448	tutorial	
+0279	tutorial/20016.tm2	640	448	tutorial	
+0280	tutorial/20017.tm2	640	448	tutorial	
+0281	tutorial/20018.tm2	640	448	tutorial	
+0282	tutorial/20019.tm2	640	448	tutorial	
+0283	tutorial/20020.tm2	640	448	tutorial	
+0284	tutorial/30000.tm2	640	448	tutorial	
+0285	tutorial/30001.tm2	640	448	tutorial	
+0286	tutorial/30002.tm2	640	448	tutorial	
+0287	tutorial/30003.tm2	640	448	tutorial	
+0288	tutorial/30004.tm2	640	448	tutorial	
+0289	tutorial/30005.tm2	640	448	tutorial	
+0290	tutorial/30010.tm2	640	448	tutorial	
+0291	tutorial/30011.tm2	640	448	tutorial	
+0292	tutorial/30012.tm2	640	448	tutorial	
+0293	tutorial/30013.tm2	640	448	tutorial	
+0294	tutorial/30014.tm2	640	448	tutorial	
+0295	tutorial/30015.tm2	640	448	tutorial	
+0296	tutorial/30020.tm2	640	448	tutorial	
+0297	tutorial/30021.tm2	640	448	tutorial	
+0298	tutorial/30022.tm2	640	448	tutorial	
+0299	tutorial/30023.tm2	640	448	tutorial	
+0300	tutorial/30024.tm2	640	448	tutorial	
+0301	tutorial/30025.tm2	640	448	tutorial	
+0302	tutorial/30100.tm2	640	448	tutorial	
+0303	tutorial/30101.tm2	640	448	tutorial	
+0304	tutorial/30102.tm2	640	448	tutorial	
+0305	tutorial/30103.tm2	640	448	tutorial	
+0306	tutorial/30104.tm2	640	448	tutorial	
+0307	tutorial/30105.tm2	640	448	tutorial	
+0308	tutorial/30110.tm2	640	448	tutorial	
+0309	tutorial/30111.tm2	640	448	tutorial	
+0310	tutorial/30112.tm2	640	448	tutorial	
+0311	tutorial/30113.tm2	640	448	tutorial	
+0312	tutorial/30114.tm2	640	448	tutorial	
+0313	tutorial/30115.tm2	640	448	tutorial	
+0314	tutorial/30120.tm2	640	448	tutorial	
+0315	tutorial/30121.tm2	640	448	tutorial	
+0316	tutorial/30122.tm2	640	448	tutorial	
+0317	tutorial/30123.tm2	640	448	tutorial	
+0318	tutorial/30124.tm2	640	448	tutorial	
+0319	tutorial/30125.tm2	640	448	tutorial	
+0320	tutorial/40000.tm2	640	448	tutorial	
+0321	tutorial/40001.tm2	640	448	tutorial	
+0322	tutorial/40002.tm2	640	448	tutorial	
+0323	tutorial/40003.tm2	640	448	tutorial	
+0324	tutorial/40004.tm2	640	448	tutorial	
+0325	tutorial/40005.tm2	640	448	tutorial	
+0326	tutorial/50000.tm2	640	448	tutorial	
+0327	tutorial/50001.tm2	640	448	tutorial	
+0328	tutorial/50002.tm2	640	448	tutorial	
+0329	tutorial/50003.tm2	640	448	tutorial	
+0330	tutorial/50004.tm2	640	448	tutorial	
+0331	tutorial/50005.tm2	640	448	tutorial	
+0332	tutorial/50006.tm2	640	448	tutorial	
+0333	tutorial/50007.tm2	640	448	tutorial	
+0334	tutorial/50008.tm2	640	448	tutorial	
+0335	tutorial/50009.tm2	640	448	tutorial	
+0336	tutorial/50010.tm2	640	448	tutorial	
+0337	tutorial/50011.tm2	640	448	tutorial	
+0338	tutorial/50012.tm2	640	448	tutorial	
+0339	tutorial/50013.tm2	640	448	tutorial	
+0340	tutorial/60000.tm2	640	448	tutorial	
+0341	tutorial/60001.tm2	640	448	tutorial	
+0342	tutorial/60002.tm2	640	448	tutorial	
+0343	tutorial/60003.tm2	640	448	tutorial	
+0344	tutorial/60004.tm2	640	448	tutorial	
+0345	tutorial/60005.tm2	640	448	tutorial	
+0346	tutorial/60006.tm2	640	448	tutorial	
+0347	tutorial/60007.tm2	640	448	tutorial	
+0348	tutorial/60008.tm2	640	448	tutorial	
+0349	tutorial/70000.tm2	640	448	tutorial	
+0350	tutorial/70001.tm2	640	448	tutorial	
+0351	tutorial/70002.tm2	640	448	tutorial	
+0352	tutorial/70003.tm2	640	448	tutorial	
+0353	tutorial/70004.tm2	640	448	tutorial	
+0354	tutorial/70005.tm2	640	448	tutorial	
+0355	tutorial/70006.tm2	640	448	tutorial	
+0356	tutorial/70007.tm2	640	448	tutorial	
+0357	tutorial/70008.tm2	640	448	tutorial	
+0358	tutorial/80000.tm2	640	448	tutorial	
+0359	tutorial/80001.tm2	640	448	tutorial	
+0360	tutorial/80002.tm2	640	448	tutorial	
+0361	tutorial/80003.tm2	640	448	tutorial	
+0362	tutorial/90000.tm2	640	448	tutorial	
+0363	tutorial/90001.tm2	640	448	tutorial	
+0364	tutorial/90002.tm2	640	448	tutorial	
+0365	tutorial/90003.tm2	640	448	tutorial	
+0366	tutorial/90004.tm2	640	448	tutorial	
+0367	tutorial/90005.tm2	640	448	tutorial	
+0368	tutorial/90006.tm2	640	448	tutorial	
+0369	tutorial/90007.tm2	640	448	tutorial	
+0370	tutorial/90008.tm2	640	448	tutorial	
+0371	tutorial/90009.tm2	640	448	tutorial	
+0372	tutorial/90010.tm2	640	448	tutorial	
+0373	tutorial/90011.tm2	640	448	tutorial	
+0374	tutorial/90012.tm2	640	448	tutorial	
+0375	tutorial/90013.tm2	640	448	tutorial	
+0376	tutorial/90014.tm2	640	448	tutorial	
+0377	tutorial/tutorial.dat[20]	256	256	tutorial	

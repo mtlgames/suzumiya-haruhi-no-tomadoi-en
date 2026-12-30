@@ -17,9 +17,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "おい、ハルヒ。さっきから何度も試してるんだが、{br}条件表の条件を満たしても起きないイベントがある。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hey, Haruhi. I've tried this over and over, and there's an event that won't start even when I meet the conditions on the list."
  },
  {
   "id": "event/ev114301.bin:1.0@000062",
@@ -39,9 +39,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "そんなはずないでしょ！{br}なにか満たしてない条件が{br}あるんじゃないの？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "That can't be! There must be some condition you haven't met."
  },
  {
   "id": "event/ev114301.bin:1.0@0000a8",
@@ -61,9 +61,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "ものすごく注意しながら{br}もう１回試して{br}きなさいよ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and try it one more time, and be super careful about it!"
  },
  {
   "id": "event/ev114301.bin:1.0@0000de",
@@ -83,9 +83,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "それでだめなら、{br}あたしが自分でやって{br}みるから。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "If that doesn't work, I'll try it myself."
  },
  {
   "id": "event/ev114301.bin:1.0@000112",
@@ -105,9 +105,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "もう１回だけだぞ。仕方ないな……。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Just one more time, then. If I must..."
  },
  {
   "id": "event/ev114301.bin:1.0@000136",
@@ -127,9 +127,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "おい、ハルヒ。やっぱりこのイベントが起こらないぞ。{br}条件表に書いてない条件があるんじゃないか？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hey, Haruhi. This event really won't happen. Isn't there some condition that's not on the list?"
  },
  {
   "id": "event/ev114301.bin:1.0@000196",
@@ -149,9 +149,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "……んもう。{br}ちょっとその条件表{br}見せなさいよ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...Oh, come on. Let me see that list for a second."
  },
  {
   "id": "event/ev114301.bin:1.0@0001c8",
@@ -171,9 +171,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "………。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "event/ev114301.bin:1.0@0001d2",
@@ -193,9 +193,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "……ああ、あんた{br}もしかして、ゲーム中に{br}セーブしてない？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...Oh. You didn't happen to save during the game, did you?"
  },
  {
   "id": "event/ev114301.bin:1.0@00020e",
@@ -215,9 +215,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "そりゃ、イベント分岐前でセーブしてるのは当たり前だろう。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Well, naturally I save before an event branches."
  },
  {
   "id": "event/ev114301.bin:1.0@000248",
@@ -237,9 +237,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "ゲーム中に１回でもセーブ{br}してると、このイベントは{br}起こらないのよ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "If you've saved even once during the game, this event won't happen."
  },
  {
   "id": "event/ev114301.bin:1.0@00028e",
@@ -259,9 +259,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "……そんな条件は条件表に書いてなかったぞ！",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...That condition wasn't on the list!"
  },
  {
   "id": "event/ev114301.bin:1.0@0002ba",
@@ -281,9 +281,9 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "隠し条件ってやつよ！{br}意外だったでしょ？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's what they call a hidden condition! Bet you didn't expect that!"
  },
  {
   "id": "event/ev114301.bin:1.0@0002e4",
@@ -303,9 +303,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "開発メンバーにまで条件を隠してどうする！{br}意外もなにも、俺が苦労した時間を返せ……！",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What's the point of hiding it from your own developers!? Never mind what I expected, give me back the time I wasted...!"
  },
  {
   "id": "event/ev114301.bin:1.0@00033a",
@@ -325,8 +325,8 @@
   "speaker": "Haruhi",
   "flags": 1,
   "jp": "知らないわよ、{br}そんなこと。{br}ふーんだ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "How should I know? Hmph!"
  }
 ]

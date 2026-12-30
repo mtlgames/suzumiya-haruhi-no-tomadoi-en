@@ -17,9 +17,9 @@
   "speaker": "Mikuru",
   "flags": 2,
   "jp": "キョンくん、キョンくん。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kyon-kun, Kyon-kun."
  },
  {
   "id": "event/ev123102.bin:1.0@00001a",
@@ -39,9 +39,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "はい、なんでしょう朝比奈さん？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes, what is it, Asahina-san?"
  },
  {
   "id": "event/ev123102.bin:1.0@00003a",
@@ -61,9 +61,9 @@
   "speaker": "Mikuru",
   "flags": 2,
   "jp": "イベントの発生条件、{br}できましたよ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The event trigger conditions are done."
  },
  {
   "id": "event/ev123102.bin:1.0@000060",
@@ -83,9 +83,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "ええっ、もう？{br}そりゃ早いですね。長門も真っ青だ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What, already? That sure was fast. Even Nagato would turn pale."
  },
  {
   "id": "event/ev123102.bin:1.0@000094",
@@ -105,9 +105,9 @@
   "speaker": "Mikuru",
   "flags": 2,
   "jp": "データは{br}転送しておいたので、{br}チェックお願いします。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I've transferred the data, so please check it."
  },
  {
   "id": "event/ev123102.bin:1.0@0000cc",
@@ -127,9 +127,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "特定アイテムを持ってレベルが３０以上だと、{br}イベントＡが発生する。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "With a certain item in hand and a level of 30 or higher, Event A occurs."
  },
  {
   "id": "event/ev123102.bin:1.0@000110",
@@ -149,9 +149,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "イベントＡのフラグが立っていると{br}町でイベントＢが発生する。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "When the flag for Event A is up, Event B occurs in town."
  },
  {
   "id": "event/ev123102.bin:1.0@00014e",
@@ -171,9 +171,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "イベントＢのフラグが立っていると……{br}朝比奈さん、朝比奈さん。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "When the flag for Event B is up... Asahina-san, Asahina-san?"
  },
  {
   "id": "event/ev123102.bin:1.0@00018e",
@@ -193,9 +193,9 @@
   "speaker": "Mikuru",
   "flags": 2,
   "jp": "はい、なんですかぁ？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes, what is it?"
  },
  {
   "id": "event/ev123102.bin:1.0@0001a4",
@@ -215,9 +215,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "これじゃ、イベントが続きすぎて、{br}メインシナリオに影響が出ますよ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Like this, there are so many events in a row that it'll affect the main scenario."
  },
  {
   "id": "event/ev123102.bin:1.0@0001e8",
@@ -237,9 +237,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "イベントが連鎖発生して勝手にゲームが進むと、{br}ゲームじゃなくて映画になっちゃいます。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "If the events chain together and the game moves along by itself, it won't be a game anymore. It'll be a movie."
  },
  {
   "id": "event/ev123102.bin:1.0@00023e",
@@ -259,9 +259,9 @@
   "speaker": "Mikuru",
   "flags": 2,
   "jp": "ええっ。{br}どうしましょう……。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Whaaat? What should I do...?"
  },
  {
   "id": "event/ev123102.bin:1.0@00025e",
@@ -281,9 +281,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "続けなければいいんですから、せめて次のレベルが４０とか、{br}パラメータが必要な値になっているかとか……。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "They just need to not run together. So you could at least make the next one need level 40, or a parameter at a required value..."
  },
  {
   "id": "event/ev123102.bin:1.0@0002c6",
@@ -303,9 +303,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "もう少し、連続しないための条件をつければ、なんとでも{br}なりますよ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Add a few more conditions that keep them from chaining, and it'll work out one way or another."
  },
  {
   "id": "event/ev123102.bin:1.0@00030a",
@@ -325,8 +325,8 @@
   "speaker": "Mikuru",
   "flags": 2,
   "jp": "わかりました。{br}作り直します！",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "All right. I'll make them over again!"
  }
 ]

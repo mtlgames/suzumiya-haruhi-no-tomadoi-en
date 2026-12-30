@@ -17,9 +17,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "おや、重そうな荷物を{br}お持ちですね。{br}手伝いましょうか？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Oh my, that looks like a heavy load. Shall I give you a hand?"
  },
  {
   "id": "event/ev141001.bin:1.0@00003a",
@@ -39,9 +39,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "のんびり言うじゃないか。持ってもらえりゃ助かるが、{br}お前は何か教本とか資料本を持ってきちゃいないのか。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You're taking it easy. I'd be glad if you carried some, but haven't you brought any textbooks or reference books yourself?"
  },
  {
   "id": "event/ev141001.bin:1.0@0000a2",
@@ -61,9 +61,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "ああ、その荷物{br}なのですね。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ah, so that's what the load is."
  },
  {
   "id": "event/ev141001.bin:1.0@0000c0",
@@ -83,9 +83,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "資料は教室に置いて{br}きてしまいました。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I'm afraid I left my reference books in the classroom."
  },
  {
   "id": "event/ev141001.bin:1.0@0000e8",
@@ -105,9 +105,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "今すぐに持ってきます。{br}少々待っていてください。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I'll go and get them right now. Please wait a moment."
  },
  {
   "id": "event/ev141001.bin:1.0@00011a",
@@ -127,9 +127,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "おい、ちょっと……荷物持った俺に待ってろって言うのか？{br}はぁ、人の話聞かないヤツだな……まったく。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hey, hold on... You're telling me to wait, with all this in my arms? Haah, the guy doesn't listen to a word people say... Honestly."
  },
  {
   "id": "event/ev141001.bin:1.0@00017e",
@@ -149,9 +149,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "遅くなりました。{br}さあ、参りましょうか。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sorry to keep you waiting. Now then, shall we go?"
  },
  {
   "id": "event/ev141001.bin:1.0@0001a8",
@@ -171,9 +171,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "なんだこりゃ。『グラフィックデザイン～進化と理論～』、{br}『タイポグラフィ百選』って……他のも横文字ばっかりか。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What's all this? 'Graphic Design: Evolution and Theory,' '100 Selected Works of Typography'... Are the rest all fancy foreign words, too?"
  },
  {
   "id": "event/ev141001.bin:1.0@000218",
@@ -193,9 +193,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "ずいぶんと小難しいのばっかりそろえてきたみたいだが、{br}もうちょっと入門書っぽいのは無かったのか？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You've gathered nothing but highbrow stuff, by the look of it. Wasn't there anything more like a beginner's guide?"
  },
  {
   "id": "event/ev141001.bin:1.0@00027a",
@@ -215,9 +215,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "残念ながら{br}見当たりませんでした。{br}これではご不満ですか。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Unfortunately, I couldn't find any. Are these not to your satisfaction?"
  },
  {
   "id": "event/ev141001.bin:1.0@0002b6",
@@ -237,9 +237,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "興味を引きそうな{br}タイトルを選んで{br}きたつもりなのですが。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I meant to choose titles that seemed likely to spark some interest."
  },
  {
   "id": "event/ev141001.bin:1.0@0002f2",
@@ -259,9 +259,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "俺としては、もうちょっと軽いノリでさらっと読めるのがいいな。{br}これじゃちょっと専門的すぎないか。図も少ないし……。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Personally, I'd like something lighter that reads easily. Aren't these a bit too specialized? There aren't many pictures, either..."
  },
  {
   "id": "event/ev141001.bin:1.0@000366",
@@ -281,9 +281,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（……って、もしかして俺はハルヒと同じような注文を{br}つけているんじゃなかろうか）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(...Wait, could it be that I'm making the same kind of demands as Haruhi?)"
  },
  {
   "id": "event/ev141001.bin:1.0@0003b8",
@@ -303,9 +303,9 @@
   "speaker": "Koizumi",
   "flags": 4,
   "jp": "どうしました？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Is something wrong?"
  },
  {
   "id": "event/ev141001.bin:1.0@0003c8",
@@ -325,8 +325,8 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "……いや、なんでもない。教本にするはちょっと{br}難しいと思うが、努力は買う。お疲れさん。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...No, it's nothing. They're a bit hard to use as textbooks, but I appreciate the effort. Good work."
  }
 ]

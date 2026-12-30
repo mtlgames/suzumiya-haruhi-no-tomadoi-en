@@ -66,6 +66,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 宇宙人 | Alien | - | Official EN term (also "esper", "time traveler") | Extraterrestrial |
 | 未来人 | Time Traveler | - | Official EN term | Future person |
 | 超能力者 | Esper | - | Official EN term | Psychic |
+| 異世界人 | Slider | - | Official EN term | Otherworlder |
 | 情報統合思念体 | Data Overmind | - | Official Yen Press/anime term | Integrated Data Entity |
 | ヒューマノイド・インターフェース / ヒューマノイドインターフェイス | Humanoid Interface | - | Official EN term | - |
 | 閉鎖空間 | Closed Space | - | Official EN term | Sealed Space |
@@ -84,6 +85,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 音楽準備室 | Music Prep Room | - | where instruments are kept | - |
 | 図書室 | Library | - | the school's | - |
 | 下駄箱 | shoe locker | - | - | - |
+| 軽音楽部 / 軽音部 | Light Music Club | - | ENOZ's club | - |
+| 文芸部 | Literature Club | - | Nagato's club | - |
+| 勇者ハルヒ | Hero Haruhi / hero Haruhi | - | RPG | - |
+| 義理チョコ | obligation chocolate | - | love simulation; 本命チョコ = true-love chocolate | - |
 | ミクルビーム / みくるビーム | Mikuru Beam | - | Official EN term | Micle Beam |
 | 禁則事項 | Classified Information | - | Mikuru's catchphrase ("That's classified information!") | Prohibited matter |
 | 完成予想パネル | Preview Panel | - | Game-dev completion preview panels (完成予想パネル一覧) | - |
@@ -118,3 +123,19 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - ガヤ = crowd noise, ＳＥ = sound effects, ＢＧＭ = background music (or "music"), ラフ = sketch, ドット絵 = pixel art, 教本 = textbook,
   説明書 = manual, 萌え = moe, ツンデレ = tsundere, コスプレ = cosplay, バカキョン = "Stupid Kyon", ラブリィ = "Lovely" (Haruhi's buzzword),
   ＡＤ = AD (assistant director), 終わりなきデスマーチ = death march, “ヨウスケ　アンド　リョウヘイ” = "Yosuke and Ryohei".
+- ギャルゲー = gal game, ＳＤキャラ = chibi character, 鶴屋家寄贈 = Gift of the Tsuruya Family, 街のざわめき = "Town Bustle".
+- 逆転イベント = comeback event (the menu name stays "Plot Twist"), みるくちゃん = Milky-chan, 昇降口 = entrance hall, 住民Ａ = Villager A,
+  お菓子の家 = gingerbread house, 破邪火炎爆 = Evil-Smiting Flame Burst, 隠し要素 = hidden feature, 設定書 = profile sheet,
+  魔王さん (Mikuru) = Mr. Demon Lord, 異世界 as a game setting = another world (異世界人 stays slider), 別世界 = a different world.
+- 立ち絵 = character sprite, お茶汲み = tea server, 雑用係 = errand boy, 特殊攻撃 = special attack, マップチップ = tiles, 電波ソング = wacko song,
+  勇者さま (Mikuru acting) = Sir Hero, ミラクルミクルアイＲ = Miracle Mikuru Eye R, ミクル・ラブミー・エスカレーション = Mikuru Love Me Escalation,
+  a sighed ハァ written out = "Sigh...", （コクリ） = (Nods.), ぽかぽか (hitting / sunshine pun) = beat-beat-beeeat / beating down.
+- 神人 = Celestials, 異次元人 = someone from another dimension, カマドウマ = cave cricket, 赤玉 = red ball, 千刃疾風破 = Thousand-Blade Gale Burst,
+  レーウェの村 = village of Rewe, 絵文字 = emoji, お姫様だっこ = princess carry, しりとり = shiritori, 新川さん = Arakawa-san, 森さん = Mori-san,
+  田丸さんたち = the Tamarus, シャミセン氏 (Koizumi) = Mr. Shamisen, 音源 = sound module, 鳥取砂丘 = Tottori Sand Dunes.
+- Raising game: 舞踏大会 = dance contest, 歌姫大会 = songstress contest, 大食い大会 = eating contest, 演舞大会 = martial dance contest,
+  剣闘士大会 = gladiator contest, 怪しい (Kunikida's shop, a running gag for every part-timer) = shady, ＡＡランク＋ = AA Rank Plus.
+- RPG and strategy: 冥王 = Nether Lord, 邪王 = Evil Lord, 覇王 = Overlord, 災いの島 = Isle of Calamity, 飛行要塞 = flying fortress,
+  北の帝国 = northern empire, 魔道士 = sorcerer, ツチノコ = tsuchinoko,
+  超空間 = hyperspace, コンピ剣 = Computer Sabers, 総司令 = Supreme Commander, トーゴー星 = planet Overmind, 第七艦隊 = 7th Fleet,
+  ゼータファイナルブレイブブレード = Zeta Final Brave Blade, 最強終末勇者剣 = Mightiest End Times Hero Sword.

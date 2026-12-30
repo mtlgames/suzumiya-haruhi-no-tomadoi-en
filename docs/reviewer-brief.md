@@ -14,6 +14,8 @@ Return the report as your final message.
   Kyon's long similes and negations go wrong most often.
 - Voice: against the style row. Nagato with contractions or feelings, Haruhi hedging, Koizumi casual, Mikuru without her stammer where the
   Japanese has it, Kyon turned hip.
+- Not errors: `Nakato:` / `Koisumi:` and missing final periods in the retro RPG (its Japanese labels are broken on purpose), "Brigade Chief",
+  and a line the Japanese itself cuts off.
 - Jokes that died, abbreviated names or terms, phrases no one says in English, a sentence over two boxes that doesn't join.
 - Consistency within the file: the same thing called two names.
 - Boxes are small (bubble about 80 letters, bottom box about 140): a suggestion must fit.

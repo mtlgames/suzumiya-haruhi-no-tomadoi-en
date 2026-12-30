@@ -17,9 +17,9 @@
   "speaker": "ID 4A",
   "flags": 74,
   "jp": "『少し表情が優れませんね。{br}歩き疲れたのですか？』",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You look a little unwell. Are you tired from walking?\""
  },
  {
   "id": "event/ev015434.bin:1.0@000034",
@@ -39,9 +39,9 @@
   "speaker": "ID 4A",
   "flags": 74,
   "jp": "『腰を下ろして{br}少し休んだ方がいいかもしれませんね。』",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Perhaps you should sit down and rest for a while.\""
  },
  {
   "id": "event/ev015434.bin:1.0@00006c",
@@ -60,9 +60,9 @@
   "pc": 168,
   "choice": 0,
   "jp": "言われた通り休む",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rest, as he says"
  },
  {
   "id": "event/ev015434.bin:1.0@00007e",
@@ -81,9 +81,9 @@
   "pc": 176,
   "choice": 1,
   "jp": "お姫様だっこで運んでもらう",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Have him carry me like a princess"
  },
  {
   "id": "event/ev015434.bin:1.0@00009a",
@@ -102,9 +102,9 @@
   "pc": 184,
   "choice": 2,
   "jp": "構わず歩き続ける",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Keep walking anyway"
  },
  {
   "id": "event/ev015434.bin:1.0@0000ac",
@@ -124,9 +124,9 @@
   "speaker": "ID 4A",
   "flags": 74,
   "jp": "『無理をしすぎては、{br}楽しいデートも台無しですからね。』",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Overdoing it would spoil a delightful date, after all.\""
  },
  {
   "id": "event/ev015434.bin:1.0@0000e6",
@@ -146,9 +146,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（正直、それほど疲れていたわけでは{br}なかったけど……）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(To be honest, I wasn't all that tired, but...)"
  },
  {
   "id": "event/ev015434.bin:1.0@00011e",
@@ -168,9 +168,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（腰を落ち着けたのどかな時間も{br}悪くないかな。）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(Sitting down for a peaceful moment isn't so bad, either.)"
  },
  {
   "id": "event/ev015434.bin:1.0@000150",
@@ -190,9 +190,9 @@
   "speaker": "ID 4A",
   "flags": 74,
   "jp": "『わかりました。{br}あなたがそれを望むのであれば。』",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Very well. If that is what you wish.\""
  },
  {
   "id": "event/ev015434.bin:1.0@000184",
@@ -212,9 +212,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（……冗談のつもりだったんだけど。）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(...I meant it as a joke, though.)"
  },
  {
   "id": "event/ev015434.bin:1.0@0001aa",
@@ -234,9 +234,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（最後は結構疲れてたみたいだし、{br}悪いことしたかなぁ。）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(He looked pretty tired by the end. Maybe that was mean of me.)"
  },
  {
   "id": "event/ev015434.bin:1.0@0001e4",
@@ -256,9 +256,9 @@
   "speaker": "ID 4A",
   "flags": 74,
   "jp": "『本当に大丈夫なのですか？{br}無理はしない方が……』",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Are you really all right? You had better not push yourself...\""
  },
  {
   "id": "event/ev015434.bin:1.0@000218",
@@ -278,9 +278,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（別に、本当に大丈夫だったんだけどな。）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(I really was all right, though.)"
  },
  {
   "id": "event/ev015434.bin:1.0@000242",
@@ -300,8 +300,8 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "（でもここまで心配されるなら、{br}素直に休んだ方がよかったかも……）",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "(But if he's going to worry this much, maybe I should have just rested...)"
  }
 ]

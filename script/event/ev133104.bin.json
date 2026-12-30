@@ -17,9 +17,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "この敵はどのように{br}思考し、戦闘するのか。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "How this enemy thinks and fights."
  },
  {
   "id": "event/ev133104.bin:1.0@00002c",
@@ -39,9 +39,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "それを考えれば{br}いい？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Is that what I should devise?"
  },
  {
   "id": "event/ev133104.bin:1.0@000044",
@@ -61,9 +61,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "ああ。直接攻撃、特殊攻撃、魔法、とにかくなんでもいい。{br}全部の敵に、その敵らしい思考ルーチンを作って欲しいんだ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yeah. Direct attacks, special attacks, magic, anything goes. I want you to make every enemy a thought routine that suits it."
  },
  {
   "id": "event/ev133104.bin:1.0@0000b6",
@@ -83,9 +83,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "できるか？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Can you do it?"
  },
  {
   "id": "event/ev133104.bin:1.0@0000c2",
@@ -105,9 +105,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "できる。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I can."
  },
  {
   "id": "event/ev133104.bin:1.0@0000cc",
@@ -127,9 +127,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "じゃあ任せた。あんまり複雑にはするなよ。{br}ゲームが重くなるからな。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Then I'll leave it to you. Don't make it too complicated, though. It'd slow the game down."
  },
  {
   "id": "event/ev133104.bin:1.0@000110",
@@ -149,9 +149,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "それと、急がないでいいから、{br}じっくり考えてみてくれ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Also, there's no hurry, so take your time and think it through."
  },
  {
   "id": "event/ev133104.bin:1.0@000148",
@@ -171,9 +171,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "わかった。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Understood."
  },
  {
   "id": "event/ev133104.bin:1.0@000154",
@@ -193,9 +193,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "できた……。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It is done..."
  },
  {
   "id": "event/ev133104.bin:1.0@000162",
@@ -215,9 +215,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "じゃあ見せてくれ。えーと。レベル１の敵は直接攻撃一本槍。{br}主人公たちとのレベル差が１０以上だと逃げ出す。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Let me see, then. Uh... Level 1 enemies use direct attacks and nothing else. If the heroes are 10 or more levels above them, they run away."
  },
  {
   "id": "event/ev133104.bin:1.0@0001cc",
@@ -237,9 +237,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "この魔法使いは炎系の魔法。ＭＰがなくなると勝ち目が無いと{br}判断し、逃げ出す。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "This mage uses fire magic. When it runs out of MP, it judges that it has no chance of winning and runs away."
  },
  {
   "id": "event/ev133104.bin:1.0@00021a",
@@ -259,9 +259,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "魔王は毎ターン１パーセントの確率で全回復を行う。また、{br}ダメージが総ＨＰの半分を超えた場合も全回復を行う確率が……。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Demon Lord has a 1 percent chance each turn of recovering fully. And if damage exceeds half his total HP, the chance of a full recovery also..."
  },
  {
   "id": "event/ev133104.bin:1.0@000290",
@@ -281,9 +281,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "問題はない？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No problem?"
  },
  {
   "id": "event/ev133104.bin:1.0@00029e",
@@ -303,9 +303,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "……全体的に賢すぎる。これじゃ、パラメータ以上に相手が強く{br}なっちまう。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...They're all too smart. Like this, the enemies will be stronger than their parameters."
  },
  {
   "id": "event/ev133104.bin:1.0@0002e8",
@@ -325,9 +325,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "そう？",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Really?"
  },
  {
   "id": "event/ev133104.bin:1.0@0002f0",
@@ -347,9 +347,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "もう少し、遊びを入れるとか頭の悪いルーチンにしてくれ。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Give them slightly dumber routines. Leave a little slack in there or something."
  },
  {
   "id": "event/ev133104.bin:1.0@000328",
@@ -369,9 +369,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "………{br}指示が曖昧なので{br}判断がしづらい。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...The instructions are vague. It is difficult to judge."
  },
  {
   "id": "event/ev133104.bin:1.0@000354",
@@ -391,9 +391,9 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "いくつか例を出すので{br}具体的な修正案の提示を{br}求める。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I will give several examples. I request concrete proposals for revision."
  },
  {
   "id": "event/ev133104.bin:1.0@00038c",
@@ -413,9 +413,9 @@
   "speaker": "Kyon",
   "flags": 0,
   "jp": "要するに一緒に直そうってことだな？{br}いいぞ。それで行こう。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "In short, you want us to fix it together, right? Sure. Let's do that."
  },
  {
   "id": "event/ev133104.bin:1.0@0003c8",
@@ -435,8 +435,8 @@
   "speaker": "Nagato",
   "flags": 3,
   "jp": "感謝する。",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I am grateful."
  }
 ]
