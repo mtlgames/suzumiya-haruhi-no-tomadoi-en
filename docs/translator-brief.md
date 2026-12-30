@@ -1,0 +1,50 @@
+# Translator brief - Suzumiya Haruhi no Tomadoi (PS2, 2008)
+
+You translate part of the Japanese script of Suzumiya Haruhi no Tomadoi into English for a fan patch: a comedy adventure based on the light
+novels, told by Kyon, in which the SOS Brigade makes video games and is stuck in a four-week loop until Haruhi likes one.
+Work only on the batches named in your dispatch, one at a time in the order given, each to a passing check before the next.
+Do all translation yourself: no subagents, no scripts that generate text. Don't edit `tools/`, `script/`, `docs/` or `glossary.md`.
+Read files in parts (Read with offset/limit, 60 lines at a time); a whole read of a big file comes back cut, and so does shell output over ~4 KB.
+
+## Read first
+1. `docs/style-reference.md` - voices and approved pairs. Match them.
+2. `glossary.md` - rulings, names, terms. `build/terms_<batch>.txt` lists the rows binding for the batch; `check` enforces them.
+3. `docs/synopsis.md` - who is who, the loop, the reveals, what each script number is.
+
+## Input: `work/tl/<batch>.tsv`
+`number<TAB>speaker<TAB>box<TAB>room<TAB>Japanese`.
+- `# 110203` starts a file (one scene or one part of a scene). Lines are in order; scenes can hold variants of a line one after the other
+  ("Did you choose?" / "Did it work?"): translate each on its own.
+- A `-` row is context only (translated elsewhere, English after `=` if it exists). Don't output it.
+- box is empty for main text (Kyon's box at the bottom) and speech bubbles; otherwise choice, work_short, board, ...
+- room is about how many characters fit: 139 for the bottom box, 81 for a bubble. Bubbles are small: be short and natural, drop filler
+  before meaning. Japanese that takes three bubble lines usually needs a tight English sentence.
+- An empty speaker is a choice, a caption or a system text.
+
+## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
+`number<TAB>English`, every numbered row once, same order. Plain ASCII: straight quotes, `...`, `--`; only the event boxes also have ♪.
+Write no line breaks: the build wraps. `\n` forces a break and is needed only where the Japanese lists things on two lines (menus, retro RPG).
+
+## Validate
+`python -X utf8 tools/batches.py check <batch>` until it prints OK. One line: `python -X utf8 tools/batches.py fit b012:45 "text"`.
+How a phrase was rendered elsewhere: `python -X utf8 tools/batches.py find ハルにゃん 8`.
+If the check demands a glossary term where the Japanese word is plain speech (e.g. a pronoun-like use), rephrase so it holds; if that
+would be wrong English, keep the wrong check out of your way by reporting `CHECK: number - note` and using the term anyway.
+
+## Style
+- Faithful: keep the information and the order of ideas; adapt idiom, not meaning; add nothing, skip nothing. Jokes and wordplay must land in English (no notes).
+- Keep the speaker audible (style reference). Stammers, drawls, baby talk, cat talk and stiffness carry over.
+- Kyon's thoughts keep their `(...)` around the whole line, also when a sentence runs over several boxes. The closing `)` belongs to the
+  same box as in the Japanese. The game stops his lips when a line opens with `(`.
+- Quotes: 「」 and “” -> `"..."`, 『』 -> `'...'` for titles and quoted words. In the love simulation (015) 『...』 is speech: write it as `"..."`.
+  In the strategy RPG and the retro RPG `ハルヒ『...』` is a name label: write `Haruhi: ...` without quotes (Kyon, Mikuru, Nagato, Koizumi,
+  Tsuruya-san, Asakura, ...). Indents of the retro RPG go away.
+- ……… -> `...`; never more than one `...` in a row. ！？ -> `!?`. ―― and ーーー -> `--` or a stretched word. ～ -> a stretched word or nothing, not `~`.
+- American spelling. Numbers in digits where the Japanese has a count or a time ("4 weeks", "8:30"), words in idioms.
+- Honorifics stay (-san, -kun, -chan, -senpai); given name first (Haruhi Suzumiya). Haruhi says "Koizumi-kun", "Mikuru-chan", "Yuki". お兄ちゃん/お父様/団長 become words (Big Brother, Father, Chief).
+- Never abbreviate a name or a term to make it fit: rephrase the line. If it still loses meaning, report `LONG: number - what was lost`.
+- `{target}` is filled with a character's name by the game. Copy it once, with no suffix glued on and no a/an before it.
+- 作業 is "work", "job" or "task", as natural. The day's jobs have fixed names in `docs/names.tsv`: use them when a line quotes one.
+
+## Report (reply with only this)
+Batches done with row counts; then any `NEW TERM: jp -> en`, `UNSURE: batch:number - note`, `LONG: ...`, `CHECK: ...`. Under 200 words.

@@ -1,0 +1,105 @@
+"""Build the English DVD: python -X utf8 tools/english.py [--probe] [--count]
+
+Entries without English keep their Japanese only when --probe or --partial allows it; Latin tiles overwrite kanji
+cells, so untranslated lines come out as garbage. --probe fills every box with sample text up to its limits instead
+(build/haruhi_probe.iso). --count reports the tile budget and stops.
+"""
+import argparse
+from collections import Counter
+import json
+import sys
+
+import build
+import insert
+import latin
+import layout
+import marker
+import vwf
+
+ROOT = build.ROOT
+SAMPLE = ("Um... this is just a suggestion, but shouldn't we tell Suzumiya-san? The SOS Brigade can't make a game "
+          "in 4 weeks! Well, fine. Whatever you say, Kyon-kun. Wait, WHAT!? You did what with Mikuru's teapot? ")
+_samples = {}
+SHEETS = ("font/font.bin", "font/mgfont01b.fnt", "font/mgfont01g.fnt")
+
+
+def sample(row, index):
+    """English that fills the box: as many words as fit, starting somewhere else for each row."""
+    key = layout.limits(row), index % 20
+    if key not in _samples:
+        text = "00000"  # digits share one width, so the row number can replace it
+        for word in (SAMPLE*4).split()[index % 20:]:
+            if layout.problems(row, text + " " + word):
+                break
+            text += " " + word
+        _samples[key] = text[5:]
+    return f"{index:05}" + _samples[key]
+
+
+def capacity(row, key):
+    return marker.limit(row, key)
+
+
+def plan(probe=False, partial=False):
+    sources, jobs, missing = {}, [], 0
+    counts = Counter()
+    for f in sorted((ROOT/"script").rglob("*.json")):
+        rows = json.loads(f.read_text(encoding="utf8"))
+        sources[f.relative_to(ROOT/"script").as_posix()[:-5]] = rows
+        for r in rows:
+            if not marker.in_scope(r):
+                continue
+            key = layout.group(r)
+            if probe:
+                counts[key] += 1
+                if key in ("save_title", "clock", "slot") or not layout.is_vwf(r):
+                    en = marker.marker(r, key, counts[key])
+                    jobs.append((capacity(r, key), r, key, en))
+                    continue
+                en = sample(r, counts[key])
+            else:
+                en = r["en"]
+                if not en:
+                    missing += 1
+                    continue
+            if bad := layout.problems(r, en):
+                raise ValueError(f"{r['id']}: {bad}")
+            jobs.append((capacity(r, key), r, key, layout.text(r, en)))
+    if missing and not partial:
+        sys.exit(f"{missing} entries have no English (--partial builds anyway)")
+    insert.SRPG_CAPACITY = 0x20000  # one tile per letter: the scripts outgrow the marker build's 0xc000
+    atlas = latin.Atlas()
+    atlas.next = vwf.BASE + vwf.COUNT
+    encoded = {}
+    for room, r, key, value in sorted(jobs, key=lambda j: j[0]):
+        if key == "save_title":
+            encoded[r["id"]] = "".join(chr(ord(c)+0xfee0) if c != " " else "\u3000" for c in value).encode("cp932")+b"\0"
+        elif key in layout.VWF:
+            encoded[r["id"]] = vwf.encode(value)
+        else:
+            encoded[r["id"]] = atlas.encode(value, room)
+    print(f"{len(encoded)} entries, {atlas.next - vwf.BASE - vwf.COUNT} pair tiles", flush=True)
+
+    def edit(path, data):
+        if path in sources:
+            data = insert.patch(data, sources[path], encoded)
+        data = insert.fonts(path, data, atlas)
+        if path in SHEETS:
+            data = insert.melan.pack_bin([vwf.render(b, i) for i, b in enumerate(insert.extract.parts(data))])
+        elif path == "minigame/rpg/bad.bin":
+            data = insert.rewrite(data, {(4, 0): vwf.render(insert.leaf(data, (4, 0)))})
+        elif path == insert.extract.ELF:
+            data = vwf.patch(data)
+        return data
+    return edit
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--probe", action="store_true")
+    p.add_argument("--partial", action="store_true")
+    p.add_argument("--count", action="store_true")
+    a = p.parse_args()
+    edit = plan(a.probe, a.partial or a.count)
+    if not a.count:
+        build.rebuild(ROOT/("build/haruhi_probe.iso" if a.probe else "build/haruhi_en.iso"), edit)

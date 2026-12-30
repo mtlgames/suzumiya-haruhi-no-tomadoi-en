@@ -14,7 +14,8 @@ def grow_srpg(elf):
     pos = 0x1b2880 - extract.BASE
     if struct.unpack_from("<I", elf, pos) != (0x34038000,):
         raise ValueError("expected ori v1, zero, 0x8000")
-    return elf[:pos] + struct.pack("<H", SRPG_CAPACITY) + elf[pos+2:]
+    word = 0x34030000 | SRPG_CAPACITY if SRPG_CAPACITY < 0x10000 else 0x3c030000 | SRPG_CAPACITY >> 16  # ori / lui
+    return elf[:pos] + struct.pack("<I", word) + elf[pos+4:]
 
 
 def rewrite(data, changes, prefix=()):
