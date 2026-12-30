@@ -1,0 +1,200 @@
+[
+ {
+  "id": "event/ev020430.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 804,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと……{br}無印ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 1004,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕は当たりのようです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 1204,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "無印。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 1220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺は……赤印だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 1404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒは無印……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@000062",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 98,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 1412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……み、認めたくないぞ……{br}貴重な休日をこんな形で浪費するなんて）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1604,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おや？　僕と{br}ペアのようですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@0000ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 202,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1620,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "今日は一日、よろしく{br}お願いいたします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020430.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……言うな。憂鬱になる……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

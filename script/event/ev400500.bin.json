@@ -1,0 +1,156 @@
+[
+ {
+  "id": "event/ev400500.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ふぅ、いい加減疲れてきたな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400500.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうしたのよ？{br}元気ないわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400500.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "スクリプトの調整作業は延々と修正、修正、修正ばかりで{br}いい加減、飽きてくるんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400500.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "神経使うから、疲れもたまるし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400500.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 740,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それにしても喉が{br}かわいたわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400500.bin:1.0@0000e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 226,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 764,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、冷蔵庫の{br}麦茶出してくれる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400500.bin:1.0@000108",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 264,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……お前、人の話聞いてないだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

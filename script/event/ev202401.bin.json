@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev202401.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 152,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、あの……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうしました、朝比奈さん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 188,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あのあの、あたし{br}長門さんを怒らせて{br}しまったかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門を？　それはまたどういう経緯で？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 212,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "本の上にお茶をこぼして{br}しまったんです。すぐに{br}謝ったんですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど……。大丈夫、不可抗力だったんですよね。幾分{br}意思疎通がしにくいとは言っても、狭量な奴ではありませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、別に怒ってないよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 292,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……なにを？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@00017c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 380,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さんが本にお茶をこぼしてしまったことだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 324,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "本当にごめんなさい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 348,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それは、カーテンが風で{br}急に舞い上がったせい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 364,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "朝比奈みくるに{br}責任はない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 408,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うう、許して{br}くれるんですか……{br}ありがとうございます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202401.bin:1.0@00024e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 590,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（許してくれるというよりは、{br}気にもしていなかったって感じだが……まぁいいか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

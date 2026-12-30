@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev703100.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 264,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "聞いて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev703100.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おわっ。{br}気配もなく、うしろに立たんでくれ。心臓に悪い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev111209.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うーん……なんだか、{br}やっぱりインパクトが{br}足りないと思わない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あと少し隠し味が{br}欲しい気がするのよね。{br}なにかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あれだけ背景案を出して、ようやくこれに決めたんだ。{br}今更悩むな。もう案を考え直す時間はないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こいつがこだわりだすと、本当にいつまで経っても{br}終わらんな……。いい加減疲れたぞ。帰りてぇ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 556,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんた今、帰って{br}寝たいって{br}思ってたでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 580,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "隠しても無駄よ。{br}あんたはすぐに顔に{br}出るんだから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……みんなで散々悩んでやっと決めた案に、{br}まだ文句つけられるようじゃ帰りたくもなるだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そもそもお前も、一旦はこれで構わないって言っただろうが。{br}良いものを作るためにこだわりを持つのはいいがな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "一度決まったことには頼むからそれ以上の文句をつけないでくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@0002ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 684,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "大体、お前だけが文句をつけて変更するなんて、一緒に決めた{br}みんなに対して悪いとは思わんのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00030a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 778,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 828,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、まじめな顔{br}してあたしに説教？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 852,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしはいいものを{br}作るのに妥協なんて{br}したくないの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00036a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 874,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 868,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうせ作るなら宇宙一{br}のゲームを作りたいのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 892,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたたちは適当に{br}面白いものを作ればそれで{br}かまわないって言うの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@0003e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 992,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 904,
+  "speaker": "Kyon",
+  "flags": 4096,
+  "jp": "……そうは言ってないさ。でもな、お前１人で作ってるものじゃ{br}ないんだ。俺はもっと、お前に周りの意見も聞いてもらいたい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111209.bin:1.0@000458",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1112,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 936,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "む……わかったわよ！{br}もう少し考えてみるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

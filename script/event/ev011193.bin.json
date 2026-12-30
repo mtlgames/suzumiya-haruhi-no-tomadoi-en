@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev011193.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしに当てようなんて{br}百万年早いわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011193.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふ～ん、つまんない攻撃ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011193.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 84,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと！{br}当たったらどうすんのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

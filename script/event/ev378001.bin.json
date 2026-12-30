@@ -1,0 +1,772 @@
+[
+ {
+  "id": "event/ev378001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうだ、{br}いいこと思いついたわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 208,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "演技の練習の最中は、{br}呼称リストにある{br}あだ名で呼び合うこと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 240,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もし、本名で呼ばれても{br}反応しちゃダメ。{br}それじゃあ、始めるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハルヒ。{br}そこまでしなくたっていいんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 308,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（早速、無反応かよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハ、ハルにゃん……{br}こんなことしたって意味はないと思うんだが？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 384,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "意味なら、{br}ちゃんとあるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 424,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ、僕も意味なら{br}あると思いますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 460,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "実際に演技をする際、{br}照れがなくなりますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0001cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 460,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "古泉、お前まで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0001e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 482,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 524,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんでそんなにあっさりと順応できるんだよ、{br}いっちゃんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 576,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "確かに呼びにくいですが、{br}ハルにゃんが{br}決めたことですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00026c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 620,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 604,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "みくさんも{br}そう思いますよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00028c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 652,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 668,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あっ、はい、そうですね。{br}い、いっちゃん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（２人とも、{br}やっぱり相当呼びにくそうだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 756,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほらほら、みんな！{br}いい加減、演技の練習、{br}始めるわよー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 964,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "はい、それじゃあ{br}今日の練習はここまで。{br}お疲れさまー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1000,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "お疲れさまです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000372",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 882,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1036,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "お疲れさまでしたぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000388",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 904,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1052,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふう、助かった。{br}これでもう、あだ名で呼び合わなくてもよくなるぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0003d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 978,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあ、長門。{br}このあとの作業についてなんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000406",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1030,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1108,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000416",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1046,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、長門？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000424",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1060,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……まさかひょっとして、{br}ハルヒが決めたあだ名のこと、まだ守ってるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00046e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1134,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00047e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1150,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、もう普通の呼び方に反応してもいいんだぞ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0004ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1198,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1232,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0004be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1214,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しょうがないな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0004d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1236,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ゆきりん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0004e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1252,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1312,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なに？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@0004ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1260,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "頼むから、普通の呼び名で反応してくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@000514",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1300,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1336,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev378001.bin:1.0@00051c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1308,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ひょっとしてこれは、{br}長門なりのジョークってやつなのか……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

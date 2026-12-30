@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev400107.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒに命じられてネタになる資料を集めてきたが、{br}シナリオとして、これだけ資料があれば十分だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400107.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒから、これ以上の注文が出ることもないよな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

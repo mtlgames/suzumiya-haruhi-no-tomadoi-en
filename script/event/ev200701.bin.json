@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev200701.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あ～、やっと１日が終わった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200701.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 72,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今日も無事に終わったことを神に感謝しよう……などといった{br}殊勝な信仰心は俺にはないわけで、さっさと寝るとするか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200701.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 80,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だいたい、古泉によれば、この世界の神ってのは……{br}いや、そのことを深く考えるのはよそう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200701.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 88,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とにかく、俺は間違っても就寝のたびにいちいち{br}あいつに感謝したくはないね）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200701.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ってわけで、おまえもさっさと寝ろ、シャミセン。{br}猫が夜行性だなんて事情は知ったことか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev011451.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『すみませんが、{br}覚悟してください。{br}本気でやらせていただきますから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011451.bin:1.0@00004e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 78,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『本気って……{br}今までのは本気じゃなかったの！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011451.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『ふふふっ、知らないんですか？{br}人の本気には数段階あるんですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011451.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『そしてどうやら、みなさんの{br}声援が、僕の本気を上のレベルに{br}押し上げてくれたようです……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev200503.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 176,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もう日が暮れますねえ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうですね、朝比奈さん。{br}ああ、夜道を１人歩くのは危険だから送って行きましょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 216,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、キョン！{br}あたしの帰り道は{br}危険じゃないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@0000a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 162,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、生まれたての子鹿と、人を突き殺せるヘラジカを{br}同列にすることは俺にはできん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 268,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっとそれ{br}どーいう意味？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000114",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 276,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 316,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おもしろい例えですね{br}でも角があるヘラジカは{br}オスだけですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 356,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョンー？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "待て、落ち着けハルヒ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 428,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ケンカはダメですよー！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 484,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だいたい、夜道が{br}危ないって言うなら、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 500,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "有希だって帰り道が{br}危ないじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@0001de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 478,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　ああ、まあ、お前はそう思うのかもしれないが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 544,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "通学路に脅威はない{br}だから問題ない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ほら、長門本人がこう言っている。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 604,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "脅威って……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 620,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いや、まあ、言葉の意味は{br}ずれてる気もするけど{br}とにかくすごい自信ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200503.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いやまったく、そうだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev110102.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "テーマ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そう、テーマ。物語にはテーマが必要だろ？{br}言いだしっぺはお前なんだから、当然テーマは決めてあるよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなの、ないわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はぁ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@00008e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 142,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 516,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "これは実験的な{br}作品なのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 540,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それにテーマなんていう{br}無粋なものなしでも、{br}物語はできるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 564,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そもそもキャラクターが{br}動けば、自然とテーマは{br}ついてくるものなのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もちろん俺はこんな言葉にはだまされない。{br}とりあえず世間の逆を行くのがハルヒの方針だからだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや……しかしだな。キャラクターをどう動かすべきかの{br}指針として、やはりテーマは欲しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@0001ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 494,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 588,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "別にそんなややこしいもんじゃなくてもいい。{br}たとえば愛だって言うなら、好きな人を助けに行くとかな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000252",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 620,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなもんなの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなもんだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@000276",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 630,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 660,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "わかったわ。あんたが{br}そこまで言うなら、{br}ちょっと考えてみる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 684,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "感謝しなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110102.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やれやれ。{br}とりあえずこれで作業も少しは前進するだろう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

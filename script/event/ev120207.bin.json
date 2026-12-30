@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev120207.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょっとすいません。{br}朝比奈さんの作ったグラフィックリストについてなのですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この全キャラ共通としてある“凶悪な表情”ってやつ、{br}具体的にはどんな感じなのでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 648,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと、{br}それはですね。{br}こんな表情ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 712,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こんな感じ、{br}こんな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……全然、凶悪そうには見えませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000116",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 278,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 752,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えぇ、そんな！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（と言うより、朝比奈さんの凶悪な表情なんて{br}想像もできませんよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 792,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それじゃ、{br}これはなんの表情だか{br}分かります？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000198",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 408,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 868,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……嬉しいことがあったときの顔？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 920,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うふ、当たりです。{br}それじゃこれは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 996,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なにかに怯えている感じですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1052,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "違いますよ！{br}強そうに{br}相手をにらむ顔ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120207.bin:1.0@000248",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 584,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど。{br}なんとなく朝比奈さんが苦手とする表情が分かった気がするな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

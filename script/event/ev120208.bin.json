@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev120208.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと、えっと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000016",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 22,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 456,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "う～ん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さんも{br}キャラのイベントで悩んでいるみたいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 720,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい……{br}なかなか{br}思い浮かびませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それならキャラの日常を考えてみるというのはどうでしょうか。{br}ゲーム中ではあまり見られない部分ですし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@0000ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 238,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 760,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キャラクターの{br}日常ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 784,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "朝、何時に起きて、{br}顔を洗って{br}とかでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、大まかに言えばそんな感じですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000166",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 358,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちなみに俺の場合は{br}毎朝、妹に叩き起こされていますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "シャミセンがうちに来てからは、{br}シャミセンを布団の中にけしかけられることもありますが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 840,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うふ、{br}元気な女の子ですからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 872,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしの場合は、{br}まず目が覚めたあとに{br}するのが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000250",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 592,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 904,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……て、あたしのことは{br}全然、関係なかった{br}ですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@000288",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 648,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 928,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "早くキャラクターのことを{br}考えないといけませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120208.bin:1.0@0002bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 700,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 936,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……くっ、おしい！{br}あと少しで朝比奈さんのプライベートな部分がわかったのに！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

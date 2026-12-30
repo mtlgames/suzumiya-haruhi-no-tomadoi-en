@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev400506.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒとのチェック作業もこれで２回目か。{br}あいつは妥協を知らないもんだから、疲れがすぐに溜まるな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400506.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そろそろ俺にも休みが欲しい……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

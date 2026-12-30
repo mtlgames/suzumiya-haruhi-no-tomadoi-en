@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev121308.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん。{br}絵文字はこういうので{br}いいんでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "えーと……そうですね。{br}これはよくできていると思いますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 508,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "本当ですか？{br}うれしいなぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ、可愛い絵文字ですね。{br}朝比奈さんはこういうのが得意そうですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 548,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それだったら{br}頑張ってもっと{br}作りますから！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "い、いえ、そんなにたくさんの絵文字は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 804,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 840,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さん、止める間もなく作りはじめてしまった……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1124,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "できました！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　もうできたんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1164,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい、作業が{br}はかどっちゃって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@0001c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 448,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなにたくさんの絵文字は使わないんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1204,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "どうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000200",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 512,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあ、朝比奈さんが喜んでいるならいいか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121308.bin:1.0@000230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 560,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ、どれもいい出来ですよ。{br}いろいろゲームに使えそうです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

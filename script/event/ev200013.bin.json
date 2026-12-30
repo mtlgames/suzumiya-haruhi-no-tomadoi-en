@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev200013.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うう、なんだか妙に生温い感触が……、{br}ってシャミセンお前か。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200013.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "布団に入ってくるのはいいが、{br}せめてもう少し俺の体から離れてくれないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200013.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんな俺の愚痴など聞いてないかのように{br}シャミセンはあくびをするだけだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200013.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ほら、ベッドから降りてくれ。俺も起きるから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

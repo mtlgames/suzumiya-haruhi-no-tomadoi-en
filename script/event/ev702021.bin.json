@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev702021.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 256,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、{br}ちょっといいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702021.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "は、はい、なんでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702021.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なぜだろう？{br}朝比奈さんの笑顔から怒りのオーラを感じる……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

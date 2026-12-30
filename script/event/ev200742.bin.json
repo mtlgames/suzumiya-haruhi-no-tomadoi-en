@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev200742.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もうこんな時間かよ……。早く寝ないとな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200742.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういや、俺の知らない成果が{br}コンスタントにあがってきてるんだよな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200742.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（鶴屋さんはともかく、谷口、国木田辺りに{br}あんな作業が効率的に出来るとは思えんのだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200742.bin:1.0@0000d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あがってきてる内容のクオリティが結構高いからな。{br}ハルヒか長門がコンピ研とかにでも頼んでるのかもしれん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200742.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……差し替えられるゲームの手伝いとは、{br}向こうは何も知らないとはいえ、同情してしまうな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev701110.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 264,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "話を聞きなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701110.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "聞いている。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701110.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 316,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "嘘言いなさいよ。{br}全然聞いてなかったわ。{br}証明してもいいわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701110.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、わかった、わかった。{br}わかったから近寄りすぎだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,662 @@
+[
+ {
+  "id": "event/ev322001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 452,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ねぇ、ちょっと{br}手伝ってくれない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "手伝うって……なにをする気だ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 528,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと気になる{br}イベントがあってね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 556,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そのイベントを{br}きちんと描写する{br}ために……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 592,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そのシチュエーションを{br}実際に試してみるのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そこまでする必要あるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 632,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "実際にやってみないと{br}わかんないことって{br}いろいろあるものよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあいいけどな。{br}で、どのイベントからやるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@00015e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 350,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 860,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "えーと、最初は……{br}このイベントね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（げげっ！　ハルヒが気になるイベントって{br}この前朝比奈さんが作ったやつじゃないか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "な……なぁ、このイベントは実際にやる必要は{br}ないんじゃないか……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1088,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいえ、あたしは{br}やると言ったからには{br}やるわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@00024e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 590,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1096,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "マジかよ……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1128,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なぜかみくるちゃんが{br}用意していたストローも{br}あるし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000296",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 662,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おいおい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1732,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほら、飲み物は{br}用意できたわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0002c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 710,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1740,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "本当にやるのか？{br}こんなバカップルみたいなことを。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0002fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 762,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1768,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "当たり前よ！{br}実体験に勝る取材は{br}ないんだから！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1784,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さぁ、なにしてんの。{br}早くストローに口を{br}つけなさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000366",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 870,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お、お前こそ。{br}言い出しっぺなんだから先に飲め。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000398",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 920,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1820,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "先に飲めって、{br}あのね、同時に飲まないと{br}意味ないじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0003d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 982,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはそうだが……じゃあ、“せーの！”で同時に飲むぞ。{br}一緒に飲まなきゃ意味がないんだから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000434",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1076,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1856,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それもそうね……{br}じゃあ、いくわよ？{br}せーの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000464",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1124,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 2100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……確かに、実際にやってみないと{br}わからないことってのはあるもんだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0004b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1200,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 2108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "このイベントは、本来、恋人同士のラブリィな{br}場面だったわけだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0004f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1270,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 2124,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ちっともラブリィじゃ{br}なかったわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000520",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1312,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2152,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "世の中のバカップルは{br}なにが楽しくてこんなこと{br}してんのかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000562",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1378,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……俺に訊くな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@000574",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1396,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いい？　今のことは{br}口が裂けても、誰にも{br}言うんじゃないわよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev322001.bin:1.0@0005b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1460,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 2200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（念をおされるまでもなく、言わん。それどころか、{br}できるなら俺の記憶から抹消したいぐらいだ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

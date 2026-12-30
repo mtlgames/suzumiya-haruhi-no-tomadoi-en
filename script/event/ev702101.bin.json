@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev702101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 256,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702101.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はっ、はいっ！　なんでしょうっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702101.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 292,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……ふふっ。{br}ごめんなさい。{br}驚かせちゃいましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702101.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 308,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、ちゃんと{br}お話を聞いて{br}ほしいんですけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702101.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 316,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すみません、朝比奈さん。ちゃんと聞きます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702101.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん。朝比奈さん、ちょっと怒ってたかな？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev123105.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さすがにこれでは、制限時間が長すぎませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 468,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、焦ると{br}うまくいかない人も{br}いるでしょうし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でも、どうして制限時間を設定するのかというと、{br}焦らせるのが目的なんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "時間が迫ってくると、ドキドキして楽しいでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0000e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 230,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 516,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 532,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしは、ちょっと{br}時間に余裕がある{br}くらいのほうが、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@000130",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 304,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 548,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "実力が発揮{br}できるけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 572,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "急かされると、{br}いつもはしないミスを{br}しちゃうんですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うーん。でも、余裕でクリアできてしまうゲームは、{br}プレイヤーにとってはつまらないゲームかもしれませんよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 612,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それは、なんとなく{br}わかります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なら、制限時間はこの半分にしておきますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 652,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええっ……{br}は、半分ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 684,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "じゃあ、じゃあ、{br}もうちょっとだけ{br}おまけしてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@00029a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 666,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 896,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……ね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0002a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 932,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "お願いします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……わかりました。{br}ちょっとだけですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123105.bin:1.0@0002de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 734,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1152,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "よかったぁ。{br}ありがとう、キョンくん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "event/ev380001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（古泉が演技を見せてくれているのだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 184,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "私にお任せください。{br}必ずや、悪しき竜から姫を{br}救い出してみせましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 224,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "古泉くん、演技も完璧ね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 268,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "恐れ入ります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 372,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、いちいち{br}うるさいわね。{br}あんたは減点。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんの点数だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 428,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "古泉くんには、{br}発声と演技がよくできた{br}ごほうびをあげる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 500,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね……明日１日、{br}キョンを{br}自由にしていいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、なんでだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "恐れ入ります。{br}では、ありがたく{br}頂戴いたします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev380001.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前もあっさり頂戴するな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

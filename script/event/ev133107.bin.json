@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev133107.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、長門。{br}ここに罠があるって言ったよな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにも見当たらないが、いったいどこにあるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そこはもうトラップの中。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、なにもおかしなところはないぞ。{br}場所を間違えてるんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 704,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これは、同一に見えて{br}そうではない異世界画面。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 720,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それに気付かなければ{br}絶対にゲームをクリア{br}することはできない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どういうことだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "つまり、ゲーム内のパラレルワールドみたいなものに{br}落ちたってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 760,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうやったら脱出できるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 792,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "プログラムの{br}書き換えをすれば{br}すぐに出られる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはまさか、普通にプレイを続けたんじゃ{br}出られないってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 824,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133107.bin:1.0@000230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 560,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはトラップじゃなくてバグだ。{br}普通の人間にも脱出できる罠をしかけてくれ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

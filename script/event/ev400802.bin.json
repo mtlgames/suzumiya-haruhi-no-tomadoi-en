@@ -1,0 +1,728 @@
+[
+ {
+  "id": "event/ev400802.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……はぁ。作業はなかなか終わらないな……{br}ん？　そんなところでなにしてるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 156,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "棚に、作業に使える{br}物がないかと思ってね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（棚はお前がどこからか拾ってきたガラクタでいっぱいだが、{br}今の作業の役に立つものなんてないと思うぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0000e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 226,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 216,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "地震だ！　おい、ハルヒ、あぶないから棚から離れろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000120",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 288,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 584,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "大げさねぇ。{br}この程度の地震で{br}ビビッてどうすんの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000156",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 342,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、棚の上の物が落ちる！{br}危ないっ！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いてて……{br}ハルヒ、大丈夫か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0001a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 416,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1360,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "な、なにやってんのよ？{br}あたしならあれぐらい{br}よけられたのに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0001e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 484,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1392,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしをかばって、{br}自分が当たってりゃ、{br}世話無いじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そ、そうか？　そりゃ、余計なおせっかいだったみたいだな。{br}悪いことをした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1460,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "別にいいわよ。{br}あたしを心配してくれた{br}からだろうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1492,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それより、あたしは{br}大丈夫だけどキョン、{br}あんたこそ大丈夫？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、たいしたことはない。{br}……あ、今の拍子に制服が少し破けちまった……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000330",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 816,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1532,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうなの？{br}なら、みっともないから{br}縫ったげるわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000364",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 868,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ちゃんと出来るのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@00037e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 894,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1572,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいから！　ほらっ、{br}制服を貸しなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0003a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 936,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前、裁縫セット持ってたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0003c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 968,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1660,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "その辺にみくるちゃんのが{br}あるはずよ。{br}……あったあった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000404",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1028,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おいおい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000414",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1044,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1784,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "すぐに終わるわ……{br}待ってなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000438",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1080,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふーん、なかなか上手だ。{br}何につけてもソツなくこなしちまうんだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@00047e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1150,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1840,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……あっ、いたっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000492",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1170,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい……指から血が出たぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0004ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1198,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1880,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "こんなの{br}なんでもないわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0004cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1228,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいから、絆創膏くらいつけとけ。{br}ほら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0004f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1270,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1920,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、これぐらい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@00050c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1292,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1928,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そこは強がるとこじゃないだろ。いいからつけとけって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000542",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1346,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1956,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そこまで言うなら{br}受け取ってあげるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@00056a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1386,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1964,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちゃんと付けられるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000584",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1412,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1996,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うるさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@000590",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1424,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 2112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなこんなでどたばたしつつ、なんとか破れた制服を{br}ハルヒにつくろってもらうことができた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400802.bin:1.0@0005ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1518,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 2120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあ、俺の制服もハルヒの指も、どちらもたいしたことに{br}ならなくて良かったってところか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

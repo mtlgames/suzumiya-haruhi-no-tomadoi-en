@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev202504.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さ――ん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 144,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ふえ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 180,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あれ、キョンくん。{br}どうしたんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よかった、追いついた。昇降口から追いかけちゃいましたよ。{br}良ければ一緒に帰りませんか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 232,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "お、追いかけて{br}きたんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@0000ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 186,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 276,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "呼び止めてくれたら{br}よかったのに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@0000e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 226,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん、急いでたみたいだったから。{br}声はかけようとしたけど、逃げられちゃったんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "急ぎの用事でもあったんなら、呼び止めちゃってすみません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 336,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いえ、用事は特に{br}ないんですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 360,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こちらこそすみません。{br}全然気づかなかった{br}みたい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 404,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "じゃあ、{br}ご一緒してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ありがとうございます。やー、追いついてよかった。{br}自転車で学校まで来ていればもっと楽だったんですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 444,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、たしか駅に{br}置いてるんでしたっけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202504.bin:1.0@000288",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 648,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ。帰りはいいんですけど、この坂を上るには自転車は{br}重いんですよね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

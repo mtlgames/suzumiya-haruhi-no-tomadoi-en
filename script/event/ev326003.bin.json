@@ -1,0 +1,706 @@
+[
+ {
+  "id": "event/ev326003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、どしたの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 516,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "えらく元気が{br}ないじゃない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、このところ、やる気のさがるような作業が{br}続いたもんでな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 564,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによそれ。{br}……もしかして、{br}あたしのせい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　……ああ、いや、そうじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、多少はあるかもしれんが、キス音の録音だとか、{br}ラブリィイベントの作成とかに比べりゃ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000136",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 310,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 588,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それも古泉と顔つきあわせて、だ。まったく、我ながら{br}なにを考えてそんな割り当てにしたのか、さっぱりわからん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 640,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0001b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 432,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 684,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そういう{br}ことなら……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わっ？　な、なんだ、なんのつもりだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1232,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "見てわかんない？{br}ダンスよ、ダンス。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@00021a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 538,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、踊ってるのはわかるが、どうしたんだ？{br}なんだその踊りは？　しかも急にこんなとこで？？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000276",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 630,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前、もしかして根をつめすぎておかしく……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0002a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1276,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "失礼ね！{br}あたしは正気よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1292,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……それより、どう？{br}このダンスを見て。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうって言われても……{br}まあ、お前がダンスも上手だってことはわかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、もしかして登場人物がなにかというとすぐに踊り出す{br}インド映画でも見て触発されたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000390",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 912,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1336,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうじゃなくて、{br}ねぇ、これで{br}元気出た？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0003bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 956,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はぁ……？{br}いや、まったく……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0003de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 990,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1372,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うーん……じゃあ{br}これならどう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、踊りを多少変えたところで、{br}どうもこうもないとは思うんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000448",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1096,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……でも、なんつーか、不思議な感じだな。{br}もともと見栄えはいいやつだし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000494",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1172,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こうして微笑して踊ってる姿は……{br}なんていうか、目をひかれるな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0004dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1244,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1424,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "元気出た？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0004e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1256,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あ？　ま、まぁ、それなりに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@00050e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1294,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……終わりか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@00051e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1310,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1644,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うん。ってことは{br}効果はだいたい{br}こんなもんかしらね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@000556",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1366,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1676,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "テキストではこんな{br}感じになるかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@00057e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1406,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1708,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "“ＳＯＳ団団長は{br}摩訶不思議なダンスを{br}踊った。”",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0005b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1458,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "“キョンは{br}テンションが{br}上がった……”",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326003.bin:1.0@0005dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1500,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ゲームで使う技の効果を考えてたのかよ！？{br}つーか、実際に踊って効果を試すことじゃないだろ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

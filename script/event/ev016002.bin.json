@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev016002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もう、なんでもっと早く{br}起こしてくれないのよっ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016002.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……え？　起こそうとしたけど{br}あたしが気持ち良さそうに{br}眠ってたから、って……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016002.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 92,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんな言い訳したって、{br}許してなんか{br}あげないんだからねっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

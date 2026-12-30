@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev703201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 264,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "お茶。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev703201.bin:1.0@000008",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 8,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、ありがとう、長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev703201.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（心なしか怒っている感じがするは、気のせいか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

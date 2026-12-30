@@ -1,0 +1,530 @@
+[
+ {
+  "id": "event/ev303001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……で、俺の方はなんとかなりそうだが、{br}お前の方はどうなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 448,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと待ちなさいよ。{br}なかなかいいのが{br}思いつかないのよね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そりゃあ、そうだろう。{br}普段恥じらいとは無縁の生活を送ってるやつだからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0000d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 488,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ああ、もう！{br}面倒ったら{br}ありゃしない……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000100",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 256,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 512,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうだ、キョン！{br}あんたがモデルに{br}なりなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000136",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 310,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "モデルって……恥じらえってことか？{br}――そんな急に言われても無理に決まってるだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、使えないわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 584,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ん？{br}そうだわ、いい方法が{br}あるじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒがなにか思いついたらしい。それに伴って{br}嫌な予感がするのは決して間違いなんかじゃないと俺は思う）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 624,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "というわけで、{br}ちょっと廊下に出てって{br}欲しいんだけど？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000276",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 630,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにをする気だ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000288",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 648,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 664,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいから！{br}あたしがいいって言うまで{br}入ってきちゃダメよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0002c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 708,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はいはい……{br}わかりましたよっ、と……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0002ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 750,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 844,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハルヒのやつ、なにを企んでるんだ？{br}俺を恥じらわせるつもりなんだろうが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00033c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 828,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 880,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もう、{br}入って来てもいいわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00035c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 860,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1436,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ふっふーん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（このポニーテール、完璧じゃないか！？{br}どうして……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1472,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……どう？{br}恥じらわない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0003c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 962,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（くっ……こいつ、俺がポニーテール萌えだと知ってて{br}わざとやってるのか？　そんなことは……ないと信じたい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00042e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1070,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ……そうだな。それなりに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000452",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1106,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1516,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "こないだ備品の中に{br}ウィッグがあるのを{br}見つけたのよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@00048c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1164,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1532,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしの髪じゃ、ちゃんと{br}ポニーテールを作るには{br}長さが足りないもんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@0004d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1238,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1548,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さて、モデルのいい表情も{br}確認できたことだし、{br}作業に戻るわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev303001.bin:1.0@000518",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1304,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（くそっ、ハルヒの思うように扱われちまった自分が{br}情けないぜ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

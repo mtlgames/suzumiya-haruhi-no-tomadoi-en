@@ -1,0 +1,552 @@
+[
+ {
+  "id": "event/ev404602.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 136,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "今、いい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@00000c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 12,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "大丈夫だが、どうかしたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 188,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "逆転シナリオを{br}イベント化して{br}スクリプトを組んだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 204,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "チェックしてほしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "逆転シナリオって、{br}お前が書いたあの話のことだよな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 228,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。{br}あなたの経験談は{br}とても参考になった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0000dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 220,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃあ、よかったな。{br}で、どうすれば、チェックを始められるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000120",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 288,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 252,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "エンターキーを{br}押すことで始まる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（エンターキーか、いろいろ思い出深いことがあるような）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@00017c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 380,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、長門よ。{br}エンターキーを押す前に、確認しておいていいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0001c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 448,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 284,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なに？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0001c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 456,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キーを押したら、{br}また、妙な事が起こったりしないよな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000200",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 512,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 348,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000210",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 528,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なぜ、そこで黙る？　……まさかとは思うが、{br}キーを押したら起こるとでもいうのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000266",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 614,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 384,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……{br}起こって……欲しい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この世界、か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 408,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@00029a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 666,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、俺はこの世界が気に入っているんだ。{br}そしてそれは今でも変わっちゃいない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 432,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0002fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 762,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 476,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　長門、今なんか言ったか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000328",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 808,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 524,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "別に。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000330",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 816,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 568,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それより、逆転シナリオの{br}チェックを要請する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 584,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……大丈夫。エンターキー{br}を押しても、イベントが{br}開始されるだけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404602.bin:1.0@0003a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 932,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、そうだな。わかった。{br}ちょっと待っててくれ、すぐに確認する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

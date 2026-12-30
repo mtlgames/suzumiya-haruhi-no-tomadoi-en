@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev011150.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『あんたを倒さなきゃ{br}ここから出られないって言うのなら、{br}むしろ都合がいいわ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011150.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 36,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『だって、あんたさえ倒せば{br}この戦いも終わりになんのよ。{br}一石二鳥じゃない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011150.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 60,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『倒せれば、の話よね？{br}もちろん、ここまでたどり着けたこと{br}については、ほめてあげる……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011150.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 84,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『だけどもう、{br}戦う力なんてないんでしょ？{br}だって見るからに辛そうだもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011150.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 108,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『くっ……それでも負けないわ！{br}あたしたちは、絶対に{br}負けてらんないのよっっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

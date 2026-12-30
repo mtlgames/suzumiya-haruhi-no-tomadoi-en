@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev200022.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（また、お前こんな仕事を増やしやがって、{br}作業しているこっちの身にもなってみろってんだ！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200022.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、終わらん。作業が終わらん。ああ、終わらん。{br}ハルヒ勘弁してくれ。もう限界だ！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200022.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（…………）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200022.bin:1.0@0000c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 194,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（…………）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200022.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……夢か。何か膨大な{br}作業を割り当てられた気がするんだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200022.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "正夢になるのだけは勘弁してくれよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

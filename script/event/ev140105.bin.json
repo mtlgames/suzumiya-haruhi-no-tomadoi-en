@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev140105.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "というワケで装備品は任せた。適当に作ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 456,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "普通の装備で{br}いいんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@00004e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 78,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 480,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんが見たら{br}面白くない、と{br}言いそうですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そこんとこは俺がなんとか説得する。{br}普通のゲームに出てくるような武器防具を頼む。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 520,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。{br}青銅の剣とか{br}皮の盾とか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@0000fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 254,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うん、そんなのでいいんだ。{br}あ、伝説の装備も考えてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "伝説の装備ですか……{br}う～ん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうした？　いきなり悩みだして。なにか問題でも？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 608,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ。ちょっと{br}自分のことを考えて{br}しまいまして……ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@0001c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 456,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 632,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "言ってしまえば、僕自身、{br}神人に対する伝説の武器{br}とも言えるわけですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういえばそうだな。{br}赤玉になって特攻するんだったな、お前は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@000254",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 596,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 672,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "赤玉とはひどいですね。{br}それに、{br}特攻はしてませんよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@00028c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 652,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 704,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まあ、なんとか{br}考えてみますが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "できれば{br}伝説の装備だけは{br}お願いできませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、それぐらいならいいか。{br}……わかったよ。適当に作ってみるさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140105.bin:1.0@000328",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 808,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 776,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ありがとうございます。{br}助かります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

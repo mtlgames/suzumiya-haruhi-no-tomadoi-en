@@ -1,0 +1,156 @@
+[
+ {
+  "id": "event/ev207401.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、今日はもう誰か来てるかな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev207401.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 384,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "遅いっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev207401.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 420,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、あんた、{br}なにやってたのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev207401.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 480,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もうみんな{br}ずっと待ってるのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev207401.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなこと言われてもな。{br}俺は俺のペースで行動する権利がある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev207401.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 560,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあ、いいわ。{br}のんびり屋はほっといて{br}作業を始めましょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev207401.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（おいおい。俺のことを無視するなら、{br}初めから無視して始めてりゃいいものを……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

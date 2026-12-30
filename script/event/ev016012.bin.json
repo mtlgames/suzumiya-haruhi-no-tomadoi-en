@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016012.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ。突然やさしく{br}話しかけたからって、{br}なんにも出ないんだからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016012.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そりゃあもちろん……{br}……うれしいけど。{br}バカッ、なに言わせんのよっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

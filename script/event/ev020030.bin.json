@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev020030.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 760,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃあ、今日も{br}世の中の不思議を{br}探しに行くわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020030.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 784,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "班分けは、いつもどおり{br}つまようじで{br}くじ引きね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020030.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（よし、それじゃあ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

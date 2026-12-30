@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev144203.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おい、古泉！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 496,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@00001c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 28,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい！{br}音がでっかいっつってんだ！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 772,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "…………おや？{br}いつからそこに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいからとりあえず音量を下げろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 812,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい、すみません。{br}もしかして何度か呼びかけ{br}していただいてましたか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1264,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "大変失礼しました。作業に{br}集中していると、周りの音{br}が耳に入らないもので。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それにしたって限度があるだろう。こっちにも聞こえてたが、{br}それじゃキャラの喋ってる台詞もＢＧＭで聞こえないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1304,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "イベント的な盛り上がりを{br}考えると、このぐらいの{br}音量の方がいいのでは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "バックグラウンドミュージックだぞ。音楽はあくまで{br}脇役に徹するべきだと俺は思うが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1344,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "せっかくいい曲を、{br}皆さんが頑張って{br}作ったんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1368,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "聞き流されるだけでは{br}もったいないと{br}思いませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000294",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 660,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……まぁ、同意は出来るが。ＢＧＭってことを前提に作って{br}いるんだから、聞き流されるのはみんな承知してるんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev144203.bin:1.0@000302",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 770,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ＢＧＭは主役じゃない。必要とされる場所に収まらなきゃ、{br}役目を果たしてないってことになるんだぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

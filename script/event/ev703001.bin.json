@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev703001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 264,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev703001.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……な、長門さん？　なにか御用でしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev703001.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 316,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "別に。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev703001.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（な、なにか怒られているような……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

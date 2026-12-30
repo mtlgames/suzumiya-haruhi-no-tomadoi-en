@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev143203.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ああ、ちょっと相談が{br}あるのですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにかあったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 496,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "スタッフロールなんですが{br}あなたの役職は{br}どうしましょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなの適当でいい。まかせる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 552,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかしですね。{br}あなたが今までにやった{br}作業を並べますと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 584,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "とてもひとつの肩書きでは{br}収まりがつかないのです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00010a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 266,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そりゃまあ、確かにいろいろやらされたからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 632,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いやいや、実際{br}大したものです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もしあなたがいなければ、{br}このゲームは{br}完成しませんでしたよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなことないだろ。{br}長門とかのほうがよほど重要な事やってる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 704,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まあ、長門さんは{br}デジタル面に関しては{br}無敵ですからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたはそれ以外の面で{br}多角的にゲームの完成に{br}貢献したんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういう役職をなんていうか知っているか、古泉？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@00028a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 650,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 784,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "えーと、なんでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143203.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……雑用係って言うんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

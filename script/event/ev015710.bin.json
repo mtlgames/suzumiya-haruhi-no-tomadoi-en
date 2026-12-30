@@ -1,0 +1,244 @@
+[
+ {
+  "id": "event/ev015710.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 172,
+  "speaker": "ID 4E",
+  "flags": 78,
+  "jp": "『ちょっと聞きたいことがあるんだけどな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『はい？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 196,
+  "speaker": "ID 4E",
+  "flags": 78,
+  "jp": "『涼宮さんって、わたしが話しかけても、{br}なーんにも答えてくれないの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 212,
+  "speaker": "ID 4E",
+  "flags": 78,
+  "jp": "『どうしたら話すようになってくれるのか、{br}コツでもあるの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@0000be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『いや、その……{br}わからないけど。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『でも、どうしてそんなことを聞くの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 260,
+  "speaker": "ID 4E",
+  "flags": 78,
+  "jp": "『あら、せっかく一緒のクラスになったんだから、{br}みんな仲良くしていきたいじゃない？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@000162",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 354,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 276,
+  "speaker": "ID 4E",
+  "flags": 78,
+  "jp": "『だから。……もしわかったら、{br}わたしにも教えて。よろしくね？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……なんだったんだろう。{br}っていうか、誰？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 400,
+  "speaker": "ID 4D",
+  "flags": 77,
+  "jp": "『あれは朝倉涼子だ。俺的ＡＡランク＋、だな。{br}性格までいいぞ。顔を見ればわかる。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015710.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 408,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ふぅん、そうなんだ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

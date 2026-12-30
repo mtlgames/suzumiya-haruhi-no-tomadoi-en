@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev011071.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『あら、その程度なの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011071.bin:1.0@00001e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 30,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 88,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それじゃあ、{br}わたしを倒そうだなんて、{br}無理な話なのよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

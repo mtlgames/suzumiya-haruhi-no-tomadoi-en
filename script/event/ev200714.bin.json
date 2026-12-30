@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev200714.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、そろそろ寝ようか……、{br}ってシャミセン、ベッドのど真ん中に居座るなよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200714.bin:1.0@00004e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 78,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 72,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（シャミセンをどかそうとして抱えると{br}非難がましい鳴き声をあげられた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200714.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 80,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、俺が寝れないしな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

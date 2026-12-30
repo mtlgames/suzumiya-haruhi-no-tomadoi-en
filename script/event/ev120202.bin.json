@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev120202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "逆転のイベント、{br}考えました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しきりに指を折って、色々と試行錯誤していたみたいだが、{br}ようやくまとまったらしい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 680,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "まずですね、４人の味方と{br}一緒に敵さんと{br}戦うんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 712,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、敵さんは罠を{br}仕掛けてたんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 744,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それで味方と離れ離れに{br}なって、１対１に{br}なっちゃうんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000118",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 280,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど、有利なはずが一転してピンチ、{br}そこからさらに大逆転か。ドラマチックだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 816,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 892,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……それで、どうなるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 944,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "どうって……{br}これで全部ですけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@0001d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 464,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 952,
+  "speaker": "Kyon",
+  "flags": 4096,
+  "jp": "でも、あの……逆転は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@0001e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 488,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 984,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "逆転されましたけど……{br}足りなかったですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、なるほど。逆転“される”イベントだと思ったわけですか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120202.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（普段ひどい目に遭い慣れてるから、自然と自分が不利な側の前提で{br}考えてしまう……ってのは、深読みしすぎだろうか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

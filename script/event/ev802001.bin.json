@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev802001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "せっかく{br}キョンくんに手伝って{br}もらったのに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev802001.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "上手にできなくて{br}ごめんなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev120110.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "システムメッセージ、{br}できたので、{br}見てほしいんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ、わかりました。見せてもらいますね。えーと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『セーブしますか？』『ゲームを中断しますか？』{br}うん。普通だな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ここまでゲームを遊んでくれてお疲れ様でした。次の機会を{br}楽しみにしています。本当にお疲れ様でした。』……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@000124",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 292,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『お待ちしていました。ありがとうございます。時間は大丈夫{br}ですか？　ゆっくり遊べるといいですね。』……うん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@000192",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 402,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ゲームを再開しますか？』『どのデータを選びますか？』{br}『では頑張ってください。』……なるほど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 556,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あの、{br}問題とか{br}ありませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@00021a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 538,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "特に問題はないと思います。が、時々妙に丁寧な感じがするん{br}ですけれど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@000266",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 614,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 632,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "え？　でも、{br}頑張って作ったゲームを{br}やってくれるんですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 656,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そんな人に{br}失礼な事は言えませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@0002cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 716,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、そうじゃなくて……システムメッセージは業務用放送{br}みたいなものですから、必要以上に気をつかうこともありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 688,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうなんですか。{br}でも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 720,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "やっぱり、時間を割いて{br}ゲームしてくれる人に、{br}失礼なことは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@0003a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 932,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "誰も失礼には思いませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@0003c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 960,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、朝比奈さんの言いたいこともわかりますから、{br}ここはとりあえずこのままでいきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120110.bin:1.0@00041c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1052,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 768,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ありがとうございます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

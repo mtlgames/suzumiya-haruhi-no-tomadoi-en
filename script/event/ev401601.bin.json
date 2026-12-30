@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev401601.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 452,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……さてと、このキャラの{br}パラメータは、と。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401601.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "威厳のある悪役キャラだし{br}ステータスはこのぐらい{br}ないと駄目よね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401601.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、変なバランスにするなよ？{br}強くしすぎるな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401601.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなこと{br}わかってるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401601.bin:1.0@0000c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 194,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 584,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ちぇっ、残念。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401601.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……おい、聞こえたぞ。今、お前、残念って言ったろ。{br}まったく、油断も隙もあったもんじゃないな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

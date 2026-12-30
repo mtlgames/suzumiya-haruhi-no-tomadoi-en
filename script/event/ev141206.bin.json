@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev141206.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そういや、東西南北までは考えてなかったな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "縮尺やら標高まで指定……いやいや、そんなことまでしてたら{br}一年経っても作業が終わらなくなる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@00008e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 142,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 644,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "お悩みのようですね。{br}どうしましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前は悩みもなさそうな顔をしてるな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "マップラフを作ってたら、どうでもいいことが気になり始めて{br}仕方なくなってな。どこまで手を入れればいいか困ってる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 728,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こう言うものは、{br}凝りだすと際限が{br}なくなりますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 752,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あまり考えすぎず、{br}さらっと描いてしまって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@0001b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 438,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 768,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あとから修正をいれていく{br}ぐらいがいいと、{br}僕は思いますが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 792,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あまり最初からガチガチに{br}設定を詰めてしまうのも{br}問題です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000232",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 562,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 816,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "後で変更がしにくく{br}なりますからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000258",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 600,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はあ。そう言うもんか？　でも確かに、あんまり細部に{br}こだわりすぎると、全体ともバランスが取れなくなるしな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 860,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ラフなんですから、{br}気軽に作っても{br}大丈夫ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@0002fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 764,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 884,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんだって、そこまで{br}細かく作れなんて無茶は{br}言わないでしょうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000344",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 836,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 892,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うーん……よしっ、わかった。このままで行くことにしよう。{br}助かったよ、どうもな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141206.bin:1.0@000396",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 918,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 924,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、こちらこそ。{br}お役に立てたなら{br}なによりですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

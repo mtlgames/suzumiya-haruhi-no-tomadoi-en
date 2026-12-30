@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev131110.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "出来た。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おお、早かったな。見せてもらっていいか。{br}……って、なんだかやけに違和感が……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、違和感って言うよりもこれは、書き込み方の違いか。{br}人物よりも装備品に力が入ってるように見えるんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 468,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "無機物のほうが{br}描きやすい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0000e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 230,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "描きやすいって言うか……描くのが楽しかったんじゃないか？{br}というか、人物もどこか無機物っぽく見えるんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@000156",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 342,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それに比べると、装備品のほうは非常に精密な割に線の数も{br}少ないな。それだけ気に入ったということなんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0001c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 456,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 544,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう？{br}よくわからない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0001e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 482,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、単に俺がこのラフ画を見てそう思っただけだから、{br}特に気にする必要はないと思うが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 584,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "人は、その表情を{br}正確に表現することが{br}非常に難しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@000272",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 600,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "脳の命令による顔の筋肉の{br}反射活動だとは{br}理解しているが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 616,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "絵として描かれたものを{br}見ても、表現した感情が{br}今ひとつわからない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 632,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "一方、無機物には{br}そのような曖昧な変化が{br}無く、描写が容易。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@000336",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 822,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "要するに、わからないものを無理矢理描くのは大変ってことか。{br}そりゃそうだよな。描きやすいもん描いてた方が楽しいだろうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0003b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 944,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 676,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}あなたがそう言うなら、{br}そうかもしれない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131110.bin:1.0@0003e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 996,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だったら、そう言うことにしといてくれ。とりあえず、{br}この装備品の出来は非常にいいと俺は思うしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

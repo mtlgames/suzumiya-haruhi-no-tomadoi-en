@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev011250.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『こ……怖いです……でも……{br}あ、あなたなんかには{br}負けられないんです……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011250.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それじゃあダメね。{br}虚勢にすらなってないわよ。{br}そんなことで戦えるの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011250.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『たっ、戦えます！{br}戦えるんですからね、本当に……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011250.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『じゃあ、どれだけ戦えるのか、{br}確かめさせてもらおうかしら……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

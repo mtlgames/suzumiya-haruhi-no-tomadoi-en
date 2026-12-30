@@ -1,0 +1,926 @@
+[
+ {
+  "id": "event/ev401901.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 772,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今日は勉強会をするわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 788,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームのどこが{br}面白いのか、みんなどこに{br}熱中しているのか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 804,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それを知らずに{br}面白いゲームなんて{br}作れないわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00008e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 142,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まぁ、その辺りは俺がハルヒにこの勉強会の開催を{br}持ちかけた際に伝えた言葉と、ほぼ同じものだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 1004,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それで、キョン。{br}ちゃんと資料は{br}持ってきた？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 1012,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はいはい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こうして、俺が持ってきた攻略本や資料をテキストに、{br}勉強会が開かれることとなった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1028,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どうやら多少は、ゲームについての理解を深めてくれたようだ。{br}無駄ではなかったようで、発案者の俺としても嬉しく思う）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0001fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 506,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1332,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "申し訳ありませんが、{br}この後予定がありまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1348,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕はそろそろ{br}お暇させていただきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000252",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1364,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あら、もうこんな時間{br}なのね。熱中しすぎて、{br}気づかなかったわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000294",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 660,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1380,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今日はもう遅いし、{br}お開きにしましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1396,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたし、ちょっと{br}お手洗いに行ってくるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0002ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 748,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1588,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、その間に{br}あんたが会計を{br}済ませておきなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "待て。これだけ飲み食いしても会計は俺持ちか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000354",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 852,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1620,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン！　あんたは{br}わがＳＯＳ団の{br}財務担当なの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000388",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 904,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（横暴だ……{br}まぁ、薄々予想していたことではあるがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0003c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 960,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 2280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さてと、全部で……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0003d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 984,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 2308,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あの、今日はあたしが{br}払います。いつも出して{br}もらってるから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000420",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1056,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 2316,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、朝比奈さんは気にしないでください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00044a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1098,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 2332,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いえ、そういう{br}わけにも……それに、{br}今なら大丈夫です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000484",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1156,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 2348,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "涼宮さんはお手洗いに{br}行っていて、{br}わかりませんから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0004bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1212,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2364,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それに、今日が勉強会に{br}なったのって、あたしが{br}原因……ですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 2372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いえ、作業上いずれ必要になったことですよ。なにより俺も{br}楽しかったですし、朝比奈さんが気を遣うことでは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00056e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1390,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 2400,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000578",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1400,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 2440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もうキョンくん、たまには{br}上級生らしいことも{br}させてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0005b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1464,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、朝比奈さん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0005ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1482,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（レシートを持っていかれてしまった。見れば朝比奈さんは、{br}ハルヒが戻ってくる前にと慌てて会計を済ませている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000638",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1592,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（上級生らしいこと、とお姉さんぶる朝比奈さんの可愛らしさに{br}一瞬動けなくなってしまっていた……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00069a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1690,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 3148,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ただいま。{br}キョン、いくらだったの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0006c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1728,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 3156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。……５０００円くらいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0006e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1764,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 3180,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "くらい？{br}随分あいまいなのね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000704",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1796,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 3188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その……最近記憶が{br}あやふやでな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@00072c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1836,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 3380,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "６２７５円、でしたよね、{br}キョンくん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000754",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1876,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 3388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そ、そうでした。その通り、６２７５円です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000780",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1920,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 3396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ありがとう！　朝比奈さん！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0007a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1952,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 3412,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふぅん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0007aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1962,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 3448,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあいいわ。{br}じゃあ、帰りましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0007d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2002,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 3488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん、ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@0007f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2038,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 3504,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いえ、あたしが勝手に{br}しちゃったことですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000826",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2086,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 3512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし、今日の朝比奈さんは上級生らしいというか、{br}朝比奈さん（大）への進化の兆候を見せていたような気もする）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401901.bin:1.0@000896",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2198,
+  "max": 126,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 3520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今の朝比奈さんの１ファンでもある俺としてみれば、朝比奈さんの{br}少女から大人への脱皮が嬉しいやら寂しいやら、微妙なところだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

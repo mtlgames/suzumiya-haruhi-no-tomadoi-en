@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev122105.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ん？　ずいぶんかわいい音楽が流れてるな。{br}いったいどのシーンのための曲だろう？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この曲は、朝比奈さんがつくったんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 480,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いいえ、まさか。{br}あたしにはこんなに{br}上手にはつくれませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@0000c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 194,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 504,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こういう曲が大好きなので{br}これを参考にして{br}音楽を作るんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちなみに、どの場面で流れる音楽なんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 536,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "フィールドＢＧＭです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 552,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "フィールドって、{br}てくてく歩く{br}場面ですよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 568,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "だから、楽しく散歩する{br}みたいな音楽が{br}いいなと思ったんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@0001b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 438,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 584,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "これなら、ぴったりだと{br}思いませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@0001de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 478,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 608,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いち、に、いち、に……{br}ほら、ね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そう……ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん。フィールドＢＧＭに{br}こんなかわいい曲が合うだろうか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@000258",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 600,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 664,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いち、に、いち、に……{br}ほら、なんだか{br}楽しくなってきませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@00029a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 666,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "確かに、楽しくはなってきましたが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122105.bin:1.0@0002c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 706,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど……これはこれで、いいのかもしれないな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

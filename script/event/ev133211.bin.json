@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev133211.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、前頼んだオープニングのスクリプトはできたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 664,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "できた。{br}転送する？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "頼む。{br}さーて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "黒画面に……通常文字のタイトルだけ？{br}ずいぶん愛想もそっけもないオープニングだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 740,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "オープニングは{br}容量を削るだけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 756,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ゲームの中身を{br}充実させるためにも、{br}簡素にしたほうがいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@000114",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 276,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その意見もわからんでもないが……オープニングってのは、{br}本の序章と同じで、まず期待感を盛り上げなきゃいけないんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "せめてグラフィック１つつけて、タイトルを派手にして、{br}おお、このゲームはすごそうだと思わせないとな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@0001ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 494,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 832,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そういうもの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 856,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なら、この{br}オープニングは不適格。{br}作り直す。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 872,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "グラフィックやサウンドに{br}注文はある？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "適当に、ゲーム中の盛り上がりそうな部分を数カット、入れておく{br}といいんじゃないか？　映画の予告編のようなもんだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@0002ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 714,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうすれば、そのシーンを見たくてやりこんでくれるだろ。{br}もちろんサウンドも、それに合わせて盛り上がるようなものを。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@00033e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 830,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 920,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。{br}すぐに作り直す。{br}時間はとらせない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133211.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 928,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなに大急ぎでなくてもいいからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

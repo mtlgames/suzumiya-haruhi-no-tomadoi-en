@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev123101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん。スクリプト化、どのぐらい終わりましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 472,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あの、実は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 508,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ごめんなさい！{br}半分も終わって{br}ないんです！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "半分行ってない……んですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 560,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "遅くてごめんなさい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いえ、構いませんよ。確かにちょっと大変な作業ですしね。{br}変換し終わったもののチェックは引き受けますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000118",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 280,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 796,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、それじゃ{br}キョンくんの作業が{br}増えちゃいます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 812,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "同じ作業をしてるのに、{br}もっと大変に{br}なっちゃいます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 820,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "チェックは俺のやるべき部分でもありますから、気になさらず。{br}朝比奈さんはこのまま、自分の作業を進めてくださいな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@0001f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 504,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 852,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そうですか？{br}……わかりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@00021e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 542,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 876,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "本当に{br}ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@00023e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 574,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 900,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "これならあたしにも{br}なんとか{br}できるかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ。ここから一気に巻き返しましょう！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000296",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 662,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……とはいえ、さすがに作業を背負い込みすぎたかもしれんな。{br}かなりヤバイような気もするが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 928,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかぁし！　朝比奈さんのためなら、どんな辛い仕事だろうが{br}引き受ける。それが男の生きる道だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123101.bin:1.0@000358",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 856,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 936,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんが困っている以上、俺に手伝わないという選択肢は{br}存在しない。たとえそれで力尽きようとも、本望……！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev113111.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺たちのキャラのパラメータを設定してみたんだが、{br}こんな感じでどうだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによこれ。{br}全然ダメね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 680,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしの能力を{br}甘くみすぎてるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どうせそう言うだろうと思って{br}高めに設定しておいたんだが……まだ上げるつもりか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あとは、そうね……{br}あんたの数値は{br}これじゃ高すぎるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "謙虚な心で正確に設定したつもりなんだがな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おい、そんなに下げるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000166",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 358,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1052,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "とすると、{br}古泉くんは{br}このくらいかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000192",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 402,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょっと待て。なんで俺が古泉の半分もないんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1180,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それがあんたの数値よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "納得できん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@0001e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 488,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "たしかに俺は、成績は良くないし、運動もさして得意ではないし、{br}容姿を褒められたこともないし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ん？{br}もしかしなくても、ハルヒの評価は割と合ってるのか……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@000290",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 656,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1424,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ちょっと、{br}なにぼーっとしてんのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev113111.bin:1.0@0002ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 698,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1448,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "現実に戻って、{br}さっさと次の仕事に{br}かかりなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev130001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "で、長門。なんかいいネタ見つかったか？{br}かなり分厚い本を借りてきたみたいだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 156,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "割と。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000062",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 98,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そっか。なら良かったな。{br}……俺の方はなかなかこれといったネタも浮かばなくてな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "一緒に図書館に行った割には、{br}やっぱりそもそも本を読む習慣が無いとだめだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 188,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@00010a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 266,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ま、もうしばらく考えてみるが、{br}なんも浮かばないようなら相談に乗ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000156",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 342,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだかんだ言って、お前が一番の頼りだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 276,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 320,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしても、一体、なんの本なんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（表紙を見るかぎり外国の原書らしくて、内容が想像つかないな。{br}とても簡潔なものには見えないし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーむ、とてもゲームのシナリオを考えるための{br}参考資料とは思えん……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 380,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130001.bin:1.0@000278",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 632,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ、こればかりはできあがりを{br}楽しみに待つしかないかもしれないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

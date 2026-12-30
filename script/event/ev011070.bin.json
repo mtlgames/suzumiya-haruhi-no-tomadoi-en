@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev011070.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『これぐらいの抵抗は、{br}予想通りなの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011070.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 88,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……がっかりした？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

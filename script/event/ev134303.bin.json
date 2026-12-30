@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev134303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、ちょっといいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "構わない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "リストに書いてあるデータが見当たらないんだ。さっきから{br}探してんだけど、お前は心当たりないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 688,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……そのリストにある{br}該当データは存在しない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "即答か。知ってたのか？{br}いや、ありがたい。手間が省けて助かったよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしどう言うことだ。リストが間違ってるってことに{br}なるんだよな。確かにリストは適当に作った覚えが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、すまん。もう１ついいか？{br}実はこのデータも見当たらないんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@0001ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 430,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 924,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "その該当データは{br}存在する。ここ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、すまん。……って、リスト通りの場所に配置されて{br}ないんじゃないか。詐欺だ……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあこっちのこれは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 964,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そのデータは{br}存在しない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@00025c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 604,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 972,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……もしかして、このリストってかなり間違いが{br}多かったりするのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "もしかしなくてもそう。{br}訂正していない部分は{br}相当量にのぼる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@0002e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 736,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それを参考にデータのチェックをしろって言われてもな……{br}でも実際、長門はこれを参考にしてやってるんだよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev134303.bin:1.0@00034c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 844,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ああ、真面目にリストを作っておけばよかった。{br}まさかこんなところで、こんな落とし穴があるとは……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

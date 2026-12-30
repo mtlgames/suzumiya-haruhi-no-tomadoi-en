@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev112002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 116,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どう、ここなら楽器が{br}そろってるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあハルヒ、お前よく軽音部の許可が取れたな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まさかいつかコンピ研にしたように{br}脅して部屋を空けさせたわけじゃないだろうな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "人聞き悪いわね。{br}ちゃんと承諾は{br}得てるわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "前に文化祭のとき、{br}軽音楽部の子たちを{br}手伝ったことあるでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@000116",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 278,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 252,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それもあって、{br}喜んで貸してくれたの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 280,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "金管楽器なんかは、{br}彼女たちが吹奏楽部に{br}話をつけてくれてね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@00017e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 382,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ……。そういえばあったなそんなことも）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あのあと軽音楽部のもとにオリジナルのデモテープを所望する{br}リクエストが殺到して、ハルヒの奴ずいぶん感謝されていたっけ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 360,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうだ！{br}せっかく楽器がこれだけ{br}そろっているんだもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 392,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "またあたしたちで{br}バンドを結成しましょ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@00028a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 650,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おいおい！　今はゲーム作りが先だろ。{br}そんな一度にできるか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 452,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@0002d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 722,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 492,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それもそうね。{br}まずはゲーム作り。{br}バンドはそれからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@00030c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 780,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（危ない危ない……{br}余計なことを思い出させてしまったかもしれないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112002.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（願わくば、ゲームが完成するころには、{br}バンドのことはまた忘れていて欲しいものだね）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

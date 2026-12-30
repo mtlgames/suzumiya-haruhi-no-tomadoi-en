@@ -1,0 +1,552 @@
+[
+ {
+  "id": "event/ev000050.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……というのが先週の金曜だったわけだが、{br}明けて月曜に、もうこの有様だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁハルヒが３日とおとなしくしてる奴じゃないってくらい、{br}よくわかってたけどな。朝比奈さん（大）のメモの件もあったし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし、もうちょい夢を見させてくれてもよかったろうに。{br}死刑囚にだってわずかな慈悲はもらえるぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00012a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 298,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なにボーッとしてんのよ、{br}キョン！　そんなんじゃ{br}先が思いやられるわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000172",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 370,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（先が心配なのはお前の頭の中だっての。{br}大体ゲームの作り方とか知ってんのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 260,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もう完璧なプランが出来{br}上がってるの。完成形も{br}はっきり目に見えるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 276,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ここまで来たら、{br}既にゲームは{br}完成したようなものよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（その脳内完成で満足して終わる、という選択肢はないのかね）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 332,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ま、そういうことだから。{br}さぁ、明日から{br}忙しくなるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0002ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 698,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（忙しくなる、か。あいつは一体どんなデスマーチを{br}俺たちに押し付ける気なのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00030a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 778,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "やれやれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000316",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 790,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 452,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おや、あなたはご不満の{br}ようですね。いいじゃない{br}ですか、ゲーム製作。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（世界人類の誰でもご不満だと思うがな。{br}お前は違うってのか、古泉）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0003a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 930,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 484,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "確かに大変な作業には{br}なるでしょうが、いつかの{br}映画よりは安全ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0003ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1002,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 512,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どんな異変が起ころうと、{br}パソコンの中だけで{br}収まりますからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@00042c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1068,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ桜並木が撮りたいからって秋に桜を咲かせるとか、アクション{br}シーンで本物のビームを出されるとかよりは遥かにマシだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0004a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1190,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（問題があっても、最悪ハードディスクを壊してしまえば{br}なんとかなるからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0004f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1266,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 600,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "唯一、ネットを介した{br}拡散が心配ですが……{br}それも大丈夫でしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000536",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1334,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門を見ると、わずかに頷いたようだった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000562",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1378,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あいつは情報処理の超エキスパートだからな。{br}ハルヒが有害ウイルスを作っても、秒単位で修正できるだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0005cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1484,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 708,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "我々はなにを思い煩う{br}こともなくゲーム製作に{br}打ち込めるわけです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000610",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1552,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これは、なんとも理想的な{br}クラブ活動じゃ{br}ないですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000648",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1608,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ、俺たちがコンピ研だったら{br}理想の活動かもしれないがな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@000688",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1672,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにどうせハルヒのことだから、行き当たりばったりで{br}無茶苦茶な作業になるのは間違いない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000050.bin:1.0@0006e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1766,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（最悪よりはマシってだけで喜べるほど、{br}俺はマゾにはなれないね）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

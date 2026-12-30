@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev203101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？{br}前の方で歩いているのは長門か。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしても、えらく早いペースで坂道を昇っていくな。{br}まるで平坦な道を歩いているかのようだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（話しかけたいところだが、{br}これじゃ追いつくどころか引き離される一方だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おーい長門ー。少しぐらいペースを落としてくれー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ま、聞こえるわけないか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 252,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……分かった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（って、本当に止まったよ。{br}ほんの独り言のつもりだったのに……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@00017e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 382,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ長門の場合、{br}坂道どころか垂直の壁だろうと平気な顔して歩きそうなものだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ウサギには途中で昼寝でもしてもらわないと、{br}カメは一生追いつけないよな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@00021a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 538,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 412,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……おはよう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、おはよう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203101.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（と言っても、なにも話す間もなく学校についてしまったけどな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

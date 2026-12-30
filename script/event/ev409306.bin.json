@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev409306.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺は何故連続で古泉と二人作業をしているんだ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409306.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかも前回と似たような作業だしな……{br}さすがに次は少し新鮮な気分で作業をしたいもんだぜ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

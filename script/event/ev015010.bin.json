@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev015010.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（購買部に急がなきゃ。{br}もたもたしてるとパンが売り切れちゃうよ。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『わわっ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 256,
+  "speaker": "ID 4C",
+  "flags": 76,
+  "jp": "『おい、大丈夫か？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@000068",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 104,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『だ、大丈夫……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 296,
+  "speaker": "ID 4C",
+  "flags": 76,
+  "jp": "『悪かったな。前、見てなかった。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 304,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……あれ？　この人、{br}前にもぶつかったような気が……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 356,
+  "speaker": "ID 4D",
+  "flags": 77,
+  "jp": "『おい、キョン。何やってんだ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 420,
+  "speaker": "ID 4F",
+  "flags": 79,
+  "jp": "『キョン、早く行かなきゃ{br}パンが売り切れちゃうよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 460,
+  "speaker": "ID 4C",
+  "flags": 76,
+  "jp": "『おっと、それじゃあな！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（キョンっていうのか。{br}見るからに普通の人って感じだなぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（名前以外は。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@0001a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 416,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（キョンくんっていうのか。{br}見るからに普通の人って感じだよねぇ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015010.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（名前以外は。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

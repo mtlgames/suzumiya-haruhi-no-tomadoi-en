@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev000101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 128,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ああ、いいところに{br}来てくれました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 144,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ここの数値調整について{br}ぜひ意見を{br}伺いたいのですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 276,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いま、目を{br}逸らしましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……顔が近い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺が他人を手伝えるほど{br}余裕に満ち溢れた顔をしているように見えるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 396,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "正直見えませんが、{br}もしやということも{br}あると思いまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "大体ゲームはお前の得意分野だろうが。{br}逆に俺の作業を手伝ってほしいくらいだぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 448,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "残念ながら、僕の専門は{br}電源を必要としない{br}ゲームですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 476,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ボードゲームの製作を{br}提案すべきだったかも{br}しれませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000101.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（“ゲーム花園”がそこまで門戸広いとも思えないけどな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,948 @@
+[
+ {
+  "id": "event/ev011399.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 52,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "攻撃パターンＷ。{br}サポート用固体を一時的に転送。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……わたし、{br}どうしてこんな所に……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 84,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしに合わせて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 100,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……はい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 116,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "フォーメーションパターンを{br}サポート用固体に伝達……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 132,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "受け取りました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "フォーメーションパターンの{br}伝達完了。目標に接近する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 164,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000104",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 260,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 180,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "攻撃開始。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 196,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしから仕掛ける。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 212,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "攻撃パターン、{br}最終フェイズへ移行。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00014c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 332,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 228,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 244,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "タイミングを合わせて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 260,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "エネルギーを{br}一点に集中。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 276,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 292,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "フィニッシュ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 308,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "二体で同時攻撃を試みる。{br}準備をして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 324,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……はい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 340,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "行動開始。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 356,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたにモーションパターンを{br}送信する……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 372,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "モーションパターンを受信。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 560,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 388,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたに合わせます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000246",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 582,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 404,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。付いてきて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 420,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "まずはわたしから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 436,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00027a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 634,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 452,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "次の攻撃で終わりにする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000294",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 660,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 468,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。{br}攻撃パターンを最終フェイズへ移行。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 484,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "タイミングはわたしが取る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0002dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 732,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 500,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ターゲットロックオン。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0002f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 756,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 516,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……これで終わり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 532,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "攻撃目標を設定。{br}二つの固体で同時攻撃を{br}敢行する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00033e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 830,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 548,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……わたしが{br}サポートする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00035c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 860,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 564,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。{br}攻撃パターンＷで行く。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00037c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 892,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 580,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これがわたしの{br}モーションパターン……{br}うまく合わせて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0003b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 950,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 596,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。{br}モーションパターン、{br}シンクロ開始。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0003e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 996,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 612,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしは後ろから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@0003f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1016,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 628,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。{br}目標確認。エンゲージ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000418",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1048,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 644,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしに続いて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00042a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1066,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 660,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。続けて攻撃する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 676,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "次の攻撃パターンに移行。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00045c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1116,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 692,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "タイミングを合わせて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@000474",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1140,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 708,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたし達のエネルギーを{br}一つに合わせる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011399.bin:1.0@00049e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1182,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 724,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "目標をロック。{br}……命中させる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

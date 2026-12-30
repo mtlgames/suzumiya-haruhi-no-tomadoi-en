@@ -1,0 +1,442 @@
+[
+ {
+  "id": "event/ev317000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……あ、そうだ。{br}キョンくん、{br}ちょっといいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうしました？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あの、一緒にお写真を{br}撮ってほしいんです{br}けど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さんの頼みとあらば、お安い御用です。なんなら撮影会でも{br}しましょうか。フィルムの限界まで撮り続けますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 220,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "わぁ。{br}ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 252,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと、でも、{br}１枚で大丈夫ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうですか。では……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@00014a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 330,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……朝比奈さん、もっと笑ってください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000172",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 370,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 620,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "は、はい……。{br}すみません、カメラって{br}緊張しちゃって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 636,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あれだけハルヒに意に染まぬ写真を撮り続けられたら、{br}カメラが苦手になるのも仕方がない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000206",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 518,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まったく、ハルヒのやつめ、いたいけな朝比奈さんにどれだけ{br}トラウマを植え付ければ気がすむんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000268",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 616,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 680,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、もうちょっと{br}寄ってくれないと、カメラ{br}に入りきらないかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それでは、失礼して、寄り添わせていただきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0002e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 742,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 808,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "う……{br}撮れました……か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000302",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 770,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ばっちりですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 788,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これもＳＯＳ団の思い出ってやつなんですか？{br}なんだかいろんな人と写真を撮っている気がするんですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@000378",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 888,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 868,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "よかった……{br}涼宮さんとはもう{br}撮ってるんですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0003ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 940,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 884,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すみません、ハルヒがなんですって？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0003d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 976,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 920,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いえ、なんでも。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev317000.bin:1.0@0003e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 994,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 956,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こちらの話……{br}あ、えっと、禁則事項、{br}みたいなものです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

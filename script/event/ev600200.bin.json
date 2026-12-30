@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev600200.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 216,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "わかりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600200.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 272,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はぁうぅ、{br}わかりました～。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600200.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 324,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "わ、わかりました{br}……が、頑張ります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

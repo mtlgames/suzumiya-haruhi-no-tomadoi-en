@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev114003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと……この辺り{br}さっきからやたらと{br}誤字が多いんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まさかあんた、あたしに{br}誤字ばっかりの部分を押し{br}付けてないでしょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わざわざ選んで渡せるか、そんな部分。たまたまだ。{br}俺だってさっきから２つ３つは見つけてるぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 728,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしなんてもっとよ！{br}あと平仮名が多すぎると{br}思うんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか？　俺は適当だと思うけどな。高校生の国語力を{br}考えたら、あんまり難しい漢字を使うのもまずいだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 768,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "平均的な学生だったら{br}読める漢字しか使って{br}ないつもりなんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 792,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ま、平均的学生って{br}ことを考えるんなら……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 816,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたを基準にした{br}ほうが間違いが{br}無いでしょうけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 844,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "下手に難しい字を使って{br}読めないとストレスが{br}たまるだろうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@00027a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 634,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 852,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "聞き捨てならない台詞だな……。{br}もし読めなけりゃ、俺だって辞書ぐらい引くぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 896,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームやってる最中に、{br}わざわざ辞書なんて{br}引く？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@0002fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 764,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……後で。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 944,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "賭けてもいいけど、{br}後になったら{br}絶対忘れてるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@00033c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 828,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 972,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "その場で読み飛ばして{br}終わりに決まってるわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114003.bin:1.0@00036c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 876,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 980,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（むぅ、言い返せん。悔しいが真実だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

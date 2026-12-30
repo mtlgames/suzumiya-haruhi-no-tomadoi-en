@@ -1,0 +1,816 @@
+[
+ {
+  "id": "event/ev402603.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あの……キョンくん{br}大切なお話があるの。{br}ちょっといいかな……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（休み時間、ふと廊下に出たところで、{br}俺のことを待っていたような朝比奈さんがそう話し掛けてくる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 192,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "その……ここじゃ{br}お話しづらいから、{br}こっちに来て……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0000de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 222,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう言って歩き出す朝比奈さんの後を、俺は餌を用意する{br}ご主人様の後を追う犬のように追いかけてゆく）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……そんなことを言われてしまうと、嫌が応にも期待が{br}ふくらんでしまうんですが、それでいいんですよね朝比奈さん？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 124,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ここしばらく、ゲーム製作という労苦を共にすることにより、{br}いよいよ心の内に秘めた想いが大きくなりすぎて……ってヤツか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000234",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 564,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……などと、このところのゲームイベント作りが悪影響を{br}与えていること間違いない妄想を抱きつつあった俺なのだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 356,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、あのね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんはそう言って、まだ迷いの中に居るような様子で、{br}おずおずと口を開いた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 788,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そもそも、まず朝比奈さんの表情が正直暗いものであることに{br}先に気づくべきであったと思う）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（つまりは、俺の期待していたイベントなど起こるはずもなく、{br}そして逆に厄介そうなイベントが発動したことが明らかとされる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0003ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1002,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（具体的にはどんなイベントかって？{br}……そりゃ、朝比奈さんの話を聞くのが１番だろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000440",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1088,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……禁則事項です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000454",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1108,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@00045e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1118,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とても真剣な表情で朝比奈さんが発した言葉が、それだった。{br}だが、それは朝比奈さんにとっても意外だったらしい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0004ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1230,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（呆気にとられたように自分の口を押さえた後で、{br}今度こそはちゃんと話そうとしているのか、力を込めて話す）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000538",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1336,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 560,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "だから、{br}禁則事項なんです！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000556",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1366,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 608,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "禁則事項を禁則事項すると{br}禁則事項が禁則事項で……{br}だから、禁則事項なのっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0005a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1444,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……すみません。俺にはなにがなんだか……{br}なんとか、禁則事項にひっかからない範囲で説明できませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@00060a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1546,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 684,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それはもちろん、{br}あたしもそうしたいん{br}ですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000642",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1602,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 716,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、{br}こう禁則事項が多いと{br}それもできなくて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000678",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1656,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 760,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……本当は禁則事項って{br}言いたいのに禁則事項は{br}禁則事項だから……っ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0006c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1728,
+  "max": 128,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 776,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（すみません朝比奈さん。こうなると最早、言葉のどの部分が本当の{br}禁則事項なのか、単なる禁則事項という単語なのかもわかりません）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000740",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1856,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……とりあえず落ち着いてください。とりあえず確認ですが……{br}要するに、またハルヒに関することで問題が発生してるんですね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0007ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1978,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 856,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……はい。正確には、{br}発生しつつあるということ{br}になりますけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000800",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2048,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど。要するに危険な状況にあるということは理解しました。{br}……なら、長門や古泉も交えて、放課後に相談し直しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@00087a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2170,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こうして俺だけが朝比奈さんから話を聞くよりも、その方が{br}事態を明らかにして解決するには都合がいいはずです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0008e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2278,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 896,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "幸い今日は、ハルヒのヤツが掃除当番になってますから、{br}早めに部室に集まればその時間も取れるでしょうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@00094e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2382,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 948,
+  "speaker": "Mikuru",
+  "flags": 5122,
+  "jp": "は……はい。そうですね。{br}それじゃ、そういうことで{br}お願いします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000992",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2450,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 956,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "２人には、この後の昼の作業の間に、{br}機会を見て話を振っておきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@0009da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2522,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 964,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とりあえず朝比奈さんは、ハルヒの様子を伺っておいてください。{br}もし昼の間にヤバいことになりそうなら、合図してくれれば。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000a52",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2642,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 996,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "わ……わかりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000a68",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2664,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんは、責任重大といった面持ちで、深く肯いた。{br}……本当に世界の命運がかかっている可能性もあるからな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000adc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2780,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1036,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、本当に{br}ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000b08",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2824,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1052,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "トラブルが{br}無事解決したら、後で{br}必ずお礼しますから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000b44",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2884,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それはなによりのご褒美です。{br}出来る限りのことはさせていただきますよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402603.bin:1.0@000b8e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2958,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ともあれ、さしあたっては放課後、{br}朝比奈さんの懸念を明らかにしてからだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

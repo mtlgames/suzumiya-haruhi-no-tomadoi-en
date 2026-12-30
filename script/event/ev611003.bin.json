@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev611003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あら、キョンじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611003.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 192,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611003.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒに長門……{br}２人連れ立ってどうしたんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611003.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 216,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "有希にそこで会って、{br}一緒に作業に向かう{br}とこだったのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611003.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういうことなら、誰かの作業を手伝うとするか。{br}しかし……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

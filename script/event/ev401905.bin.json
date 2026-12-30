@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev401905.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんと作業するのは癒されるんだが、{br}根本的にゲームを知らないせいで、困ったことになりがちだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401905.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、そこは俺がフォローを入れるべきところだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

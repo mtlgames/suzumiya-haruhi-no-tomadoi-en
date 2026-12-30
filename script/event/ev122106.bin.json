@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev122106.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これは演歌……ですよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 456,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうです。{br}戦闘シーンの音楽に{br}どうかと思って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうして、戦いの場面に演歌なんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 496,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい。{br}こぶしをきかせて{br}みました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そ、それはすごいですね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 560,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "なんて。{br}もちろん冗談ですよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 584,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ごめんなさい。{br}何も思いつかなくて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "実は、俺もつくってみたんですが自信がないんですよね……{br}ちょっと聞いてみてもらえませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@00015e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 350,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 632,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うわぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 664,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "すごいじゃないですか{br}キョンくん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちゃんと、戦闘シーンの音楽に聞こえますかね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@0001be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 446,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 696,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ばっちり聞こえます。{br}なんだか身体を動かしたく{br}なってきました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@000200",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 512,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはよかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 728,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えい！　やあ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122106.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（よ、弱そうだ……しかし愛らしいのでよしとしよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

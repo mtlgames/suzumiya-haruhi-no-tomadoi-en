@@ -1,0 +1,618 @@
+[
+ {
+  "id": "event/ev131101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うーん、なかなかよくできているとは思うが。{br}だがしかし、１点、どうしても気になる部分がある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なに？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "表情だ。とにかく表情がとぼしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 496,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "表情？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いい機会だ。ここで長門、お前もひとつ{br}表情の練習をしてみたらどうだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 528,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それは必要？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "大いに必要だ。{br}かわいく笑うことができればだな、例えば……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "たこやきのたこは大きいのが巡ってくるし遅刻は許されるし{br}満員電車からはすんなり出られるし、いいこと尽くめだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 568,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………訓練を開始する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし！　いつでもはじめてくれ。{br}長門のした表情を俺が描くからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 700,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 748,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 796,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@00020e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 526,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 816,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@00021a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 538,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺の貧弱な画力では{br}とてもスケッチブックに写しきれない繊細さだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし、わかった。{br}今度は俺が表情を作る。長門はそれを書いてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 864,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 976,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "笑って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 700,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1024,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "怒って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 722,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1040,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 734,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1072,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "赤面して。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1088,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "…………{br}…………難しいな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1112,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "どうすれば、赤面する？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@000320",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 800,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "部室に打ち捨ててあるバニー服を誰かが着てくれるならば、{br}俺の顔面毛細血管がただちに拡張を開始するだろう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@00038a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 906,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1152,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@00039c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 924,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "やめろ、頼むから本気にするな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131101.bin:1.0@0003bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 956,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1192,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………赤面……した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

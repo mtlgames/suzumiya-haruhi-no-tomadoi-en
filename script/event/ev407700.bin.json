@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev407700.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、アイテム説明のテキスト、{br}出来てるものがあるなら、また見せてくれないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 460,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。{br}……転送した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@000068",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 104,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どれどれ、ええっと……{br}“聖水”　神に仕える者の手によって、聖してある水。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "アンデット系モンスターへの攻撃効果、ステータス異常の修正、{br}一定時間内の敵との遭遇を回避、などの効果がある……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なお、“聖する”とは、“成聖する”ともいい、{br}これは神とのつながりを回復させるという意味の行為を……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、やっぱりもう少し簡潔にしないと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@0001ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 442,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 740,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長い？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、これだけ長いと、読んでももらえないぞ。{br}何度も言うようで悪いが、もっと短めに頼む。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 772,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407700.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（返事は実に簡潔なんだがなぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

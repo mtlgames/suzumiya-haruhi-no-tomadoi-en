@@ -1,0 +1,398 @@
+[
+ {
+  "id": "event/ev110110.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、今作業中？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、一段落ついたとこ。{br}なにか用か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 696,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "システムメッセージ、{br}新バージョン作ったから、{br}１度見てくれる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ。いいぞ。どれどれ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "セーブ、と……『ゲームをもうやめちゃうんですか？』？　ん？{br}『今セーブの準備をしますね、ご主人様』……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どこのメイド喫茶だ、これは……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 844,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "システムメッセージって、{br}どのゲームも{br}無機質でしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 860,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうせなら、人間味のある{br}ほうが、やってるほうも{br}楽しいと思うのよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ま、まあ……そ、そうかもな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 900,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョンもそう思うでしょ？{br}他にもあるのよ。{br}見てくれる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@000200",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 512,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 968,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ロード……『お帰りなさいませ、ご主人様。世界の命運は{br}ご主人様にかかっています。頑張ってくださいね☆』……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 976,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ごめんなさい、データが全部消えちゃいました……{br}最初からやり直してくれると、わたし、嬉しいな。』……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@0002d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 728,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 984,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど……これはこれでアリか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@0002fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 766,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（特に、朝比奈さんの声でこのメッセージが再生されれば効果は{br}てきめんだろうな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@00034e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 846,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1060,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "この調子で行けば、{br}きっとやってるほうも{br}楽しいと思うのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@00038c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 908,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さーどんどん{br}作るわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、しまった……か？　余計な事言っちまったのかもしれん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110110.bin:1.0@0003e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 996,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だが、同意するんじゃなかったと思いつつも、更なるメッセージに{br}俺の期待はふくらむのであった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

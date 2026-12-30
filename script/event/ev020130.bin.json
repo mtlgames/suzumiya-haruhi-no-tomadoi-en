@@ -1,0 +1,178 @@
+[
+ {
+  "id": "event/ev020130.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 824,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと……{br}無印ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 1024,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕も無印です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 1224,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "無印。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 1240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺は赤印だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ということは、残りのクジを考えると……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 1440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたとあたしが{br}同じ班ということね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふふん。覚悟なさいよ。{br}何か見つけるまで、絶対に{br}戻ってこないからね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020130.bin:1.0@0000dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 220,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（おいおい。それは{br}二度と帰宅できないということと、ほぼ同義だぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev506007.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 88,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さてと、作業を頑張るとしますか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 180,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "おーいキョン、いるかー？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 196,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "あっ、いたいた。{br}やっぱり、ここだった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだよ、２人してどうした？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 248,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "おいおい、キョン。{br}なんだよって言いたいのは{br}俺たちの方だぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 264,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "約束してたじゃないか、{br}今日は一緒に付き合って{br}くれるって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "んー、そういえば約束してたような……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 316,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "やっぱり忘れてたんだね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "忘れてたわけじゃないが……{br}それって、今日だったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 368,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "今日だったんだよ。{br}いいから、付き合え。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@0001aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 426,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わかったわかった……{br}それじゃあ、支度するから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@0001e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 480,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やれやれ、せっかく今日は、{br}やる気に満ち溢れてたっていうのになあ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev506007.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（後で戻ってくるにしても、{br}さすがにこの時間はもう作業にはならなさそうだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

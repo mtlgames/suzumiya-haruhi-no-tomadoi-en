@@ -1,0 +1,508 @@
+[
+ {
+  "id": "event/ev385001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とにかく、このタロットカードの図版を参考に、{br}カードのイラストを作ればいいわけだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 460,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい。{br}作業を進めましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とはいえ、長時間机に向かっていれば集中力も落ちてくるのは{br}世の常であり、人類の克服すべき弱点であるとも言える）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0000e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 230,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 968,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "気晴らしにタロット占い{br}でもどうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 1004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはいいが、タロット占いなんてできるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 1036,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "パッケージにやり方が{br}書いてありました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1456,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まずは、カードを{br}シャッフルしてカット、{br}並べて……オープン。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1580,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ん……？{br}……これは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1588,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうした、古泉。なにか結果が出たのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1624,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ、しかし、{br}伝えてもいいもの{br}なのかどうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@00021e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 542,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "占いの結果が悪かったのか？　俺は占いなんてものにはそれほど{br}信用を置いていない。気にせず言ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1844,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これからの作業効率が{br}落ちるかも{br}しれませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1852,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺はそんなものに振り回されない。{br}家族の安全に関わることは除いてだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0002fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 766,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1860,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "逆に最悪の占いだったとしてもそれはそれで早く教えろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000334",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 820,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1892,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、占いには最高、と。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@00034e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 846,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ。まるで問題ないじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000372",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 882,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1944,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕たちの相性は{br}最高のようです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1952,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだと。{br}というか、そんなものを占っていたのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0003cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 972,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1984,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "最近、ふたりで{br}作業することが{br}多いですからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0003fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1022,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 2016,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕たちのペアワークは{br}ゲームの完成度にも大いに{br}影響を及ぼします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 2040,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "と思って占ってみたの{br}ですが、良い結果が出て{br}安心しました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@000480",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1152,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 2064,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "この占いの結果を胸に{br}頑張りましょうか。きっと{br}作業もうまくいきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev385001.bin:1.0@0004c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1224,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺のテンションは今、ナイアガラの滝のように急下降中だがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

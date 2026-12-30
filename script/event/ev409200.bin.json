@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev409200.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあ、古泉。このキャラについてだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 668,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうかしましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "えらく設定と印象が違うんじゃないか？{br}もっとふざけたキャラだった気がするが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これじゃ、かっこよすぎだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 716,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そのキャラは{br}それでいいと思いますよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@0000d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 740,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "シリアスな時だって{br}あるわけですし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でも、それじゃ、ギャグをかます時とのギャップが{br}ありすぎにならないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@000140",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 320,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 780,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そういうギャップが{br}楽しいのでは{br}ないでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 804,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そもそも、どんな人間にも{br}二面性というものが{br}あるわけですから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409200.bin:1.0@0001ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 442,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（わかったわかった……{br}じゃあ、このキャラはこれでいいことにしよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,684 @@
+[
+ {
+  "id": "event/ev333002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……むーっ……{br}うーん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@00001e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 30,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 456,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうしよう……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだ。偉そうなこと言っておいて、{br}自分もうまくいってないんじゃないのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし、ハルヒのやつ、なにをあそこまで悩んでるんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 548,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうだわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ？　突然？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 588,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと一緒に来て！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　え？　なんなんだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000108",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 264,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、引っ張るなよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1076,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いったいどういうつもりだ？{br}突然屋上なんかに引っ張ってきて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいから、{br}見てみなさいよ。{br}ほら！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うわ、夕日か……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1428,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "んー、思ったより{br}いいわね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0001c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 448,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これを、見せたかったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1496,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ハルヒのやつ、夕日を見つめてる。{br}ちょっと意外だな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1556,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "晴れてさえいれば{br}割といつでも見られる{br}風景なんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1572,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "こうして改めて見ると、{br}案外、感動的な景色ねぇ。{br}そう思わない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、そうだな。言われなきゃ夕日なんて、{br}わざわざ屋上にまで見に来たりもしないだろうしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000302",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 770,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1608,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……やっぱり{br}本物を見るのが１番ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000328",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 808,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1644,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "これよ、これ！{br}こういう美しい夕日を{br}目に焼きつけたかったの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000368",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 872,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1660,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "主人公たちが２人で{br}夕日を見るシーンを{br}作らないといけないから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0003aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 938,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1676,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ラフ段階とはいえ、それを{br}描くなら、自分の目で{br}見なきゃね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0003e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1000,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど。そういや、お前、背景は実際に見て{br}描くんだ、みたいなことを言ってたっけ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000440",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1088,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それで、この風景を見るために屋上に{br}上がったってわけか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@00047e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1150,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なにごとも{br}自分で体験しなきゃ、{br}いい場面は作れないのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@0004ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1210,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　待てよ、だとすると、なんで俺まで{br}連れてくる必要があったんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺の担当分に夕日の場面なんてないんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@00052a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1322,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1892,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……特に{br}理由なんてないわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@00054a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1354,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1928,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "別にいいでしょ！{br}きれいな夕日を見ることが{br}できたんだから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333002.bin:1.0@000588",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1416,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1936,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ま、そうかもしれんが……{br}まぁ、いいか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev018012.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……なに？{br}そんなやさしい言葉ぐらいでは{br}わたしは懐柔されない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018012.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "でも、うれしくないと{br}限ったわけではない。{br}……もう１度言ってもかまわない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

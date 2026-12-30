@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev133301.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、お前は難易度の調整はしなくていいからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "どうして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前にまかせたら、信じられないくらい{br}難しくなるに決まってるからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前にとっては、どんなゲームだって簡単だろう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 696,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "簡単、という認識はない。{br}必要なコマンドをただ{br}入力するだけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そいつはすごいな……けど、それじゃ、{br}ゲームをプレイしてても楽しくないんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 728,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "いいえ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 744,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "判断をくりかえして{br}一定の目的を達成するのは{br}誰にとっても有用なこと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@00019a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 410,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 760,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "もちろん{br}わたしにとっても。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。ならいいんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 792,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@0001e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 480,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 996,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "自分たちのキャラクターを{br}動かすのは、{br}興味深い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1064,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ほら、またあなたが{br}レベルアップした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133301.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すごいな……もうレベル９９か……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

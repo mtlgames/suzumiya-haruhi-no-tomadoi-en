@@ -1,0 +1,640 @@
+[
+ {
+  "id": "event/ev406902.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いい、遊びじゃないのよ。{br}必ず１つ以上、不思議な{br}ものを見つけてくること！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では、またここで{br}落ち合いましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、どこか行きたい場所はあるか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 460,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}公園の方向が{br}望ましい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　公園のある方向か。そっちになんかあるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0000ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 234,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ま、行ってみればそれもわかるだろうし、{br}とりあえずぶらぶらと歩いてみるか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 616,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……休憩を提案する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　お前がそんなことを言い出すだなんて珍しいな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 640,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "このまま歩いてもいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいや、構わんぞ。{br}俺もそろそろ休憩したかったしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 680,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "よかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0001e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 480,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃ、そこのベンチで腰掛けてろよ。{br}なにか飲み物でも買ってきてやる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 704,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000232",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 562,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、長門。飲み物買ってきたぞ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000258",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 600,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……って、うわっ！？　な、長門のそばに鳩が群がってる……{br}なんだこれは？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ああ、なるほどな。長門が餌をまいたのか。{br}どうやら、あらかじめ用意していたみたいだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ということは、休憩したかったというより、{br}公園で鳩を呼び集めるのが目的だったわけか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000362",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 866,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど、こっちに来たのも、元々これが目的だったのかもな。{br}ま、俺としても面白いものが見れて良かったが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0003d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 978,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1452,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0003e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 994,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "楽しいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0003ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1006,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1512,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "楽しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0003f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1016,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしても、よく慣れてるもんだな。{br}どの鳩も、とっても大人しそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（近づくどころか、長門の体に乗っかってるのも居るぞ。{br}……これなら、俺が触ったって……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@00049c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1180,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1564,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……あっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1756,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "逃がした……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0004b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1208,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "す、すまん、長門！{br}俺が悪かった！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0004dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1244,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1808,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@0004ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1260,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門の様子はかなり不機嫌そうに見える。{br}……いや、本当にすまなかった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406902.bin:1.0@000536",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1334,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でも、俺だって少しぐらいは{br}鳩と触れ合ってみたかったんだよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

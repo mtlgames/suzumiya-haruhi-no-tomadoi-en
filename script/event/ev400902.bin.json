@@ -1,0 +1,684 @@
+[
+ {
+  "id": "event/ev400902.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "この数値はこれでいいの！{br}敵は手強い方が燃えるに{br}決まってるじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どんなプレイヤーもそうとは限らないだろ。{br}むしろお前みたいなのは少数派じゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あんまり難易度が高いと、やる気をなくすぞ？{br}数値の調整はもっと難易度を考えてだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 488,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "むしろ、ぬるいゲームの{br}方がやる気をなくすわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……こうして言い合っていても、平行線だな。{br}この際、第三者にも意見を求めて、数値調整の方針を決めよう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 536,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいけど、{br}第三者って……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0001ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 430,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだなぁ……ゲームに詳しい人間っていうと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0001e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 480,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 768,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "……それで、僕が呼ばれた{br}と、こういうわけか。{br}……まったく……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 812,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "ゲーム作りに必要なのは{br}協調性だよ？{br}もっと仲良くしたまえ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 828,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなことより、{br}数値調整の方針決めるのに{br}協力してくれるの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 860,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "それは構わないよ。{br}助言させてもらおう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0002cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 716,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃ、さっそくだけど……{br}まず基本方針としては……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000306",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 774,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……つまり、方針としては全体的な難易度は低めに、{br}しかし要所要所では高めのところも用意して締める感じで。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1008,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "その辺が{br}妥当なんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000390",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 912,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1036,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあ、そうだとすると{br}この数値はこのままで{br}いいわよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0003ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 970,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よくないだろ！{br}なにを聞いてるんだ、お前は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0003f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1016,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1116,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なに言ってんの？{br}ここは大事なところよ？{br}難しくしなきゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000434",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1076,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どこが！　こんなところまで難易度上げてたら{br}このゲームは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000474",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1140,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1168,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "……おい、キミたち……{br}だから協調性をだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0004a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1190,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前のその、なんでもかんでも自分の思い通りでないと{br}気がすまない性格は、直した方がいいぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000502",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1282,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1224,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたこそ、人の{br}することにす～ぐケチを{br}つけるのはやめなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000546",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1350,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1268,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000550",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1360,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1336,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "なんだ……君達{br}仲いいんじゃないか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@00057a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1402,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1396,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000584",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1412,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どこが？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@00058e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1422,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1452,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "そうやって議論して{br}結論を出せばいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0005b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1462,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1484,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "……それじゃ僕は{br}もう必要ないだろうから{br}これで失礼するよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0005f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1524,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1568,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ねぇキョン。{br}今のやりとりのどこが{br}仲よさそうだったのよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@000634",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1588,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わからん。俺に訊くな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@00064c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1612,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まったく……せっかく来てもらったのに、勝手になんかに{br}納得して帰っちまわないでくれよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400902.bin:1.0@0006aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1706,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しょうがない、こうなったらハルヒと{br}とことん話し合ってみるか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

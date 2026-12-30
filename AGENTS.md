@@ -16,7 +16,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Emulators, this repo's own copies (gitignored; refetch with `tools/skill.py fetch_emu.py <name> --version <tag>`): `tools/pcsx2-headless/` qa-2 (all automated runs), `tools/pcsx2/` v2.8.2 (playing, Qt debugger; make it portable: empty `portable.ini` beside the exe, `tools/emu-config/PCSX2.ini` into `inis/`), BIOS `tools/bios/ps2-0230j-20080220.bin` (`ps2-bios`).
 - Tools, same way: `tools/mkps2iso/` v1.1.1 (DVD), `tools/mkpsxiso/` v2.30 (bonus CD), `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (planned, phase 4). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and licences: `docs/fonts.md`.
+- Text: `script/` (restore missing JSON with `python -X utf8 tools/extract.py`, format in `docs/re/extraction.md`). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

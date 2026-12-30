@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev120111.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キャラクター設定って、{br}誰かをモデルにしても{br}いいんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はい。というか、誰かをモデルにしたほうが{br}書きやすいと思います。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 480,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうですか。じゃあ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺をモデルにしてもらえないかな。朝比奈さんが俺を{br}どう思ってるか、知りたいところだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いや、待て。万が一、ハルヒに対し従順とか絶対服従とか{br}書いてあったらどうすべきか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@000150",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 336,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 928,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "できました。{br}見てください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 936,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "早いですね。どれどれ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『メイド。気がちょっぴり弱くてドジでおっちょこちょい。{br}あんまりみなさんの役に立っていないと思います。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『でも頑張りますから、見捨てないでくださいね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1016,
+  "speaker": "Kyon",
+  "flags": 4096,
+  "jp": "……朝比奈さん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@000238",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 568,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "自分の性格を使うのは構いませんが、別にみんなへのメッセージ{br}を入れる必要はないんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@000296",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 662,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1092,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "で、でも、{br}このキャラで失敗したら、{br}皆に申し訳ないなって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120111.bin:1.0@0002d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 724,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあ、こういうメッセージが入っている方が朝比奈さんの{br}性格設定を説明する分には的確と言えるかもしれないが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

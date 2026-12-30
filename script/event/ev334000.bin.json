@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev334000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうそう、{br}男キャラの衣装を{br}作ってみたんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev334000.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "やっぱり、自分で着るもの{br}じゃないからイメージ{br}しづらいのよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev334000.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 516,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "誰か、実際に着てみて{br}くれないかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev334000.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それならきっと古泉が着てくれるだろう。{br}とりあえず俺はごめんだね）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev334000.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なぜならお前の作った衣装なんてどうせ、{br}実用性を無視した突飛で恥ずかしいものに決まってるからだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

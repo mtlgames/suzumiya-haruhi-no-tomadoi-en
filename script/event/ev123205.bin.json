@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev123205.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええと……こうすれば{br}セリフが画面に{br}表示されるんでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ、そうですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 708,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、表示されました！{br}これでいいんですね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……えーと、ちょっと見せてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 928,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい、どうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@0000be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 944,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さん、字のサイズを間違えてるぞ。{br}セリフのウィンドウから字がはみ出しているんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 976,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "書いたセリフって{br}こんな風にゲームの画面に{br}出るんですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1000,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "やっとゲームを作っている{br}実感がわいて来ました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え、ええ。自分が作ったものが{br}こうして画面で確認できると、違いますよね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1060,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "今のと同じやりかたで{br}いいんですよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1084,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "じゃあ、残りのセリフも{br}やっちゃいますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1092,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え、えーと朝比奈さん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1116,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい？{br}なんですかキョンくん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "い、いえ、そのまま作業を進めてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123205.bin:1.0@000294",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 660,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんか間違ってるって言うのも気がひけるな。{br}はみ出してる部分については後で俺が直しておくか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

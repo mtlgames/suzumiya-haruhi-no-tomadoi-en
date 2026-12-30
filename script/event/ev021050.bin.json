@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev021050.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃ、また明日。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021050.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021050.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 308,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、{br}さようなら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021050.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 316,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はい。さようなら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021050.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふう。嵐は去ったか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021050.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それじゃ、部屋を片付けて、風呂に入って寝るか。{br}さすがに今日は疲れたしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

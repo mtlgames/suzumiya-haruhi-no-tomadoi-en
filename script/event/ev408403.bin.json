@@ -1,0 +1,486 @@
+[
+ {
+  "id": "event/ev408403.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よう、古泉。{br}……ん？　お前、なんか疲れた顔してないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 156,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "わかりますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "かなり体調悪いんじゃないのか？　見た目にもふらふらなんだが。{br}なんなら、保健室に……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0000a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 162,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 180,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……心配してくれて{br}ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 208,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "でも大丈夫です。{br}睡眠不足なだけですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0000fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 250,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ひょっとして、夜中にハルヒが閉鎖空間を出したとか？{br}あんなにご機嫌だったのに……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 244,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、そういうわけでは{br}ありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 260,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まあ睡眠不足の原因は{br}涼宮さんですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どういうことだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 296,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "実は昨日、涼宮さんに{br}頼まれまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 312,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "資料としていくつか{br}小説を調達するように{br}言われたんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それでなぜ、お前の寝不足になるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@00023e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 574,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 372,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それが、もう絶版本で{br}品薄なようで。古本屋を{br}回ることになり……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 388,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "機関の力を頼っても{br}夜中までかかって{br}しまいましてね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0002be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 702,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、なにもそこまでしなくてもいいんじゃないのか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@0002f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 758,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 424,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕が原因で涼宮さんの{br}機嫌を損ねるわけに{br}いきませんから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（考えてみたら、こいつも気の毒な立場だな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000362",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 866,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 440,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、とにかく、なにかあったら少しは俺たちも頼れよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000398",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 920,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "今回の件じゃ俺はあんまり力になれなかったと思うけどさ。{br}たとえば長門に頼めば、もっと早く調達できたんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@00040a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1034,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 500,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なるほど……{br}そうかもしれませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@000430",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1072,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 536,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ありがとうございます。{br}ではそのうち頼らせて{br}もらいますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408403.bin:1.0@00046e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1134,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（頼むから、倒れる前にマジでそうしてくれよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

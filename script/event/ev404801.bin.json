@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev404801.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……あれ？{br}長門が確認したファイルに、バグが残ってる。珍しいな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあ、長門。{br}お前がチェックしたファイルに、バグが残ってるんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ＳＥの指定がおかしいぞ。これじゃ、ＳＥが鳴らん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@0000ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 186,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 684,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "？{br}再確認する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ。始まってすぐのところなんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 904,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……おかしい。{br}このバグはさっきは{br}存在していなかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@000130",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 304,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "存在していなかった？{br}……むぅ。となると、俺が間違って書き換えちまったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@00017e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 382,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ま、確かに長門が見落としをすることに比べりゃ、{br}その可能性の方が当たり前に大きいからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 964,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404801.bin:1.0@0001e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 484,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 984,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いかんな。作業が終わりに差し掛かって、{br}油断しているのか？　ちょっと気分を引き締めないと……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "event/ev377000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……とはいえ、長門が言ってることも{br}完全に間違いというワケではないんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ゲームのシナリオ展開や場面に合わせて使用する環境音ってのは、{br}基本的には現実に鳴っている音だからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 420,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "理解している。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ただ、シナリオ上必要な情報にさえ合っていれば、{br}それ以外まで厳密に作りこむ必要はないってことなんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とりあえず温度とか湿度が関係する話じゃないからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 460,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なるほど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ま、もちろんリアルにできるならリアルな方がいいのは{br}言うまでもない。その辺りは、手間と相談だな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev377000.bin:1.0@0001ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 458,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 492,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "理解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

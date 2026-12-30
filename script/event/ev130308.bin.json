@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev130308.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、ナレーションのテキストはできたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 632,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "一応。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。だったらちょっと読んでみせてくれないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 680,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 868,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『勇者、仲間と{br}魔王の城に乗り込む。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 884,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『勇者、魔王と出会う。{br}姫を返す返さないで意見は{br}一致せず、戦闘に。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 900,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『激しい戦闘。{br}仲間が倒れる。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 916,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『最終的に勇者が勝ち、{br}牢の中の姫を救出。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000130",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 304,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 932,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『崩壊する城から{br}脱出する一行。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 5120,
+  "jp": "……あのな、長門。ト書きじゃなくてだな、{br}お前がいつも読んでいる本みたいな感じにするんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1152,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう？{br}わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1356,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『勇者は姫を取り戻すため{br}いよいよ魔王の城へと{br}乗り込むこととなった。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000210",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 528,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1372,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『ついに出会うことと{br}なった魔王の姿に』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1388,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "『勇者たちは思わず{br}身震いする。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1608,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………こんな感じ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@000272",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうそう、それでいい。その調子で頼むぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130308.bin:1.0@00029c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 668,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やっぱり長門は物分りが早いな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev315101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、そうだキョンくん、{br}あたし、じゃんけんを{br}作ってみたんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃんけんを？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 516,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい。見ててください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 548,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みっくるじゃんけん、{br}ぽんっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだか変なかけ声のじゃんけんだが、{br}朝比奈さんがやればなんだって愛らしいのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@0000de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 222,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（正直、映像資料にして後世に残しておきたいところだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000116",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 278,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 596,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "どう思いますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうって、かわいらしかったですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@00014c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 332,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 640,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうじゃなくて、{br}改良すべき点とか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（改良！　俺はもしかして、さっきの牧歌的な変わり{br}じゃんけんについて、技術的な観点からの感想を求められていたのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（改良もなにもシステムとしてはただのじゃんけんですし、{br}などと言うのは簡単だが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（果たして俺にできるのか。{br}朝比奈さんの切実なお願いをむげにすることが……！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@000290",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 656,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そ、そうですね……{br}もう少し動きが有った方がいいんじゃないかと思いますが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 712,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "動き、ですか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 744,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "頑張ってみます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev315101.bin:1.0@00030a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 778,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この人は仕事でもこんな感じなんだろうなぁ。ええ、いつか{br}その努力がなんらかの実を結ぶことを願っていますよ……！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

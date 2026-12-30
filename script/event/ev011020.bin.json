@@ -1,0 +1,728 @@
+[
+ {
+  "id": "event/ev011020.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『……見つけたわっ！！{br}もう、バカキョン！{br}こんなとこでなにやってんのっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『キョンくん！{br}だ、大丈夫でしたか……？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 184,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『あまり大丈夫とは言えない{br}状況のようですが、とりあえずは{br}まだ生きていてくれたようですね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『ハルヒ、朝比奈さん、古泉！{br}どうしてこんなとこに……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 224,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『そんなこと、{br}決まってるじゃないですか。{br}あなたを助けるためですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00017a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 378,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 248,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『ホ、ホントに{br}心配したんですから……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0001ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 430,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『まぁ、あんたはついで{br}なんだけどね。有希があんた助けに{br}行っちゃったから、仕方なく、よ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 296,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『とりあえず、あんたもまだ{br}生きてるみたいで良かったじゃない。{br}さすがにしぶといわね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000272",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『まぁ、長門のおかげでな。{br}それでも、そろそろヤバイことに{br}なりそうだったんだが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0002d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 720,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『だから、３人が助けに{br}来てくれて本当に助かった。{br}ありがとよ……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『しかし、{br}どうやってこの空間に……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00034c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 844,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 360,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『有希が手がかりを{br}残しておいてくれたのよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000382",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 384,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『僕らは長門さんが残した{br}かすかな痕跡をたどることで、{br}ようやくやってこれたんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0003de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 990,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『そうか……{br}さすがだな、長門。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000408",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1032,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 424,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『別に。{br}……それに、まだ助かったと{br}判断するには、早い。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00044a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1098,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 448,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そう、その通りよ。{br}ここにたどりついたことは{br}たいしたものだとは思うけど……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0004a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1184,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 472,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でも、その様子じゃ、ここまで{br}くるのにほとんど体力を使い果たして{br}しまってるんじゃない？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000502",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1282,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 496,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『ううっ……{br}見破られちゃってます……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000532",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1330,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 520,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『大丈夫よみくるちゃん。{br}あんな女相手ならこのぐらい、{br}丁度いいハンデよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000586",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1414,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 544,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『本気で言ってるの？{br}だとしたら、救いようがないわね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0005c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1476,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『今の涼宮さんの発言は{br}さすがに言い過ぎだとは{br}僕も思いますけどね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000610",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1552,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 592,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『しかし、それでも僕らが来る前{br}よりは、ＳＯＳ団側に天秤が傾きつつ{br}あるんじゃないですか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000672",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1650,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 616,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『そのとおり。{br}わたしたちが勝利する確率は{br}間違いなく上昇した。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0006ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1722,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 640,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そうね。{br}限りなく０に近かったものが、{br}１％ほどにはなったかも。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000704",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1796,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 664,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でも、そんなものは{br}やっぱり０みたいなものよ。{br}それを今から証明してあげる。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00075a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1882,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『そんな簡単に{br}ことが運ぶと思ったら{br}大間違いだからな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00079c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1948,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なんといっても、{br}ＳＯＳ団が全員揃ったんだ。{br}これまでと同じだとは思うなよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0007f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2036,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『そうよ、キョン！{br}たまにはいいこと言うじゃない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000830",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2096,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 744,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『どんなとんでもない状況でも{br}あたしたちＳＯＳ団は、{br}絶対に負けないんだからね！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@00088a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2186,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 768,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『随分と余裕ありそうなことを{br}言ってるみたいだけど、この超空間は{br}あと２分で崩壊するのよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@0008ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2284,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 792,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それまでに、{br}わたしを倒せるなら、{br}助かるかもしれないけど。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000932",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2354,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 816,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『２分……か。{br}なかなか面白いじゃないの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011020.bin:1.0@000966",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2406,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 840,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『だったら{br}のんびりもしていられないわね。{br}みんな、全力でいくわよっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

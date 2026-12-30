@@ -1,0 +1,552 @@
+[
+ {
+  "id": "event/ev404802.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 452,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "いい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000008",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 8,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　どうした長門。{br}お前の方はもう、スクリプトのチェック、終わってるんだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 512,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "終わってない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000068",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 104,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうした？{br}なにか問題でもあったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 544,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "消えないバグがある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだそれは。{br}バグが消えない……というバグがあるってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0000ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 234,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 576,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それならば、{br}元となるバグを{br}削除すればいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そうではなく、{br}何度、削除しても{br}消せない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……うーん、お前にどうしようもないことなら、俺にも{br}どうこうできるとは思わないが、とりあえず見せてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 624,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。{br}ファイルを送ったので{br}確認してほしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 640,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "１５７行目から{br}１５９行目にかけてが{br}そのバグに相当する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……この辺か。えーっと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　これのどこがバグなんだ？{br}ひょっとして、作動させないと判別し辛いタイプのバグか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@00029c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 668,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 716,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "違う。{br}見れば分かる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 724,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、俺にはよくわからんのだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0002da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 730,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 936,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "…………！？{br}ない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0002f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 752,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 980,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ないって、バグがか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000306",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 774,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1012,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう、確認しても無い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ま、まあ、無くなったのなら良かったじゃないか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1232,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "確かに存在していた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000368",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 872,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前を疑ったりなんかしないから、気にすんなよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000398",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 920,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……だが、消せないとか勝手に消えるとか、こうなると{br}バグというよりは最早ウィルスだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@0003f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1008,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1284,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1304,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門が見たと言ってる以上、バグはあったんだろう。{br}……しかし、いつの間にか消えるバグなんてあるのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404802.bin:1.0@00046a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1130,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どうもおかしいな。{br}このところ、妙なことが多いような気がするぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev200102.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝からずっとなにかを忘れていたような気がしていたんだが、{br}今やっとわかったぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200102.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう、俺は宿題をやるのを忘れていた！{br}国木田か谷口に、……いや、そこに期待するのはやめよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200102.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒに頼むのは、……うん。やめておいた方が無難だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200102.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（『君子危うきに近寄らず』、だ。{br}いや、『藪をつついて蛇を出す』、か？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200102.bin:1.0@000136",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 310,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ、それはさておき、さて、どうしたものか……{br}とりあえず、教室に着いてから考えることにするか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,794 @@
+[
+ {
+  "id": "event/ev406202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どうした、長門。呼び出したりして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もしかして、昼の作業する前に、{br}急いで解決しなきゃならん問題でも出てきたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 404,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そうじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 448,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}作ってきた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、ひょっとして、弁当をか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 472,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう、お弁当。{br}見て。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おう。……って、なんだこれは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（見たことのない、強いて言えば足の生えた魚っぽい焼き物に、{br}メシの代わりに入ってるのは、小粒のパンみたいな感じだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（骨付きのあぶり肉っぽいのもあるが、どうして色が紫なんだ。{br}あと、真っ青なのはサラダなのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 524,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ゲームの世界観に{br}合わせた料理で{br}お弁当を作ってみた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000206",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 518,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "な、なるほど……{br}これは凄いな、大したもんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000236",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 566,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（確かに異世界っぽさは非常によく表現されていると思うが……{br}なにもそれを実際に作って食べさせることはないだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0002a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 680,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 556,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "どうぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……お、おうっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0002c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 708,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（と、返事はしたものの、本当に俺はこれを食べるのか？{br}見ただけじゃ味の想像がとてもつかないんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえず、香りからは全く危険性は感じられない。{br}が、なかなか、口に運ぶ勇気が出て来ない……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00038e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 910,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 596,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}食べて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0003a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 928,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そう急かすなよ。{br}まず、目で味わってたんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0003d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 978,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 612,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（新しい食べ物を口にするのって、{br}こんなに勇気がいることだったんだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00041e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1054,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いや、この場合、見た目のハードルが高すぎるのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000456",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1110,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 664,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000466",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1126,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わかったよ、今すぐ食べるからそんな目で見るな。{br}それじゃあ……いくぞ？　いくからな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0004bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1212,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "――ぱくっ。{br}………………んっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0004e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1248,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだろう、この味は……思ったより悪くない。{br}いや、むしろ美味いといってもいいぐらいだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00053e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1342,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（案の定、あまり今まで経験したことのないような味だが、{br}かといってなじみのない味というワケでもないか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0005aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1450,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……よくよく考えてみれば、本当に妙な生き物を入手して{br}料理したとも考えられん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0005fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1532,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（たぶん、普通に手に入る材料をもとに、{br}それっぽく作っただけなんだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000646",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1606,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 764,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "どう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00064e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1614,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "正直言って見た目にびびってたが、食ってみれば美味いな。{br}もっと食べてみていいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0006a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1696,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 816,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "構わない。{br}わたしも。{br}――はむっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0006c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1734,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あっ、俺の弁当……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@0006dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1756,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 840,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}あなたのお弁当も{br}美味しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000702",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1794,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そ、そうか。そりゃよかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@000720",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1824,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういえば、一部弁当を交換しようって言ったんだったな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00075a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1882,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 872,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}食べてはいけなかった？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406202.bin:1.0@00077a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1914,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、いや、そんなことはない。約束だったからな。{br}俺もお前の弁当、たっぷりと味わわせてもらうつもりだし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

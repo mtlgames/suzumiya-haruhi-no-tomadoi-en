@@ -1,0 +1,486 @@
+[
+ {
+  "id": "event/ev405902.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんの因果か今日の昼飯は古泉と一緒に取ることになってし{br}まった。まあ、おごってくれるというので良しとしよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしても、どうして中庭で待ち合わせなんだ？{br}普通はどちらかの教室か学食なんじゃないのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 284,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "すみません。前の授業が{br}長引いてしまいまして……{br}待ちましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000112",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 274,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、俺も今来たところだ。じゃあ学食に移動するか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 324,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、昼食はここで{br}とりましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ここと言っても……中庭には昼飯を調達できそうな場所は{br}なにもなかったと思うんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0001be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 446,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 392,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "問題ありません。{br}お弁当を{br}作ってきましたので。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0001f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 496,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……正気か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 432,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "簡単なもの、ということで{br}サンドウィッチになって{br}しまいましたけれども。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000248",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 584,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 460,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "本当はもう少し、{br}手をかけたかった{br}のですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@00027c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 636,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや、これで充分だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000296",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 662,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（重箱弁当でも作ってこられた日には、さすがに気持ち悪くて{br}俺の心の胃が消化不良を起こしていたことだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 584,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……どうでしょう？{br}お口に合いますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000328",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 808,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、まぁ……うまい方なんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000356",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 854,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（というか、正直なことを言えば、気味が悪いほどにうまい。{br}味に関しては文句の出る余地はない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0003b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 948,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なにをするにしても要領がいい奴ってのはいるもんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0003ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1002,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 636,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "安心しました。{br}隠し味もきかせて{br}あるんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@00041c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1052,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……隠し味がなんなのかを問う勇気は俺にはないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000450",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1104,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 688,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "少し早起きをして、{br}お弁当を作る朝というのも{br}気持ちがいいものですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@000498",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1176,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 720,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こうしてあなたも{br}喜んでくれた{br}ことですし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0004ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1226,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 764,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "機会があったら、{br}また作ってきても{br}いいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405902.bin:1.0@0004fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1276,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（出される弁当が上等のものであろうことを差し引いても、{br}はっきり言って今後は御免こうむりたいぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

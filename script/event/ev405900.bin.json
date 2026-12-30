@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev405900.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 452,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "今日はあなたのおかげで{br}スムーズに作業を{br}進めることができました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405900.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺は口出しくらいしかしていないんだが……{br}まぁ、古泉がそう言ってるんだから、いいんだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "event/ev015140.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 152,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『ねぇ、そろそろお腹が空いたんじゃないの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『そう言われるとそんな気も……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『じゃあ、どこか食べに行こうか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 196,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『その必要はないわ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 212,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『今日はちょっと{br}お弁当を作ってきてあげたのよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ええっ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 256,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『早起きしすぎちゃって。二度寝すると{br}遅刻するし、なにもしないのも暇だし。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 284,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『たまには食費を浮かすのもいいかと{br}思ったし。外食はあれ、ボッタクリよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 424,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『……なにボサッと見てんのよ。{br}さっさと食べなさい！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 440,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……もぐもぐ。{br}うん！　これ、すっごくおいしい！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 456,
+  "speaker": "ID 47",
+  "flags": 71,
+  "jp": "『当ったり前じゃない！{br}あたしが作ったのよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015140.bin:1.0@000208",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 520,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……こんな風に、{br}その日の昼食はのどかに過ぎていった。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

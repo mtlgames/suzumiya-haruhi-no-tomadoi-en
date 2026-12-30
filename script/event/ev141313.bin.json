@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev141313.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "うーん、ここは{br}どうすればいいでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうしたんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 724,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "このイベントですが{br}登場するキャラが{br}多すぎるんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 940,
+  "speaker": "Koizumi",
+  "flags": 5124,
+  "jp": "背景が全部隠れるどころか{br}キャラ同士でも{br}重なってしまうんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それならキャラを減らすしかないんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 980,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それができるのなら{br}やっていますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@00010a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 266,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1004,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ストーリーの都合上{br}キャラ全員を出さないと{br}いけないんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1012,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはたしかに困ったな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@000166",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 358,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1048,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なにかうまい手は{br}ないですかね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1056,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな……{br}キャラを小さくするとか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1088,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "字のフォントじゃ{br}ないんですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1112,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いきなりキャラを{br}小さくしたら{br}背景と合いませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@00020e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 526,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ、背景も小さくするんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1152,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "無茶を言わないで{br}ください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141313.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺もそう思う。{br}……仕方ない、もう少し真面目に考えてみるか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

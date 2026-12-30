@@ -1,0 +1,244 @@
+[
+ {
+  "id": "event/ev012171.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "優勝は！　この人だぁっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 120,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "やったぁ！{br}優勝ゲーット！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よくやった！{br}お前は最高だ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 172,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "素晴らしかったですよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 272,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "さすがです。{br}僕が見込んだだけのことは{br}ありましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "会場も絶賛の嵐だ。{br}よかったなぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 360,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "優勝者には王家より{br}褒美をとらすにょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 456,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "はい、優勝の証のティアラ。{br}それにご褒美の賞金だよ。{br}他になにか、欲しいものはない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 472,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ありがとうございます。{br}王様、王女様。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 488,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "この優勝の名誉それ自体が{br}何物にもまさる最高の褒美です。{br}他にはなにもいりません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012171.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 520,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "さすが優勝者は言うことが違う！{br}みなさん、優勝者に改めて{br}盛大な拍手を！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

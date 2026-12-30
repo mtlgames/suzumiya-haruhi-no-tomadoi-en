@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev012121.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 88,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "舞踏大会まであと２ヶ月だけど{br}調子はどうだい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012121.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "問題はないわ。{br}練習もいい感じだし、{br}すべて順調よ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012121.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そいつはよかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev143001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうした古泉。一休みか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、参考資料を{br}読んでいるのですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ゲームの説明書に参考資料なんてあるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 696,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ。見てください。{br}これは参考になります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これは……ボードゲームの説明書か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@0000be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい。ゲームの説明書{br}という意味では{br}同じですからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "読ませてもらうぞ。……ふーん……サイコロを振って……{br}家族が増えて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@000140",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 320,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "大体ルールは把握した。だけどな、古泉。{br}どんな参考になるんだ、これは。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 784,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。{br}実際にやってみれば{br}わかるかも知れません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 844,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前……ゲームも持ってきていたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@0001e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 488,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 876,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いずれ皆さんとやろうと{br}思っていたのですが、{br}いい機会です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 900,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "やってみませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前、実は、単にこのゲームをやりたいだけじゃ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 940,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まさか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143001.bin:1.0@000274",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 628,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……どうだかな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

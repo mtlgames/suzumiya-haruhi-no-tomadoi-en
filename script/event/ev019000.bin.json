@@ -1,0 +1,794 @@
+[
+ {
+  "id": "event/ev019000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 500,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『おお　ゆうしゃはるにゃんよ　{br}　　　　　よくきたにゃ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 564,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『もちろんよ　おうさま",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 580,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『よばれたからには　{br}　　　　　はせさんじるのが　ゆうしゃだもの",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 604,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『ただたんにひまだったからだろ{br}　　　　　おれまでひっぱりこみやがって",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0000fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 250,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 620,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『おうさまによびだされるなんて{br}　　　　　いいけいけんじゃない",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000142",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 322,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 684,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『かんしゃしてほしいわね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 756,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『あー　ゆうしゃはるにゃんと{br}　　　　　そのじゅうしゃ　せんしきょんよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 772,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『はなしをつづけていいかにゃ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 788,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『す　すいません……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0001fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 506,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 804,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『いまこのせかいは{br}　　　　　めがっさききなんだにゃ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000238",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 568,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 892,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『はい　おうさま　すべてこの{br}　　　　　ゆうしゃはるひに　おまかせを！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000288",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 648,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 956,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『ドラゴンを　ぶったおして{br}　　　　　くればいいのかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0002cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 716,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 972,
+  "speaker": "Tsuruya-san",
+  "flags": 5125,
+  "jp": "　つるや『いや　たおしてほしいのは{br}　　　　　ドラゴンじゃなくて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00030e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 782,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 988,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『ふっかつしたまおう　なんだにゃ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000338",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 824,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1016,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『まおう！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00034e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 846,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1032,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『そもそもまおうは　いまを　{br}　　　　　さること　３０００ねんまえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1048,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『どーでもんたいりくを{br}　　　　　にぶんした　いーよせんそうの……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0003e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 998,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1112,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『あー　ながくなりそうね{br}　　　　　そういうはなしは　ぱすぱす！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000430",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1072,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1128,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『とにかく　まおうを{br}　　　　　たおしてくればいいんでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000476",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1142,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1164,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『くにのぐんは　だせないんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0004a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1186,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1180,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『くにのへいしじゃ{br}　　　　　なんぜんにん　いても　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0004e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1248,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1196,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『まおうに　やられるのが{br}　　　　　せきのやまにょろ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00051e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1310,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1268,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『ホントは　じぶんで　たおしたいと{br}　　　　　おもってるし",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000562",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1378,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1332,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『たおすちからも　あるにょろよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00058c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1420,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1348,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『でも　ちょいーんと{br}　　　　　じじょうがあって",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0005c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1478,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1364,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『あたしは　このしろからは{br}　　　　　でられないにょろ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000606",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1542,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1380,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『ようするに　おうさまは{br}　　　　　おしろから　でられないから",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00064e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1614,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1396,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『ゆうしゃの　あたしに　かわりに{br}　　　　　いけって　ことでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00069a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1690,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1412,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『まあ　そういうことにゃ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0006bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1724,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1476,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『よし！　そうときまれば{br}　　　　　さっさと　まおうを",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0006fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1788,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1492,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『たおしにいくわよ　{br}　　　　　じゅうしゃきょん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000738",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1848,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1556,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『んな　やすうけあいするなよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@000760",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1888,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1620,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『おれらだけで{br}　　　　　たおせるわけねーだろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@00079a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1946,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1684,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『だいじょうぶだいじょうぶ{br}　　　　　なんとかなるわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0007da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2010,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1748,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『ほら　さっさといくわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019000.bin:1.0@0007fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2046,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1776,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "　つるや『では　いってらっしゃいにょろ～{br}　　　　　がんばるにょろよ～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

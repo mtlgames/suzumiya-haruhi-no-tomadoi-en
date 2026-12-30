@@ -1,0 +1,926 @@
+[
+ {
+  "id": "event/ev407304.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ぐーっ、ぐーっ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……んっ、んんっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（な、なんだ？　身体が揺れてる……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 152,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あー……{br}どうせ妹の仕業だろ……やっぱり長門から連絡が行ったのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だが俺は眠い。この程度の揺さぶりに屈服するほど、{br}俺の眠気は甘くはないぜ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0000fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 250,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00010a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 266,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 228,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……しかも、なんだ。この一定間隔の揺れはむしろ眠気を{br}促進してくれるような気もするしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 288,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いや、待て。妹はこんな起こし方をするか？{br}少なくとも起きろとか言うだろう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 336,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}起きて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0001ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 494,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ん！？{br}今の声は、まさか……おい、ちょっと待て……っ！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門っ！？{br}……だけじやなく、みんなも居るっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 552,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "おはよう。{br}現在の時刻は{br}午前７時１５分。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00028c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 652,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 568,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "おはよう、ねぼすけさん。{br}……なかなか面白いものを{br}見せてもらったわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0002d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 724,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ど、どうしてみんなが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0002f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 752,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 612,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それはもちろん、{br}あなたの目覚めをお手伝い{br}するためです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いつ、誰がそんなことを頼んだっていうんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 652,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ご、ごめんなさい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000378",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 888,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 680,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、長門さんが、{br}今日はキョンくんが{br}寝坊するかもって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0003b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 952,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ……昨日の話か。たしかにこの快眠状況なら本当に{br}寝坊した可能性は否定できないが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000414",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1044,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 740,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だからみんなでわざわざ{br}来てあげたの。{br}むしろ感謝しなさいっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000454",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1108,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 772,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "事情を話したら{br}妹ちゃんも快く部屋に{br}通してくれたしね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00048e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1166,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 820,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おかげで、寝起きの{br}一部始終も拝見させて{br}いただきましたし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0004cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1228,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……お前にそう言われるとどういうわけかめまいがする。{br}悪い冗談はよしてくれ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000520",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1312,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 892,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うふふふ、キョンくんの{br}寝顔、幸せそうでした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000550",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1360,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……朝比奈さんにそんなこと言われると、{br}途端にとてつもなく恥ずかしくなってくるんですが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0005b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1456,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、みんなにみっともないとこ見られちまったな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0005e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1512,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 984,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうそう、あんたが、{br}色々と寝言言ってたのも{br}聞かせてもらったわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00062c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1580,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1028,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ねっ、みくるちゃん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000642",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1602,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1060,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "え？　あ……その……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00065a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1626,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なにっ！？　それは本当か！？{br}……まさか、なんかマズイこと口走ったりしてないよな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0006b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1716,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1084,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "大丈夫。{br}問題を含んだ寝言を{br}わたしは確認していない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0006ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1772,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1092,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、そうか。なら良かった……って、寝言を言ってたことには{br}変わりないのか。つくづくみっともないな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000756",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1878,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃ、あたしたちは{br}一足先に学校に行くわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000786",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1926,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ここから２度寝なんか{br}するんじゃないわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0007b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1970,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しないから安心して部屋から出て行ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@0007de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2014,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……しかし、どうしてまたわざわざやってきて{br}直接起こそうなんてことになったんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000830",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2096,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺を起こすだけなら、モーニングコールとかで{br}充分事足りるだろう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@000872",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2162,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1232,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}毎朝、起こしに来るのは{br}ラブリィ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407304.bin:1.0@00089e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2206,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど、ここでそっちが絡んでくるわけか。納得だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

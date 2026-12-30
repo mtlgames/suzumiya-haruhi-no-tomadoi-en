@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev011291.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 52,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こ、こんな人に{br}本当に勝てるの……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011291.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こ、怖いけど……{br}みんなのためにも負けません！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

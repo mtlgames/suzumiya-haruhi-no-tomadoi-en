@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev142303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういえば古泉、文化祭で演劇をやっていたよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 208,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい。クラスの出し物で。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その時はどういう方法で演技の練習をしたんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 248,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね……。{br}脱力の練習とか{br}でしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "自分の身体の、脱力状態と{br}緊張状態を知っておく{br}ことは、とても大切です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 308,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "リラックス効果も{br}ありますしね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000114",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 276,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 360,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 388,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ。{br}試しにやってみますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 452,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まず、ここに仰向けに{br}なって、力を抜いて{br}ください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 468,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "慣れないうちは、{br}目を閉じるとやりやすいと{br}思いますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "目を閉じて横になるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 508,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@0001e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 484,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142303.bin:1.0@0001ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 494,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（特になにか起こるべきイベントを想定している{br}わけではないが、とりあえずやめておこう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

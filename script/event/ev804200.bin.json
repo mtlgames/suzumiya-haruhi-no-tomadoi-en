@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev804200.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これでは{br}一日を無為に過ごしたも{br}同然です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev804200.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "次はこうならないよう、{br}努力しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

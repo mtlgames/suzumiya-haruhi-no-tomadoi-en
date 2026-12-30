@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev001011.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 200,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みんな、{br}今日もちゃんと{br}集まってるわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 236,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲーム作りの熱意に{br}満ち溢れていて{br}結構なことだわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@000062",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 98,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門がさりげなく近寄ってきた。{br}俺の手にスケジュールメモを握らせるためだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 352,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "今までのメモの情報は{br}全て記録してある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（その記録情報から復元された、数枚のスケジュールメモ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@000112",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 274,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どれを見せるかで、ハルヒの提示するスケジュールが決まる。{br}大事なとこだが、さてどれにするか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、ハルヒ。{br}ゲーム製作のスケジュールなんだがな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺なりに考えて作ってみたんだが、どうだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@0001d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 668,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……な、なに{br}言ってんのよ！{br}こんなの全然ダメよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 724,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "完璧なスケジュールって{br}のは、こうでこうで{br}こういうのを言うのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@00024e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 590,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すまん、長門。翻訳頼む。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@000268",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 616,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 860,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@000272",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1080,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "わかったら早速{br}製作開始よ。馬車馬の如く{br}邁進しなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@0002ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 684,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やれやれ。今度こそゲーム作りを成功させて、{br}この４週間から抜け出さないとな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001011.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さてと、今回のスケジュールはどうなってるかな？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev121113.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん。恥じらいの{br}表情を作ってみて{br}もらえませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ずいぶんと単刀直入ですね。{br}俺としても、いきなり恥じらえと言われても難しいんですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 688,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうですよね……{br}あたしも考えてたんです{br}けど、普段どんなときに、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 712,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "恥ずかしいなって顔を{br}するんでしょう。鏡を見て{br}頑張っても出来なくて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 752,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "たとえば、顔を赤く{br}してみたりとか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@00014c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 332,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハハ、実演してくれてありがとうございます。{br}でもそれじゃ、ただの怒った顔になっちゃってますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 956,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "恥ずかしいときは、大抵の人は怖い顔にならないんじゃない{br}でしょうか。目を逸らしたり伏せたり、口を引き結んだり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 964,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺が見てる限りじゃ、そんな感じですかね。{br}すみません、実演出来なくて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 996,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんは、そう言う{br}顔をしている人を観察{br}したことがありますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@0002aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 682,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ううむ、しまった。まさかあなたの恥じらい顔を{br}しょっちゅう見ています、とは言えないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1012,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よくよく観察したことはありませんが、たまに見かける{br}ことはありますから覚えてますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "女の子の恥じらいの表情って、男から見るとかなり{br}かわいく見えるのでついつい眺めちゃいますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@0003bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 956,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1052,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……キョンくんってば、{br}いつも女の子の顔ばっかり{br}眺めてるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@000402",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1026,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "えっ、あ、いや。いつもじゃないんですよ。ただほら、{br}かわいいものってつい目が吸い寄せられちゃうじゃないですか！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@000472",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1138,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1096,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……そう、ですか？{br}じゃあ、そう言うことに{br}しておきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121113.bin:1.0@0004ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1198,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あぁ、朝比奈さんが誤解している！！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

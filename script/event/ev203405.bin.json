@@ -1,0 +1,178 @@
+[
+ {
+  "id": "event/ev203405.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 152,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おっと。{br}これはこれは……{br}すみません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ、帰るのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 176,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、ちょっとそこまで{br}やかんに水を汲みに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 240,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "朝比奈さんがお忙しそう{br}なので、でしたらと{br}思いまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "やかんの水汲みくらい俺が行くが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 284,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@0000dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 220,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 316,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203405.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ちょっと考えれば幼児にもわかることだが、{br}古泉のためでは断じてない！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

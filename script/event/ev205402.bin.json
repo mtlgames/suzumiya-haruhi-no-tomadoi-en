@@ -1,0 +1,200 @@
+[
+ {
+  "id": "event/ev205402.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちわー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 208,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ、妙に静かじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 276,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "（シーッ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　なんだ古泉？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 336,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さん、部室に来たなり{br}なにやら考え込んで{br}いるご様子なようで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにを考えてるのかは知らんが……{br}おかしなことを言い出さなきゃいいがな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 368,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そんなに心配ですか？{br}僕は楽しいですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev205402.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ、お前はな……{br}俺は大変なんだよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,948 @@
+[
+ {
+  "id": "event/ev901000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ある意味、噂をすれば影というやつだろうか。{br}俺は帰りの下駄箱で、妙な人物に出会った）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あら。あんたも{br}今、帰り？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、見ての通りだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "へぇ、偶然ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺に気付くまでは、下駄箱の前でぼーっと立ってたような{br}気がしないでもないが、面倒なので言わないでおいた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒが偶然と言うのなら、そうなのだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "せっかくだし、一緒に帰るか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ちょいと聞きたいこともあるしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 236,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね、{br}旅は道連れって言うし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000198",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 408,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あの恋愛ゲームに比べると、かなり妙なリアクションだが、{br}とりあえずＯＫではあるらしい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 380,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "やっぱ市場規模を考えても{br}海外がメインだと{br}思うのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 424,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "萌え文化も輸出されてるし{br}今なら十分行けるわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ＳＯＳ団サイトで{br}ダウンロード配布ってのも{br}ありよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あんなゲームを作っておいて、{br}よくもまぁこれだけ妄想が膨らませられるもんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0002e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 738,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もしかすると、本気であれが{br}世界で一番の素晴らしいゲームだと思ってるんじゃなかろうな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00033c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 828,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もしそうなら、なんとも幸せな奴だなと思う）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00036a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 874,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（が、こんな妄言を延々と聞いててもしょうがない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00039c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 924,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なぁ、ハルヒ{br}あのゲームなんだが、知ってるか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0003cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 972,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 540,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "？　なによ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0003da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 986,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんか、リプレイ機能っての{br}古泉がつけたらしいんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000410",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1040,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "最後にやったプレイが{br}再現できるってもんらしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 612,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00044c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1100,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 668,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ。{br}それがどうかしたっての？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000470",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1136,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いやまぁ、{br}別にどうもしないんだけどな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00049e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1182,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 740,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうでもいいことなら{br}言わなくていいのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0004ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1226,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 756,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "時間は貴重なのよ。{br}発言はもっと有意義な{br}内容に使用すべきだわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00050c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1292,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さっきお前が長々と語っていたゲーム販売計画なんか、{br}まさに無意味発言の極みだと思うがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000568",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1384,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さて、この後はどうしようか。{br}もう一度、今朝部室で何をしてたのか聞いてみようか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0005bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1468,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それともストレートに、ゲーム内俺のこっぱずかしい告白なんぞ{br}チェックしてなにを企んでやがる、と問い質そうか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00062c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1580,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（などと考えたものの、結局どっちの言葉も口からは出せなかった。{br}ハルヒが思い切り人のネクタイを引っつかみやがったからだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0006a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1702,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 908,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなことより！{br}キョン、来なさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0006cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1740,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お、おい！　やめろコラ、窒息するだろが！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0006f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1782,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 924,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だいたい、来なさいってどこへだ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000718",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1816,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 952,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "行きたい場所があるのよ！{br}ほら、駆け足！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000742",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1858,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺としては、このあまりにも唐突な話題転換に{br}突っ込むこともできたが、やめといた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000796",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1942,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今度はネクタイで喉が苦しいのとは関係ない。{br}そんな些細なことは、どうでもよく思えたのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0007f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2034,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあいいさ、ハルヒ。{br}それで今度はいったいどこへ連れてくつもりなんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00083e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2110,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1016,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どこであろうと俺は、文句を言いながらも、{br}付いていくんだけどな。たとえ、何回過去に戻されたとしても）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0008a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2214,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1024,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（色々大変なことがあっても、結局俺はハルヒとこんな風に{br}付き合っていくのがなによりも楽しいのかもしれないな！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000916",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2326,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1052,
+  "speaker": "Haruhi",
+  "flags": 5121,
+  "jp": "もたもたしないの！{br}先は長いんだからね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@000940",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2368,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ただまぁ、１つだけ言わせてもらえるならば）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@00096e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2414,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（次はもうちょっと疲れないやつにしてほしいもんだがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev901000.bin:1.0@0009a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2470,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1076,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（よろしく頼むぜ、ハルヒ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,442 @@
+[
+ {
+  "id": "event/ev123104.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん、根つめてますね。このあたりで少し休んだ方が{br}いいんじゃないですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 648,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ありがとうございます。{br}でも、ここだけは{br}仕上げちゃいたいので。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "思考ルーチンですね。あれ？　この思考は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0000bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 188,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 688,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "敵さんだって、{br}逃げたい時あるでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0000e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 230,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "逃げすぎですよ。これじゃレベルが上がらない。{br}もう少し抑え目にしてくれませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 728,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……そうですね。{br}じゃあ、これは{br}どうでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "敵が仲間になる確率……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1188,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "敵さんだって、{br}自分のやってること{br}反省して、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1212,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "仲間になりたいと{br}思うことがあるかも{br}知れませんから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、敵が仲間になるゲームはいくつかありますが……{br}これも確率高すぎです。もうちょっと下げてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000254",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 596,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1252,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そうですか？{br}わかりました……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@00027a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 634,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1456,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あの……やっぱりあたし、{br}足手まといですよね？{br}……はあ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0002ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 698,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなことはありませんよ。なんといっても朝比奈さんは、{br}いるだけで俺を元気にしてくれるんですから）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000320",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 800,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ゲーム製作は直接的な作業だけが大事というわけでもありません{br}からね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@000366",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 870,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その点、朝比奈さんは、いろんなところで俺たちに{br}ものすごく貢献してくれていますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1692,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そう……なんですか？{br}だったら{br}いいんですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0003f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1008,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ、俺が保証します。自信を持ってください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@00041e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1054,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1708,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……それより、やっぱり少し休みませんか？{br}適度な休憩は作業を効率的に進めるためにも必要ですし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@00047e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1150,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1740,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そう……ですね。{br}はい。{br}あたしもそう思います。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123104.bin:1.0@0004b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1200,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1764,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それじゃ、あたし、{br}お茶をいれてきますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

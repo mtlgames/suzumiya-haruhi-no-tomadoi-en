@@ -1,0 +1,464 @@
+[
+ {
+  "id": "event/ev397001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうだ、キョンくん。{br}上履きを貸して{br}くれませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "上履きですか？　かまいませんが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 188,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんの上履きを{br}履いて。……いち、にぃ、{br}さん。三歩歩いて、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 320,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "素敵なゲームが出来て、{br}この世界が元通りに{br}なりますように。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@0000de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 222,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 348,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あの、それはなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 404,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うふ。{br}おまじないなんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なるほど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@00012a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 298,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 444,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんもやって{br}ください。私の上履きを{br}貸しますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000166",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 358,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わかりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 476,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい。{br}……いち、にぃ。さん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 600,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "素敵なゲームが出来て、{br}この世界が元通りに{br}なりますように。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 672,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……叶うといいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あの、朝比奈さん。このおまじないですが、{br}誰から聞いたものなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000234",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 564,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 708,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "鶴屋さんですよ。{br}願いが叶う{br}おまじないって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺の上履きで？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000274",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 628,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 776,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "仲のいい人なら{br}誰でもいいみたいです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@00029c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 668,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……俺の聞きかじったところによると、{br}これは上履きの持ち主との恋を叶えるおまじないなので。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 856,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ふぇ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 872,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あまり無差別にやらないでくださいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 916,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あぅ、あたし、{br}知らなくて……、{br}大変なことを……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev397001.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いえいえ、俺とおまじないする分にはなにも問題ありません。{br}むしろわかっててやってくれていればどれだけうれしかったか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

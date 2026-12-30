@@ -25,6 +25,7 @@ Scanned across all 2,579 `event/ev*.bin` files and all non-event text containers
 - `0x8000`: **String terminator** (0 args).
 - `0x8001`: **Newline** (0 args).
 - `0x8004`: **4-digit / variable insertion** (verified in `EventMsg_Draw` at `0x001718E0`; draws 4 glyph codes from `$a0` parameter buffer).
+- `0x8008`: **RPG placeholder** in six attack strings, preserved as `{target}`. The target-name interpretation is provisional based on the following Japanese particles.
 - No other `>= 0x8000` codes exist in any of the 2,579 `event/ev*.bin` files (`0x8000`: 28,840; `0x8001`: 26,316).
 
 ## Font assets (all TIM2, verified)
@@ -49,13 +50,13 @@ All renderers emit 20-byte `SpriteDesc` structs (`{tex_ptr, u0, v0, u1, v1, draw
 
 ## Complete text source inventory & pointer formats — verified
 
-| Source | Format & pointer layout | Charset | Approx. strings |
+| Source | Format & pointer layout | Charset | Slots |
 |---|---|---|---:|
-| `event/ev*.bin` (2,579 files) | `BIN(2)`: `[0]` self-delimiting bytecode (`u16 op, u16 hw_len`; `op 0x00` = `(u16 spk_flags, u16 str_idx)`, `op 0x35` = floating intro text); `[1]` is `BIN(2)` of `(text_blob, u32_byte_ptrs)` | `cs2` | 35,212 ptrs |
-| `worktbl/worklist.bin[10]` | Fixed `224 B` records (`1,322` recs): `+0x08` (`28 B` `cs1`), `+0x24` (`60 B` `cs1`), `+0x60` (`128 B` `cs2`) | `cs1` + `cs2` | 3,966 |
-| `worktbl/worklist.bin[23]` | Fixed `128 B` records (`2` recs) | `cs2` | 2 |
-| `worktbl/workwin2.bin[0..8]` (dup in `[9..17]`) | `32 B` header + `240 B` records (`212` recs × 2): `+0x14` (`20 B` `cs1` string) + `+0x28` (`10 × 20 B` **pre-baked `SpriteDesc` UVs**!) | `cs1` | 212 (×2) |
-| `worktbl/workwin2.bin[18]` | Records with `cs2` strings (`unknown` etc.) + pre-baked `18×22` `SpriteDesc`s | `cs2` | ~209 (verify in Ph.4) |
+| `event/ev*.bin` (2,579 files) | `BIN(2)` with `[0]` commands (`u16 op, u16 hw_len`, `0x00` dialogue, `0x18` choice), `[1]` nested `(text, u32 byte offsets)` | cs2 | 28,840 |
+| `worktbl/worklist.bin[10]` | 1,322 × 224 B. `+0x08` (24 B cs1), `+0x20` (64 B cs1), `+0x60` (128 B cs2) | both | 3,966 |
+| `worktbl/worklist.bin[23]` | 2 × 128 B | cs2 | 2 |
+| `worktbl/workwin2.bin[0..17]` | 32 B header, 240 B records. `+0x14` (20 B), `+0x28` (10 × 20 B sprites). `[9..17]` duplicates `[0..8]` | cs1 | 424 |
+| `worktbl/workwin2.bin[18]` | 209 × 1,336 B. Lengths at +5/+6, 60 B strings at +16/+76, 30 sprites each at +136/+736 | cs2 | 418 |
 | `staffroll/staffroll.msg` | `BIN(2)`: `[0]` text, `[1]` `u32` byte offsets (layout in `.pge`/`.rol`) | `cs2` | 306 |
 | `memorycard/mc_dialog.bin` | `BIN(4)`: `[2]` text, `[3]` `u32` byte offsets | `cs2` | 133 |
 | `memorycard/mc_screen.bin.gzx` | `Packed` -> `BIN(3)`: `[1]` text, `[2]` `u32` byte offsets | `cs2` | 161 |
@@ -63,16 +64,20 @@ All renderers emit 20-byte `SpriteDesc` structs (`{tex_ptr, u0, v0, u1, v1, draw
 | `title/optiontxt2.dat` | Fixed `64 B` records (`12` recs) | `cs2` | 12 |
 | `result/paneltxt2.dat` | Fixed `64 B` records (`80` recs) | `cs2` | 80 |
 | `result/result_workname2.dat` | Fixed `32 B` records (`162` recs) | `cs1` | 162 |
-| `minigame/common/mg_roll_all.bin`, `pslg.bin`, `srpg.bin` | `BIN(2N)`: `(text, u32_ptrs)` pairs (minigame staffrolls: 20 + 6 + 2 pairs) | `cs2` | ~3,500 |
-| `minigame/lslg/staffroll.bin`, `card/staffroll.bin`, `rpg/good\|bad.bin[1]`, `board/board_result[_b].dat` | Minigame staffroll `(text, u32_ptrs)` pairs (many duplicate `mg_roll_all.bin`) | `cs2` | (shared/dedupe) |
-| `minigame/board/board_cs[_b].dat`, `board_place[_b].dat` | `BIN`: `(u32_ptrs, text)` pairs (even=ptrs, odd=text: `[28]/[29]`, `[30]/[31]`, `[32]/[33]`, `[34]/[35]`, etc.) | `cs2` | ~320 (×dups) |
-| `minigame/card/battle_reg_good\|bad.zlb` | `Packed` -> `BIN(20)`: `[9]` text, `[10]` `u32` byte offsets | `cs2` | 15 (×2) |
-| `minigame/lslg/lslg.bin` | `Packed` -> `BIN(10)`: `[1][2][0..1]` & `[2][2][0..5]` fixed-stride tables | `cs2` | ~50 |
-| `minigame/srpg/good\|bad/srpg_sysdata.bin` | `BIN(8)`: `[0]/[1]`, `[2]/[3]`, `[4]/[5]` `(u32_ptrs, text)` + `[7]` `BIN(24)` dialogue scripts (`BIN(2)` like `event/`) | `cs2` | ~450 (×2) |
-| `minigame/srpg/good\|bad/srpg_opening.bin.gzx` | `Packed` -> `BIN(3)`: `[0]` text, `[1]` `u32` byte offsets | `cs2` | 86 (×2) |
-| `minigame/srpg/good\|bad/btlfacename.bin[.gzx]` | `BIN(3)`: `[1]` text, `[2]` `u32` byte offsets | `cs2` | 6 (×4) |
-| `minigame/srpg/efv/srpg*.btl` (224 files) | `Packed` -> `BIN(6)`: `[3]` text, `[4]` `u32` byte offsets | `cs2` | 537 ptrs |
-| `SLPS_258.22` (embedded ELF u16) | `0x002CCCD0..CF0` (4 places), `0x002DC0E0..CA48` (56 RPG battle lines, good+bad), `0x002DD1C0..D3B8` (16 RPG names, good+bad), `0x002DFA40..FBC8` / `0x002E01D0..0260` / `0x002E2A70..2B58` (LSLG names, blood types, profile confirm) | `cs2` | ~120 |
+| `result/paneltxt2.dat` | Fixed `64 B` records (`80` recs) | `cs2` | 80 |
+| `tutorial/tutorial.dat` | `(u32 offsets, text)` in `[0..19]` and `[21..22]`, TIM2 in `[20]` | cs2 | 671 |
+| `minigame/common/mg_roll_all.bin`, `pslg.bin`, `srpg.bin` | 20 + 6 + 2 `(text, u32 offsets)` pairs | cs2 | 3,904 |
+| `minigame/{lslg,card}/staffroll.bin`, `rpg/{good,bad}.bin[1]` | Each child is `(text, u32 offsets)` | cs2 | 1,881 |
+| `minigame/rpg/{good,bad}.bin[3][3][i][1]` | 64 B attack messages in 10 good / 7 bad banks | cs2 | 168 |
+| `minigame/board/board_result[_b].dat` | Final `(u32 offsets, text)` pair | cs2 | 242 |
+| `minigame/board/board_cs[_b].dat`, `board_place[_b].dat` | `(u32 offsets, text)` starting at 28/30/32/34, 1, 6/15/17/19 and 6 respectively | cs2 | 800 |
+| `minigame/card/battle_reg_{good,bad}.zlb` | `Packed` → `BIN(20)` with `[9]` text, `[10]` u32 offsets | cs2 | 28 |
+| `minigame/lslg/lslg.bin` | `[1][2][0..1]` (8 × 64 B each) and `[2][2][0..5]` (11 × 32 B each) | cs2 | 82 |
+| `minigame/srpg/{good,bad}/srpg_sysdata.bin` | `(u32 offsets, text)` at 0/2/4 and `[7]` with 24 event scripts per variant | cs2 | 912 |
+| `minigame/srpg/{good,bad}/srpg_opening.bin.gzx` | `[0]` text, `[1]` u32 offsets | cs2 | 172 |
+| `minigame/srpg/{good,bad}/btlfacename.bin[.gzx]` | `[1]` text, `[2]` u32 offsets in four copies | cs2 | 24 |
+| `minigame/srpg/efv/srpg*.btl` (224 files) | `[3]` text, `[4]` u32 offsets | cs2 | 495 |
+| `SLPS_258.22` (embedded u16) | 4 places, 56 RPG battle lines, 20 RPG names including 4 empty, 55 LSLG names/profile fields. VAs and strides in `Source.elf` | cs2 | 135 |
 | `SLPS_258.22` (embedded SJIS) | `0x002DF3A0`: `涼宮ハルヒの戸惑` (Memory Card save title) | SJIS | 1 |
 
 ### Event speaker IDs (`event/ev*.bin` `op 0x00`, low byte) — verified

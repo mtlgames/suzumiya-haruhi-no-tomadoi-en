@@ -1,0 +1,574 @@
+[
+ {
+  "id": "event/ev407502.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（せっかく長門がカードを用意してくれたわけだし、{br}ゲームの幅を広げるために、俺もカードの効果を考えてみるか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まずはこのトランプ占いの本を参考にして、と……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0000a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 162,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ふむふむ、なるほどね。{br}これなら俺にもトランプ占いが出来そうだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……って、途中から、目的が変わっちまってる……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000124",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 292,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 244,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうだ、長門。{br}息抜きにトランプで占ってやろうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 336,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃ、お前の仕事運を占ってみるからな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0001b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 432,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 980,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こうやって、カードを並べて……よし、出そろった。{br}さて、占いの本によれば、このカードから分かることはだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 988,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ふむふむ、なるほど。{br}“近いうちに苦難が訪れるも、乗り越えられれば明るい”か……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000276",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 630,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 996,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おお、俺たちが置かれている今の状況にぴったりじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0002b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 688,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1032,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1052,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや待てよ、長門にしてみればゲーム作りってのは、{br}大した苦難になってないよな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000316",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 790,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そもそも長門に苦難という言葉なんて、{br}なんとも似つかわしくない言葉じゃないのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@00036c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 876,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（本当にこの解釈で合ってるのか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000392",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 914,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1100,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}占いの種類の確認を要請。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0003b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 948,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　種類？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0003c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 962,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あっ。スマン、このページ、仕事運じゃなかった。{br}えーと……恋愛運のページじゃないか！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@00041e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1054,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうなると、占いの解釈的には、んー……{br}苦難ってどういうことなんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000468",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1128,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、長門。{br}お前って、誰か気になる男でもいたりするのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0004b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1202,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あなたって……俺のことか！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0004d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1232,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1216,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう、あなた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@0004e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1248,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（おいおい、マジかよ。{br}……ちょっと待ってくれ、長門。俺としても心の準備が……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@000532",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1330,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1248,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "観察対象として見た場合、{br}とても興味深い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407502.bin:1.0@00055e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1374,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……そういうことか。……いや、長門、{br}俺が言ってるのは、そう言う気になるじゃないんだがな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

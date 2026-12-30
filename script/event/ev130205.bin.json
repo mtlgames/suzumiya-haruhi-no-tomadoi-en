@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev130205.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "少しいい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@00000c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 12,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうしたんだ長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 504,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "イベントを作るにあたって{br}新しいキャラが欲しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "新キャラ？{br}なんでまたそんなものが必要なんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ストーリーの展開上、{br}こちらと敵で戦力の{br}バランスがつりあわない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 552,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "その打開策として{br}新しい敵が必要。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@0000ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 234,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど。まあ、俺は別にかまわないが。{br}お前、新キャラなんて作れるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 608,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしの知る人物{br}数名をサンプルとして{br}デザインする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門の知り合いねぇ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……朝倉みたいなのはこれ以上いらないからな。{br}ゲームの中だと分かっていても、気分が悪くなりそうだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 648,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう？{br}では、どのようなものに{br}すればいい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000220",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 544,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだなぁ。{br}やっぱり髪型はポニーテールで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000252",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……て、それじゃ単なる俺の好みじゃねぇか！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "い、今のは関係ない、忘れてくれ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130205.bin:1.0@0002a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 4,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 696,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

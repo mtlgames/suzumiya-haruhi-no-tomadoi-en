@@ -1,0 +1,178 @@
+[
+ {
+  "id": "event/ev408900.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ふう……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 648,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうかしましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、また時間が飛んで、同じ事をやることになるかも{br}しれないと思うと、ちょっと憂鬱になってな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 724,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ゲーム開発の要である{br}あなたがそんな弱気で{br}どうするんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、わかってはいるんだけどな。{br}無駄になるかもしれないって思ったら、やっぱり空しいぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 764,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "だからこそ、ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 796,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうならないように{br}作業を頑張りましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408900.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 804,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……そうだな、その通りだ。{br}今度こそ、抜け出してやるんだ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

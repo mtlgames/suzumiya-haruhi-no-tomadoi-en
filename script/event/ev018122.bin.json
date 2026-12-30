@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev018122.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "ご苦労さん。{br}おかげで今日は大繁盛だったよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018122.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……あんな感じでいいの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

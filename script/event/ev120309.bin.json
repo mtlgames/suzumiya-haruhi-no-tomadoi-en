@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev120309.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 432,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、{br}台本できましたぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お疲れさまです、朝比奈さん。{br}じゃあ、チェックさせてもらいますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000068",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 104,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 500,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "これでいいかどうか、{br}自信ないんですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（えーなになに？　勇者さんの声の感じは古泉くんみたいな{br}感じで。仲間Ａさんの声はキョンくんみたいな感じで？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんで古泉の野郎が勇者で俺が仲間Ａなんだ？{br}まあ、それはともかく……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000150",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 336,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この部分はキョンくんが涼宮さんに怒られているような感じ。{br}このセリフは涼宮さんがキョンくんに命令しているような感じ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@0001ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 458,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、朝比奈さん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@0001e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 480,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 628,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@0001e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 488,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 636,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この指示じゃ、ＳＯＳ団員にしか分からないんじゃないかと。{br}一応、他の連中にも協力してもらうようですし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000250",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 592,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もっと、部下が上司に怒られてる感じ、といったものみたいに、{br}一般的な指示にしてみてくれませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 676,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はっ、はい。{br}やってみます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@0002d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 720,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 908,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "このセリフは、えらい人が{br}部下に命令する感じ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 952,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ここは、ガラの悪い人が{br}絡んでくる感じ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120309.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（悪気はないんだろうが、いくらなんでもこれは哀しいぞ。{br}確かにハルヒに１番命令されて怒られているのは俺だろうが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

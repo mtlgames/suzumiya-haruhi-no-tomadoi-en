@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev130110.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 612,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "システムメッセージが{br}完成した。{br}確認してほしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さすが、早いな。それじゃ、見させてもらおうかな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『セーブ終了。』『ゲームを中断するか？』『ＹＥＳ／ＮＯ』{br}『ゲーム再開。』『どのデータを選ぶ？』……うーむ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『データ読み込み完了。』『ただいまよりゲームをセーブ時点より{br}再開する。』……まぁ、そうだなぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 688,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "問題、あった？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、問題はないんだがな。{br}少し細かい話になるんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 728,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "構わないから言って。{br}わたしはテレビゲームを{br}したことがない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@0001ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 458,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 744,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたの意見を{br}参考にしたい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ言おうか。なんて言うか……あまりにも素っ気なさすぎる。{br}もうちょっとぐらい丁寧でもいいんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "例えば、『セーブを終了します。』『ゲームを中断しますか？』{br}って感じだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 796,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……わかった。{br}全システムメッセージを{br}そのように訂正する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@0002e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 736,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 804,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょっと待て。もしかして、システムメッセージ、{br}全部書き終わってたとか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@00032a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 810,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 828,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "一応。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ悪いことしたな。{br}俺が先に気づいてりゃ、余計なことをしなくても済んだのに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@000384",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 900,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 868,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "気にしない。{br}すぐ済むから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@0003a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 930,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "実際そうかもしれんが、そういう問題でも無いしな。{br}大して力になれんとは思うが、俺も手伝おう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130110.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 908,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}わかった。{br}では協力を要請する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

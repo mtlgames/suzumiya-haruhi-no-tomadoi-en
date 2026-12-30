@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev012221.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 88,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "歌姫大会まであと２ヶ月だけど{br}調子はどうだい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012221.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 120,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うーん、どうかなぁ？{br}とりあえず頑張ってます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012221.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。{br}まあ、でも無理はするなよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

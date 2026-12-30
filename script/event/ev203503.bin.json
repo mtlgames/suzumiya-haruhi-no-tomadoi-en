@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev203503.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん、朝比奈さんの入れてくれるおいしいお茶を毎日、{br}何杯もお代りしていると、舌が贅沢になってしまうのだろうか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今日は一杯しか飲まなかったせいか、妙に喉がかわく）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、喉かわかないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 144,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "少し。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ん、そうだ！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0000de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 222,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあ、ジュース二本分のお金をわたすから、{br}そこの自動販売機でなにか買ってきてくれないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（はたして長門がどんなジュースを買ってくるか。{br}ちょっと興味深い検証だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お、帰ってきた。{br}サンキュー、なに買ってきたんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 344,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0001cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 460,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "う……{br}缶のお汁粉って。喉かわいているのに？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@0001fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 506,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 368,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "現在、必要としている{br}水分とエネルギーの摂取に{br}最適と判断。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000238",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 568,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーむ、長門らしい選択と言えば長門らしいが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000268",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 616,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、ありがたくいただくよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev203503.bin:1.0@000286",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 646,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 432,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それと……{br}少し飲んでみたかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

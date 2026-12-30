@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev131112.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000008",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 8,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 684,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 952,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おーい、長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 988,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門ー。……おーい。あのな、ものすんごく集中して頑張って{br}くれてるとこ悪いんだが、そこまで慎重にやらなくていいんだぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 1296,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}線からはみ出しては{br}いけない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1304,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、確かにそう言ったけどな。ほどほどにってことだ。遠目から{br}見たときに、はみ出してるように見えなきゃかまわないから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1516,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}よく見れば、はみ出して{br}いるのはわかる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "１ドットのはみ出しなんて、誰も気にしないさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなに神経質にならずにもっと適当にやって、あとから{br}修正してもかまわないんだぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@0001f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 504,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1568,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "む、もしかして余計なことだったか？{br}まぁ、その辺りは長門がやりやすいようにやるのが１番いいか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1628,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたがわたしを思って{br}アドバイスをくれたのは{br}理解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1652,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "無駄にはしない。{br}ありがとう。{br}作業を続ける。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131112.bin:1.0@0002ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 718,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 2088,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……って言いながら、作業に戻るとまた１ドットずつの{br}色ぬりか……。まあ、長門がそれでいいならいいか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

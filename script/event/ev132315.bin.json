@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev132315.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ただいま。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@00000c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 12,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よう長門。{br}お前の担当はたしか中庭でのガヤ取りだったな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 132,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@00004e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 78,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どれ、どんなものか聴かせてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 156,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これで全部か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 260,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おかしいな。中庭で取ったにしては妙に静かというか。{br}ずいぶん人の声が少ない気がするが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあ長門、中庭ってそんなにがらんとしていたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 324,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "生徒は多数確認。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 340,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "しかしそれゆえに、{br}雑音が収録の{br}妨害になると判断。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 356,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "音声データから{br}雑音を排除した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@000192",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 402,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あのな長門。{br}その雑音を収録するのがガヤ取りなんだよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しょうがない。これから一緒に行くか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132315.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 412,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

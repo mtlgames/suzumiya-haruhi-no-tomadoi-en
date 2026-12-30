@@ -1,0 +1,241 @@
+[
+ {
+  "id": "event/ev015534.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『ありゃ？　川上から{br}なんか流れてきてるよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 164,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『アヒルのおもちゃみたいだねっ。{br}誰かがうっかり落としちゃった？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 16,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 172,
+  "choice": 0,
+  "jp": "川に入って拾う",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 16,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 180,
+  "choice": 1,
+  "jp": "そのまま見送る",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 28,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 188,
+  "choice": 2,
+  "jp": "空き缶を流してアヒルと競争",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 344,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『うわっ、この冬の寒空に{br}チャレンジャーだねっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 388,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『でもそういう無茶、あたしは好きだよっ。{br}見てて楽しいからねっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 448,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『あー、行っちゃったよー。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 464,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『別に欲しいとか無いけどさ、{br}なんか残念な気分だなあっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 536,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『競争かぁ。{br}あたしも昔はよくやったなあっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015534.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 560,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『でもゴミを捨てるのは良くないねっ。{br}天然素材じゃないとねっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

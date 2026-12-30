@@ -1,0 +1,420 @@
+[
+ {
+  "id": "event/ev140311.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "恋愛ＳＬＧの告白の{br}件なんですけれども……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 488,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "プレイヤーを驚かせると{br}するなら、どうすればいい{br}と思いますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "告白でプレイヤーを驚かす、か。{br}そんな必要あるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 528,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうでしょう？{br}少なくとも僕はその{br}必要性を感じていますが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "例えば？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0000ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 238,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "告白に来てくれた{br}女の子がなんらかの事情で{br}やっぱり断るとかですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あのなぁ、古泉。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@00014a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 330,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ、驚くことは驚くかもしれんが、{br}告白を断られたプレイヤーはどう感じると思ってるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 616,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "唖然とするでしょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0001be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 446,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その後の話だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まず、プレイヤーはゲームを最初から再挑戦だ。{br}でも、やっぱり断られる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうなると仕様としか考えられなくなる。{br}その時点でプレイヤーはゲームを放り出すだろうさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "何しろ、それまでの過程を{br}すべて否定されているわけだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0002ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 686,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 688,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なるほど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0002be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 702,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "驚かす云々の話は、プレイヤーに気持ちよくクリアさせた上で{br}考えるべき話だと思うぞ。不快感を優先させるのはダメだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@000330",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 816,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 728,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "わかりました。{br}参考になります。{br}しかし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 760,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたの意見からは、{br}なかなか詳しいという{br}印象を受けましたが、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0003a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 930,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 792,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なにか過去にそのような{br}ゲームをプレイしたことが{br}あるのですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140311.bin:1.0@0003e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 996,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こんなものは、ゲームをプレイする上での基本原則だっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

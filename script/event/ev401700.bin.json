@@ -1,0 +1,200 @@
+[
+ {
+  "id": "event/ev401700.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 452,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……んん～～っ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうした？　なにを考えてる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 700,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふと思ったんだけど、{br}ゲームの主人公たちって{br}いつご飯食べてるのかな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 708,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃまあ、いちいち描写されないだけで{br}食事はしてるんだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなことまで気にしてたら、入浴とか、洗顔とか{br}歯磨きとか、トイレとか、きりがないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 748,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "でも、リアルな異世界{br}作るためには、衣食住の{br}文化設定は必要だわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 764,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "衣服や住居はゲーム中{br}ビジュアルで出るから{br}いいとして……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 788,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "食べ物のことも{br}ちゃんと考えて{br}おかないと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401700.bin:1.0@0001be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 446,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 796,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあ、一応それも一理ないこともない。だが、ゲーム内で{br}結局使わない設定を作りこむのは、ほどほどにしてくれよ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

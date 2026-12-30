@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev111003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なかなかいいのが{br}見つからないわね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "今度はなに探してんだ、お前？{br}……なんだなんだ、バニーにメイドにナースに巫女に。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 696,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしがよく使ってる{br}コスプレ服専門サイトよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さんのメイド服やバニースーツを買ったサイトか……。{br}ゲームに関係あるのか、そこが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 916,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲーム用の衣装を{br}探してるんだけど、{br}なかなかいいのがね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 940,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "しかもこう言うのって{br}高いのよ。素材もあんまり{br}良くないし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 964,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……やっぱりあたしが{br}作ろうかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@0001aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 426,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 972,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まてまてまてまて、衣装はあくまで参考だろ？　参考のための{br}衣装をわざわざ作るなら、デザインだけを作った方がいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1004,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "う～ん、それもそうね。{br}予算が浮くし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@000244",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 580,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1012,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "衣装を作るところから始めてたら、時間も金も足りなくなる。{br}お前のイメージがあるなら、デザインした方が絶対にいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1224,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたにしちゃ、{br}まともなことを{br}言うじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@0002e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 744,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1256,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "でも待って、やっぱり{br}ちゃんと作った方が、{br}リアリティ出るかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@00032e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 814,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "リアリティなら観察力で十分にフォローできる。{br}リアルさを表現できるだけの技術力の有無も関わるぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@000390",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 912,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1480,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "努力しだいよ！{br}どうしようかしら、{br}迷うわね……ううん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111003.bin:1.0@0003ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 970,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だめだ、もうなにを言っても聞かないな。頼むから、一から{br}衣装作りをするとか面倒なことは言わないでくれよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

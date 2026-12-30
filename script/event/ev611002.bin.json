@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev611002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 164,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あら、キョンじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611002.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 188,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こんにちは、キョンくん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611002.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒに朝比奈さん……{br}２人連れ立ってどうしたんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611002.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 228,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしたち、これから{br}作業に行くとこ{br}なんですよー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611002.bin:1.0@0000a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 162,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういうことなら、誰かの作業を手伝うとするか。{br}しかし……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

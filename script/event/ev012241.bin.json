@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev012241.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 104,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……あ、あの人……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012241.bin:1.0@000016",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 22,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 188,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012241.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 236,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "おはようございます。{br}お久しぶりです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012241.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 252,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "おはよう。{br}今日は全力を尽くす。{br}あなたもそうしてほしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012241.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 268,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい……そうですよね。{br}お互い、頑張りましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

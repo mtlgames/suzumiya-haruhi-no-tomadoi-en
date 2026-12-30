@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev130202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門の作業が止まっているみたいだ。{br}逆転イベント、だけでは説明が不足だったか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前に俺が襲われて、{br}お前に助けてもらったことがあっただろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あの時みたいな感じで頼む。{br}一度は危ないかなと思えるけど最後には勝つ、みたいな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@0000e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 226,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 672,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あの戦闘に{br}危機的要素はなかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 688,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "閉鎖空間に侵入した時点で{br}勝敗はついていた。{br}後は早いか遅いか、だけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あれは俺的には、人生のベスト３に入るだろう{br}逆転イベントだったんだがなぁ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、あれは違ってたとしても、なんていうか{br}最初は不利だった方が、最後には勝つようなイベントだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 748,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あらゆるデータを{br}総合評価して、上回る方が{br}常に勝利する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 764,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう見えない場合は{br}データ収集が不十分か、{br}評価が誤っているか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@00027c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 636,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（強い方が常に勝つ、か。長門レベルから見ると{br}そうなのかもしれないが、夢のない話だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@0002d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 724,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 820,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "全宇宙で、今のところ{br}例外は１つ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺は次の言葉がわかる気がした。{br}なにしろ俺の知ってる全宇宙的例外なんて１つしかない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130202.bin:1.0@000350",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 848,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 868,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう、涼宮ハルヒ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

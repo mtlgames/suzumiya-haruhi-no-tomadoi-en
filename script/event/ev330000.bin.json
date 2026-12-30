@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev330000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "んー……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev330000.bin:1.0@00000c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 12,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんな難しい顔をしてどうした？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev330000.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 516,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "デザインしてんのよ。{br}ロリ萌え狙いの衣装をね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev330000.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ふぅん。……そんな衣装、{br}デザインするのはいいが、使いみちはあるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev330000.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 556,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そのぐらい、{br}後でなんとでも{br}考えられるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev330000.bin:1.0@0000d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうやって後ろにどんどん皺を寄せていくのは{br}いい加減やめてくれ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

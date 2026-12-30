@@ -1,0 +1,442 @@
+[
+ {
+  "id": "event/ev111401.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふふーん、うん、上出来！{br}……キョン、ちょっと{br}見てみなさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだよ、いきなり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 696,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしの最高傑作を{br}拝ませてやるって{br}言ってるの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もっと喜びなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ほほぅ。どれ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おい、これがお前の最高傑作だって？{br}……１つ質問していいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0000fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 250,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 768,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "すでに２つしてるわよ。{br}最高傑作だって？　で１つ。{br}質問していいか？　で２つ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@00014a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 330,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 792,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "でも、あたしは寛大だから{br}あんたの愚問にも３つまで{br}答えてあげる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 820,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "第１の質問の答えはイエス{br}第２の質問もイエス。で{br}最後の質問はなにかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0001da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 474,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これはいったいなんの絵だ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 860,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ナンの絵って、あんた{br}これがインド風のパンの{br}絵にでも見える？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@000236",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 566,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 884,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームに使うイベント絵に{br}決まってるでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 892,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あのなぁ、どこの世界にピカソ張りにキュービズムな{br}イベント絵のゲームがあるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 924,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ブブー。４つ目の質問は{br}無効よ。それにそんなこと{br}知ったこっちゃないわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 948,
+  "speaker": "Haruhi",
+  "flags": 5121,
+  "jp": "これは街の惨劇の場面よ。{br}それを絵で表現するには{br}これが一番いいの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@000346",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 838,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 972,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ピカソの“ゲルニカ”も{br}そうでしょ。まったく{br}これだから素人は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@00038c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 908,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 984,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、お前の絵は高尚すぎて、俺たち素人はついていけん。{br}だがな、ゲームをする人間の大半はその素人なんだぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0003f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1016,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もっと写実的な絵に……いや、ゲームのデフォルメされた{br}グラフィックは写実的とも違うな……ええと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@00045e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1118,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1024,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……しょうがないわね。{br}つまり、素人にもわかる{br}絵にすればいいんでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111401.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1228,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "わかったわよ。{br}まったく。せっかくの{br}傑作なのに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

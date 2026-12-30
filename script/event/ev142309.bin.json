@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev142309.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 116,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『私の力を見くびったか、{br}邪悪なる龍よ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 148,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『愛する姫のため、{br}私は負けはしない！{br}私の剣を受けてみよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 176,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『ドラゴンよ、{br}永遠に冥府に{br}眠るがいい……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（よくもこんな恥ずかしいセリフを{br}顔色ひとつ変えずに口に出せるものだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 308,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ゲームの音声収録という{br}ものは、大変ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@000112",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 274,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 336,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "掛け合いなのに、相手が{br}不在のまま演じなければ{br}ならないのですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "確かに。会話のキャッチボールがないわけだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 376,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もしよろしければ、{br}相手役をやって{br}いただけませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 404,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "脚本通りにしゃべって{br}くれるだけでも、{br}随分やりやすくなります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ、仕方がないか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 528,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『愛しい姫よ、ようやく{br}貴女の元にたどり{br}つけたのですね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『あ、ああ……。し、信じておりましたわ、王子よ。{br}か、必ずや貴方が助けにきてくださると。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 564,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『今、お救いいたします。{br}この日をどれだけ{br}待ち望んだことか……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@0002fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 762,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 596,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『愛しています、姫……。{br}過去も未来もそして現在も{br}私の心は貴女の虜です。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@000348",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 840,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "全力でお断りする！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00035c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 860,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おや、{br}セリフが違いますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142309.bin:1.0@00037a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 890,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、言われずともわかっている。判断ミスだった。{br}俺はてっきり敵キャラをやればいいのかと思っていたんだ！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

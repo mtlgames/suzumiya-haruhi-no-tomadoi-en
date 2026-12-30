@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev123301.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うーん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 480,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "難しいような{br}簡単なような……{br}どうなんでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この数値設定では、ゲームオーバーになりやすい気もしますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "敵が強すぎるようですから、{br}もう少し数値を下げてみてはどうでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@0000c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 194,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 528,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ゲームオーバーになるのは{br}あたしのせいなのかも{br}しれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@000100",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 256,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 552,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もしかすると他の人には、{br}簡単に倒せる敵さん{br}なのかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でも、俺がやった感じでも、少し難しいような気がしました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうですか？{br}でも、あまり簡単すぎても{br}つまらないんですよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 616,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "さっき長門さんが{br}やってたんですけど、{br}すごく簡単そうでした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@0001f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 504,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門のデータは参考になりませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺たちは、一般のプレイヤーにあわせて{br}難易度を調整すればいいんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 664,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "涼宮さんも、{br}簡単すぎるって{br}言ってましたよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あいつも、普通じゃありませんからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 704,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、あたしも普通じゃ{br}ないくらいゲームが{br}苦手なんです……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123301.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（い、いかん。フォローの言葉が見つからない……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev122313.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 432,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと、次は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 480,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@00001e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 30,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 704,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あの……{br}キョンくん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 740,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はい？{br}どうしましたか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 772,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "やっぱりこのデータも{br}入れなきゃ{br}ダメでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "音声データですか。{br}妙に容量が大きいですけど、なにが入っているんですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@0000d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 812,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "じつはその……{br}私の鼻歌なんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 6,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 820,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 860,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "涼宮さんが私の机に{br}こっそりマイクを{br}仕掛けていたみたいで。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 884,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ゲーム中に{br}使用するのだと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 892,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど……{br}大丈夫ですよ朝比奈さん、そのデータは使わなくても。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もともと鼻歌がゲーム中に必要になるとは思えませんし、{br}ハルヒには俺の方から言っておきますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 932,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そうですか！{br}ありがとうございます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どういたしまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122313.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしても朝比奈さんの鼻歌か……{br}できることなら削除する前に、俺のパソコンに保存しておくか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev200755.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、寝るか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200755.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（泣いても笑っても明日で終わりか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200755.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（色々と忙しかったが、{br}これはこれでいい思い出になってくれよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

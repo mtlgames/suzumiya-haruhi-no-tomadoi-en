@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev132104.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、長門……なんなんだこの雑音は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "雑音じゃない。{br}オープニングに{br}流れる音楽。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これのどこが音楽なんだ？{br}メロディーもなにもないじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 696,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "１オクターブを{br}１２に分解した音階は{br}恣意的なもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 712,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "自然状態での音は、{br}もっと無数にある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 728,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それらを組み合わせ、{br}新しい音楽を構築した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 744,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "この曲のなかにも{br}メロディーはある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、しかしだな……この曲は、{br}俺の耳には、まったくもって音楽には聞こえないんだが？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 776,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なにを音楽ととらえるかは{br}環境によって異なる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 792,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "雑音と音楽の境界線は{br}簡単には決定できない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@0001fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 508,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そう言われると……そんな気がしないでもないが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@00022c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 556,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや……頼む、長門。{br}オープニングは、もう少し普通の曲にしてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 816,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これじゃあ、バグだと思われて文句を言われるぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132104.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 884,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。{br}西洋音楽理論をベースに{br}もう一度つくりなおす。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

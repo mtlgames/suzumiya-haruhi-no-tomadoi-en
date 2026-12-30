@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev316001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、古泉。スマンが、この前教えてもらった{br}作業方法、もう１度教えてくれないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316001.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 632,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いいですよ。{br}……いいですか？{br}見ていてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316001.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 648,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まず、新しいレイヤーを{br}作成してですね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316001.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、そうだそうだ！　思い出した。{br}助かった、これで作業が進められる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316001.bin:1.0@000104",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 260,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 700,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それは良かったです。{br}僕もお役に立てて{br}うれしいですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

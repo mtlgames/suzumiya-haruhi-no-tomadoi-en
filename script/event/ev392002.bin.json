@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev392002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし、できた！{br}オープニングのスクリプトは、こんなもんかな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うーん、でもなぁ……{br}もっとクオリティアップすべきなのかもしれない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな、お隣さんのところへ相談しに行ってみるとするか。{br}……長門、お前も来るか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 492,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "行く。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 716,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "――またなのかい？{br}クオリティアップは{br}自分でやらなきゃ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@000120",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 288,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 724,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すみません、{br}なんとか組むので精一杯だったものでして……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（このところ頼りすぎてたせいで、{br}さすがにいい顔はされないか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 748,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "お願い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 776,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "……しょうがないな、{br}見てあげるよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@0001cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 460,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "毎度毎度、すみません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@0001e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 484,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 816,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "いいよいいよ、{br}さほど難しくは{br}ないだろうから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 832,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "感謝する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 860,
+  "speaker": "Computer Club President / King",
+  "flags": 8,
+  "jp": "いや、キミには色々と{br}恩があるからね、{br}気にしなくていいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev392002.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門を連れてきておいて、よかった……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

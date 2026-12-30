@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev111312.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なあ、ハルヒ{br}なんか妙にたくさんのアイコンを作っているみたいだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ああ、これ？{br}コマンドのアイコンよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "たくさんあるけど、これ全部そうなのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 696,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "微妙に効果が違うのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どう違うんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@0000be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "これは命令のアイコンよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（コマンドのアイコンなんだから全部命令なんじゃないのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@000114",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 276,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "えーと、じゃあこっちは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 792,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "優先命令のアイコンね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、優先順位の違う命令のアイコンを組み合わせて{br}複雑な戦術とかができるというやつか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 844,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "違うわ。{br}あたしはたくさん{br}命令がしたいだけよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@0001d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 464,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 852,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、こら、ハルヒ！{br}そんな理由でコマンド増やす気か？　却下だ却下！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 884,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、邪魔する気！？{br}それならこれを{br}受けなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだそれは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@00025c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 604,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1340,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "決まってるじゃない！{br}最優先で絶対服従の命令の{br}アイコンよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111312.bin:1.0@00029a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 666,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1348,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ゲームと現実をごっちゃにするなよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

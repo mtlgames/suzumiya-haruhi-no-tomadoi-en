@@ -1,0 +1,398 @@
+[
+ {
+  "id": "event/ev114103.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハルヒ。こっちのデバッグは終わったけど、他になにか{br}残ってる作業があれば……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おい。寝てんのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 508,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（パソコン付けっ放しで寝るなんて電力がもったいないだろうが。{br}……まぁ、作業も大詰めだしな。こいつも疲れてるんだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……デバッグも全部終わってるみたいだしな……{br}……終わって……るのか？　これは）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 568,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ううん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 820,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……あっ、ちょっとなに{br}勝手に見てんのよ！{br}このスケベ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前が俺の目の前で勝手にぐーぐー寝てただけだろうが！？{br}じゃなくてだな！　お前、これは一体なんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@0001f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 496,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 860,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なにって、デバッグ中の{br}イベントを自動スキップで{br}流してたのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000232",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 562,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "表示順番が明らかに違うだろう、これ。こんな環境癒し系の{br}背景グラフィックばっかり並べた覚えはないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000298",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 664,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 900,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それがバグなのよ。{br}しかも恐ろしいことに、{br}その画面を見ていると。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@0002dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 732,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 924,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "やたらと睡魔が襲って{br}くるの。あたしも{br}それにやられたってわけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "映像ぐらいでそんなに眠くなるか？{br}居眠りしてたお前の言い訳にしか聞こえないな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 964,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そう思うならこの{br}イベントを再生して{br}凝視してみなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@0003aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 938,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 980,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいだろう。{br}こんなので眠くなるわけが……わけが………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@0003ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1002,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……はっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@0003f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1016,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1140,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どう？{br}効果てきめんでしょ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev114103.bin:1.0@000416",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1046,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今本気で意識が遠のきかけたぞ。なんて危険なバグだ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

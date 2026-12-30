@@ -1,0 +1,241 @@
+[
+ {
+  "id": "event/ev015236.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『そういえば最近、この辺に{br}占いのショップがオープンしたらしいです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 168,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『……占いってどう思いますか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 14,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 176,
+  "choice": 0,
+  "jp": "割と信じてる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 18,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 184,
+  "choice": 1,
+  "jp": "あまり信じてない",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 20,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 192,
+  "choice": 2,
+  "jp": "科学的にありえない",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 324,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『そうなんですか！{br}あたしもなんですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@0000ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 202,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 348,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『そういう不思議なことって{br}あるんじゃないかと思うんですよ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 412,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『そうなんですかぁ。{br}あたしは信じちゃう方なんですけど……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@00014a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 330,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 448,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『なんだか神秘的で{br}ロマンティックじゃないですか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 516,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『……そうですよね。{br}科学的に考えればありえませんよね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015236.bin:1.0@0001bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 444,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 552,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『でも、それってなんだか{br}寂しいような気がします……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

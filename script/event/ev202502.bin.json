@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev202502.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 128,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "自転車に乗ったら、{br}この坂を下るのも{br}楽しいかもしれませんね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "下りはいいと思いますけど、でもきっと、{br}のぼってくるときが地獄ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、俺は自転車を駅に置いてるから{br}この坂には関係ありませんけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだったら今度持って来ましょうか？{br}乗せてあげますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 196,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええっ。{br}うしろにですか！？{br}ぜったい落ちます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だったら２人乗りじゃなくて……１人で乗ってみても{br}いいかと思うんですが。それも怖いですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 248,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……あ、１人ですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@0001aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 426,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 292,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……や、やっぱり{br}無理です！{br}転びます！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@0001d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ブレーキをちゃんと握れば大丈夫ですよ。{br}自転車って案外スピード出ませんし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ、朝比奈さんが前で、俺がうしろって言うのは。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 368,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えええっ。{br}そっちの方が{br}もっと無理です！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 384,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんが{br}大怪我しちゃいますっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@0002a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 680,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ははは、冗談ですよ。{br}朝比奈さんにそんな危ないこと、させません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 408,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それに、自転車で一気に走ってしまうより、{br}こうして２人で歩くのも俺は楽しいと思ってますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000348",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 840,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 472,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 536,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "歩いた方が、{br}長くたくさんおしゃべり{br}できますしね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202502.bin:1.0@00038c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 908,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう、こう言う静かな時間はとても貴重なものだと{br}俺は知っている。大事にするべきものだと）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

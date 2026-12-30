@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev405405.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（不機嫌そうな顔をしていらっしゃる……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405405.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さっきの話を振り返るに、ハルヒにとっちゃあ{br}デバッグは二重の意味で退屈な作業なのかもな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

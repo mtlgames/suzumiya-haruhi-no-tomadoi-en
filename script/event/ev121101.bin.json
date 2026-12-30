@@ -1,0 +1,574 @@
+[
+ {
+  "id": "event/ev121101.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "…………～♪",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@00000e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 14,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いい。いいな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 508,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ん～…………{br}…………うふ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ときたま口元に指を押し当ててなにごとかを思案しながら{br}楽しげに紙に鉛筆を走らせる朝比奈さんはたまらなくキュートだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 728,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、これ{br}見てもらっていいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（お望みとあらば見ましょう、なんでも）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 760,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "このキャラクターの{br}髪飾りなんですけど、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000136",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 310,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 784,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "リボンとカチューシャ、{br}どっちがいいと思います？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どちらも可愛いですが……。背が小さいので、{br}もっとごてっとした飾りでもいい気がしますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 824,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうですねぇ……{br}じゃあ、こんなのは{br}どうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うーん、なにか違うような。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 864,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あとは……{br}ヘッドドレスとか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000232",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 562,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 872,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ヘッドドレス、とは。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000248",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 584,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 904,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "映画のときにつけていた{br}頭につけるレースです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000278",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 632,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1124,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうね、服装ももっと{br}フリフリに{br}しちゃって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0002ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 684,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（着想を得た朝比奈さんの筆はさっきの三倍速ほどになる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういう服がお好きなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1352,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えと、{br}映画のときみたいな丈の{br}短いのは困りますけど、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@00033c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 828,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1376,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうじゃなかったら{br}かわいいなって思います。{br}お姫様みたいで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000380",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 896,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1392,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "自分では恥ずかしくて{br}着れないけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もったいない。ハルヒが強要してくれればいいのにと{br}このときばかりは俺はハルヒの味方だった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000404",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1028,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1408,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "未来にはこういう服はないんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000428",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1064,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "え？　えーと、その……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、返ってくる答えがどんなものかなんて、{br}もちろん俺にも想像はついている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@000492",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1170,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、現実にもボイスリプレイ機能がついていたらいい。{br}予定された答えを聞くためだけに俺は言った！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121101.bin:1.0@0004f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1272,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1488,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……それは禁則事項です。{br}うふふ、ごめんなさいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

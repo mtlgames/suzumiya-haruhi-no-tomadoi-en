@@ -1,0 +1,464 @@
+[
+ {
+  "id": "event/ev408602.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、いたいた。約束通り、来たぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 256,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それでは{br}始めましょうか。{br}はい、僕のノートです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "悪いな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 296,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ただ丸写しにするだけじゃ{br}ダメですよ。ちゃんと{br}内容を理解してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 312,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "でないとあなたの{br}学力向上になりません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、そうだけどさ。{br}とりあえずこの場は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000104",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 260,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 384,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたが補習で部活に{br}出られない、なんてことに{br}なったら……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 408,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんがなんと{br}おっしゃるか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000166",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 358,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……む……確かに、余り想像もしたくないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 468,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "今あなたが写してる辺りが{br}ポイントですよ。{br}わかりますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@0001d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 464,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "う、うーん……まあ、{br}わかるような、わからないような……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@00020c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 524,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 520,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そこはですね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000220",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 544,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "サンキュー。おかげでよく理解できたよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000248",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 584,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 648,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それはよかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 664,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これでもしまた時間が{br}飛んでも、あなたが学業で{br}困る事はありませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 716,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いや、いっそ、{br}あなたに学力が{br}つくまで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@0002d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 722,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 748,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "この時間が飛ぶ現象は{br}続いてもらった方が{br}良いのかもしれませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000316",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 790,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じょ、冗談じゃないぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@00032e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 814,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺はこんな事件、とっとと終わらせたいんだ。{br}今度こそ、抜け出してみせるんだからな！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@000382",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 792,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そう思うなら、なおさら{br}限られた時間内できっちり{br}勉強することですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408602.bin:1.0@0003ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 970,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うう、なんか悔しいが、言い返せないぜ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

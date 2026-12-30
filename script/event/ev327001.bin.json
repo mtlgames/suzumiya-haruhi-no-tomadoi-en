@@ -1,0 +1,420 @@
+[
+ {
+  "id": "event/ev327001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 464,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん、大丈夫ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 732,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ふえっ、キョンくん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 944,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "すみません、ちょっと{br}うとうとしてました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 968,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "昨日の夜は、お借りした{br}ＣＤを聞いていたせいで、{br}朝から眠くて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 1004,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はうぅ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1012,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ＣＤって、この間貸したＣＤですか。朝比奈さん、もうその{br}作業は終わってるから改めて聞く必要も無いと思いますよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしても朝比奈さんは、{br}今にも眠りの王国に引きずり込まれてしまいそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1676,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "すぅ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ついに朝比奈さんは寝てしまった。{br}さっきまで目を開けているのもつらそうだったからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんの天使のような寝顔はもちろん素晴らしいものだが、{br}ハルヒが来れば怒られるのは朝比奈さんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@00024e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 590,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ここは敢えて心を鬼にして朝比奈さんを起こして{br}差し上げるべきだろう。申し訳ありません、朝比奈さん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1708,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あのー……。{br}朝比奈さーん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@0002d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 726,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1736,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……う……うぅん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@0002ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 750,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "起きてくださーい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@000306",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 774,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1772,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "むぅ……。{br}キョンくん、だめぇ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだと！？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@00033e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 830,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1816,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "見ないでぇ。これは{br}涼宮さんが無理やり……。{br}ふぇえっ、やめてぇ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev327001.bin:1.0@000386",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 902,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（夢の中でまでハルヒの脅威に脅かされるとは……。{br}一体どんな夢を見ていたのか、機会があったら聞いてみたい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

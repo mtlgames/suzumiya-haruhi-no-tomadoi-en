@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev141305.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 620,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "このアイテムの{br}アイコンですけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうかしたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 688,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いやあ、ドット絵ですか{br}懐かしいな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 712,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ゲーム機の画像処理が{br}まだ未発達だった頃は{br}みんなドット絵でした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そんなこと言ってお前は何歳なんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 952,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それはそれ{br}秘密ということで。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだそりゃ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 992,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いやまあ、{br}ちょっとした{br}懐古趣味ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@000124",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 292,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1016,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "昔のゲームを{br}今やってみるのも{br}なかなか面白いですし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1024,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなものか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1068,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "当時は本当になんでも{br}ドット絵で描かなければ{br}いけなかったので。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1092,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "異様にドット絵の{br}技術が発展して{br}いったんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1108,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "技術の発展で今は{br}ほとんど見かけられなく{br}なりましたが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1132,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "当時のドット職人たちは{br}今は何をしている{br}のでしょうね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141305.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……本当にお前は何歳なんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

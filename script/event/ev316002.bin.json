@@ -1,0 +1,156 @@
+[
+ {
+  "id": "event/ev316002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、古泉。{br}すまないが、この前の作業方法、またもう１度、教えてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316002.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 488,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……そろそろ{br}覚えていただきたい{br}ところですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316002.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 664,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いいですか？{br}ちゃんと見ていて{br}下さいね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316002.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 696,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まずは、{br}新しいレイヤーを{br}作成するんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316002.bin:1.0@0000dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 220,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 712,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうして次は、{br}こんな感じで{br}範囲指定を……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316002.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、そうそう、それだよ！{br}おかげで思い出した。これでなんとか作業もうまくやれそうだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev316002.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 764,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それは良かったです。{br}……ちゃんと覚えておいて{br}下さいね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev020091.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020091.bin:1.0@00000e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 14,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（騒がしかったとはいえ、{br}まあ、ありがたいもんだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020091.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だいぶ調子も良くなってきたし、{br}明日からは、普通に学校に行けそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

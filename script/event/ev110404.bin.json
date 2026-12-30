@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev110404.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おいハルヒ、{br}少し手伝ってくれないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 484,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、{br}あたしも暇じゃないのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "特殊攻撃の説明のテキストを作っているんだが、{br}いくつか効果の分からないものがあるんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前が考えたんだから、把握しているだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 712,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "しょうがないわね。{br}どれ、見せてみなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 964,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1016,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……いい？{br}この技はこう、{br}“ズババーン”って感じ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1024,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "は……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1236,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だから“ズババーン”よ。{br}敵に向かって{br}“ズババーン”って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、そうじゃなくてな。{br}“ズババーン”と言われただけじゃ、なにも分からねえよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@0001d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1252,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "大体、{br}テキストになんて書けばいいんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1284,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だったらテキストに、{br}“ズババーン”って{br}書けばいいじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1316,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もう、{br}本当に要領が悪いわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういう問題じゃないだろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110404.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（聞く相手を間違えたな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

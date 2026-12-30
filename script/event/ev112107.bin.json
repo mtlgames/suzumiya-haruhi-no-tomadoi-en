@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev112107.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、この地味な曲は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "エンディングなんだから、これでいいんだよ。{br}どうだ、心に染み入るメロディーだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 700,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ただテンポが遅いだけの{br}退屈な曲にしか{br}聞こえないわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 724,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームの最後を、{br}こんな暗い曲で{br}しめくくるつもり？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "最後の最後まで慌ただしいままじゃ、{br}気持ちよく終われないだろう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 764,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だったらいっそ、{br}エンディングでは{br}泣かせてしまいなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "たしかに、それができれば１番なんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 804,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "わかってるなら、{br}実行にうつしなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@0001ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 430,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なら、どうやったら泣ける曲が書けるのか教えてもらいたいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 848,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなの、{br}あたしが知るわけ{br}ないじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前は、音楽で泣いたことなんてなさそうだもんな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 888,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたはあるっていうの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや……それは……ただ音楽だけを聞いて{br}泣いたわけじゃなくてだな……その……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 940,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "泣いたことがあるのね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@0002d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 720,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 964,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だったら話が早いわ。{br}それを参考にして曲を{br}つくってみなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@000310",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 784,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 992,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "泣かせて{br}もらおうじゃないの、{br}あんたの曲でね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev112107.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（正直、やぶへびだったと後悔している）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

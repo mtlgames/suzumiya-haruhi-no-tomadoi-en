@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017022.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 36,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ごっ、ごめんなさい。……で、でも{br}どうしてパパにそこまで言われ{br}なきゃいけないんですかっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017022.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、それはもちろん、あたしだって{br}良くないところはあったかも{br}しれませんけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

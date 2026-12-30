@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev012150.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 80,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "さあ、厳正な審査が終わった！{br}それでは３位から発表するぞ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012150.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うう、緊張するなぁ。{br}３位は知らない娘だったけど{br}２位は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012150.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 208,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "さあ、続いて２位はこの方！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012150.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 304,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "２位でしたか。優勝できなくて{br}ちょっぴり残念ですけど、でも{br}やっぱり嬉しいです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012150.bin:1.0@0000ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 234,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あの娘が２位か。{br}じゃあ、優勝は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012150.bin:1.0@000112",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 274,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 424,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "さあ、いよいよ１位の発表だ！{br}優勝したのは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

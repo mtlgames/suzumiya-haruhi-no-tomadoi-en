@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev376000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんとか一仕事終えられたか。他のみんなの作業もそろそろ{br}終わったのか、とりあえず長門が戻ってきている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 156,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　どうした、長門？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 240,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "プリントアウトされた{br}シナリオを読んでいる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、それは朝比奈さんが作ったシナリオだ。{br}なかなかファンシーで面白いだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 264,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "興味深い。{br}特にお菓子で構成された{br}家が登場するあたり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、お菓子の家のことか。{br}お菓子の家を扱ってる有名な童話があるんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 288,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "賞味期限が気になる。{br}切れた場合は{br}作り直す必要がある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@0001ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 458,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 304,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "家屋としての要件を{br}満たすことができるか{br}どうか、疑問。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376000.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……それはまぁ、確かにその通りだとは思うが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

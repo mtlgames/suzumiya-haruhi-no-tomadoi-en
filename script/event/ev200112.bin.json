@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev200112.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝から変な状態に陥ったせいか、{br}坂を一歩一歩登るたびに減る体力の消費具合がいつもよりも大きい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200112.bin:1.0@000062",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 98,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……本気でこの坂を呪いたくなってきた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200112.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（学校に着いたら体力回復に努めよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

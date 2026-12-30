@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev123102.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、キョンくん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はい、なんでしょう朝比奈さん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 496,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "イベントの発生条件、{br}できましたよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええっ、もう？{br}そりゃ早いですね。長門も真っ青だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "データは{br}転送しておいたので、{br}チェックお願いします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "特定アイテムを持ってレベルが３０以上だと、{br}イベントＡが発生する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "イベントＡのフラグが立っていると{br}町でイベントＢが発生する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "イベントＢのフラグが立っていると……{br}朝比奈さん、朝比奈さん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 684,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい、なんですかぁ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これじゃ、イベントが続きすぎて、{br}メインシナリオに影響が出ますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@0001e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 488,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "イベントが連鎖発生して勝手にゲームが進むと、{br}ゲームじゃなくて映画になっちゃいます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00023e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 574,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 732,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええっ。{br}どうしましょう……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 740,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "続けなければいいんですから、せめて次のレベルが４０とか、{br}パラメータが必要な値になっているかとか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@0002c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 710,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もう少し、連続しないための条件をつければ、なんとでも{br}なりますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123102.bin:1.0@00030a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 778,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 780,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "わかりました。{br}作り直します！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

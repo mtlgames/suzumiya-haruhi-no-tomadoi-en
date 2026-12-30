@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev200741.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、もうこんな時間か……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200741.bin:1.0@00001e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 30,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういえば、ハルヒのヤツ、{br}色んなヤツに作業の手伝いを頼んだみたいだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200741.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あいつの知り合いで作業の手伝いを頼める人間って言ったら、{br}谷口、国木田、鶴屋さん辺りだろうか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200741.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、作業が進むのであればありがたいことだけどな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

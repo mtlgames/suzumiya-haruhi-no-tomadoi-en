@@ -1,0 +1,704 @@
+[
+ {
+  "id": "event/ev015250.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やれやれ、今日も疲れたぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あれ？{br}校門のところにいるのは……朝比奈さん？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あれ？{br}校門のところにいるのは……みくるちゃん？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 320,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『わ……こんなところで会うなんて、{br}びっくりです……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 20,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 328,
+  "choice": 0,
+  "jp": "一緒に帰ろうと誘う",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 12,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 336,
+  "choice": 1,
+  "jp": "１人で帰る",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 588,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『え……は、はい！{br}あの、よろしくお願いします！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000118",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 280,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『それじゃ、行こっか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 756,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『そういえば……{br}うちの学校の伝説って知っていますか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『伝説？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 800,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『卒業式の日に、伝説の部室で告白した２人は{br}永遠に結ばれるんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0001be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 446,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『伝説の……部室？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 848,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『好きな人と永遠に結ばれるなんて、{br}素敵ですよね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 864,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『伝説の部室がどこなのかは{br}全然わからないんですけど……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000246",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 582,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 892,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『でも、きっとどこかにあるって、{br}あたし信じてるんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（伝説の部室かぁ……ロマンチックな話だけど、{br}本当にそんなことあるのかな？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0002d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 720,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 960,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『え……は、はい！{br}あの、よろしくお願いします！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 968,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『それじゃ、行こっか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1156,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『伝説の部室の話……{br}覚えてますか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000346",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 838,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1180,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『噂で聞いたんですけど……{br}どうも文芸部がそうみたいなんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000388",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 904,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1204,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『でも……なかなか告白なんてできませんよねぇ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（伝説の部室かぁ。{br}もし本当なら気になるけど……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0003ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1006,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でも告白されるような相手はいないしなぁ。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@00041c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1052,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1268,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『ご、ごめんなさい！{br}友達に噂とかされちゃうとその、恥ずかしいし……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000464",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1124,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1304,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『あ、あの……また今度よろしくお願いします！{br}それじゃ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0004a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1186,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あーあ、今日は１人で寂しく帰るか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0004cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1228,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1396,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『え……は、はい！{br}あの、よろしくお願いします！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『それじゃ、行こっか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@00051a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1306,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんと一緒に楽しく下校した）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000540",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1344,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（みくるちゃんと一緒に楽しく下校した）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@000568",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1384,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1636,
+  "speaker": "ID 48",
+  "flags": 72,
+  "jp": "『一緒に……あ、いえ！　なんでもないです！{br}じゃあ、また……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015250.bin:1.0@0005a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1448,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1660,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さて、１人でのんびり帰ろうかな。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

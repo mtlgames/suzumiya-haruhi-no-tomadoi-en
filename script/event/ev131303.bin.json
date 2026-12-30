@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev131303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 452,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なぁ、長門。{br}これって成功と失敗のアイコンだよな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 728,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それにしては、２種類だけじゃなくて{br}大量にあるみたいなんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 760,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "２種類だけではなく{br}１２８種類の{br}アイコンを作った。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@0000bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 188,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにいってるんだ？{br}成功と失敗って２種類だけだろう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 800,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ちがう。{br}例えばこれは{br}部分的成功。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@000118",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 280,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "部分的……？{br}じゃあこれはなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 832,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "限定的失敗。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@00014a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 330,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 840,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どう違いがあるのかよくわからないんだが……{br}それなら、これはなんなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 864,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "形而上概念的成功。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 872,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺にはそれが日本語なのかどうかもわからん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すまないが、長門、成功と失敗のアイコンは{br}２種類でいいから作り直してくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 916,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 952,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131303.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "たのんだぞ、長門……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

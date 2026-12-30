@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev142107.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 620,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "エンディングには{br}歌があっても{br}いいんでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 664,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "メロディーに歌詞をつけて{br}みたんですが……{br}ちょっと見てください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……おいおい、なんだこの恥ずかしい歌詞は）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、べつにいいんじゃないか？{br}……けど、誰が歌うんだ？　ハルヒか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 788,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "この曲のイメージなら、{br}低い男性の声が{br}ぴったりなんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 796,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ふうん。なら、問題ないだろ。{br}お前が自分で歌えばいいじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 828,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、そんな。{br}あなたをさしおいては{br}歌えませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺のことなら気にするな。俺はただの平団員だからな。{br}お前は副団長だろう。存分に歌ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 868,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なら、副団長命令です。{br}あなたが歌ってください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000234",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 564,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ありもしない権力を発動させるんじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 884,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前……わざと俺に恥をかかせようと{br}しているんじゃないだろうな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 916,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……恥？{br}ひどいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@0002ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 698,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 940,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まさか、僕の書いた歌詞が{br}恥ずかしいって{br}いうんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@0002f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 756,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あたりまえだ！　なにが“ラブ・フォーエバー”だ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 980,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕の真実の気持ちを{br}言葉にしたまでですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142107.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 988,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ならお前が歌え！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

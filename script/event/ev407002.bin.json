@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev407002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（参ったな……{br}長門が言ってたとおり、本当に雨が降って来やがった……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（部室を出たときまでは、{br}ギリギリまだ大丈夫かと思ったんだがなぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……仕方ない。ここは腹をくくるか。{br}家までダッシュで帰れば、多少は濡れずにいけるか……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@0000ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 238,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 152,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "まって、傘。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門か。傘、貸してくれるって言うのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000124",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 292,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 208,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。{br}使って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000136",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 310,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ありがとな。{br}でも、傘は１本しかないんだろ。お前はどうするんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 268,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしはいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや……そういうわけにもいかないだろ。お前がずぶ濡れに{br}なっちまうのに、平気な顔して傘を借りるワケにも……な。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@0001f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 504,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 292,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000200",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 512,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、そうなんだよ。{br}……よし、それじゃあ送っていくか。一緒に帰ろうぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 316,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "一緒に？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000254",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 596,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "傘が１本だけしかないなら、２人で一緒に使えばいいんだよ。{br}……まぁ、俺と一緒の傘に入ってもいいというなら、だが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@0002c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 710,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 356,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "問題ない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@0002d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 722,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。なら良かった。{br}……じゃあ、行くか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407002.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 380,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

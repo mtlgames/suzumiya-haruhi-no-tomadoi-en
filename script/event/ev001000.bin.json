@@ -1,0 +1,1784 @@
+[
+ {
+  "id": "event/ev001000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 2024,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームを作るわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 2044,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はぁ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00001c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 28,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 2052,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（４週間前をそのままリピートしたような爆弾発言に、{br}俺の返答も前と同じになってしまっていた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 2060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしまぁ、それも仕方ない。{br}俺だってすぐには現状を把握できなかったのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 2068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（唯一はっきりしていたのが、{br}またろくでもないことが起こっている、という事実だけだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 2212,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なにが{br}“はぁ？”よ、キョン。{br}聞こえなかったの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 2228,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしは同じこと、２度も{br}言う気ないからね。あんた{br}耳掃除さぼりすぎよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 2236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さっきからお前は、４週間前と同じことばかり言ってるんだけどな。{br}本当に俺の耳がどうにかなってるんでない限り）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00020c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 524,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 2260,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あの……ゲームって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 2300,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしの作るゲームは{br}世界がターゲットよ！{br}世紀の超々大作なのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 2316,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "総プレイ時間５００時間で{br}ユニット数は１万超で{br}同時接続数１千万人よ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 2340,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "で、でも、それは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0002ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 714,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 2376,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "つまり、僕たちＳＯＳ団は{br}“初めての”ゲーム製作に{br}これから取り掛かる……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000318",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 792,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 2392,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そういうことで{br}よろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00033a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 826,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 2440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さすがは古泉くん。{br}話が早いわね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 2472,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もう完璧なプランが出来{br}上がってるの。完成形も{br}はっきり目に見えるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 2488,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ここまで来たら、{br}既にゲームは{br}完成したようなものよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0003de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 990,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 2516,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ま、そういうことだから。{br}さぁ、明日から{br}忙しくなるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00041a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1050,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 2580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この世の中に悩みなど存在しないかのように、ハルヒは意気揚々と{br}去って行った。が、残されたこっちは悩みだらけだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00048c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1164,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 2600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……で、いったいどういうことなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0004b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1202,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 2848,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたも既に{br}見当がついているのでは{br}ないですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0004e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1254,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 2864,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "今、時報やニュースなど{br}あちこちをチェックして{br}みましたが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000528",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1320,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2880,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "全ての日付が、今日は{br}４週間前のあの日で{br}あることを示しています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00056c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1388,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 3048,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "湿度や大気組成、その他{br}あらゆる環境情報を{br}照合した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0005a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1444,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 3064,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ゲーム製作が宣言された{br}４週間前と今日は、{br}その多くが一致している。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0005ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1514,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 3080,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これほどの一致が偶然に{br}発生する率は極めて低い。{br}有り得ないレベル。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000630",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1584,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 3252,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、それじゃあ、{br}つまり……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000650",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1616,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 3280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "平たく言えば、我々は{br}４週間前に飛ばされた{br}ということです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00068e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1678,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 3416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……原因は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00069c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1692,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 3424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（などと、聞くまでもない。{br}こんなことをする奴は、全宇宙探しても１人しかいないのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0006f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1778,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 3432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（涼宮ハルヒ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000702",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1794,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 3440,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あいつがなんでか、４週間ほどやり直したいと無意識に思って、{br}それで時間をねじ曲げたのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00075e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1886,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 3448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（実際あいつは、前にも似たようなことをやらかしたからな。{br}間違いない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0007a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1958,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 3456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……しかし、なんであいつはそんな{br}やり直しをしたいなどと思ったんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0007f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2032,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 3484,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それも見当は{br}つくでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00080e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2062,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 3500,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんは勿論、他の{br}人も、時間が飛んだこと{br}には気付いてません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000852",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2130,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 3516,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "気付けば当然{br}騒ぎになっている{br}でしょうからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000884",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2180,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 3532,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "つまり、みんなの{br}４週間の記憶は{br}消されているのです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0008bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2236,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 3548,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかし、我々だけは{br}その間の記憶を{br}ちゃんと持っている。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0008f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2294,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 3564,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いくらか思い出せない部分{br}もあるので多少の記憶欠損{br}はあるかもしれませんが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000944",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2372,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 3572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう言われると、俺も一部の記憶が曖昧だな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000976",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2422,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 3580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とはいえ、先週の夕飯のおかずなんか普通に覚えてないわけで、{br}欠損とか大げさな話ではないかもしれないが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0009e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2528,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 3608,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まぁその辺の詳細は置きま{br}しょう。とにかく我々のみ{br}が記憶を保持している。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000a2c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2604,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 3624,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これはおそらく、この{br}記憶を活用することを{br}期待してるのでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000a70",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2672,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 3640,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では我々が４週間経験し、{br}これからまた携わることに{br}なる物と言えば？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000ab6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2742,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 3668,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もしかして……{br}ゲーム、ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000ad8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2776,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 3696,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その通り。正解です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000aee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2798,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 3704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、それ以外考えようがないからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000b16",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2838,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 3712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今にして思えば、ゲーム完成時のあいつのテンションは{br}微妙に低かったような気もする）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000b6c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2924,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 3740,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんは、ゲームに{br}ついてはそれほど{br}詳しくありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000ba8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2984,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 3756,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ですから、完成した{br}ゲームも１度は{br}受け入れたのです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000be0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3040,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 3772,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかし、本当にこんな物で{br}いいのだろうか？　もっと{br}良い物が出来たのでは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000c2c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3116,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 3788,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ゲームに詳しくないために{br}確信出来ないながらも、{br}心の中にくすぶりが残る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000c78",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3192,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 3804,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もう１度やれば、自分が{br}望んだゲームが{br}出来たのではないか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000cba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3258,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 3820,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そんな彼女の心の惑いが、{br}このような形で現れた{br}のではないでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000d02",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3330,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 3828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（不本意な出来にやり直したくなる気持ちはわかるが、{br}それにしても、はた迷惑すぎだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000d58",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3416,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 3836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "つまり俺たちはもう１回ゲームを作らされるってことか。{br}やれやれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000d9a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3482,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 3864,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "１回ですめば{br}いいんですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000db8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3512,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 3892,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……え？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000dc2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3522,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 3908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（おい、待て。それは聞き捨てならないぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000dec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3564,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 3936,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "今の結果は、涼宮さんが{br}出来たゲームに納得でき{br}なかったゆえのことです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000e36",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3638,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 3952,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "次のゲームも不本意な{br}出来なら、再びやり直し{br}だと考えるべきでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000e7e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3710,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 3960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……それじゃ俺たちは、あいつが納得するゲームを作れるまで、{br}何歳になってもこの４週間をやり直し続けるってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000ef0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3824,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   252
+  ],
+  "pc": 4004,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしたちの現在の{br}肉体年齢は、{br}４週間前と同一。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000f24",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3876,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   256
+  ],
+  "pc": 4020,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "肉体が初期化されたか、{br}記憶のみが４週間前に{br}転送されたと考えられる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000f6c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3948,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   260
+  ],
+  "pc": 4036,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "よって、幾度この時間を{br}やり直そうとも、４週間を{br}越える加齢はない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000fb2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4018,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   264
+  ],
+  "pc": 4060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それはまぁ、少しは救われる話だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@000fd8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4056,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   268
+  ],
+  "pc": 4068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だがどっちにしろ、同じ４週間を何年も何十年もやり直してたら{br}頭がおかしくなってしまう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@001032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4146,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   272
+  ],
+  "pc": 4076,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とっととハルヒが納得するゲームを作って、{br}こんなアホらしい事件は終わらせないとな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@001088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4232,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   276
+  ],
+  "pc": 4084,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（“ハルヒが納得するゲーム”とはなんなのか、という{br}重大な謎が残されてはいるが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0010da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4314,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   280
+  ],
+  "pc": 4112,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええと、前のゲームより{br}面白い物を作ればいいって{br}ことですよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00111c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4380,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   284
+  ],
+  "pc": 4140,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "言うは易しですが、{br}まあ結局のところ、{br}それしかないですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00115a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4442,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   288
+  ],
+  "pc": 4168,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あ……しかし、{br}そうなると、１つ問題が{br}ありますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@001190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4496,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   292
+  ],
+  "pc": 4176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（既に問題は目白押しなんだが、まだあるのかよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0011c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4544,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   296
+  ],
+  "pc": 4204,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "スケジュールですよ。{br}涼宮さんが明日には{br}持ってくるはずの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0011fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4606,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   300
+  ],
+  "pc": 4232,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "同じスケジュールで作業を{br}すれば、結果も当然同じ{br}ような物になるでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00124a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4682,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   304
+  ],
+  "pc": 4260,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あのスケジュールを{br}なんとか変えさせないと{br}いけないのですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00128e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4750,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   308
+  ],
+  "pc": 4268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それは確かに難題だろう。あのハルヒが自信満々に持ってきた{br}スケジュールを簡単に撤回するとは考えにくい。だが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@0012fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4862,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   312
+  ],
+  "pc": 4276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、それなら俺に任せてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@00131e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4894,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   316
+  ],
+  "pc": 4304,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "？　なにか策でも{br}あるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001000.bin:1.0@001340",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4928,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   320
+  ],
+  "pc": 4312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、あるとも。{br}まさにそのために、用意されたのであろうやつがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

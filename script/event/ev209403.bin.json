@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev209403.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ、まだお前と長門しか来ていないのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "朝比奈さんと涼宮さんは{br}まだのようですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 216,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたが部室に着いたとき{br}僕たちのうち誰が来ていて{br}誰が来ていないか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 244,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その組み合わせは{br}全部で何通りに{br}なるんでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 252,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……８通りだな。{br}長門はいつも部室にいる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それに一体なんの意味があるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 292,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "繰り返される日常には{br}どのようなパターン分けが{br}可能なのかと思いまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@000172",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 370,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺とお前と長門の３人が部室にいたとしても、{br}話している内容は違うんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 324,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "でしたら次は、内容で分類{br}してみましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev209403.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その分類に、なにかヒマつぶし以上の意味はあるのか……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

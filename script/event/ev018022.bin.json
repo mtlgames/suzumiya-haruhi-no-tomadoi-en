@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev018022.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ごめんなさい。{br}……でも、そこまで{br}言われる筋合いは無い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018022.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "とりあえず、わたしは{br}謝罪したのだから{br}もうあなたは許すべき。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

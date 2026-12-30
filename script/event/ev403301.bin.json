@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev403301.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……あ、そうだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403301.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 492,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "２人で料理の材料を{br}買いに行く、なんて{br}デートはどうでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403301.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだか新婚みたいでいいんじゃないですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403301.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 532,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "確かにそうかも。{br}……なら、デートとしても{br}きっとアリですよね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403301.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺個人の意見を言わせてもらうなら、もちろんＯＫだ。{br}特に、その相手が朝比奈さんであれば申し分ない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

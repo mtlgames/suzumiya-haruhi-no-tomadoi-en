@@ -1,0 +1,530 @@
+[
+ {
+  "id": "event/ev376002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}丁度いい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 456,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "もう１つ{br}協力してほしい{br}ことがある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？{br}なんだ、長門。俺でできることならいいが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 524,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "簡単なこと。{br}お菓子を食べてくれれば{br}それでいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ほう。それは手作りのお菓子か？{br}俺にくれるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 736,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。{br}あなたのために{br}作ってきた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0000fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺のために？{br}それはつまり、なんか特別な意味がある……ということか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、もちろんありがたくいただかせてもらうが……{br}俺のためにって言うのは、つまりどういうことだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 780,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 808,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "アイテムのパラメータを{br}あなたの反応を基準にして{br}設定するため。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0001f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 500,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 816,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、そういうことね。少しがっかりもしたが、{br}ある意味むしろ長門らしくて安心だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よくわかった。{br}それじゃ、遠慮なくいただかせてもらうとするか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@00028a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 650,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 840,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "食べたら、{br}回復度合いを聞かせて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0002ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 686,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "回復度合いって……ああ、アイテムのパラメータを{br}決めなきゃいけないのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0002f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 760,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 864,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ひとつひとつが{br}異なる構成のお菓子を{br}作ってみた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 880,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それぞれであなたの{br}回復度合いがどう変化{br}するか、詳しく知りたい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺の主観でいいのなら答えるが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 896,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まず、このお菓子は……{br}ほどほどに甘くて回復している感じがするな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0003d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 984,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 940,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。{br}……次。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@0003ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1002,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 5120,
+  "jp": "こっちは……んっ！？{br}これはいい！　すごく俺好みの味だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000424",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1060,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 980,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "回復度合いは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@000434",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1076,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 988,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "バッチリだ。{br}すごく美味しかったぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@00045a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1114,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1032,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。{br}……次。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev376002.bin:1.0@00046c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1132,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1040,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（せっかく誉めているんだから、もう少し喜んでもらったり{br}してくれた方が……いや、まぁ仕方ないか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

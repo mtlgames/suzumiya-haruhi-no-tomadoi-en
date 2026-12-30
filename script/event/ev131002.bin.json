@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev131002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いい天気で助かったな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ、なにか聞きたいことでもあるのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 172,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "写真を撮ればいい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "普通に屋上だって判る写真を撮ればいいはずだ。{br}まあ背景だから、柵とか屋上の床が適度に入ればいいと思うが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@0000ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 202,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "普通のゲームだったら屋上って場所では告白イベントがあったり、{br}殴り合いがあったりするんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒの考えているゲームに屋上告白イベントがあるかどうかは、{br}果てしなく疑問だがな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 268,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 296,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "告白イベント？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 304,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "昔っからの手法でやれば、男女の一方が好きな相手の{br}下駄箱に手紙をいれて呼び出すんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それでこう言う、誰もいない場所で恋心を告白するわけだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@00022c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 556,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 328,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それは誰でも{br}できるもの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000248",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 584,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "別に制限はないな。ただ、古典的すぎて最近じゃだれも{br}やってないと思うぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 352,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なぜ屋上？{br}人のいない場所は{br}他にもある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@0002be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 702,
+  "max": 124,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 360,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな、ムードのある場所って意味で屋上を選ぶんじゃないかな。{br}お前は屋上からの景色を見て、きれいだと思ったりはしないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131002.bin:1.0@00033a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 826,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 412,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

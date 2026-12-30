@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev408205.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……古泉の作ってきた特殊攻撃の説明は、あいつらしく{br}長ったらしい印象は受けたものの大きな問題はないようだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408205.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やっぱり本物をよく知ってるのは強いって事か。{br}その経験を他の作業にも役立てて欲しいもんだぜ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

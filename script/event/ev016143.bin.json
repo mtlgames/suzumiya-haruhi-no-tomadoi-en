@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016143.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "お疲れさま。{br}うちの客はみんな怪しいから、{br}けっこう大変だったでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016143.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なんか怪しいけど{br}まあ、大丈夫よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

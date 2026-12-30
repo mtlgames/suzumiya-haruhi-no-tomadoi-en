@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev140305.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "すみません。{br}このイベントのシナリオを{br}見ていただけませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、わかった。{br}それじゃあ読ませてくれ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………………{br}なるほどなるほど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 540,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……いかがです？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺が見るまでもなく、よく出来てるじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "逆転シーンもちゃんと伏線が張ってあるのがわかるから、{br}ご都合主義的には見られないだろうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 616,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ありがとうございます。{br}ですが……{br}嫌なものですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 640,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "作り話とはいえ、{br}窮地に陥るという状況は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなに嫌なもんか？{br}逆転するってのはわかってることなのに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 680,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "自分の身に{br}置き換えてみると、{br}ぞっとしますからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だが、終盤に盛り上がりのひとつもないというのもな……{br}それで面白く見せるには、いろいろと難しいしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 720,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……すみません。{br}なんだかおかしなことを{br}言ってしまって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@0002b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 688,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいよ、気にすんなって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140305.bin:1.0@0002ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 714,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあ、無理もないか。{br}古泉は古泉で、人知れず大変な目にあってるんだろうし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

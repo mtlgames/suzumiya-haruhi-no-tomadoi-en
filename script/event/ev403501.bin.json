@@ -1,0 +1,134 @@
+[
+ {
+  "id": "event/ev403501.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "さっき、中庭を通ったとき{br}鳩がたくさん集まっていた{br}場所があったんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403501.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……誰かが餌でも{br}あげていたのかなぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403501.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "興味があるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403501.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 208,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えへへ、そうですね。{br}ちょっと羨ましいかも。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403501.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういうことなら、今度、公園でエサをまいてみたら{br}どうでしょう？　きっとたくさんの鳩が来てくれますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403501.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 248,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あっ、そうですね。{br}それって{br}楽しそうかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev140306.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "古泉。バトル中のセリフなんだが、いいのはないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "バトル中のセリフですか。{br}なかなか難しいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 672,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そういう注文なら、{br}涼宮さんの方が良いセリフ{br}が出てくると思いますが？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ダメだ。あいつの場合、すぐ調子に乗るからな。{br}でなきゃお前には頼まん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 712,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "信頼されているようで{br}うれしいかぎりですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では……{br}『お前に勝ち目はない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 760,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『我々はお前を倒すため{br}生まれてきたのだ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 784,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『お前を倒せるのは{br}我々だけ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 808,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "『我々はそのために、{br}ここに集ったのだ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 820,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……まぁ、セリフ自体は構わんが、笑顔で言われてもな。{br}セリフと表情が全然あってなくて違和感がある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それと、今のセリフな、お前の本音じゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 876,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "本音と言いますと？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 884,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "アルバイトで借り出される状況限定超能力者の本音。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@00029c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 668,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 916,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おや。そんな風に{br}聞こえてしまいましたか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 940,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕は思いついたものを{br}言っただけですけどね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140306.bin:1.0@0002f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 758,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 948,
+  "speaker": "Kyon",
+  "flags": 5120,
+  "jp": "（やっぱり自分で考えた方が良かったか？　確かにバトル中の{br}セリフとしても使えるが、特定イベント用っぽくてなぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

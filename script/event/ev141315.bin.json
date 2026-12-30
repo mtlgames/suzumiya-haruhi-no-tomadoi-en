@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev141315.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 620,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ゲームオーバー画面は{br}こんなものですかね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うん、それでいいんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 688,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いやあ、ゲームオーバーは{br}いいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょっと待て{br}今お前、不穏な事を口走らなかったか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 728,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "え？　ゲームオーバーが{br}いいと言っただけですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それが不穏だ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@0000ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 234,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 996,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ああ、そうですね{br}誤解させたかも{br}しれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにが誤解なんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1036,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いや、僕はゲームが{br}好きなんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1044,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは知っているが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1076,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それも、ゲームを仕掛ける{br}側が好きなんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1092,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん……なるほど、ゲームオーバーは{br}仕掛け人のお前の勝ちということか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@0001e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 482,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1132,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その通りです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1156,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん参加者には{br}楽しんでもらわないと{br}仕掛け人失格ですけどね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141315.bin:1.0@000236",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 566,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは立派な心がけだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

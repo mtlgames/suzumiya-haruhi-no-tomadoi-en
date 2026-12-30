@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev012243.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 152,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "パパ、行ってきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012243.bin:1.0@000016",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 22,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 208,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ああ、なんだか緊張してきちゃいました……パパ、見守っていてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012243.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わかった。必ず、会場で応援してるから。しっかりな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012243.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 272,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……はい。{br}頑張りますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

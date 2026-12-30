@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev802301.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "こ、今度は、もっと{br}上手くやりますからっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev802301.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 140,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……だから、{br}また手伝ってくれますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

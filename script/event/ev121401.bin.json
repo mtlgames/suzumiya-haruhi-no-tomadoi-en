@@ -1,0 +1,508 @@
+[
+ {
+  "id": "event/ev121401.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "調子はどうです？{br}グラフィックの作業、進んでますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "なんとか……。でも、{br}イベント絵って{br}難しいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 688,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしが描くと、{br}どうも変な絵に{br}なっちゃって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0000a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 162,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなことないですよ。{br}朝比奈さんはイラストも上手じゃないですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0000e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 230,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 732,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、イベントの絵って、{br}なにかしてる瞬間の絵が{br}多いじゃないですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 756,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "たとえば、人にぶつかった{br}時とか。そういうのって{br}ポーズが難しいんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、なるほど、それはわかりますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 800,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それで、キョンくんに{br}お願いがあるんですけど{br}……いいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0001de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 478,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 816,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（わざわざ尋ねたりしなくても、{br}朝比奈さんの頼みならなんでも聞きますよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000236",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 566,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 840,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "少しの間、ポーズを{br}とってくれませんか？{br}デッサンしますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000276",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 630,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、そういうことですか。おやすいご用ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1040,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "で、どういうポーズです？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1072,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええと、右足を上げて{br}両腕は広げて。大きく{br}のけぞってください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000302",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 770,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こ、こうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 788,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1088,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（か、かなり苦しいポーズだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000338",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 824,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1104,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もう少し足を高く……{br}そう、そんな感じです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@000366",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 870,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1136,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "すみませんが、{br}そのまま少しの間{br}我慢してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@00039c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 924,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あうあう……倒れる、倒れるぅ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0003be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 958,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1240,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、動かないでください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0003d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 984,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ま、まだなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@0003ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1006,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1272,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "すみません、あと少しだけ{br}そのままで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121401.bin:1.0@00041a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1050,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ひいっ……モデルも楽じゃないぜ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

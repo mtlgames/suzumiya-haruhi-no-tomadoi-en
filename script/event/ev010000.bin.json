@@ -1,0 +1,508 @@
+[
+ {
+  "id": "event/ev010000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 372,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "おお、ゆうしゃはるにゃんよ。{br}よくきたにゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 416,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もちろんよ、王様。{br}呼ばれたからには、馳せ参じるのが勇者だもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 432,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "ただ単に暇だったからだろ。{br}俺まで引っ張り込みやがって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 464,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "王様に呼び出されるなんて良い経験じゃない。{br}感謝して欲しいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "あー、勇者ハルにゃんとその従者、{br}戦士キョンよ。話を続けていいかにゃ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000134",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 308,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 580,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "す、すいません……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 616,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "今この世界は{br}めがっさ危機なんだにゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 672,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "はい、王様。すべてこの勇者ハルヒにお任せを！{br}ドラゴンをぶっ倒してくればいいのかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0001c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 456,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 704,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "いや、倒して欲しいのはドラゴンじゃなくて、{br}復活した魔王なんだにゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@00020e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 526,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 720,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "魔王！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 768,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "そもそも魔王は、今を去ること３０００年前、{br}ドーデモン大陸を二分したイーヨ戦争の……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 812,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あー、長くなりそうね。{br}そういう話はパスパス！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 844,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "とにかく魔王を倒してくればいいんでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 860,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "国の軍は出せないんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 892,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "国の兵士じゃ、何千人いても{br}魔王にやられるのが関の山にょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000322",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 802,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 908,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "ホントは自分で倒したいと思ってるし、{br}倒す力もあるにょろよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 940,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "でも、ちょいーんと事情があって、{br}あたしはこの城からは出られないにょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0003aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 938,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 976,
+  "speaker": "Haruhi",
+  "flags": 4097,
+  "jp": "要するに、王様はお城から出られないから{br}勇者のあたしに代わりに行けってことでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0003fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1022,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1008,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "まあ、そういうことにゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000418",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1048,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1044,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "よし！　そうと決まれば{br}さっさと魔王を倒しに行くわよ、従者キョン！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@00045c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1116,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1060,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "んな、安請け合いするなよ！{br}俺らだけで倒せるわけねーだろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@000498",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1176,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1096,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "大丈夫大丈夫。なんとかなるわ！{br}ほら、さっさと行くわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010000.bin:1.0@0004d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1234,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1144,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "では、いってらっしゃいにょろ～。{br}頑張るにょろよ～。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

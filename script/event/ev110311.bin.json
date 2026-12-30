@@ -1,0 +1,486 @@
+[
+ {
+  "id": "event/ev110311.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ねぇ、キョン。{br}あたしちょっと{br}思ったんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 688,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "恋愛ＳＬＧの告白って{br}どれもありきたりな{br}感じしない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 712,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "告白したりされたりで、{br}後はＯＫするか断るかの{br}２択でしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それ以外の選択が必要なのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 752,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなワンパターンじゃ、{br}驚きが無いじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 776,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "プレイヤーだってたぶん、{br}この段階でボタン連打して{br}セリフスキップしてるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなことはないと思うが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 816,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そこで思ったんだけど、{br}こういうのはどう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 840,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "告白に来てくれた{br}女の子がなんかの事情で{br}やっぱり断るのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや、ハルヒ。ちょっと待て。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0001f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 496,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ、驚くことは驚くかもしれんが、{br}告白を断られたプレイヤーはどう感じると思ってるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 888,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そりゃもちろん、{br}唖然とするわね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 896,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その後の話だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000280",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 640,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 904,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まず、プレイヤーはゲームを最初から再挑戦だ。{br}でも、やっぱり断られる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0002c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 712,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうなると仕様としか考えられなくなる。{br}その時点でプレイヤーはゲームを放り出すだろうさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000322",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 802,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 928,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "何しろ、それまでの過程を{br}すべて否定されているわけだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000360",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 864,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 960,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "む……、まぁ{br}確かにそうかも{br}しれないわね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000392",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 914,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 968,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "驚かす云々の話は、プレイヤーに気持ちよくクリアさせた上で{br}考えるべき話だと思うぞ。不快感を優先させるのはダメだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000404",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1028,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1000,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……しょうがないわね。{br}あんたがそこまで言うなら{br}諦めてあげるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000448",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1096,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1032,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……でもあんた、{br}それにしてもこういう{br}ゲームに詳しいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@000486",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1158,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1064,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もしかして、{br}割とこういうゲーム、{br}やりこんでんじゃないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110311.bin:1.0@0004c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1220,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（これぐらいのこと、まがりないにもゲームを作ろうってヤツなら{br}誰だって考えて当たり前だろうが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "event/ev404701.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 464,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうした？{br}今やってる作業に飽きてきてるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 536,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ん～～～、{br}飽きてるっていえば、{br}飽きてきてるわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 560,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だって、前に作ってた{br}思考ルーチンの方が{br}絶対に面白かったし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ、前にお前が作ってた思考ルーチンと比べれば、{br}面白くないだろうな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@000100",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 256,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だけど、思考ルーチンのフロー作成は、{br}重要な作業なんだから、気を入れてやってくれよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 788,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなこと、{br}わざわざ言われなくたって{br}わかってるわよ、もう！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404701.bin:1.0@000198",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 408,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 796,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺だって、こんなこと言いたくないんだがな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

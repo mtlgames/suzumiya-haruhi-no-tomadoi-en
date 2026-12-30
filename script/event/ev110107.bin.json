@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev110107.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうだ？　サブシナリオの進み具合は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあそこそこって{br}ところね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 672,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "途中までのファイル{br}転送するから、{br}目を通しておいて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おう。……えーと、キョンが盗賊団に捕まって、{br}勇者ハルヒが助けに行く……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョンが呪われて、勇者ハルヒが原因を探りに行く……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@0000fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 254,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョンが死んで、勇者ハルヒは生き返らせるための{br}秘宝を探しに行く……っておい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 708,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前のサブイベント、もしかして全部、俺が不幸になって{br}お前が助けに来るってシナリオじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@0001b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 432,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 748,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョンらしくて{br}いいじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@0001d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 464,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　最後にもう１つあるな。{br}えーと、勇者ハルヒがケガをして、キョンが薬草を……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 788,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほら、ちゃんと{br}あんたが活躍する{br}シーンがあるでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@00025c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 604,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 796,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……店で売ってる薬草を買いに行くだけじゃないか。{br}サブシナリオにする意味がどこにある？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 828,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃあ、あんたの{br}活躍の場は{br}一切ないけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@0002e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 738,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、別に活躍したいとかそういうのじゃなくてだな。{br}このキョンというキャラクターは、なんのために存在するんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 868,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしの言うことを{br}聞くため。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev110107.bin:1.0@000372",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 882,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……そうだな。俺も薄々そうじゃないかと思ってはいたんだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

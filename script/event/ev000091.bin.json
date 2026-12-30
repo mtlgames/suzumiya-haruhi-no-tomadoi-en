@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev000091.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 304,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん、{br}調子はどうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000091.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 516,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、キョンくん。{br}あの、こんな感じで{br}どうですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000091.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 540,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "かわいく塗れたかなって{br}思うんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000091.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……えーと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000091.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（パステルな色調は大変かわいくて結構だと思うんですが、{br}メカへの彩色としてはちょっといかがなものかと）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev133210.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 628,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "特殊攻撃の{br}エフェクトができた。{br}確認して欲しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 636,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おう。じゃあ転送してくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　レベル１の攻撃魔法は……画面が一瞬赤くなるだけ？{br}回復魔法は……白くなるだけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 652,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ最高レベルの攻撃魔法は……{br}なんじゃこりゃ。画面が赤いままだ。あ、やっと消えた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 684,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "問題が？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前、テレビゲームやったことはって……ないだろうな。{br}あの部屋には無かったし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 760,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあちょっと見ててくれ。{br}ハルヒが思いつきで作ったヤツなんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 776,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こういう風に、炎の玉が飛んでいく。{br}光の粒が集まって回復する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "攻撃の、具体的なグラフィックが欲しいんだよ。{br}色が変わるだけじゃ、なにがおきてるかわからないだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000250",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 592,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 816,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "確かに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "レベルの低い魔法は、火の玉が飛んでいったり、{br}ちょっと光が舞ったりする程度でいいから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その代わりレベルが高いと、画面全体に火柱が走ったり、{br}光が乱舞したりしてもいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 856,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "参考になった。{br}修正する。{br}少し時間をもらえる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev133210.bin:1.0@000336",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 822,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おう。まだ時間はあるから、納得するまで作ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

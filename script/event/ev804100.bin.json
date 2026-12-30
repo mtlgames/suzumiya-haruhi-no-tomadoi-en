@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev804100.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こんな調子では、{br}ゲームの完成は{br}夢のまた夢ですね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev804100.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もう少し{br}気を入れ直した方が{br}良さそうです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

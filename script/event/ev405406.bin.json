@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev405406.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえずは一難去ったものの……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405406.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒにただ淡々としたデバッグ作業を求めるのは{br}こりゃ無理そうだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

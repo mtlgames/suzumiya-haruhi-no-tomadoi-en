@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev111001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 116,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっとキョン！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 148,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "のんびりしてるけど{br}ちゃんと教本は{br}探してるの！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "今俺が抱えてるもんが見えないのかよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "見えるけど。{br}あんた本を運んでくる{br}だけじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 208,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "部室に積んだ中から{br}さっさと使える本を{br}選びなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "簡単に言うけどな、この中から使える本選ぶだけでも一苦労だぞ。{br}お前こそのんびりしてないで、いっしょに探せ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いやよ。{br}あたしよりあんたの方が{br}必要なんでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@00017a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 378,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 288,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なんであたしが{br}あんたのために{br}苦労しなきゃいけないの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いつもお前のために俺がどれだけ苦労してると思ってんだ。{br}俺だけじゃないぞ。朝比奈さんだって長門だって……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000222",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 352,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ。{br}なんか文句ありそうな{br}顔してるじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 368,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "言いたいことがあったら{br}はっきり言いなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "手伝え。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@00028e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 654,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 412,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしは他にやることが{br}たくさんあるの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 428,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "雑用はあんたの役目よ。{br}わかった！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@0002de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 734,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まぁ、元々混乱しそうだからと、ハルヒに手伝ってもらう{br}つもりはなかったのだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111001.bin:1.0@000334",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 820,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういう意味では余計な手間を食う羽目にならずに済んだという{br}気もしなくはない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

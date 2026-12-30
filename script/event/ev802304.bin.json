@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev802304.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "やっぱりキョンくんと{br}一緒にやるのが{br}一番いいみたいです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev802304.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 144,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "また一緒に{br}お仕事してくださいね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

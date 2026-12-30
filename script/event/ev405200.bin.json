@@ -1,0 +1,442 @@
+[
+ {
+  "id": "event/ev405200.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みんな{br}ちょっと聞いて！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 252,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームに登場する{br}みんなのキャラの{br}あだ名を決めたわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 280,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まず、あたしのキャラは{br}“ハルにゃん”。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（鶴屋さんがお前を呼ぶ呼び方そのまんまじゃねーか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@0000bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 188,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 320,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みくるちゃんのキャラは{br}“みく”よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@0000e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 226,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 372,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "かわいいですね。{br}でもちょっと{br}恥ずかしいです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000114",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 276,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 436,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "古泉くんのキャラは{br}“いっちゃん”に{br}したわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 484,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "つつしんで拝命します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 568,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "有希のキャラは{br}“ゆきりん”だから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 604,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000192",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 402,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 656,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたは、そのまんま{br}“キョン”で問題{br}ないわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そんなことだろうと思った。{br}まあ、もっと変なあだ名にされるよりはマシか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さて、呼び名の一覧が{br}決まったところで、今日の{br}午後はレコーディングよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 752,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みんなには、それまでに{br}キャラのイメージを{br}つかんでもらいたいの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 780,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そこで、レコーディング{br}までは、全員、互いに{br}この呼び方をすること！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@0002e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 744,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 804,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや、いきなり言われても困るんだが。{br}なにより、そんな恥ずかしいことができるかよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000340",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 832,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 920,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "や・る・の・よ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 936,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう主張するハルヒの有無を言わさぬ目を見れば、{br}ここでの抵抗はまったくの無駄であることは明白だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405200.bin:1.0@0003b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 950,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 944,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえず、部室の外ではなるべくみんなと{br}顔を合わせないようにしたいもんだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

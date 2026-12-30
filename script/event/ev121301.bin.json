@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev121301.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あのう、キョンくん。{br}タイトルロゴのラフ画、{br}これでいいでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうですね。{br}なんか丸文字すぎるような気もしますが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 468,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ダ、ダメでしょうか？{br}かわいいと{br}思ったんですけど？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@0000ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 186,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、たしかにかわいいですけど、{br}ロゴの最後のハートマークはさすがにやりすぎかと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 544,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そうですか……{br}じゃあやりなおします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、やり直すことはないですよ朝比奈さん。{br}とりあえず、ハートマークを削ってみれば……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 584,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも、そうすると、{br}ロゴの左右のバランスが{br}崩れるような……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "たしかにそうですね……{br}ハートマークが大きいから削るとそうなるかもしれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 624,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしが大きな{br}ハートマークに{br}しちゃったから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、朝比奈さんは謝らなくてもいいですよ。{br}でも、そうするとどうすればいいかな……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@0002b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 688,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 664,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、ハートマークを{br}別の記号に変えてみるのは{br}どうでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@0002f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 752,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 680,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "たとえば{br}スペードのマークとか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000312",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 786,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、それだと意味がわからなくなるような気が。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 720,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、それじゃ、{br}クラブとか{br}ダイヤとか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev121301.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……トランプから離れましょう、朝比奈さん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

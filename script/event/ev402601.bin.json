@@ -1,0 +1,222 @@
+[
+ {
+  "id": "event/ev402601.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しばらくは熱心になにやら作業に没頭していたハルヒだが、{br}なにか気に入らないことがあったのか、マウスを投げ出した）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ああ、もうっ！{br}こんなんじゃ、全っ然{br}面白くできないじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 528,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "イベントの条件、こんなの{br}しか設定できないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "事細かに文章で{br}指定してあげるから、{br}それを読み取りなさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（お前はタダで手に入れたＰＣで動いてるソフトに、{br}どこまでの無茶を要求するつもりだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どうしてもやりたいことがあるなら、限られた環境の中で、{br}なんとか工夫して実現するのも、開発者の義務ってもんだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 780,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしのやりたいことは、{br}ちょっとの工夫なんかじゃ{br}なんともならないのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 788,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなに不満なら、じゃあお前が自分で製作ソフトを作るか、{br}このソフトを改造するかでなんとかするんだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@0002aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 682,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 820,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんな暇なんか……ん？{br}改造……改造か。それなら{br}なんとかなるかも……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402601.bin:1.0@0002f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 756,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（む……もしかして、余計な一言だったか？{br}……とりあえず長門には、後で協力しないよう言っておくか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

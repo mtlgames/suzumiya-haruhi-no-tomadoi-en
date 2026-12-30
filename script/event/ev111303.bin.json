@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev111303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うわっ、でかっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 636,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうしたのよキョン。{br}変な声出して？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、ハルヒ。{br}お前の作ったこのアイコンなんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 712,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ああ、成功と失敗の{br}アイコンのことね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "わかりやすくしようと{br}思ってでっかく表示{br}するようにしたのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でかいっていくらなんでも限度があるだろ。{br}画面をはみ出すほどでかいぞ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 780,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "大きいことは{br}いいことだって{br}ことわざもあるでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 788,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは絶対にことわざじゃないと思うが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 820,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ことわざじゃないなら{br}なんなのよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは俺も知らないが……って、そうじゃなくてだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 840,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "このアイコン、わかりやすいどころかわかりにくくなってるぞ。{br}あまりにもでかすぎて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@00022c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 556,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1052,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうね。{br}よく見てみると{br}わかりにくいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……わかってくれたか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@000276",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 630,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃあ、キョン。{br}わかりやすいように{br}直しておいて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev111303.bin:1.0@0002ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 684,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こうして俺の仕事は日々増えていく。{br}ああ、わかっちゃいるんだがな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

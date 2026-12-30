@@ -1,0 +1,794 @@
+[
+ {
+  "id": "event/ev409202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 160,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃあ、始めるけど、{br}遊びじゃないんだから、{br}ちゃんと活動するのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいわね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 200,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい。もちろんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "男と２人で楽しく街を散策する趣味はないんだがな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 268,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……どうかしらね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハルヒ。それはどういう意味だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 328,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあ、いいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 344,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "古泉くん。副団長として{br}キョンをしっかり{br}監視しておいてね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 396,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ご安心ください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "じゃあ、{br}我々も行きましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "といっても、どこへ行くんだ？{br}相変わらずハルヒの指示は不明確だからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 716,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。{br}不思議を{br}探すわけですから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 748,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "並木道あたりに{br}行ってみませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "並木道か。どこでも一緒だろうし、それでいいか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "やれやれ、しかしお前とペアとはね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00024e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 590,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 924,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "２人でしっかり{br}不思議を探すと{br}しましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、本気で探す気はないし……{br}そもそもお前自身が不思議だろうが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0002c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 706,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1020,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "失礼。{br}僕の携帯に電話です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0002e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 736,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1116,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……はい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0002ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 748,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1132,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……ええ。その点は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000306",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 774,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1164,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……それは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000318",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 792,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（話は断片的にしか聞こえないけど、えらく真剣な顔と声だな。{br}あんな真剣な古泉を見るのも珍しいぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00037a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 890,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1204,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……了解しました。{br}それでは。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1316,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "すみません、{br}お待たせしました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0003bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 956,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "機関からの連絡か？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0003d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 976,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1340,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ、まあ、{br}ちょっとした定時連絡{br}みたいなものですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00040a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1034,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1348,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それにしちゃ、えらく真面目な様子だったが……{br}なにかヤバいことでもあったんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000464",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1124,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1376,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ご心配なく。{br}特に我々には関係の無い{br}ことですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@00049a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1178,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、本当か？　本当に大丈夫なんだろうな？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0004c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1222,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1448,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ。問題ありません。{br}だからそんなに{br}気にしないでください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000506",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1286,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どうも、お前が真面目な顔をする時は{br}いつも厄介ごとが起こっているような気がするんでな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000562",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1378,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1500,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……それは、{br}こんな顔の時ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000586",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1414,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うわっ！　それは、やめろって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0005aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1450,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1552,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ふふふ……{br}驚きましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@0005c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1478,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そういや、お前がそういう冗談を使うというのも{br}珍しいような気もするな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409202.bin:1.0@000612",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1554,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でも、なんか、ごまかされた気がするぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

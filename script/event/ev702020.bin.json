@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev702020.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 256,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん。{br}どうしたんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702020.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 272,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "なんか上の空って{br}感じですけど？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev702020.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いえ、なんでもありません。大丈夫です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

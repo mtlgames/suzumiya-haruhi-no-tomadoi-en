@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev131206.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門ー、マップのラフ絵はできたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 620,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "完了した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おお、サンキュー……って、なんだこの超絶技巧を駆使しなきゃ{br}再現できなさそうな恐ろしく細かい地図は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 660,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "問題？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "問題って言うか……そうだな、ちょっと俺の描いたのを{br}見てみろ。このぐらい適当でいいんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 728,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}緑の部分が草原と仮定{br}して、意見を述べる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 744,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "地形の７割が草原。{br}放牧には適していると{br}思う。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@00015e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 350,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 760,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "しかし、町の繁栄を{br}目指すならば、大規模な{br}開墾が必要になる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、草原だけじゃなく他にも川とか山とかあるんだって。{br}……じゃなくてだな、そのぐらい単純でいいんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000206",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 518,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 776,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "緑色を敷き詰めて『草原です』って言えば、プレイヤーは{br}草原だってわかってくれるもんなんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それが暗黙の了解ってやつだ。そこまで細かく描写しなくても、{br}プレイヤーはゲーム中で言われたルールには従ってくれるんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@0002dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 732,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 816,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "緑のドットを草原と{br}仮定するのが、{br}ゲームのルール？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000312",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 786,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ簡単に言えば、そう言うことだ。すごく乱暴な言い方{br}だけどな。説明するのが難しいけど、ちょっとはわかったか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@000382",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 848,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたの言わんとする{br}ところは、理解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev131206.bin:1.0@0003ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 942,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（わかりにくい説明で悪いな。{br}だが、わかってくれたみたいだから良しとしよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,640 @@
+[
+ {
+  "id": "event/ev407403.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ん～～～っ、疲れた……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 468,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "おつかれさま。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門もおつかれさん。{br}……しかし、ちょっと息抜きでもしたい気分だな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだ、長門。{br}俺とリバーシでもやらないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 508,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お、そうか、じゃあ早速準備を……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あ、待てよ……{br}長門って、この手のゲームは強そうだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000112",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 274,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあいいか。{br}それはそれで楽しめそうだし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000144",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 324,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……おかしいな？{br}気がついたら、角が全部取られてる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@00017c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 380,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 944,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これで、わたしの勝利。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 980,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "完敗だ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 988,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（強いだろうとは思っていたが、まさかこれほどまでとは……。{br}むしろ、なんだか本気で長門に勝ちたくなってきたぜ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 996,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、もう１回だ！{br}もう１回、俺と勝負してくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000244",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 580,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1020,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1028,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（よし、見てろよ今度こそ……！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……惨敗だ……{br}盤上がほぼ一色に染まった……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いくらなんでも強すぎるぞ、長門……{br}どうすればお前に勝てるんだ……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0002e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 742,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}なら、わたしが教える。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000306",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 774,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……教えるって……リバーシをか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000328",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 808,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1224,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう、戦術。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000336",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 822,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1240,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "このゲームは、{br}偶然に左右されない{br}読みの深さを競うもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000372",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 882,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1256,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "常に最善手を{br}打ち続けることが出来れば{br}負けることはない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0003ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 942,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1272,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "だからこの場面では、{br}この座標に置くのが{br}最も適切。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0003e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 996,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん、なぜ最善手になるのかが分からない……{br}多分、あらゆるパターンの先読みをした結果からだろうが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@000450",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1104,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でもま、こうして俺に説明してくれようとする{br}長門の気持ちが嬉しいよな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@00049e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1182,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1320,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "理解できた？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0004ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1196,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……すまん、長門。{br}正直なにがどうなってそれが最善なのかがさっぱり……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@0004f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1270,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1352,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。{br}なら、詳しく説明する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev407403.bin:1.0@00051a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1306,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1360,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門よ、ありがたいんだが、{br}その説明にはどのぐらい時間がかかりそうだ……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,816 @@
+[
+ {
+  "id": "event/ev410703.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふああぁぁぁ……{br}帰ってきた時ぐらいはゆっくり体を休めんとな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ん？　こんな時間に、誰だ？{br}……長門？　珍しいな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どうした？　長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "今すぐ来て欲しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "来て欲しいって、お前のマンションにか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こんな時間にか？　まぁ、別に構わんが……{br}しかし、どうかしたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 220,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "試したいことがある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（つーわけで、暇を持て余していた俺は、{br}お人よしにも長門のマンションまで来たわけだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "で、なんだ？　試したいことって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0001b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 432,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 552,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "手料理を作って欲しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0001c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 456,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "手料理？{br}もしかして、あの手料理イベントに関係があるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 576,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。実際に{br}その状況下を作り出し、{br}ラブリィを実感したい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……まぁ、お前の頼みなら断らんが、{br}俺に手料理を期待するのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 636,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "材料は揃えた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……材料って、レトルトのカレーじゃねーか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0002be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 702,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 652,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そりゃ、温めるだけだから俺だってこれぐらい作れるが{br}これを作って手料理と言っていいのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000318",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 792,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 684,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "いい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000320",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 800,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうですか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（というわけで、作ってみたわけだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00035c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 860,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……うまいか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00036c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 876,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 816,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "味は変わらない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00037e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 894,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そりゃそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000390",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 912,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 856,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "でも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00039c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 924,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 872,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "不思議。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにが？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0003b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 944,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 924,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 952,
+  "speaker": "Nagato",
+  "flags": 4099,
+  "jp": "なんでもない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0003ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 970,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんなんだ、いったい……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0003e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1000,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1044,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ところでな、やっぱり{br}あのイベントはあのままじゃダメだと思うぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00042a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1066,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1072,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000434",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1076,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1092,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。手料理させるんじゃなくて{br}一緒に料理するとかの方がいいと思うけどな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@000484",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1156,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1124,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "一緒に料理はラブリィ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@00049c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1180,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、ラブリィだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0004b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1200,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1164,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。{br}では、その方向で{br}修正する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0004d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1238,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうしろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev410703.bin:1.0@0004e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1250,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（これで更にハルヒが文句つけるようなら、{br}俺からなんとか勘弁してくれるように頼んでみるか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

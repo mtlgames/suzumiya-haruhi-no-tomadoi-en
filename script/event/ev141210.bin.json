@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev141210.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "背景と言うものは、{br}どれだけ頑張って{br}塗ったところでですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 444,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "キャラクターによって{br}一部が隠されてしまう{br}運命なんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なにが言いたいんだお前は。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 492,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "キャラの立ち位置を{br}固定すると仮定して{br}みるのはどうでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 508,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その部分を塗らずに{br}置いてみたら手間が{br}少しでもはぶけるかなと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@000118",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 280,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それがこれか。……なにか突っ込みを待ってるのか？{br}とりあえずな、こっちのほうが塗るのに手間がかかると思うぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 552,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ご名答です。キャラの{br}サイズによって隠れる{br}背景の量が違うわけです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@0001cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 460,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 584,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "結果、胴体の中心ぐらい{br}しか塗らずに済む場所は{br}ありませんからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@000210",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 528,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 600,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "結局全部塗っても{br}手間は同じであるように{br}感じました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@000248",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 584,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それにバランスも取りにくいんじゃないのか。完成した一枚絵を{br}見てチェックしないと、どこがおかしいかわかりづらいだろう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 640,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その問題もあります。{br}……と言うわけでですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@0002f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 752,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 672,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "この未完成品を今から{br}完成させたいと思います。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@000320",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 800,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 696,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "見ていただいて{br}ありがとうございました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@00034a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 842,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……途中で、無茶な作業だってことに気付いてたんだろう？{br}むしろ最初から気付いてそうだけどな、お前なら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@0003b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 946,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "結果がわかっていたと{br}しても、挑戦するのは{br}悪くありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@0003f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1008,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 768,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "実際、面白い試みでした。{br}付き合っていただいたこと{br}にも感謝していますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141210.bin:1.0@00043c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1084,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 776,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……古泉。そんなお前に言ってやりたいことがある。{br}遊んでないでちゃんとやれ、と）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

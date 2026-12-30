@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev140201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうしたんですか？{br}不満そうな顔ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 444,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "大傑作とはいかないまでも{br}問題のある選択肢を書いた{br}つもりはないんですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁこいつの言う通り、選択肢自体はなんの問題もないんだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "選択肢の前に入れるって説明、{br}ちょっとくどすぎるんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……では、こう考えて{br}ください。あなたの前に{br}分かれ道があります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 552,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "片方の道は危険です。もう{br}一方は安全です。どちらが{br}そうかはわかりません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 584,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "さあ、あなたは{br}どうしますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "黙って、来た道を引き返すね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 624,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうです。判断しようの{br}ない選択など、{br}誰もしたくはありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 648,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "この選択は単なる{br}運試しです。{br}ゲームではありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 680,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかし片方の道から獣の{br}声が聞こえてきたら？{br}話はだいぶ違ってきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 696,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "つまり判断するに十分な{br}情報を、選択の前には{br}与える必要があるのです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@0002cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 716,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こう嬉しそうに解説されると反論してやりたくなるが、{br}この件に関してはいい文句が思い浮かばないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000330",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 816,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（扉を開けたらノーヒントでナイフが飛んできて死んだら、{br}俺だって床にコントローラーを投げつけるだろうし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しかし、それなら説明の後に“この説明が真実であるとは{br}限りませんが”とメッセージを出すのはおかしかないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000406",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1030,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 752,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "情報が常に正しいと{br}保証される方がよほど{br}不自然と思いますが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140201.bin:1.0@000446",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1094,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……それじゃ結局、判断に十分な情報にならないだろ。{br}やっぱり説明はカットの方が良さそうだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

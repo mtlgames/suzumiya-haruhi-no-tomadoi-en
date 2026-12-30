@@ -1,0 +1,816 @@
+[
+ {
+  "id": "event/ev406502.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いい、遊びじゃないのよ。{br}必ず１つ以上、不思議な{br}ものを見つけてくること！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では、またここで{br}落ち合いましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "といっても、どこへ行けば不思議なんて落ちてるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 472,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（宇宙人ならここにもいるが、もちろんハルヒにそのことを{br}伝えるワケにもいかないので候補からは外そう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000116",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 278,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とりあえずは、商店街や図書館、並木道、公園あたりに{br}行けるだろうが……長門はどうしたい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 516,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}任せる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。じゃあ、適当にどこかをぶらつくとするか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、そうだ、長門。{br}丁度いい機会だから、写真撮っておかないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 692,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "写真？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000206",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 518,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ。背景資料用の写真を追加する必要があるって話、{br}してただろ。丁度、カメラもあることだしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000266",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 614,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 752,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000272",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃあ、まずは……{br}目の前のベンチをちょっと撮ってみるか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0002b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 690,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "角度を変えて、もう何枚か……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0002d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 722,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、お前も押さえておいたら良さそうな背景があったら、{br}どんどん撮ってくれよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000322",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 802,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1076,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@00032e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 814,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今更ながらに気づいたんだが……{br}休日だけあって、人が多いな……それも、カップルばっかり）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@00038a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 906,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんというか、カップルでもなんでもない俺たち２人が、{br}こんなとこに交じってるというのも、なんか気まずいような……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1232,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（というか、これじゃまるで、俺たちもカップルだと思われかねん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000440",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1088,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1252,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、長門。{br}もうそろそろいいんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000472",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1138,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1308,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}よくない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000486",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1158,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1324,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "まだ全部、{br}撮り終えてはいない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、この公園を余さずカメラに収める、{br}なんて必要はないんだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0004ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1262,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1348,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0004f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1270,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1356,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それに、とりあえずもうかなりの枚数を撮ってるはずだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@00052e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1326,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1388,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "でも、また足りなくなる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000548",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1352,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "背景用資料のことなら、{br}足りなくなったらまた俺がなんとかするよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@00058a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1418,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1412,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "今、多めに撮っておけば{br}それで済むこと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0005b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1460,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、確かにそうなんだが……{br}公園にいる人たちに迷惑がかかりそうな気もしてな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000604",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1540,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1436,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "大丈夫、わたしたちに{br}注意を向ける者はいない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000634",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1588,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはまぁ、みんな注意を向けるどころじゃないだけでだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000672",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1650,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……カップルとして見られるかもしれないのが恥ずかしいと{br}言えれば楽なんだが、それもな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0006d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1744,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1468,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}どうかした？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0006e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1766,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、まぁ、なんというか……ええい、わかった。{br}だったら、さっさと撮影を済ませちまおう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000740",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1856,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1492,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@000754",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1876,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……どうやら、長門が撮影を完了したと納得しないうちは、{br}この公園から離れられそうにないみたいだしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406502.bin:1.0@0007bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1980,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だったら、とっとと撮影を終えてここから離れよう。{br}とりあえず、顔見知りに会う前になんとかしたいぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

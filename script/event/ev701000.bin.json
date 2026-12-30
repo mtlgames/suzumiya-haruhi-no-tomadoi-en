@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev701000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ぐはっ。なっ、なんだ？　ハルヒ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701000.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "こっちを向きなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701000.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もう向いてるだろ。お前にネクタイを引っ張られて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

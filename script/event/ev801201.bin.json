@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev801201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "こんな調子じゃ、{br}ゲームが完成しないわよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev801201.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "次はもっとしっかり{br}やりなさいよね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

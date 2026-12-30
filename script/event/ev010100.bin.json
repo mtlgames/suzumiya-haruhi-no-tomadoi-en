@@ -1,0 +1,596 @@
+[
+ {
+  "id": "event/ev010100.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 80,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "よくぞ魔王を倒してくれたにょろ、勇者殿。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 96,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "しかも姫まで助けてくれて{br}感謝の言葉もないにょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 112,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なんのこれぐらい{br}あたしにかかれば軽いもんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00008e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 142,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 128,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "褒美は何でもＯＫにょろよ。{br}好きなものを言うにょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああっ、王様、こいつにそんなことを{br}言ったら、たいへんなことに……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000108",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 264,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 152,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "褒美？　そんなものいらない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　マジかよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "褒美なんてどーでもいいの！{br}そんなことより冒険よ、冒険！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000172",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 370,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 280,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "さすがは勇者様！{br}言うことが違いますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 308,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……盗賊としては異論を唱えるべきところ。{br}だが、勇者の発言としは正しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 336,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ふふふ、勇者様らしいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 364,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "冒険が望みにょろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 380,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そう！　冒険よ。新たな敵はいないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00023e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 574,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 396,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんな魔王程度じゃ物足りないわ。{br}もっと強い敵はいないのかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000280",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 640,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、お前、その魔王にも{br}けっこう苦戦してたろ……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 420,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "そういえば、隣の国で、冥王が暴れて困ってると{br}言ってたにゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0002f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 754,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 436,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それよ、それ！{br}魔王よりも強そうじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 452,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "冥王というのは、今を去ること５０００年前、{br}はるか西のナンタラカン大陸のターラ戦役で……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000378",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 888,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あー、その説明はいいから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "２０００年古い分、魔王より強いかもな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0003bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 956,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 492,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さあ、冥王とやらを{br}ぶちのめしに行くわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0003e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1000,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 596,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい、及ばずながら、力になります！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00040c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1036,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 624,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……協力する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@00041c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1052,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 652,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん、お供させていただきますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 680,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほら、行くわよ、従者キョン！{br}ぐずぐずしてると置いてくわよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@000480",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1152,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ま、待てよ！{br}まったくお前らときたら……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010100.bin:1.0@0004aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1194,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それと、俺を従者って言うな！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev123106.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん、アイテムの設定について{br}いくつか質問があるんですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "す、すみません。{br}なにか変なところが{br}ありましたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いえ、そうではないんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ただ、この、いつでもどこでも簡単に手に入る{br}“安眠まくら”というのはなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いろんなところに落ちているようなんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 520,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えーと、どんな人でも、{br}夜ぐっすり眠ることが{br}大切だと思うんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 544,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "だから、まず最初に{br}手に入れてほしい{br}アイテムだと思って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 568,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……いけなかった{br}でしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@0001bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 444,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いえ、そんなことはありませんが。{br}俺もぜひ１ついただきたいものですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なら、こっちの、ほとんど手に入らない{br}“伝説の紅茶”というのは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000246",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 582,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 628,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "これは特別な製法で{br}つくられた茶葉なの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 644,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "１年のうちのある時期に、{br}特別なお店に行かなくちゃ{br}手に入らないんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@0002ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 698,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 676,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そう簡単には{br}口にすることが{br}できないんですよ～。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@0002ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 750,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "な、なるほど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev123106.bin:1.0@000302",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 770,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ、ゲームのストーリーには関係がないし、よしとするか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

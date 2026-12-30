@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "event/ev001030.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハルヒ。{br}大事な話があるんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 152,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "？　なによ、キョン？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいかげんにゲームの内容を決めろ。{br}もうさすがに限界だぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 204,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ああ、その話ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだ、その軽い反応は。{br}これは極めて重要な問題なんだぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こんな時期に話し合うということ自体がそもそも信じられん。{br}作業開始１日目に決まっててもおかしくないのに）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "今日こそは絶対に決めてもらうからな。{br}そうでないと、もうこれ以上の作業は出来ん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 256,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なに言ってんのよ。{br}もう決まってるわよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0001b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 438,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（初耳だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（決めたんならさっさと教えとけ、と言いたいが{br}それはまぁいい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "で、なににしたんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 308,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしたちが作るゲーム。{br}それは……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 548,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ＲＰＧよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ＲＰＧか。定番ジャンルだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00026c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 620,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なるほど。悪い魔王かなんかを{br}勇者様が倒すって感じか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0002a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 596,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうよ！　勇者と{br}その下僕たちが、強大な{br}悪をボコボコにするのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0002e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 744,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "下僕、という辺りがそこはかとなく気になるが……{br}まぁいいか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 632,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "育成ゲームよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000336",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 822,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（育成ゲームか。変わったジャンルで来たな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000362",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 866,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "育成……はいいが、なにを育てるんだ？{br}モンスターとか、ロボットとかか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0003aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 938,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 680,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなつまらない物{br}育ててどうするのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0003d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 980,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 712,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうせ育てるなら{br}女の子だわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0003f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1012,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 740,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "萌えよ！{br}やっぱり萌えがなきゃ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000416",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1046,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……女の子なんか育ててどうしようって言うんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000446",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1094,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 792,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうねぇ、やっぱ{br}戦いが必要だわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00046a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1130,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 824,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "能力を高めてライバルを{br}打倒し、優勝する！{br}みたいな感じのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0004aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1194,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なにかコンテストでもあって、{br}その優勝が最終目標、とかいうことか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0004f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1266,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 860,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ＳＦよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0004fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1276,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうか、ＳＦか……っておい、ちょっと待て）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00052a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1322,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ＳＦってのはこの場合、背景設定だろ。{br}それだけじゃ、どんなゲームか全然わからないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000580",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1408,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 908,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そう？　仕方ないわねぇ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00059a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1434,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 940,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "このゲームは宇宙を舞台に{br}したスーパーでロボットな{br}熱血バトル物よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0005e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1504,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 968,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まぁロボットは別に{br}無くてもいいけど……{br}とにかくそんな感じ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000620",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1568,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 992,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "基本的にストーリー{br}重視だけど、派手な戦闘{br}アニメは欲しいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000662",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1634,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……とりあえず勢い任せで言ってる感じだが、{br}どういうゲームかはなんとなくわかるな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0006b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1720,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この場合、ジャンルは{br}シミュレーションＲＰＧってことになるのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0006fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1790,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1036,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ボードゲームよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000710",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1808,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1044,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ボードゲームか。{br}ハルヒにしては、血の気の少ない物を持ってきたな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000756",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1878,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1052,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ボードゲームはいいが、もう少し具体的にならないか？{br}あれも色々と種類があるようだし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0007ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1964,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（古泉がせっせと部室に持ち込む物を見ている限りな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0007e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2016,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1104,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうねぇ、人生をゲームに{br}したようなのが{br}いいかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000818",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2072,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1120,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "進むたびに{br}波乱万丈のイベントが{br}起こるようなやつ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@00084e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2126,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺としては、ゲームくらい{br}平穏な人生を送らせてほしいもんだがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000892",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2194,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1152,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……でも、{br}なにか目標がないと{br}面白くなさそうよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0008c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2248,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 1184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みんなでお金を集めつつ{br}ゴールを目指すとかで{br}どうかしらね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000906",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2310,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 1192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえずシステム的には定番だし、{br}問題は無さそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000940",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2368,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 1220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "カードゲームよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000952",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2386,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 1228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（カードゲームか。ちょっと意外なジャンルだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000982",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2434,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 1264,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いろんな人が{br}キャラカードで{br}登場するのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0009b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2480,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 1280,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "衣装の着せ替えで{br}パワーアップすると{br}面白そうよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@0009e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2534,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 1304,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "勝負は３対３のバトルで、{br}先に全滅させた方が勝ち{br}って感じでどうかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000a30",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2608,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 1312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（思ったよりしっかり考えてるみたいだな。{br}３週間の練り込みは伊達じゃなかったってことか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000a8c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2700,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 1908,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "恋愛シミュレーションよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000aa6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2726,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 1916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……恋愛シミュレーションか。{br}正直、意表を突かれたな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000ae0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2784,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 1924,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（このジャンルの存在をすっかり忘れていたからな。{br}ていうか、ハルヒもよくこんなのを知ってたもんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000b44",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2884,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 1932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "恋愛シミュレーションと言うと……{br}いわゆるギャルゲーってやつか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000b86",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2950,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 1960,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まぁそう言っても{br}間違いじゃないわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000bae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2990,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 1976,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "やっぱりゲームにおいても{br}萌えは重要になるわけよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000be2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3042,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 2004,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "こんな可愛い女の子たちが{br}いるんだから、利用しない{br}手はないわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000c24",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3108,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 2132,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あ、でも安心しなさい。{br}古泉くんとあんたも{br}出してあげるから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000c64",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3172,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 2140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……おい、ちょっと待て。{br}今のセリフのどこに安心要素があったんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000cac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3244,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 2172,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ついでに、あんたの{br}妹なんかも出して{br}あげよっか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000ce0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3296,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 2200,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね、出来るだけ{br}みんな出して{br}あげましょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000d10",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3344,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   252
+  ],
+  "pc": 2216,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "賑やかでいいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000d22",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3362,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   256
+  ],
+  "pc": 2224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだか、ろくでもなく恥ずかしいゲームになりそうだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000d60",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3424,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   260
+  ],
+  "pc": 2232,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしこれが、今までと違ったゲームになることは確かだ。{br}この４週間から先へと抜け出せる可能性も十分にある）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000dce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3534,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   264
+  ],
+  "pc": 2252,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とにかく、これで決定だな。{br}後で気が変わったとか言うんじゃねえぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000e12",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3602,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   268
+  ],
+  "pc": 2296,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "当ったり前でしょ！{br}後はもう完成させる{br}だけよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000e44",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3652,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   272
+  ],
+  "pc": 2332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やれやれ。{br}これでようやくゴールがはっきりしたってわけだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000e82",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3714,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   276
+  ],
+  "pc": 2340,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（結果として、今までの作業のいくつかは完全に無駄と{br}なったわけだが……精神衛生上、深く考えるのはやめよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000eee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3822,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   280
+  ],
+  "pc": 2348,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今は、ゴールへ効率よくラストスパートできることを{br}素直に喜んでおくとするか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000f3e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3902,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   284
+  ],
+  "pc": 2384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（古泉も表情に安堵感が見える。{br}あっちもやる気がアップしたらしい。いいことだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000f8e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3982,
+  "max": 4,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   288
+  ],
+  "pc": 2412,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@000f92",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3986,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   292
+  ],
+  "pc": 2420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんは相変わらずわかっておられないようだが……。{br}まぁあのお方は、いてくれるだけで癒されるので問題ない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001030.bin:1.0@001004",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4100,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   296
+  ],
+  "pc": 2428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とにかく、残りあと１週間。{br}今度こそこの開発地獄から脱出しなくちゃな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

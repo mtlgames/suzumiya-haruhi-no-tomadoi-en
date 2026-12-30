@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev140202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "没だ。やり直し。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000012",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 18,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 464,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それは……ちょっと{br}理不尽ではないですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 496,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "できれば理由を{br}伺いたいのですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000062",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 98,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "理由もなにも、逆転イベントじゃないだろ、これは。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（密室から犯人が消えたトリックとか、完璧と思われてた{br}アリバイがとか、古泉の出してきたのはそんなのばっかだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 552,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これだって{br}立派な逆転ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 584,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "密室から犯人が消えたの{br}ではなく、実は刺された{br}被害者の方が移動した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 616,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "最初に見えていた構図が、{br}見事に逆転した{br}わけですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ミステリーがやりたいんなら、{br}次のＳＯＳ団合宿辺りで頑張ってくれ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 636,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえず今はゲームに使える物が必要だから、{br}そうでないもんは没にする以外ねーだろうが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000246",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 582,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 668,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そもそも逆転イベントは{br}プレイヤーにカタルシス{br}を与えるのが目的です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@00028e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 654,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 684,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ならば戦闘に限定せずとも{br}カタルシスがあれば問題{br}ないのではありませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@0002da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 730,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "構図の逆転でカタルシスを感じるなんて奴が、{br}ミステリーマニア以外にいるか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 716,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そしてミステリーマニアは少数だ。よって没。{br}証明終了。Ｑ．Ｅ．Ｄ．）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev140202.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（古泉は不本意そうではあったが、納得したようだった。{br}さすがにミステリーマニアがマジョリティーとは主張できないしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

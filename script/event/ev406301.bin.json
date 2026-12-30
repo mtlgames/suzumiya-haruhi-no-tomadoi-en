@@ -1,0 +1,552 @@
+[
+ {
+  "id": "event/ev406301.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "読んで。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　読んでって……{br}ああ、サブイベントを１つ考えたのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どれ……{br}……って、これはまた、えらく変わったものを作ってきたな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ギャグなんだが、かなりシュールな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 536,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "面白い？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0000bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 188,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな……まぁまぁ、面白いんじゃないか？{br}独特の味があって、いい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 552,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とはいえ、長門が書いたってことを考慮するとかなり面白いが、{br}正直、シュールすぎて、読み手をかなり選びそうだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……しかし、これまでのお前の路線とはまったく違うな。{br}どうしてまたこんな話を思いついたんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 604,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "マンガを読んでみた。{br}ギャグマンガと{br}呼ばれるジャンルの作品。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 612,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、俺が勧めた通りにマンガを読んでみてくれたのか。{br}しかし、いきなりギャグマンガとはな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000274",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 628,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "で、読んでみたギャグマンガのうち、{br}どんなところが面白かったんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 652,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………{br}やってみる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0002d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 724,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 660,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　やってみるって？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0002ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 748,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 892,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}宇宙人。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0002fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 766,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@00030e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 782,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 928,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 984,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門は自分の頬に両手を当てている。{br}……これがつまり、宇宙人を示しているということ……か……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000382",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1000,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "宇宙人。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@00038c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 908,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、長門。それはひょっとして、{br}マンガの中にあったキャグをやってみてるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0003e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 992,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1024,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0003e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1000,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1032,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんというか、シュールだ……{br}長門の正体を知っている身としては尚のこと……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000438",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1080,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1040,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ついでにもう１つ確認させてもらいたいんだが……{br}そのギャグのどこらへんを気に入ったんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@000492",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1170,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1056,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "斬新。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@00049a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1178,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1064,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（斬新……か。いや、まぁそうだろうな。{br}しかしシュールだ。さすがの俺も理解に苦しむ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406301.bin:1.0@0004f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1264,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もしかしたら俺は、{br}長門を変な道に進ませてしまったのかもしれない……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

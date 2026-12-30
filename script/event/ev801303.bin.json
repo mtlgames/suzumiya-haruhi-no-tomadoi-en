@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev801303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今日はおかげで{br}助かったわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev801303.bin:1.0@00001e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 30,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたも少しは{br}頼りになるわね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

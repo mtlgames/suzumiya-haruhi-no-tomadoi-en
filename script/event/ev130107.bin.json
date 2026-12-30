@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev130107.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 624,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "サブイベントが{br}完成した。{br}今、転送する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ご苦労さん。……う、なんだこの量は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 692,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "却下になった場合も考えて{br}１０倍作成しておいた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、長門。そこまで作ることもないんだが……{br}というか、却下になったとしても、修正すれば済むんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 724,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "涼宮ハルヒが{br}どんなシナリオを好むか、{br}判断が難しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 740,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "場合によっては修正の{br}施しようがないことも{br}考えられる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@000162",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 354,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 756,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "だから、判断基準を{br}得るためにもここから、{br}選んでもらえばいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、それは気を回しすぎだろう。それに、仮にハルヒが{br}全部のシナリオを気に入ったら、どうなると思う？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 796,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}全シナリオをゲームに{br}採用しようとする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 804,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうなると、また後で発生する作業が大変だからな。それに{br}これじゃメインシナリオよりもはるかに多くなっちまうぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@0002ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 684,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "というわけで……だ。２倍程度にまで減らせないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@0002de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 734,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 844,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。涼宮ハルヒが{br}特に好みそうなシナリオを{br}残してみる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev130107.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 852,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（よしよし。これなら最悪、全部通ってもなんとかできる{br}レベルだろう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

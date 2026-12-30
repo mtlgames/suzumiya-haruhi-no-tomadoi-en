@@ -1,0 +1,398 @@
+[
+ {
+  "id": "event/ev409801.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし……今日はアイテムの画像をずいぶん描いたな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 448,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "特に、食べ物関係が{br}多かったですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "これ、お前が描いたやつだよな？{br}よく描けてる。実に美味そうだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 524,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ああ、これは最近出た{br}お菓子をモチーフに{br}しています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@0000d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 208,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、ひょっとしてこの前、{br}友人から聞いたっていうヤツか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 564,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい、僕も試しに{br}食べてみたのですが{br}これが確かに絶品でして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@00014c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 332,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 596,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ふんわりとした軽さの中に{br}しっかりとした濃厚な{br}味わいがあり……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 628,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "とろけるような舌触り、{br}それでいてべたっとせず、{br}くどくない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@0001d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 464,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 676,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "クリーミィで、けっして{br}甘すぎるということはない{br}上品な絶妙の甘み。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 724,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その甘みの中にほのかな{br}チョコレートの苦みと{br}コク……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000250",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 592,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 772,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それらの味が互いに{br}うち消しあうことなく{br}マッチしているのです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 788,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、古泉。お前は、グルメマンガの登場人物か！{br}その無駄に華美な言い回しは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 820,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……うまくお伝え{br}できませんでしたか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@00030c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 780,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、逆だ。{br}お前の話は、必要以上に食欲を刺激しすぎる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000346",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 838,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺も食いたくなってきたじゃないか！　って、いうか腹へったぞ。{br}おい、それはなんていう菓子なんだ？　どこで売ってる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 844,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、もう駄目だ。{br}我慢できん。今すぐ食わせろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@0003ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1004,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 876,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "同感ですね。{br}実は僕もまた食べたく{br}なってしまいましたよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409801.bin:1.0@000428",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1064,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 884,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……だからそんなことはいいから、{br}その菓子の名前を教えろってぇの）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

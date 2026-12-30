@@ -1,0 +1,398 @@
+[
+ {
+  "id": "event/ev122201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "使えそうな音って{br}言われたけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、どんなのが{br}使えそうな音{br}なんでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（と聞かれはしたものの、これだという答えは俺も持ってない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どっちにしろ加工するんだから、{br}どんな音を録ってもと同じだ、とも言えるだろうし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんでもいいと思いますよ。{br}思いついたのを録りに行きましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 204,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "なんでも、ですか？{br}じゃあ……えーと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう呟いたのち、この麗しい先輩の動きは{br}フリーズしてしまわれた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@00019c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんでもいいと言われると逆に決めかねるものだからな。{br}俺もたまに学食を使う日などは、よく体験する）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃあ、朝比奈さんの好きな音を{br}録りに行きましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@00023e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 574,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 288,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "え？　あたしの……{br}好きな音、ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000266",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 614,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ。どんな音がいいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 328,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええと……川のせせらぎの{br}音とか、好きかなぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど、確かにあれは癒される音だ。{br}学校を出て駅の方まで行かないと聞けない、という問題はあるが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@00031a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 368,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "後は……花が舞い散る音{br}なんかも好きですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000348",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 840,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それってなにか音が出てるのか？{br}出てるとしても、録音できそうにない気がする）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@000398",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 920,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どうも朝比奈さんは自然系の音がいいらしいが、{br}……地味すぎてＳＥには向きそうにないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@0003f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1010,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう思いつつも、結局俺は朝比奈さんの意見を尊重した）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev122201.bin:1.0@00042a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1066,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 408,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（２人で小さな音に耳を澄ませてるのは、{br}ちょっとしたデート気分だったからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

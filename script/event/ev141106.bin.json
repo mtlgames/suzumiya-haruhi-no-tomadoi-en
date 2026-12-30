@@ -1,0 +1,442 @@
+[
+ {
+  "id": "event/ev141106.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そもそも萌えって{br}なんでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いきなり深遠なことを聞いてきたな、こいつは）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 704,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "失礼。しかし今ひとつ{br}理屈がはっきりして{br}こないのですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "感情の問題だから、むしろ理詰めでは{br}考えない方がいいんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 752,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうでしょうか。{br}萌えというのはそれほど{br}感情的ではなく見えます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 776,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "衣装萌え、という概念も{br}記号論的では{br}ありませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000150",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 336,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 808,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "着ている人物を無視して{br}衣装だけに着目する行為に{br}衝動は感じられません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@00019a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 410,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 820,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "けどな、ある服を見た時にいつものより似合うなとか、{br}あいつが着たら良さそうだなとか思うことはあるだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "その延長と考えたら、別に不自然な感情でもないだろう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000238",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 568,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 860,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そんな物ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ピンと来てない感じだな。まぁ朝比奈さんのコスプレへの{br}反応からして、衣装にはあまり萌えないタチなんだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ髪型とかはどうだ？　例えば、髪の長い子が{br}ポニーテールにしてきた時なんか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@00030a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 778,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 884,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もちろん普段も悪くはないんだが、うなじの色っぽさとか{br}動くと揺れるテールの辺りに、こう湧き上がる物が……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000376",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 886,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 916,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なるほど、{br}参考になります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（って、待て。なんで俺は自分のポニー萌えについて{br}熱く語ってるんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@0003dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 988,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前もなにかあるだろう、そういうのが。{br}ちょっと考えてみろよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@00041c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1052,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 972,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。あるかも{br}しれませんが、今は{br}思いつきませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@00045a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1114,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 980,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（考えるそぶりもなく言いやがった。人の萌え話をニヤニヤ{br}聞いてたんだから、お前も話すのが筋だろうが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@0004c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1216,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1012,
+  "speaker": "Koizumi",
+  "flags": 5124,
+  "jp": "しかしこれで描けそうな{br}気がしてきました。{br}協力に感謝します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141106.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（結局、そう言って作業に逃げやがった。くそ、これでつまらん衣装{br}描いてきたら即刻没にしてやるからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,640 @@
+[
+ {
+  "id": "event/ev400502.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……うう、もうダメだ！　こんな作業続けてられん。{br}集中力が続かないぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でも、疲れたから休憩させてくれなんて言っても{br}怒るだろうしな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 684,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ん？{br}どうかした？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、ハルヒ、ええと、その……そうだな。{br}お前は疲れてないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0000e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 230,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 724,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハァ？{br}なに言ってんの、急に？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（むぅ。同意してくれれば、“じゃあ休憩にしようぜ”って{br}言い出せたんだがな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 772,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さあ、{br}もうひとふんばりよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……しょうがない、作業を続けるか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0001a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 416,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なあ、ハルヒ、そろそろお前も{br}疲れたんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1112,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あのね、あたしが{br}こんな事ぐらいで{br}疲れるわけないでしょ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、でもそう根を詰めて作業するのは{br}身体によくないと思うぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000254",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 596,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1332,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "んん～？　キョン、あんた{br}さっきから、なにが{br}言いたいわけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1340,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、その……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0002a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うわっ、こっちに来る……{br}怒らせちまったのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0002d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 728,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 2192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わわっ？！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 2220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと動かないで！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0002fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 762,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 2228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "な、なにを……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00030c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 780,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 2256,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ん～。{br}熱は……ないみたいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 2432,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さっきから変なこと{br}言ってるから、熱でも{br}あるのかと思ったわけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 2440,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "熱があるかどうか診るなら、なにも{br}額をくっつけなくてもいいだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0003b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 944,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 2484,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "心配だったから{br}すぐにわかる方法を{br}とったの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0003e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 992,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 2492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（すぐわかるって、お前、なにもそんな恥ずかしい方法を……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00041c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1052,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まぁ、いいか。目的に１番合致した方法をとるというのが、{br}ハルヒらしいといえばそれまでだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00047c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1148,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 2508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……しかし珍しいな、お前が俺を心配してくれるなんて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0004b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1202,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 2552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "え？{br}……そりゃあ、{br}あれよ、あれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@0004d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1240,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 2596,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたがもし熱で{br}倒れでもしたら……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2612,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームの開発が{br}間に合わなくなっちゃう{br}でしょ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@000534",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1332,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ……ああ、そうか。まぁ、そうだろうな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400502.bin:1.0@00055e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1374,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……なんだこの妙な空気は？　ええい、これならまだ{br}さっきの退屈な作業を続けていた方がマシだったかもしれん……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

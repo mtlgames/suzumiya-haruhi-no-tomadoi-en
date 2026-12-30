@@ -1,0 +1,310 @@
+[
+ {
+  "id": "event/ev142201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 116,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "録音はこんなもので{br}いいですかね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、こんなとこだろうな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ちょっと校外まで足を伸ばしたりして、片っ端から{br}録ってきたからな。少なくとも量的問題はないはずだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 160,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "後は加工しだいですね。{br}マットを落とした音なんか{br}使い出がありそうです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@0000f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 240,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（単純な音は、色々と加工がしやすそうだからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000120",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 288,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（特徴的な音は、はまればかなり強力なんだろうが、{br}応用力に乏しいので難しい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今回の録音で言えば、車のクラクションとバイクの排気音か。{br}どっちも苦労したから、無駄にしたくはないんだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだ、バイクの音は思い切り高くすれば、{br}超能力っぽい音になるかもしれないな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@00022c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 556,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 240,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それはないですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 268,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "超能力でそんな音は{br}出ません。あなたも見た{br}ことがあるはずですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いま俺はゲームの話をしてたんだが。{br}お前の超能力が実際どんな音かなんて、誰も聞いてないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 352,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それは……{br}失礼しました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 360,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さっきのは、こいつにしてはやけに強い口調だったな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142201.bin:1.0@000336",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 822,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（仮にも超能力者だから、エスパー描写には{br}それなりのこだわりがあるようだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

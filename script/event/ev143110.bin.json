@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev143110.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 440,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "アイテムを見るに、{br}やはり武器には{br}剣が多いですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そんなの普通だろう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 724,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、実際の戦場では{br}剣はほとんど{br}使われませんでした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 748,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "槍と弓がメインで、{br}剣を使うのはとどめを{br}さすときぐらいです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあなんで剣が重要視されているんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@0000ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 238,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 788,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "剣には儀礼的な意味が{br}あるからでしょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 804,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "帯剣を許されるのは{br}欧州でも日本でも{br}貴族や武士だけですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃ、斧はどうなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@000176",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 374,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 844,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "実際に使われていたのは{br}２キロぐらいまでの{br}小型の斧ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 868,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ゲームに出てくるような{br}巨大な斧は人間が使うには{br}無理がありますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@0001fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 508,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でもまあ、ゲームだからな。{br}史実に忠実じゃなくてもいいだろう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@00023c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 572,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 908,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それはまあ、そうですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だから、わざわざ槍のパラメータを{br}剣より強いものに設定することはないからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@0002a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 948,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "読まれてしまいましたか。{br}さすがですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev143110.bin:1.0@0002ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 718,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 956,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こういう時にお前のやりそうなことなんて、{br}俺じゃなくとも誰にでもすぐわかると思うがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

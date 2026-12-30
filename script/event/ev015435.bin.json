@@ -1,0 +1,241 @@
+[
+ {
+  "id": "event/ev015435.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『そろそろお腹が空いてきましたね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『食事はどんな店がお望みですか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 26,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "choice": 0,
+  "jp": "雑誌に載ってたレストラン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 20,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 176,
+  "choice": 1,
+  "jp": "ファーストフード店",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 24,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 184,
+  "choice": 2,
+  "jp": "デパートの試食コーナー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 312,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『ああ、その雑誌なら{br}僕も読んで、気になってました。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 340,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『さすがですね、素晴らしいチョイスです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 384,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『そうですね、妥当なところです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@000118",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 280,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 416,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『高校生としては、{br}身の丈に合った選択ですね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@00014a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 330,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 476,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『それは……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015435.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 508,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……あの、そんなに{br}生活が苦しいのなら僕がごちそうしますよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

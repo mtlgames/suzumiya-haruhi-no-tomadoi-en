@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev326001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はぁ……なんか、もうげんなりした。{br}野郎のキス音なんか録りたくねぇ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326001.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 140,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "モチベーションが{br}ダウンしてますね。{br}まぁ、よくわかります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev326001.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まったく、誰だよこんな作業配置にしたの……って、{br}俺なんだよな。なに考えてたんだ、俺は……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

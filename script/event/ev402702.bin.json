@@ -1,0 +1,1212 @@
+[
+ {
+  "id": "event/ev402702.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……さて、あいつらが来るまでまだ時間はあるな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……って、ずいぶんと早いな。誰だよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 260,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "テスト。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、今日は２人とも雰囲気が違いますね、{br}って、これは……。いや、そんな、まさか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0000ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 186,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（嫌な予感を感じつつも、そのまま見合っていても{br}どうにもならないので声をかけてみる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……朝比奈さん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 316,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あ、はい。{br}なんでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 344,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おい、古泉。{br}これは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 392,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "お察しの通りですよ。{br}詳しくはご本人たちから{br}どうぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0001a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 416,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（困惑した表情で肩をすくめる古泉は、そう言って苦笑した。{br}先に居るなら事情は把握してるだろうに、手を抜きやがって……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 408,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ちょっと待て。昨日の帰り、ハルヒがなんかこんな風に{br}なったらいいとか言ってなかったか？　まさか……！？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000288",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 648,
+  "max": 124,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……その、朝比奈さん、それに長門。一応、状況を確認しますが、{br}２人の体がそっくりそのまま入れ替わっているということで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 472,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "その見解で相違ない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@00031a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 524,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それが、朝起きたら、{br}こんなことに{br}なっちゃってて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000354",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 852,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それで、その原因ってのは、やっぱりハルヒの{br}力のせいなのか？　長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 548,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0003a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 930,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、こんな非常識な事件、あいつの力以外に原因など{br}そうそうあるもんでもないだろうが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 608,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "キョ、キョンくん～……{br}あ、あたしたち、{br}これからどうしたら……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000444",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1092,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門はそう言って、おろおろとうろたえている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000474",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1140,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いや、中身は朝比奈さんだとわかってはいるが、{br}しかし新鮮な光景だな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0004c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1220,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうですね。原因がハルヒで、{br}こうなればいいと考えたことが問題だとするなら……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@00051a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1306,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "解決策も、ハルヒに元通りになって欲しいって{br}思ってもらうしかないんじゃないでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000572",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1394,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 672,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "やはりあなたも{br}そう思いますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000594",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1428,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 688,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "一応我々も、それしか{br}ないだろうという推測には{br}至ったのですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0005da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1498,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "言いたいことはわかってる。問題は、{br}どうすればハルヒにそう思わせることが可能かってことだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000638",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1592,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（これは、どうすればハルヒに今の状況が良くないと{br}思わせられるのか……という問題でもある）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000694",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1684,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、むしろこっちの方が重要かもしれない。{br}万が一、こちらの状況をハルヒが気に入ってしまったら……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0006fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1788,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんと長門は、今後一生このままという可能性だって{br}あるのだから。……そう考えると、かなり危うい状況だな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000772",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1906,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 752,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたの懸念も{br}もっともです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000792",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1938,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 780,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "とりあえずは、涼宮さんに{br}今の状況がバレないように{br}振舞うべきでしょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0007de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2014,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 788,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。ハルヒが面白いだなんて思ったらそれで終わりだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000818",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2072,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 816,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "えぇ、そんな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@00082c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2092,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とりあえず、そういうワケだから２人とも、ハルヒに{br}バレないようにお互いの役割を交換して行動してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000896",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2198,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "差し当たっては……長門の体の朝比奈さんは本を読んで、{br}朝比奈さんの体の長門は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0008ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2282,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 840,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "普段ならお茶を配ることが自然だし、ちょっとこっちで{br}お茶用意しているから、適当に配っててくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@00094a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2378,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 856,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000956",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2390,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とりあえず、そういうワケだから２人とも、ハルヒに{br}バレないようにお互いの役割を交換して行動してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0009c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2496,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 916,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ふぇ……{br}わ、わかりました。{br}やってみます……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@0009f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2546,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 924,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハルヒがまだ来ていなかったのはラッキーでした。{br}さぁ、急いで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000a36",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2614,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1232,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みんな、居る！？{br}今日は昨日言った通り、{br}撮影だからねっ！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000a74",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2676,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（危ない、ギリギリセーフだったか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000a9c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2716,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よ、よう、よく来たなハルヒ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000aba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2746,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それにしてもなんちゅう遠慮のなさだ。{br}人の家でこうもズカズカ入ってくるとは……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000b0e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2830,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 1324,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………{br}お茶。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000b1e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2846,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 1376,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ん？　ああ、{br}ありがと、みくるちゃん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000b46",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2886,
+  "max": 126,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 1444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（早速、言われた通りに朝比奈さんの体をした長門がお茶を出す。{br}……朝比奈さんはそんな無愛想にお茶を出したりしないんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000bc4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3012,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 1548,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "（……うーんうーん……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000bde",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3038,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 1568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そして部屋の奥では、長門の体をした朝比奈さんが、{br}所在なさげに分厚い本を手に小声で唸っている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000c40",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3136,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 1576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、長門はそんな風に眉を寄せて難しい顔をして、{br}本をにらんだりはしていないんですが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000c9e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3230,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 1612,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いや、ここは本が逆さまじゃないだけまだマシだと{br}考えるべきか？　とにかく２人とも演技が下手だな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000d06",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3334,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 1684,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さてと、{br}さっそく始めましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000d2a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3370,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 1692,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえずのところ、ハルヒは気づいてないようだが……{br}朝比奈さん、それに長門、なんとか頑張ってくれよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000d98",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3480,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 1832,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402702.bin:1.0@000da8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3496,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 1872,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

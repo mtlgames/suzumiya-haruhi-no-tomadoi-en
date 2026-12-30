@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev012144.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 88,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さて、会場に来たけど……{br}あ、あの娘だ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012144.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 196,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "またお会いしましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012144.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 236,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふふーん？　前に会った時より自信がありそうな顔ね。そうこなくちゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012144.bin:1.0@000086",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 276,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あなたの踊り、楽しみです。今日はお互い頑張りましょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev012144.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 292,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ええ、望むところよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

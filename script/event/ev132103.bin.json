@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev132103.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ次は……雑踏の音をつくっておくか。{br}適当に人の声を重ねておけば大丈夫だろう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 436,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "場所の広さと、{br}そこに居る人間の数を{br}割り出す必要がある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、まあ、適当にいっぱい人が居る感じで{br}いいんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 476,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "条件がわからなければ{br}どのような音になるのか{br}シミュレートできない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000114",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 276,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "細かくこだわらなくても、{br}だいたいの雰囲気が出てればいいんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 508,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "雰囲気を決定するには{br}更に情報が必要。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@00017c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 380,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 524,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "温度や湿度、{br}密閉度や発信位置を{br}特定しなければならない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、そんなに深く考えなくてもいいんだ。{br}ざわざわざわ、っていう、軽い話し声だけで大丈夫だろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 556,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ざわざわざわ、と{br}話す人間はいない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@00023e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 574,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 572,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "話し声を録音する前に{br}まずは台本を作成する{br}必要がある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000278",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 632,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、そんなものはいらんのだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 588,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうだ。じゃあ、実際に街の音を聞きに行って、{br}それからまた考えよう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@0002e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 744,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんなら、その音を録音して加工すればいい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 788,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 620,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "けれどその音は、{br}ゲーム中の状況とは{br}まったく異なっている。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev132103.bin:1.0@000352",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 850,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ……いったいどうやって説明したらいいんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

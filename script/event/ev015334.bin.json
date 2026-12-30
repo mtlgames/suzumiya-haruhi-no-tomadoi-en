@@ -1,0 +1,241 @@
+[
+ {
+  "id": "event/ev015334.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "ID 49",
+  "flags": 73,
+  "jp": "『………』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@00000c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 12,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さっきから、桜並木を見つめているような……{br}なにか言った方がいいかな。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 20,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 148,
+  "choice": 0,
+  "jp": "春の景色が見たいね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 12,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 156,
+  "choice": 1,
+  "jp": "殺風景だね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 12,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 164,
+  "choice": 2,
+  "jp": "退屈なの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 300,
+  "speaker": "ID 49",
+  "flags": 73,
+  "jp": "『………{br}一緒に。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（一緒に見に来ようって意味なのかな。{br}そうだったら嬉しいんだけど。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@0000e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 224,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 372,
+  "speaker": "ID 49",
+  "flags": 73,
+  "jp": "『そう。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いまいち気のない返事のような……{br}的外れなこと言っちゃったかな。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 448,
+  "speaker": "ID 49",
+  "flags": 73,
+  "jp": "『………』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015334.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（答えにくい質問しちゃったかなぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

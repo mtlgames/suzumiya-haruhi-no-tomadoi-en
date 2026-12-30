@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev011151.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『さぁ、いくわよーっ！{br}この一撃で決まっちゃうかもね！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011151.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『なんなのっ！？{br}さっきまでとは全然違うっ……{br}この気迫はいったいなに！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011151.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『わかんないの？{br}気合の入り方が違ってるのよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

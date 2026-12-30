@@ -1,0 +1,574 @@
+[
+ {
+  "id": "event/ev320000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 140,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@00000a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 10,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そう言えば、みんな{br}作業の様子、写真に{br}収めてるらしいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000048",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ、急に？{br}それに、“そう言えば”って思い出すようなことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 216,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいじゃない、別に。{br}急に思い出しちゃったん{br}だから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0000c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 194,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、確かに写真を撮ったりもしたが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 276,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃ、キョン、{br}あたしたちも{br}写真を撮るわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？　なぜ急に……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 316,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "我がＳＯＳ団の活動記録を{br}後世に残すために{br}きまってるじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 348,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "この時期のあたしたちの{br}ことを知ったら、未来の{br}歴史家は泣いて喜ぶわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0001bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 444,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 356,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まあ、別の意味でお前の資料は{br}未来他色んな場所で必要とされてるかもしれないがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 408,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "とにかく、撮るわよ。{br}ほら、そっちに立って。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 804,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さあっ、いくわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000256",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 598,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もういいか……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000268",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 616,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 924,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと、まだだめよ。{br}ん～、写り悪いわね……{br}もう１枚撮るわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0002ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 684,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 976,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なに仏頂面してんの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0002cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 716,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1012,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "後世に残る写真なんだから{br}もっと楽しそうな顔{br}しなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1028,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハルヒ、お前とツーショットでへらへらしてる写真なんて{br}未来に残したくないんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1064,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほらほら、{br}バター！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000374",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 884,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "チーズだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000382",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "気がすんだのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1308,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあ、こんなところ{br}かしらね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0003b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 952,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1316,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "楽しそうだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0003cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 972,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1348,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ん？　ちょっと、{br}なに見てんのよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@0003f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1012,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1380,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "撮影終わったんだから{br}さっさと仕事に戻る！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev320000.bin:1.0@000420",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1056,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだ、今度は急に怒り出して……{br}俺、なんか悪いことしたか……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

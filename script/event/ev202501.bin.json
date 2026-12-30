@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev202501.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 128,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あれ、キョンくん。{br}……１人ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あいにくと１人です。そう言う風に言うと、{br}なんだか俺が友だちのいない寂しいヤツみたいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 180,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええっ、そ、そんな。{br}キョンくんは友だちが{br}たくさんいますよっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 196,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そんなつもりで{br}言ったわけじゃ{br}ないので……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@0000f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わかってますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@000108",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 264,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さんこそ、いつも鶴屋さんと一緒に居るのは見ますけど。{br}他に誰か一緒に帰る人はいないんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ＳＯＳ団なんて怪しい団の団員だってだけで、{br}普通の人間なら近よろうとしないだろう。それが正解だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@0001d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 464,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 264,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "友だちは他にも{br}いますけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 296,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "部活が終わった後だと、{br}みんな帰ってしまって{br}いるので……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@000230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 560,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 304,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いつも放課後めいっぱい、部室にこもってますからね。{br}じゃあ、独り者同士で一緒に帰りませんか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@00028e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 654,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 336,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@00029c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 668,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 368,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そうですね。{br}キョンくんがいいなら、{br}ご一緒させてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@0002da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 730,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺が誘ったんだから、断るわけありません。{br}送っていきますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@000318",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 792,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 416,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "途中まででいいです。{br}分かれ道まで。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev202501.bin:1.0@00033e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 830,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 460,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんと一緒なら、{br}わたしも楽しいから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

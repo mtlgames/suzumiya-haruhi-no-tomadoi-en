@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev402109.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒの資料探しもついに連続で５回目だ。{br}まぁ。そうなったのは俺の責任によるところが多いが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402109.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そのおかげで、部屋の中に所狭しと資料が配置されている。{br}ハルヒに任せたおかげだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402109.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……しかし、こんなに資料があると言うのに{br}この不満そうな顔はいったいどうしたことだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402109.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なにか、思うところがありそうだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

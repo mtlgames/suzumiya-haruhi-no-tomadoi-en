@@ -1,0 +1,640 @@
+[
+ {
+  "id": "event/ev408902.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふぁ～あ。古泉のやつが、いつもと違うことをしろなんて{br}言うから、今日はいつもより早めて出てきてみたが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……眠いなぁ。{br}まぁでも、走らないですむのはありがたいな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うん、それに久々に早く出てきたら{br}なんか朝の空気も気持ちいいもんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（確かにいつもと違う体験や出会いがあるかもしれない。{br}案外、古泉もいいことを言ってくれたかもしれん……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00015e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 350,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 176,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おはようございます。{br}珍しいですね、{br}朝にお会いするのは。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00019a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 410,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだ、お前か。おはよう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0001ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 442,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 212,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "よかったら、ご一緒{br}しませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 228,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "１人でいるより楽しい{br}登校時間になると{br}思いますよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "別にお前と話しながら登校しても{br}面白くもなんともないが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まあそうおっしゃらず。{br}そうそう、実は最近……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 312,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "面白いボードゲームを{br}見つけまして。今度{br}お相手をお願いします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どんなゲームなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0002da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 730,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 336,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ、それが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0002ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 750,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 364,
+  "speaker": "ID FB",
+  "flags": 251,
+  "jp": "おはよう、古泉くん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 408,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おはようございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00031a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "誰だ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000322",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 802,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 460,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "クラスの子ですよ。{br}ええと、{br}なんの話でしたっけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000356",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 854,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だから、ゲームの……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 496,
+  "speaker": "ID FD",
+  "flags": 253,
+  "jp": "あ、古泉くんだ！{br}おはよう！　朝から会える{br}なんて超ラッキー！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0003ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 942,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 540,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おはようございます。{br}いつも元気ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0003d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 984,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……古泉って、人気あるんだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0003fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1022,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 604,
+  "speaker": "ID FB",
+  "flags": 251,
+  "jp": "おはようございます。{br}古泉くん。{br}今日は一段と素敵ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00043a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1082,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 620,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おはようございます。{br}ありがとうございます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000468",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1128,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……なんか、だんだん腹が立ってきたぞ。{br}なんでこいつだけ女子に声をかけられるんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@0004c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1216,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、俺と登校するより、仲のいい女子と一緒に{br}登校した方がいいんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000510",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1296,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 692,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "気の合う友人と{br}一緒の方が、{br}落ち着いていいんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000548",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1352,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……誰が気が合うって？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@000560",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1376,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 728,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん、あなたです。{br}おかしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408902.bin:1.0@00058a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1418,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう思っているのはお前だけだって。{br}……やれやれ。古泉のこの調子は一生変わりそうにないな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

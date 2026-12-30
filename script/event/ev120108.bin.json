@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event/ev120108.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さん、なんだか苦労してるみたいだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうですか、朝比奈さん。大丈夫ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 672,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、大丈夫です。{br}人数が多くて、{br}ちょっと大変ですけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000094",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（相関図にはびっしりと線が引いてある。{br}これだけの関係を考えるのは確かに大変だろうな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ところで、このおじいさんと道具屋のお姉さんを{br}つなげてる線はなんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どっちも住民Ａのたぐいで、{br}キャラ設定も特に無かったような気がするのだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 392,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 728,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ああ、このお２人は{br}ですねぇ、実は生き別れの{br}親子なんですよぉ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@0001ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 458,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……はぁ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@0001d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 760,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "おじいさんだけが知ってる{br}んですけど、娘の幸せの{br}ために黙ってるんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000220",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 544,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 784,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でも影ながら娘さんを{br}支えているんですよ。{br}お得意様を紹介したり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000264",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 612,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 796,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……じゃあ、こっちの兵士とこの富豪の娘は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000290",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 656,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 820,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それはですねぇ、{br}この兵士さんが子供の頃、{br}旅行に出かけたんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@0002d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 726,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 852,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "その時、この娘さんと{br}出会って一緒に遊んだ{br}ことがあるんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000316",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 790,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 868,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "小さい頃の話だから、{br}２人とも覚えて{br}ないんですけどね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@000350",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 848,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなに頑張って全員を関係付けなくていいんだけど……{br}それを教えるのも、この苦労を踏みにじるようで気がひける）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@0003c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 962,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 884,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（どうしたもんかねぇ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev120108.bin:1.0@0003da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 986,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 916,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "でもその時買ったお揃いの{br}アクセサリーを今でも{br}大事にしててですね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

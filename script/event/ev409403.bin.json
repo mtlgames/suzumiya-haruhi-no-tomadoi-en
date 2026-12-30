@@ -1,0 +1,816 @@
+[
+ {
+  "id": "event/ev409403.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 160,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃあ、始めるけど、{br}遊びじゃないんだから、{br}ちゃんと活動するのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいわね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 200,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "はい。もちろんです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "男と２人で楽しく街を散策する趣味はないんだがな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 268,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……どうかしらね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハルヒ。それはどういう意味だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 328,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあ、いいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 344,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "古泉くん。副団長として{br}キョンをしっかり{br}監視しておいてね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 396,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ご安心ください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "じゃあ、{br}我々も行きましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 664,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "といっても、どこへ行くんだ？{br}相変わらずハルヒの指示は不明確だからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 716,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。{br}不思議を{br}探すわけですから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 748,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "とりあえず、{br}図書館にでも{br}行ってみませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "図書館か。{br}あんまり不思議そうなものがあるとも思えんが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、どうせどこに行っても一緒か。{br}なら、図書館でもいいな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 792,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ありがとうございます。{br}では、早速{br}参りましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1092,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さて、そうして図書館に到着したワケだが……{br}さっきまで一緒にいた古泉は、どこいった？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00030e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 782,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いたいた。おい、なにしてんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1160,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しーっ。{br}図書館では、{br}お静かに願います。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、すまん……{br}ん？　なにか読んでるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00038c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 908,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……“本格推理アンソロジー”って{br}つまり、ミステリーの短編集だな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0003d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 976,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1208,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ。ゲーム開発の方で{br}少々詰まって{br}しまいましたので……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00040e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1038,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1236,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "別のジャンルから{br}閃きを、と思いまして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000438",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1080,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（別のジャンルって、単にお前が好きなミステリーじゃないか。{br}ただ単に趣味で読んでるだけだろ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000496",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1174,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1276,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ミステリーを選んだのは、{br}ついでにあちらのネタも{br}考えたかったからです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0004e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1248,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あちらって、なんの事だ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0004fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1274,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1316,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ミステリーツアーですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000514",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1300,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1368,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そっちはそっちで軽視は{br}できません。涼宮さんに{br}期待されてますからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00055c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1372,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1384,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかし、適当なネタを{br}なかなか思いつかなくて{br}困っているのですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0005a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1440,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。まあ、そっちは任せる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0005c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1472,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんにせよ、次のミステリーツアーに行くためにも{br}この事件をなんとかすることが先決だけどな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@00061c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1564,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……個人的には、ツアーの{br}ネタを考えつくまで、{br}このままでいいですけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000666",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1638,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1444,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "この１ヶ月の間に{br}考えつければ、準備期間も{br}長く取れますし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0006a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1700,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おいおい、それは勘弁してくれよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0006c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1734,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1504,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……まぁ、{br}半分冗談ですけれどね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@0006ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1770,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "つまり半分本気なのかよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev409403.bin:1.0@000704",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1796,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1544,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しーっ。ここは{br}図書館なんですから{br}お静かに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

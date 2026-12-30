@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev200201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん。うららかな午後だ。{br}特になにもないというのは、こんなにも素晴らしいことなのか！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200201.bin:1.0@00005c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 92,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この平穏が乱されないことを願いつつ、{br}ひとつこの辺でウトウトすることにしよう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

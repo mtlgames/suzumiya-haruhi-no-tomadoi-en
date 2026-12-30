@@ -1,0 +1,332 @@
+[
+ {
+  "id": "event/ev142313.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "少し時間いいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@000016",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 22,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 480,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "たった今、作成した{br}音声データなのですが{br}視聴をお願いできますか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "別にかまわないが。{br}……どれどれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 656,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうです。{br}なにか感じるものなど{br}ありません？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@0000b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 184,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや？{br}ごく普通にセリフを読んでいるように聞こえるが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 740,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですか……{br}もう少しうまくいくと{br}思ったのですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 772,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "じつはその音声には一種の{br}サブリミナル効果を{br}試みましてね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 796,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "逆再生することで隠れた{br}メッセージが聞こえる{br}仕組みになっています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@0001b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 432,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "またお前はいらん仕掛けを。{br}わざわざ自分で作業の手間を増やす必要はないだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 852,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "さて、{br}それはどうでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@00021e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 542,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 876,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これはどんな仕事にも{br}言えることですが、{br}楽しみながら作業をする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 900,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これがモチベーションを{br}維持するための{br}なによりのコツですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、それはかまわないけど。作業を遅らせて{br}俺まで一緒にハルヒにどやされるハメにだけはしないでくれよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev142313.bin:1.0@00030a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 778,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 940,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん。{br}そのへんは僕も{br}心得ていますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

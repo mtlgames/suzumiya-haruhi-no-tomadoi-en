@@ -1,0 +1,530 @@
+[
+ {
+  "id": "event/ev402705.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さて、今日も１日、{br}じゃんじゃんばりばり{br}頑張るわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだそのフレーズは。{br}お前はどこぞのパチンコ屋か。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 148,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによそれ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 200,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……それにしても、{br}心配よね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 228,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みくるちゃんと{br}有希の風邪、治ってれば{br}いいんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、それは確かにな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それについては、お前がどのぐらい２人のことを{br}心配してくれたにかかってる。頼むぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 296,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ……{br}おはようございます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 348,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "みくるちゃん？{br}……なんだ、元気になった{br}みたいじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0001a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 424,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 356,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……そう、俺たちの目の前には、{br}１日ぶりの朝比奈さんの愛らしい笑顔があった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0001f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 504,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……おはようございます、朝比奈さん。{br}どうやら……元に戻ったようですね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 396,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "はい！　おかげさまで……{br}心配かけちゃって{br}すみませんでした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000282",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 642,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 424,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいのよ、別に！{br}治ってくれたんなら{br}なにも問題はないもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 452,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ありがとう{br}ございます……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0002de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 734,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺たちとハルヒの言う“治った”の意味には実は違いがあるが、{br}まぁ、そんなことはささいなことだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんの調子が元に戻って喜ばしい。{br}そこが同じなのは、間違いないんだから）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 532,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……でもこれで、早速、{br}昨日延期した{br}撮影ができそうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0003ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 974,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 600,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっ？　え、ええ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0003e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 998,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒの言葉に、{br}途端に明るかった朝比奈さんの表情に陰りがさした）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00042c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1068,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 664,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "実は、家に帰ってから{br}また新しいポーズの{br}アイデアが浮かんだの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@00046e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1134,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 692,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "衣装もね。{br}もっと良さそうなのを{br}思いついちゃったから！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう嬉しそうに話すハルヒの話を、{br}朝比奈さんは泣きそうになりながらもうんうん肯いている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000504",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1284,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 724,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まぁ、また体を入れ替えられたら元も子もないから、{br}嫌でもなるべく言う通りにしようってことなんだろうな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402705.bin:1.0@000576",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1398,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さん、大変だとは思いますが、頑張って下さい。{br}その役回りだけは、朝比奈さん以外の誰にもできませんから……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

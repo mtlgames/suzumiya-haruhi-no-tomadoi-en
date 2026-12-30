@@ -1,0 +1,530 @@
+[
+ {
+  "id": "event/ev406102.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（谷口と国木田の誘いを断った俺が、弁当ひとつ持ってひとりで{br}どこに来たかというと、それはこのところいい日の当たる中庭だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（最近忙しくて、景色を見ながらゆっくり弁当を食うなんて機会は{br}なかったからな。たまにはこういうのもいいだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0000ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 234,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 264,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0000f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 248,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000106",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 262,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 304,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もしかしてキョンくんも、{br}ここにお弁当を食べに{br}来たんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もしかしてキョンくんも、ということは、{br}朝比奈さんもそうなんですね。奇遇ながら俺もそうです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 364,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、でも本当は{br}偶然じゃないのかも{br}しれませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 392,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "この間、ここでお弁当{br}食べたいねって、一緒に{br}話していたんだもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 408,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "鉢合わせしちゃうのは{br}当たり前かもしれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 440,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "せっかくだから、{br}一緒にお弁当を{br}食べましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000280",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 640,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 448,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（願ってもいないしあわせです）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 592,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うーん、いい天気。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0002b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 620,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "やっぱり、外で食べる{br}お弁当はいつもより{br}おいしいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0002f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 752,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ、まったく。空気もきれいです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 788,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 672,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 716,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ねえ……、{br}キョンくん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00033c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 828,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 724,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（向けられた朝比奈さんの視線に、{br}俺は心臓をわしづかみにされたようになった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00038a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 906,
+  "max": 124,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんな物欲しげな瞳で見つめないで下さい。どうにかなってしまい{br}そうです。というかここは屋外で、校舎から丸見えですから！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000406",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1030,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 784,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そのたまご焼き……{br}おいしそうですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@00042e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1070,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ……{br}よろしければ差し上げましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000458",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1112,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 828,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ほんとですか！？{br}わーい、{br}ありがとう！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000482",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1154,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 856,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "お礼に、{br}鶏ささ身の梅しそ巻きを{br}あげます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@0004b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1200,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ここ１年の波乱万丈な日々にあって、{br}今日のこの一時はどこまでも穏やかに過ぎてゆく）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406102.bin:1.0@000506",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1286,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 872,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……いつもみたいにハルヒに乱入されたら台無しだからな。{br}頼むから今の時間ぐらいはこのまま最後まで行ってくれよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

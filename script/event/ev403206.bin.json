@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev403206.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんは相変わらずのやる気を見せてはいるが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403206.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さすがに苦戦してきたみたいだな……。{br}気のせいか消しゴムの消費量も増えてるみたいだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

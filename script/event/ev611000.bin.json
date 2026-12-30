@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev611000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 372,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あら、キョン。{br}あんたも働きに来たって{br}わけ？　感心ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611000.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 380,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（来ないと、後でお前になにを言われるか{br}わかったもんじゃないしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611000.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 424,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃあ、あたしの作業を{br}手伝いなさい。しっかり{br}こき使ってあげるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611000.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんとも気に食わない言い草だが、{br}断っても作業が遅れるだけだしな……やれやれ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev611000.bin:1.0@000116",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 278,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 480,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さあ、張り切って{br}いくわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

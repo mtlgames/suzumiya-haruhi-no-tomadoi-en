@@ -1,0 +1,112 @@
+[
+ {
+  "id": "event/ev020051.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 40,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それじゃあ、{br}今日のところは、これで{br}解散ということで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020051.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 48,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。{br}まあ、なにかあったら、また放課後にでも話せばいいし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020051.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 108,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それじゃあ、みなさん。{br}さようなら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020051.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 184,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕も、この辺で……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev020051.bin:1.0@0000bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 188,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、俺も帰るとするか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

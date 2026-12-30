@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev804303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "非常に良い進行状況と{br}言えますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev804303.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたに{br}手伝ってもらえて、{br}大変助かりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

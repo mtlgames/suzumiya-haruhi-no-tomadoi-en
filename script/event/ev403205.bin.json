@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev403205.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いきなりラフを描けって言われたら{br}普通は戸惑いそうなもんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403205.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんは真面目に作業に取り組んでいたな。{br}……これは俺も少しやる気を出さんといかんな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

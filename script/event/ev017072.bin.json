@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017072.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 36,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "べっ、別にほしいなんて{br}言っていませんっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017072.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "しょっ、しょうがないですから{br}もらってあげます。{br}かっ、感謝してほしいぐらいです！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

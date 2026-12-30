@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017133.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "ご苦労様。{br}今日は忙しかったでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017133.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うーん、ちょっとだけ{br}失敗しちゃいました？{br}もっとうまくやれたかも。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

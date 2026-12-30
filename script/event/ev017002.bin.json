@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev017002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 36,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もう、どうしてもっと早く{br}起こしてくれないんですかぁ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017002.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……えっ？　ホントは起こしたけど{br}あたしがまだちょっと眠り{br}足りなさそうだったからって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017002.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 100,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そんな言い訳なんかじゃ{br}ごまかされたり{br}しないんですからねっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

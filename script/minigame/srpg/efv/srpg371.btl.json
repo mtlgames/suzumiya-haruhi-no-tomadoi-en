@@ -1,0 +1,38 @@
+[
+ {
+  "id": "minigame/srpg/efv/srpg371.btl:3@000000",
+  "bank": [
+   3
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_battle",
+  "ptr": [
+   4,
+   0
+  ],
+  "jp": "「避けきれたら、{br}あなたの勝ち……ってどう？」",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/efv/srpg371.btl:3@000030",
+  "bank": [
+   3
+  ],
+  "offset": 48,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_battle",
+  "ptr": [
+   4,
+   4
+  ],
+  "jp": "「戦闘行動に影響なし」",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

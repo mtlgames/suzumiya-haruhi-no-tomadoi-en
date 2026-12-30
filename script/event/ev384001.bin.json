@@ -1,0 +1,970 @@
+[
+ {
+  "id": "event/ev384001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "次は二組に分かれて{br}台本を読んでいくわよ！{br}はい、クジ引き！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 192,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "無印です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 228,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕のには印が{br}ありますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 264,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "無印。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00006e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 110,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（つまり、無印を引けば朝比奈さんと長門と、うるさく口出しを{br}する奴もいない環境で心穏やかに放課後を過ごせるわけだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0000e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 226,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 300,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（――と、気負ってクジをひいた時ほど望んでいたのと逆の結果が{br}出がちなのは偶然なのかそれとも運命のいたずらというものか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 324,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "決まりね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000168",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 360,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 368,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "男女で分かれただけに{br}なっちゃってつまんない{br}けど、まあいいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0001aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 426,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 424,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "また一緒ですね。{br}僕たちは相性が{br}いいのかも知れません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0001e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 484,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺の今週の運勢は全星座中最悪に違いない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000210",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 528,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 592,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では、読んで{br}いきましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 560,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 652,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "にこにこして、{br}どうしたんだい？　なにか{br}いいことでもあったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000274",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 628,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 660,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ううん、なんでもない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00028c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 652,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 668,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんかね、私、あなたに巡り会えて{br}本当に幸せだなって思って――って、これおかしいだろ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0002e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 742,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 724,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえ、台本通りですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0002fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 766,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうじゃなくて、女役が混ざっているようだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 764,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "何よ、文句あるの、{br}キョン？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00034a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 842,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "文句じゃなくておかしいと言っているんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000374",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 884,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 868,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "色んな役を経験してこそ、{br}本当の演技ってものが{br}見えてくるのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0003b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 950,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 896,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "つべこべ言わずに{br}ちゃんとやりなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0003de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 990,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 968,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……だ、そうですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0003f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1012,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 976,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、俺とお前で相性が良かろうがこれはないだろ。{br}お前だって男同士でこんな台本を読むのはつらいはずだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00045c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1116,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1032,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。{br}さすがにこれは、無理が{br}あるかもしれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000498",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1176,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1064,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかし、涼宮さんが{br}ああ言う以上は、もう{br}どうしようもありません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0004dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1244,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1096,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……とりあえずここは、{br}卒なくこなして少しでも{br}早く終わりにしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000526",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1318,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……達観したような古泉の言葉に、俺は逆らいたい気もするが、{br}しかしそれによって事態がより悪化する可能性も否定できない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0005a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1440,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（仕方ない。{br}ここは耐え忍んで、なんとかやり過ごすことにするか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0005e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1510,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1128,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では、さっきの{br}続きからですね。{br}んんっ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000616",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1558,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1184,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なんだ、そんなことか。{br}それなら、僕もさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000642",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1602,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え……あなたも？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000654",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1620,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1236,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ああ。もちろん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000666",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1638,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でも……それって私だけじゃないんでしょ？{br}あなたなら親しいお友達もたくさん居るから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0006c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1728,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1276,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "確かに、僕には{br}友達がたくさん居る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0006e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1766,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1304,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "彼らと一緒に過ごす時間は{br}とても幸せなものさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000716",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1814,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1336,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……でも、君と一緒の{br}時間は、その幸せとは違う{br}特別なものなんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00075a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1882,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@00076a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1898,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1372,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……僕は君と単なる{br}友達として付き合って{br}いるんじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0007a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1958,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1404,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん、僕だけが{br}そう思ってるだけかも{br}しれないけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0007e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2020,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ねぇ。もっとはっきり言って。私のこと、{br}ただのお友達じゃないなら……なんだって思ってるの……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000848",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2120,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1440,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……君だってもう、{br}わかってるんだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@000870",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2160,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1472,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それなのに……{br}はっきり言わなきゃ{br}いけないのかな……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0008aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2218,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや、いい。むしろ言うな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0008ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2250,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1596,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "くぉらっ、{br}キョンッッッ！！！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev384001.bin:1.0@0008ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2284,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（怒鳴られようがどつかれようが、これ以上は無理だ！{br}このままじゃ、俺の精神がどうにかなっちまう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

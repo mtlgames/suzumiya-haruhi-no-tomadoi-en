@@ -1,0 +1,442 @@
+[
+ {
+  "id": "event/ev000130.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……うん、まぁこんなもんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もちろん出来はひどいもんだ。俺が“ゲーム花園”の審査員なら{br}こんなゲームには１点だってやらないだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしゲーム作りなんて知らない素人集団の１ヶ月の成果としては{br}上出来だ。一時は完成するかどうかも危うかったんだからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@00010a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 266,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。手前味噌{br}ですが、悪くない出来だと{br}思います。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000146",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 316,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ルールとかよく{br}わからないですけど……{br}綺麗でいいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 364,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 436,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね。予定とは少し{br}違ったけど、これはこれで{br}悪くないわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@0001cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 460,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（予定ってのが最初に言ってた大作ゲームのことなら、{br}１日が百倍以上長い金星で作っても時間が足りないだろうよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "後はコンピ研のと{br}差し替えるだけ{br}だけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 508,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それは明日にしましょ。{br}今日はこれで解散ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000298",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 664,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうか、そのイベントがまだ残っていたか。コンピュータ研も{br}頑張って作ってただろうに、気の毒に）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@0002fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 762,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 636,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ようやくこれで{br}終わりですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@00031a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 664,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "何事もなく終わって{br}ほっとしてますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（最後の方のハードスケジュールっぷりは、どう考えても{br}労働基準法を冒涜した作業量だったと思うがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 700,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "確かに大変でなかったとは{br}言いませんが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@0003d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 980,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 716,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さん的な異変はなにも{br}起こりませんでしたから。{br}それだけで満足ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000420",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1056,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 784,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくん、{br}今度、このゲームの操作{br}教えてくださいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@00045a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1114,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 832,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@000464",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1124,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 860,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門ですら、どこか満足しているような表情に見える。{br}だから俺もつい、安心してしまっていた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000130.bin:1.0@0004c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1218,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒが言い出した、はた迷惑なこのイベントも、{br}もうこれで終わったのだと）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

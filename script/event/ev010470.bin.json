@@ -1,0 +1,486 @@
+[
+ {
+  "id": "event/ev010470.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "でしたら、{br}まずは冥王征伐がいいんじゃないでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 56,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "他の２つに比べれば、隣の国ということで、{br}なにより近いですからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 88,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なるほど、最短コースで３つを回るワケね？{br}なかなか冴えてるじゃないの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@0000c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 196,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 104,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "いや……そんな簡単に行く相手じゃないだろ？{br}さっきの王様の説明を聞いてなかったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 140,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なんか言ってたかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 176,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "大丈夫ですよ。後で必要になるとしても、{br}僕が詳しい話を含め、知ってますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 192,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "そういやお前、吟遊詩人だったか。{br}なら、そうかもしれんが……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@0001be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 446,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 208,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "とにかく、魔王より２０００年古い時代の{br}ヤツらしいから、その分、強いような気がするぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000216",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 244,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによそれ。古けりゃ強いってんなら、{br}化石なんか最強だわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000252",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 276,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それに、もしその時代に最強だったとしても、{br}この時代にはあたしが居るもの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 292,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "お前な……。その根拠の無い自信は、{br}いったいどこから来るんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@0002de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 734,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 328,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "強いて言えば、勇者だから……かしらね。{br}ま、従者のあんたに言っても無駄だろうけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 344,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "うるせぇ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00033e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 830,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 372,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "幸い、隣国であれば、我々が魔王を倒したという{br}情報も伝わっていることでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00038e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 910,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 396,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "他の２つに比べれば、{br}きっといろいろとやりやすいと思いますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@0003ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 974,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 412,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "……なるほどな。{br}そういうことなら、まぁ構わんか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000402",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1026,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 428,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "どうせ３つのうち１つは{br}選ばなきゃならんのだろうし……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00043a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1082,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうやら、みんな納得したみたいね？{br}それじゃ、隣の国へ出発するわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000480",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1152,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ、勇者様。{br}喜んで、お供させていただきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@0004b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1202,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 584,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さ、従者キョン！　あんたは従者なんだから、{br}しっかりとあたしについてくんのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@000502",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1282,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 600,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "はぁ……ま、言って聞く連中じゃないしな。{br}しょうがねぇ、ついてってやるよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010470.bin:1.0@00054e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1358,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 616,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "ただ……俺を従者って言うな……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

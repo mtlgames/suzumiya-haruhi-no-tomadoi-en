@@ -1,0 +1,706 @@
+[
+ {
+  "id": "event/ev408502.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よう、長門。{br}……ん？　なに持ってるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 144,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "手紙。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "手紙？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 220,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたしのクラスの{br}女子から。{br}渡して、と依頼があった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　それって、つまり、{br}ラブレターを託されたってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いやぁ、どうしたものかなぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そ、それは困った事態に{br}なりましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0000fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 254,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい……なんでお前が困るんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 360,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これを知ったら{br}涼宮さんの機嫌が{br}確実に悪化します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "言ってる意味がよくわからんが、{br}なんでそうなる？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 412,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "うう……どうした{br}ものでしょう……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんか知らんが……とにかく、ハルヒの機嫌を{br}損ねるのが１番怖いってのは本当らしいな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 472,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "申し訳ありませんが、{br}中をあらためさせて{br}ください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょっと待て。{br}なんで俺へのラブレターをお前に見せなきゃならんのだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000286",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 646,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 516,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんの機嫌に{br}関わることは、世界の{br}存続の問題ですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0002c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 708,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だからって人のラブレターをあらためるのは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0002f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 756,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 576,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その娘がどの程度本気{br}なのか、手紙の内容を{br}確認しないことには……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00033a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 826,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……まあ、それは俺も気になるところではあるな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょっと待ってろ。{br}なんにせよ、もらった当人である俺が目を通すから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0003b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 948,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……可愛い文字だな。ええと、なになに……{br}“突然のお手紙、失礼します……”",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "“わたしは前から古泉くんの事を……”",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000426",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1062,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　古泉くん……！？{br}って……これ、なんだお前宛てじゃねーか！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00046c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1132,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 676,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……なんだ、{br}僕宛てでしたか。{br}心配して損しましたよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0004a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1188,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いきなりいつものペースに戻ったな、まったく。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0004d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1238,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 720,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まあ、この件に関しては{br}適当に対応して{br}おきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00050e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1294,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 728,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……こいつは……{br}ええい、悔しいというか、残念というか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@00054e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1358,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、長門。古泉宛てなら、なんで俺に渡したんだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000582",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1410,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 780,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "いつも部室にいる{br}男の人に渡してくれと{br}言われたから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0005ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1466,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 788,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はぁ……人騒がせな……{br}やれやれ、ぬか喜びして損したぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@0005f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1524,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 868,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "でもまあ、{br}今後、本当にないとも{br}限りませんがね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000628",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1576,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 896,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その時にも、{br}僕は今回と同じ対応を{br}させてもらいますから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408502.bin:1.0@000664",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1636,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 904,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺へのラブレターを検閲するって話か？{br}だから、なんでそうなるんだよ？　冗談じゃないぜ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

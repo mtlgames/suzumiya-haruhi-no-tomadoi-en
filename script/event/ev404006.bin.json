@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev404006.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺なんかのアドバイスが役にたったらしく、{br}朝比奈さんの作る曲は良い方向に向かったな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404006.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしそれでも大人しめの曲に感じたのはどうしてだ？{br}まさか最近耳掃除をサボッてたからってことは……ないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

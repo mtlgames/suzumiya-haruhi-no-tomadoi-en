@@ -1,0 +1,794 @@
+[
+ {
+  "id": "event/ev402704.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんとか……{br}今日１日はギリギリ無事に乗り切れたみたいだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 126,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし、今日が終わったところで体が元に戻るワケでもないしな。{br}お互い慣れない家に帰らなきゃならんというのも大変だろう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0000be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかも、明日からは学校だ。さらに状況は悪化する）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 224,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ねぇ、キョン。{br}あんた、気づいてた？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 252,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……って、なんだなんだ？{br}もしかしてハルヒのヤツ、気づいちまったのか……！？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00016e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 366,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "な……なにをだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 292,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによあんた、{br}もしかして気づいて{br}なかったの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 340,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今日、みくるちゃんだけ{br}じゃなくて、有希の様子も{br}ヘンじゃなかった？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0001fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 506,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 388,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "２人とも風邪気味っぽいと{br}思ったんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ？　ああ……そういうことかよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そういうことって、{br}なにあんた！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 500,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "仲間が調子悪いって時に、{br}その態度は{br}どういうこと！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 508,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、そういうことじゃなくてだな……{br}ほら、俺は朝の時にそういう話をちょっと耳にしてたんでな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000306",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 774,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 540,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうだったの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000316",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 790,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 584,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もう、そういうことなら{br}あたしにも先に言って{br}くれれば良かったのに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00035c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 860,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 612,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうすれば、最初っから、{br}撮影会は延期ってことに{br}したんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0003a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 930,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前に心配かけたくなかったんだよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0003c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 966,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 668,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そういうのを{br}水臭いっていうのよ！{br}もう、２人とも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒはそう言って、心配そうに少し離れた２人に目を向ける）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00043e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1086,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（古泉含めた３人に、いつもなら会話があるだろうところが、{br}今は３人とも無言だった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000492",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1170,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まぁ、ハルヒと俺がなんの話をしているのか、{br}気が気でならないからだと思うが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0004e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1254,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 772,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……やっぱり、{br}かなり調子悪い{br}みたいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000512",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1298,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 816,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "明日にはいつもの{br}みくるちゃんと有希に{br}戻ってるといいんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000554",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1364,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ん？　今のは、もしかして……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00057a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1402,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 852,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それにしても、風邪、{br}流行ってんのかしらね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0005a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1448,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 884,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたも{br}気をつけなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0005c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1478,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 892,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……お前もな。もしお前に倒れられたら、{br}このゲーム製作は間違いなく頓挫するだろうし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00061c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1564,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 924,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それなら安心なさい！{br}このあたしが風邪ごときに{br}かかるワケないじゃない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000666",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1638,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……まぁ、なんとかは風邪ひかないって言うしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@000696",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1686,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 976,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによそれ！{br}あたしがバカだって{br}言いたいの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0006c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1734,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 992,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "超天才のあたしに対して{br}なんて失礼なのあんたは！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0006f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1784,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "バカと天才は紙一重って言うから、となるとその場合、{br}お前は大バカと紙一重ってことになるのか。納得だ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00075e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1886,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1044,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ちょっとキョン！{br}よくもまぁ、{br}言ってくれたわね……っ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00079c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1948,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんな感じで最終的にはいつもの軽口合戦をしつつ、{br}本日の撮影会はお開きとなった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@0007f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2032,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんと長門の問題はまだ解決していないが、しかし）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402704.bin:1.0@00082a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2090,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さっきのハルヒの呟きが本心からのものなら、{br}あるいは明日の朝には……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,241 @@
+[
+ {
+  "id": "event/ev015532.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『そういえば、うっとこの爺さんが{br}ここに本を寄贈してたっけ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 164,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『どこかに、鶴屋家寄贈って{br}ハンコ押した本があるはずだよっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 22,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 172,
+  "choice": 0,
+  "jp": "その本を探してみよう",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@000096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 150,
+  "max": 18,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 180,
+  "choice": 1,
+  "jp": "どんな本だった？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 14,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 188,
+  "choice": 2,
+  "jp": "それ、本当？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@0000b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 182,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 328,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『わお、それ面白そうだねっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 360,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『よしっ、どっちが先に見つけるか競争だっ。{br}それーっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@000110",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 272,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 420,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『あんま覚えてないなあっ。{br}読んだわけでもなかったしさっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@00014e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 334,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 464,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『でも相当にかび臭い本だったよっ。{br}匂いで探せちゃうかもね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 524,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『こんな話で嘘ついても{br}意味ないんじゃないっかなっ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015532.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 556,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『でもま、信じないならそれでもいいっさ。{br}その程度の話だよっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev333000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 124,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うーん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@00000e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 14,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "どうかしたのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さっき、{br}背景資料集めに{br}中庭に行ったでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、お前がなんか欠けてるっていうから{br}その後もうろうろと歩き回らされたワケだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よくよく考えてみりゃ、イラスト集とか、どっさり{br}用意してるだろ？　それを参考にすりゃいいじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@00010a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 266,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 236,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いくら資料を見ても、{br}意外にぴんとくるものが{br}ないのよねー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 264,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "中庭のもそう。{br}色々写真とか撮って{br}みたりはしたけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@000184",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 388,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 308,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうよ！{br}そういうことだわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 352,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "要するに、本物にまさる{br}資料はないってこと。{br}イラストや写真じゃダメ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@0001ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 494,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 384,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "背景を描くには、本物の{br}部屋とか、本物の風景を{br}見る必要があるのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@000234",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 564,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういうもんかねぇ。もし背景が火星の表面とか{br}だったらどーすんだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@00027a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 634,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 448,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そのためにも宇宙人や{br}未来人や超能力者と{br}友だちになりたいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev333000.bin:1.0@0002bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 700,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（火星の風景を見せろなんて言われても、朝比奈さんや{br}古泉には無理だろ。長門ならわからんが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

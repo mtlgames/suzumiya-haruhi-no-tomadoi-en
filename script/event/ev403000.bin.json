@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev403000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 128,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……ふぅ。大変でしたけど、{br}なんとか写真が{br}撮れましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403000.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 156,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うん、たくさん{br}撮れてます。{br}これなら充分ですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403000.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええ。俺もそう思います。{br}……苦労した甲斐がありましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev017003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 36,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "もう、パパってばいつもいつも{br}だらしなくしてばっかりですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017003.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そんなパパに、あたしみたいな{br}ちゃんとした娘が居ること、{br}もっと感謝して下さい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017003.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 84,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……あっ、だ、だからって、{br}嫌いだとか恥ずかしいとか{br}そんなこと言ってないですからね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

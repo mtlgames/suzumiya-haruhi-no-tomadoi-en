@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev011450.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『残念ながら、{br}現状はこちらの方が不利です。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011450.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『よくわかってるじゃない？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011450.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『ですが、諦めませんよ。{br}諦めることさえしなければ、{br}必ず勝機はありますから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011450.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……どうやら、{br}なにもわかっていないようね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

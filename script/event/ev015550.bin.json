@@ -1,0 +1,682 @@
+[
+ {
+  "id": "event/ev015550.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（やれやれ、今日も疲れたぁ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あれ？{br}校門のところにいるのは……鶴屋さん？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 204,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『あれっ？　キミも今帰りなわけ？{br}うっわー、偶然ーっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00008e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 142,
+  "max": 20,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 212,
+  "choice": 0,
+  "jp": "一緒に帰ろうと誘う",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0000a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 162,
+  "max": 12,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 220,
+  "choice": 1,
+  "jp": "１人で帰る",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 468,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『もっちろんＯＫに決まってるよっ。{br}さあ、帰ろ帰ろっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 476,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『それじゃ、行こっか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 652,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『そういえばキミって、{br}うっとこの伝説は知ってるかな？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 660,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『伝説？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000148",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 328,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 704,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『よくある学校の七不思議だよっ。{br}あとの６つは知らないけどねっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 728,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『卒業式に、伝説の部室で告白した２人は{br}永遠に結ばれるんだってさっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『伝説の……部室？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0001ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 490,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 764,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『なんかミステリーな感じだよねっ。{br}あれっ、オカルトかなっ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 796,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『伝説の部室の場所？{br}それはあたしも知らないのさっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 824,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『まあ、そんな簡単にわかったら{br}七不思議にゃなんないしねっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0002a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 674,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（伝説の部室かぁ……ロマンチックな話だけど、{br}本当にそんなことあるのかな？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0002f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 752,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 888,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『もっちろんＯＫに決まってるよっ。{br}さあ、帰ろ帰ろっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00032a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 810,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 896,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『それじゃ、行こっか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000344",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 836,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1068,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『なんとっ、ビッグニュース！{br}伝説の部室の場所がわかったよん。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000386",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 902,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1100,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『それが文芸部だってさ！{br}うんうん、そうだったのかー。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0003c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 960,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1128,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『ガセネタかもだけど、{br}なんだか面白そうだよねーっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0003f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1016,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（伝説の部室かぁ。{br}もし本当なら気になるけど……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00042c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1068,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でも告白されるような相手はいないしなぁ。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00045a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1114,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1200,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『もっちろんＯＫに決まってるよっ。{br}さあ、帰ろ帰ろっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000494",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1172,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『それじゃ、行こっか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0004ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1198,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（鶴屋さんと一緒に楽しく下校した）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@0004d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1234,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1368,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『ややっ、ゴメン！{br}今日は快速超特急で帰らなきゃダメなんだ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000512",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1298,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1392,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『キミとの逢瀬はまた今度だねっ。{br}じゃあ、バイバイッ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00054c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1356,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あーあ、今日は１人で寂しく帰るか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@000576",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1398,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1444,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『それじゃあ、またっ。{br}バイバイッ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015550.bin:1.0@00059e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1438,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（さて、１人でのんびり帰ろうかな。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

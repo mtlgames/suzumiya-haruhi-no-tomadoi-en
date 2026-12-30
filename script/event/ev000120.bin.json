@@ -1,0 +1,288 @@
+[
+ {
+  "id": "event/ev000120.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 164,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほら、みくるちゃん。{br}手が止まってるわよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 232,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "有希、この部分{br}ちょっと説明が{br}欲しいんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 316,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "古泉くん、あと{br}これとこれとこれ{br}やっといてね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@000090",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 144,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 392,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっとキョン！{br}こんなんじゃ全然ダメ！{br}やり直し！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 896,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……４時１２分。{br}全プログラム・データを{br}ＦＩＸする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@0000fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 254,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 912,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これで、{br}このゲームは完成。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 960,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "お、終わったん{br}ですか……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1008,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そのようですね。コンテ{br}ストの締め切りも考えれば{br}ここがリミットでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1024,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "…………やれやれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@00019a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 410,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1072,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さあ、それじゃテスト{br}プレイするわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1116,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほらキョン、早く！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@0001d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……４週間にわたる強制労働が終わったんだ、{br}少しは感慨にふけらせてほしいもんだが。大体なんで俺なんだよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000120.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（と、普通なら文句を言うとこだが、今回はやめておいた。{br}今までの苦労の結果を、やっぱり確かめてみたくはあったからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

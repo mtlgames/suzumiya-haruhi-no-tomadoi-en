@@ -1,0 +1,640 @@
+[
+ {
+  "id": "event/ev401002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さてと、部室に行くか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00001c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 28,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "おーい、キョン！{br}ワリィ、今日の掃除当番{br}代わってくれ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだ？　藪から棒に。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 196,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "今度、お前好みの{br}マンガ貸してやるからさ。{br}じゃ、頼んだぜ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 204,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、俺は引き受けるとはまだ一言も……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 236,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "いやぁ、引き受けて{br}くれるか。ワリィな！{br}じゃ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "んな、一方的な……当然、無視だ。{br}さて、部室へ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000142",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 322,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 428,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ダメじゃないの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 484,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんた掃除当番{br}代わったんでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000178",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 376,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "代わってねぇよ。{br}谷口が勝手にそう思ってるだけだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0001ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 428,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 536,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そしたら、誰があたしと{br}掃除するのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まさか、あたし１人に{br}やらせる気なわけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0001fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 510,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前も当番だったのか。{br}やれやれ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000226",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 550,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 728,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さぁ、チャッチャカ{br}すませるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 756,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええと、ほうき、ほうきと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 800,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なにしてんのよ。{br}そのほうきはあたしが{br}使うの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00029c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 668,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ、そっちのモップを……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0002bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 700,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 884,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それもあたしが{br}使うの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0002d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 726,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 892,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……おい、ワケがわからんぞ。なら俺はなにをするんだ？{br}というか、俺を引き留めた意味がないだろうが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00033c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 828,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 936,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……じゃあ、{br}こっちはいいから、{br}ちり取り持ってきて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000374",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 884,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 944,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……はいはい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000384",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 900,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1044,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よっと。だいぶゴミが溜まってるな……{br}捨ててくるか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1128,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あっ、それは今{br}あたしがやろうと{br}思ってたのに！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0003ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1004,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……俺は、望まないながらも押し付けられた仕事を{br}真面目にやろうとしているだけなんだが？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000444",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1092,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1180,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なら正規の当番である{br}あたしの言う通りに{br}しなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@00047c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1148,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……もしかして、ハルヒなりに、本来掃除当番でない俺を{br}気づかってるつもりなのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@0004d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1234,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、なんかまったくかみ合ってない気もするが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000508",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1288,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1228,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "……仲いいね。{br}あの２人……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401002.bin:1.0@000528",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1320,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……しかも余計な誤解を招いてしまっただけのような気もするぞ。{br}ええい、こんな掃除当番はとっとと終わらせてしまおう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

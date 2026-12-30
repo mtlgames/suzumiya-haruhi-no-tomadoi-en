@@ -1,0 +1,750 @@
+[
+ {
+  "id": "event/ev325001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 128,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ん～。{br}なんかしっくり{br}こないわねぇ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうだわ、キョン！{br}ちょっとキャラの絵の{br}作成に協力して。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00006c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 108,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは構わんが……{br}具体的になにをすればいいんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 200,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キャラを描く参考に、{br}ポーズを取って{br}欲しいのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なんだ、そんなことか。要するにモデルをやれってことだな。{br}で、どんなポーズだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000124",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 292,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 260,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うん、足はすこし広げて{br}右手を突きだして。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000150",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 336,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 300,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "違う違う！{br}もっと迫力のある{br}感じに……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000186",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 390,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "迫力ねぇ……。じゃあ、こうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 340,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "顔だけ迫力出そうとして{br}どーすんのよ？{br}問題はポーズでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0001e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 484,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 348,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちゃんと言われた通りのポーズやってるだろ？{br}違うなら、どう違うのか具体的に指示してくれよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 400,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あーもう……{br}だからぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00025e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 606,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 984,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "右腕はもっとこう！{br}左腕はこうよ。{br}で、首はこっち向き。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000298",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 664,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1012,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だいたいあんたは{br}腰が入ってないの。{br}だから迫力ないんだわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0002d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 726,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1040,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "う……そんな手取り足取りやらなくても、{br}言えばわかると思うんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00031e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1068,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "言ってもわかんないから{br}こうしてるんでしょうが！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000350",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 848,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1104,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいからもっと、{br}体の力を抜きなさい。{br}やりづらいじゃないの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000390",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 912,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1152,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……腰はこれぐらい{br}落として、さらに重心を{br}もっと低くする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0003ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 974,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1180,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほら、こうすると{br}武道の達人っぽい、迫力の{br}あるポーズになるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000410",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1040,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1408,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "きゃっ、なに！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000422",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1058,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "誰だ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00042a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1066,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1664,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "いやぁ、すごいところに{br}来ちゃったね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000452",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1106,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "国木田？！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00045e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1118,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "な、なにしにきやがった？{br}というか、ノックぐらいしろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000496",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1174,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1712,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "ノックなら何回もしたよ。{br}でも返事が無かった{br}もんだからさ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0004d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1236,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1728,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "それになにしにって、{br}借りてたカメラ返しに{br}来ただけなんだけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000516",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1302,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そのカメラで今のを撮ったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000536",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1334,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1800,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "うん、決定的瞬間を{br}バッチリ。{br}いやぁ、仲いいねぇ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00056c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1388,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1840,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "別に仲よくなんか{br}ないわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@00058a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1418,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1856,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まったく、{br}ヘンな写真撮らないで{br}欲しいわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0005b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1464,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1896,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "そうかな？{br}いい写真だと{br}思うんだけどなあ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@0005e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1510,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1912,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "ま、いっか。とにかく、{br}カメラは返したから。{br}それじゃ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000620",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1568,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1984,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……キョン、わかってると{br}思うけど、今の写真、{br}さっさと消しなさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev325001.bin:1.0@000668",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1640,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "言われるまでもなく同感だ。{br}谷口あたりに見られないうちにすぐ処分しとこう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

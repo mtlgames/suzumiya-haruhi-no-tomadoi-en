@@ -1,0 +1,2396 @@
+[
+ {
+  "id": "memorycard/mc_dialog.bin:2@000000",
+  "bank": [
+   2
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   0
+  ],
+  "jp": "メモリーカード（ＰＳ２）にアクセス中です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00002a",
+  "bank": [
+   2
+  ],
+  "offset": 42,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   4
+  ],
+  "jp": "メモリーカード（ＰＳ２）を抜かずにお待ちください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00005c",
+  "bank": [
+   2
+  ],
+  "offset": 92,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   8
+  ],
+  "jp": "メモリーカード（ＰＳ２）をフォーマットしています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00008e",
+  "bank": [
+   2
+  ],
+  "offset": 142,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   12
+  ],
+  "jp": "メモリーカード（ＰＳ２）を抜かずにお待ちください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0000c0",
+  "bank": [
+   2
+  ],
+  "offset": 192,
+  "max": 26,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   16
+  ],
+  "jp": "データをセーブしています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0000da",
+  "bank": [
+   2
+  ],
+  "offset": 218,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   20
+  ],
+  "jp": "メモリーカード（ＰＳ２）を抜かずにお待ちください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00010c",
+  "bank": [
+   2
+  ],
+  "offset": 268,
+  "max": 26,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   24
+  ],
+  "jp": "データをロードしています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000126",
+  "bank": [
+   2
+  ],
+  "offset": 294,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   28
+  ],
+  "jp": "メモリーカード（ＰＳ２）を抜かずにお待ちください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000158",
+  "bank": [
+   2
+  ],
+  "offset": 344,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   32
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00015c",
+  "bank": [
+   2
+  ],
+  "offset": 348,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   36
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000160",
+  "bank": [
+   2
+  ],
+  "offset": 352,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000164",
+  "bank": [
+   2
+  ],
+  "offset": 356,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   44
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000168",
+  "bank": [
+   2
+  ],
+  "offset": 360,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   48
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00016c",
+  "bank": [
+   2
+  ],
+  "offset": 364,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   52
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000170",
+  "bank": [
+   2
+  ],
+  "offset": 368,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   56
+  ],
+  "jp": "メモリーカード（ＰＳ２）がＭＥＭＯＲＹ　ＣＡＲＤ差込口１に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0001ac",
+  "bank": [
+   2
+  ],
+  "offset": 428,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   60
+  ],
+  "jp": "接続されていません　このゲームのデータセーブには２５６ＫＢ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0001e8",
+  "bank": [
+   2
+  ],
+  "offset": 488,
+  "max": 56,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   64
+  ],
+  "jp": "以上の空き容量を持つメモリーカード（ＰＳ２）が必要です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000220",
+  "bank": [
+   2
+  ],
+  "offset": 544,
+  "max": 42,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   68
+  ],
+  "jp": "このままゲームを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00024a",
+  "bank": [
+   2
+  ],
+  "offset": 586,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   72
+  ],
+  "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口１に接続されている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00027a",
+  "bank": [
+   2
+  ],
+  "offset": 634,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   76
+  ],
+  "jp": "メモリーカード（ＰＳ２）にこのゲームのデータセーブに必要な",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0002b6",
+  "bank": [
+   2
+  ],
+  "offset": 694,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   80
+  ],
+  "jp": "２５６ＫＢ以上の空き容量がありません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0002dc",
+  "bank": [
+   2
+  ],
+  "offset": 732,
+  "max": 42,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   84
+  ],
+  "jp": "このままゲームを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000306",
+  "bank": [
+   2
+  ],
+  "offset": 774,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   88
+  ],
+  "jp": "メモリーカード（ＰＳ２）からのデータロードに失敗しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000340",
+  "bank": [
+   2
+  ],
+  "offset": 832,
+  "max": 42,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   92
+  ],
+  "jp": "このままゲームを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00036a",
+  "bank": [
+   2
+  ],
+  "offset": 874,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   96
+  ],
+  "jp": "メモリーカード（ＰＳ２）にセーブされている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000396",
+  "bank": [
+   2
+  ],
+  "offset": 918,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   100
+  ],
+  "jp": "このゲームのデータが破損しています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0003ba",
+  "bank": [
+   2
+  ],
+  "offset": 954,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   104
+  ],
+  "jp": "破損データを本体ブラウザ画面にて削除した上での",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0003ea",
+  "bank": [
+   2
+  ],
+  "offset": 1002,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   108
+  ],
+  "jp": "ゲームプレイをお勧めいたします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00040a",
+  "bank": [
+   2
+  ],
+  "offset": 1034,
+  "max": 42,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   112
+  ],
+  "jp": "このままゲームを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000434",
+  "bank": [
+   2
+  ],
+  "offset": 1076,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   116
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000438",
+  "bank": [
+   2
+  ],
+  "offset": 1080,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   120
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00043c",
+  "bank": [
+   2
+  ],
+  "offset": 1084,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   124
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000440",
+  "bank": [
+   2
+  ],
+  "offset": 1088,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   128
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000444",
+  "bank": [
+   2
+  ],
+  "offset": 1092,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   132
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000448",
+  "bank": [
+   2
+  ],
+  "offset": 1096,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   136
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00044c",
+  "bank": [
+   2
+  ],
+  "offset": 1100,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   140
+  ],
+  "jp": "メモリーカード（ＰＳ２）がＭＥＭＯＲＹ　ＣＡＲＤ差込口１に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000488",
+  "bank": [
+   2
+  ],
+  "offset": 1160,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   144
+  ],
+  "jp": "接続されていません　このゲームのデータセーブには２５６ＫＢ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0004c4",
+  "bank": [
+   2
+  ],
+  "offset": 1220,
+  "max": 56,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   148
+  ],
+  "jp": "以上の空き容量を持つメモリーカード（ＰＳ２）が必要です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0004fc",
+  "bank": [
+   2
+  ],
+  "offset": 1276,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   152
+  ],
+  "jp": "このままセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00052a",
+  "bank": [
+   2
+  ],
+  "offset": 1322,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   156
+  ],
+  "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口１に接続されている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00055a",
+  "bank": [
+   2
+  ],
+  "offset": 1370,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   160
+  ],
+  "jp": "メモリーカード（ＰＳ２）にこのゲームのデータセーブに必要な",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000596",
+  "bank": [
+   2
+  ],
+  "offset": 1430,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   164
+  ],
+  "jp": "２５６ＫＢ以上の空き容量がありません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0005bc",
+  "bank": [
+   2
+  ],
+  "offset": 1468,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   168
+  ],
+  "jp": "このままセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0005ea",
+  "bank": [
+   2
+  ],
+  "offset": 1514,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   172
+  ],
+  "jp": "メモリーカード（ＰＳ２）からのデータロードに失敗しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000624",
+  "bank": [
+   2
+  ],
+  "offset": 1572,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   176
+  ],
+  "jp": "このままセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000652",
+  "bank": [
+   2
+  ],
+  "offset": 1618,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   180
+  ],
+  "jp": "メモリーカード（ＰＳ２）にセーブされている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00067e",
+  "bank": [
+   2
+  ],
+  "offset": 1662,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   184
+  ],
+  "jp": "このゲームのデータが破損しています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0006a2",
+  "bank": [
+   2
+  ],
+  "offset": 1698,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   188
+  ],
+  "jp": "破損データを本体ブラウザ画面にて削除した上での",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0006d2",
+  "bank": [
+   2
+  ],
+  "offset": 1746,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   192
+  ],
+  "jp": "ゲームプレイをお勧めいたします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0006f2",
+  "bank": [
+   2
+  ],
+  "offset": 1778,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   196
+  ],
+  "jp": "このままセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000720",
+  "bank": [
+   2
+  ],
+  "offset": 1824,
+  "max": 54,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   200
+  ],
+  "jp": "メモリーカード（ＰＳ２）がフォーマットされていません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000756",
+  "bank": [
+   2
+  ],
+  "offset": 1878,
+  "max": 52,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   204
+  ],
+  "jp": "フォーマットを行いセーブを続行してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00078a",
+  "bank": [
+   2
+  ],
+  "offset": 1930,
+  "max": 28,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   208
+  ],
+  "jp": "このファイルにセーブします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0007a6",
+  "bank": [
+   2
+  ],
+  "offset": 1958,
+  "max": 18,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   212
+  ],
+  "jp": "よろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0007b8",
+  "bank": [
+   2
+  ],
+  "offset": 1976,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   216
+  ],
+  "jp": "このファイルに上書きしてセーブします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0007de",
+  "bank": [
+   2
+  ],
+  "offset": 2014,
+  "max": 18,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   220
+  ],
+  "jp": "よろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0007f0",
+  "bank": [
+   2
+  ],
+  "offset": 2032,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   224
+  ],
+  "jp": "セーブが終了しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000806",
+  "bank": [
+   2
+  ],
+  "offset": 2054,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   228
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00080a",
+  "bank": [
+   2
+  ],
+  "offset": 2058,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   232
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00080e",
+  "bank": [
+   2
+  ],
+  "offset": 2062,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   236
+  ],
+  "jp": "メモリーカード（ＰＳ２）がＭＥＭＯＲＹ　ＣＡＲＤ差込口１に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00084a",
+  "bank": [
+   2
+  ],
+  "offset": 2122,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   240
+  ],
+  "jp": "接続されていません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00085e",
+  "bank": [
+   2
+  ],
+  "offset": 2142,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   244
+  ],
+  "jp": "このままロード処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00088c",
+  "bank": [
+   2
+  ],
+  "offset": 2188,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   248
+  ],
+  "jp": "メモリーカード（ＰＳ２）からのデータロードに失敗しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0008c6",
+  "bank": [
+   2
+  ],
+  "offset": 2246,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   252
+  ],
+  "jp": "このままロード処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0008f4",
+  "bank": [
+   2
+  ],
+  "offset": 2292,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   256
+  ],
+  "jp": "メモリーカード（ＰＳ２）にセーブされている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000920",
+  "bank": [
+   2
+  ],
+  "offset": 2336,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   260
+  ],
+  "jp": "このゲームのデータが破損しています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000944",
+  "bank": [
+   2
+  ],
+  "offset": 2372,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   264
+  ],
+  "jp": "破損データを本体ブラウザ画面にて削除した上での",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000974",
+  "bank": [
+   2
+  ],
+  "offset": 2420,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   268
+  ],
+  "jp": "ゲームプレイをお勧めいたします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000994",
+  "bank": [
+   2
+  ],
+  "offset": 2452,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   272
+  ],
+  "jp": "このままロード処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0009c2",
+  "bank": [
+   2
+  ],
+  "offset": 2498,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   276
+  ],
+  "jp": "メモリーカード（ＰＳ２）にこのゲームのデータがありません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0009fc",
+  "bank": [
+   2
+  ],
+  "offset": 2556,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   280
+  ],
+  "jp": "このままロード処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a2a",
+  "bank": [
+   2
+  ],
+  "offset": 2602,
+  "max": 28,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   284
+  ],
+  "jp": "このファイルをロードします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a46",
+  "bank": [
+   2
+  ],
+  "offset": 2630,
+  "max": 18,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   288
+  ],
+  "jp": "よろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a58",
+  "bank": [
+   2
+  ],
+  "offset": 2648,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   292
+  ],
+  "jp": "ロードが終了しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a6e",
+  "bank": [
+   2
+  ],
+  "offset": 2670,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   296
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a72",
+  "bank": [
+   2
+  ],
+  "offset": 2674,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   300
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a76",
+  "bank": [
+   2
+  ],
+  "offset": 2678,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   304
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a7a",
+  "bank": [
+   2
+  ],
+  "offset": 2682,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   308
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000a7e",
+  "bank": [
+   2
+  ],
+  "offset": 2686,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   312
+  ],
+  "jp": "メモリーカード（ＰＳ２）がＭＥＭＯＲＹ　ＣＡＲＤ差込口１に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000aba",
+  "bank": [
+   2
+  ],
+  "offset": 2746,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   316
+  ],
+  "jp": "接続されていません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000ace",
+  "bank": [
+   2
+  ],
+  "offset": 2766,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   320
+  ],
+  "jp": "データをロードしないでギャラリーを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000b0a",
+  "bank": [
+   2
+  ],
+  "offset": 2826,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   324
+  ],
+  "jp": "メモリーカード（ＰＳ２）からのデータロードに失敗しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000b44",
+  "bank": [
+   2
+  ],
+  "offset": 2884,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   328
+  ],
+  "jp": "データをロードしないでギャラリーを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000b80",
+  "bank": [
+   2
+  ],
+  "offset": 2944,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   332
+  ],
+  "jp": "メモリーカード（ＰＳ２）にセーブされている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000bac",
+  "bank": [
+   2
+  ],
+  "offset": 2988,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   336
+  ],
+  "jp": "このゲームのデータが破損しています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000bd0",
+  "bank": [
+   2
+  ],
+  "offset": 3024,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   340
+  ],
+  "jp": "破損データを本体ブラウザ画面にて削除した上での",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000c00",
+  "bank": [
+   2
+  ],
+  "offset": 3072,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   344
+  ],
+  "jp": "ゲームプレイをお勧めいたします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000c20",
+  "bank": [
+   2
+  ],
+  "offset": 3104,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   348
+  ],
+  "jp": "データをロードしないでギャラリーを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000c5c",
+  "bank": [
+   2
+  ],
+  "offset": 3164,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   352
+  ],
+  "jp": "メモリーカード（ＰＳ２）にこのゲームのデータがありません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000c96",
+  "bank": [
+   2
+  ],
+  "offset": 3222,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   356
+  ],
+  "jp": "データをロードしないでギャラリーを開始してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000cd2",
+  "bank": [
+   2
+  ],
+  "offset": 3282,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   360
+  ],
+  "jp": "メモリーカード（ＰＳ２）にセーブされている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000cfe",
+  "bank": [
+   2
+  ],
+  "offset": 3326,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   364
+  ],
+  "jp": "ギャラリーデータをロードしました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d20",
+  "bank": [
+   2
+  ],
+  "offset": 3360,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   368
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d24",
+  "bank": [
+   2
+  ],
+  "offset": 3364,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   372
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d28",
+  "bank": [
+   2
+  ],
+  "offset": 3368,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   376
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d2c",
+  "bank": [
+   2
+  ],
+  "offset": 3372,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   380
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d30",
+  "bank": [
+   2
+  ],
+  "offset": 3376,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   384
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d34",
+  "bank": [
+   2
+  ],
+  "offset": 3380,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   388
+  ],
+  "jp": "メモリーカード（ＰＳ２）に今回のクリアデータをセーブします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d70",
+  "bank": [
+   2
+  ],
+  "offset": 3440,
+  "max": 18,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   392
+  ],
+  "jp": "よろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000d82",
+  "bank": [
+   2
+  ],
+  "offset": 3458,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   396
+  ],
+  "jp": "メモリーカード（ＰＳ２）がＭＥＭＯＲＹ　ＣＡＲＤ差込口１に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000dbe",
+  "bank": [
+   2
+  ],
+  "offset": 3518,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   400
+  ],
+  "jp": "接続されていません　このゲームのデータセーブには２５６ＫＢ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000dfa",
+  "bank": [
+   2
+  ],
+  "offset": 3578,
+  "max": 56,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   404
+  ],
+  "jp": "以上の空き容量を持つメモリーカード（ＰＳ２）が必要です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000e32",
+  "bank": [
+   2
+  ],
+  "offset": 3634,
+  "max": 52,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   408
+  ],
+  "jp": "クリアデータのセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000e66",
+  "bank": [
+   2
+  ],
+  "offset": 3686,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   412
+  ],
+  "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口１に接続されている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000e96",
+  "bank": [
+   2
+  ],
+  "offset": 3734,
+  "max": 60,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   416
+  ],
+  "jp": "メモリーカード（ＰＳ２）にこのゲームのデータセーブに必要な",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000ed2",
+  "bank": [
+   2
+  ],
+  "offset": 3794,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   420
+  ],
+  "jp": "２５６ＫＢ以上の空き容量がありません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000ef8",
+  "bank": [
+   2
+  ],
+  "offset": 3832,
+  "max": 52,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   424
+  ],
+  "jp": "クリアデータのセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000f2c",
+  "bank": [
+   2
+  ],
+  "offset": 3884,
+  "max": 56,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   428
+  ],
+  "jp": "メモリーカード（ＰＳ２）へのデータセーブに失敗しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000f64",
+  "bank": [
+   2
+  ],
+  "offset": 3940,
+  "max": 52,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   432
+  ],
+  "jp": "クリアデータのセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000f98",
+  "bank": [
+   2
+  ],
+  "offset": 3992,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   436
+  ],
+  "jp": "メモリーカード（ＰＳ２）にセーブされている",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000fc4",
+  "bank": [
+   2
+  ],
+  "offset": 4036,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   440
+  ],
+  "jp": "このゲームのデータが破損しています",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@000fe8",
+  "bank": [
+   2
+  ],
+  "offset": 4072,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   444
+  ],
+  "jp": "破損データを本体ブラウザ画面にて削除した上での",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001018",
+  "bank": [
+   2
+  ],
+  "offset": 4120,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   448
+  ],
+  "jp": "ゲームプレイをお勧めいたします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001038",
+  "bank": [
+   2
+  ],
+  "offset": 4152,
+  "max": 52,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   452
+  ],
+  "jp": "クリアデータのセーブ処理を終了してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00106c",
+  "bank": [
+   2
+  ],
+  "offset": 4204,
+  "max": 54,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   456
+  ],
+  "jp": "メモリーカード（ＰＳ２）がフォーマットされていません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0010a2",
+  "bank": [
+   2
+  ],
+  "offset": 4258,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   460
+  ],
+  "jp": "メモリーカード（ＰＳ２）のフォーマットを行い",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0010d0",
+  "bank": [
+   2
+  ],
+  "offset": 4304,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   464
+  ],
+  "jp": "クリアデータのセーブを続行してよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001100",
+  "bank": [
+   2
+  ],
+  "offset": 4352,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   468
+  ],
+  "jp": "クリアデータのセーブが終了しました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001124",
+  "bank": [
+   2
+  ],
+  "offset": 4388,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   472
+  ],
+  "jp": "クリアデータのセーブを行わずにタイトルに戻ります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001156",
+  "bank": [
+   2
+  ],
+  "offset": 4438,
+  "max": 18,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   476
+  ],
+  "jp": "よろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001168",
+  "bank": [
+   2
+  ],
+  "offset": 4456,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   480
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@00116c",
+  "bank": [
+   2
+  ],
+  "offset": 4460,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   484
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001170",
+  "bank": [
+   2
+  ],
+  "offset": 4464,
+  "max": 36,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   488
+  ],
+  "jp": "ゲームデータのセーブをしていません",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@001194",
+  "bank": [
+   2
+  ],
+  "offset": 4500,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   492
+  ],
+  "jp": "このままゲームを進行させてよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011c0",
+  "bank": [
+   2
+  ],
+  "offset": 4544,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   496
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011c4",
+  "bank": [
+   2
+  ],
+  "offset": 4548,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   500
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011c8",
+  "bank": [
+   2
+  ],
+  "offset": 4552,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   504
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011cc",
+  "bank": [
+   2
+  ],
+  "offset": 4556,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   508
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011d0",
+  "bank": [
+   2
+  ],
+  "offset": 4560,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   512
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011d4",
+  "bank": [
+   2
+  ],
+  "offset": 4564,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   516
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011d8",
+  "bank": [
+   2
+  ],
+  "offset": 4568,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   520
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011dc",
+  "bank": [
+   2
+  ],
+  "offset": 4572,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   524
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "memorycard/mc_dialog.bin:2@0011e0",
+  "bank": [
+   2
+  ],
+  "offset": 4576,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mc_dialog",
+  "ptr": [
+   3,
+   528
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ }
+]

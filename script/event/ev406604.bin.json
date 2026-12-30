@@ -1,0 +1,926 @@
+[
+ {
+  "id": "event/ev406604.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いい、遊びじゃないのよ。{br}必ず１つ以上、不思議な{br}ものを見つけてくること！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00004c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 76,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 280,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では、またここで{br}落ち合いましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "といっても、どこへ行けば不思議なんて落ちてるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 472,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（宇宙人ならここにもいるが、もちろんハルヒにそのことを{br}伝えるワケにもいかないので候補からは外そう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000116",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 278,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 500,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "とりあえずは、商店街や図書館、並木道、公園あたりに{br}行けるだろうが……長門はどうしたい？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 516,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}任せる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000182",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 386,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。じゃあ、適当にどこかをぶらつくとするか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0001b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 440,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さてと……やっぱり不思議は転がってないみたいだが……{br}次はどうする？　図書館にでも行くか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 692,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}ウェディングドレス。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000232",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 562,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 700,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "えっ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00023a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 570,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 744,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ウェディングドレスの{br}着用を希望する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "えーっと……ああ、例の“無料試着”の話だな。{br}確かに、ここからなら店も近いが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0002b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 694,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういや、長門が描いてるイベント絵のために、{br}資料が欲しいんだったよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 776,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（急に“ウェディングドレス”だなんて言い出すから、{br}正直、少し焦ったぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000356",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 854,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ともあれ、それじゃ朝比奈さんに教えてもらった店に{br}言ってみるか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ほう……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0003a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 934,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こうしてキレイに着飾った姿を見ると、{br}やっぱり長門も女の子なんだなって、気づかされる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それも、並みの女の子じゃない。極上の女の子だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000432",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1074,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1424,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あー、いかんいかん、{br}いつまでも長門に見とれていてどうする）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000482",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1154,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええっと、その……{br}よく似合ってるぞ、長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0004b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1200,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1492,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0004c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1216,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それで、どうだ？{br}ウェディングドレスの着心地は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0004f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1266,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1540,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "動きづらい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ……そうかもしれんな。{br}だが、ウェディングドレスってのは、そういうもんなんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000554",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1364,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1576,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "写真。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00055c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1372,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……っと、そういえばそうだったな、スマン。{br}早速撮るから、こっちに目線を向けてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0005b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1458,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1592,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃあ、撮るぞ？{br}３、２、１……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0005da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1498,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし撮れたぞ……{br}うん、これならきっといいイベント絵が出来るだろうな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000622",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1570,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1704,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "実際に作成する{br}わたしが確認するまでは{br}まだ、わからない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00065e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1630,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1712,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わかるさ。{br}なんというか、手応えがあったからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000690",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1680,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それじゃあ念のため、もう何枚か撮影しておくぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0006c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1728,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1748,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0006c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1736,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "写真、焼き上がったら、資料とは別にお前に渡しとくからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000702",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1794,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1968,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こんなにきれいなドレス姿なんだから、{br}きっといい思い出になるんじゃないかな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@000750",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1872,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1996,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "思い出……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00075e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1886,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 2004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ。こういうことって、いつもいつもできることじゃない、{br}特別なことだからな。そういうのは、いい思い出になる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0007ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1998,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 2032,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……思い出。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@0007dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2012,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 2040,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……って、まったりしてる場合でもないな。{br}試着の時間も限られていることだし、とっとと撮影するぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406604.bin:1.0@00083e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2110,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 2068,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

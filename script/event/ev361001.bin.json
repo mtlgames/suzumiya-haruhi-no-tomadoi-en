@@ -1,0 +1,838 @@
+[
+ {
+  "id": "event/ev361001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ええと、ここの作業は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 656,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうそう、忘れてた！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 724,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そう言って突然ハルヒが席を立つ。さて、こういう場合は{br}ろくなことにならないのが常であるが、今回はどうだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 952,
+  "speaker": "Haruhi",
+  "flags": 4097,
+  "jp": "はーい、キョン！{br}お腹空いたでしょ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、今はそれほど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 992,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "前、作業中は腹が減るとか{br}そんなこと{br}言ってたじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 1000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなこと言ったか？……言ったかもしれんが覚えが無い。{br}まぁ、ハルヒがそう思い込んでるだけって可能性も高いが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000194",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 1052,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だからほら、{br}お弁当作ってきて{br}あげたわ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0001c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 448,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1080,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしの手作りよ手作り。{br}さあ、食べなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0001ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 494,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1088,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだよいきなり。{br}弁当なんて、いいって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00021e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 542,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1120,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ええっ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000228",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 552,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "誰も頼んでないだろ、そんなの。{br}さっきも言ったが、今はそんなに腹も減ってないし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1188,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "はぁ？{br}なによその言いぐさは！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "女の子からお弁当{br}もらったら、普通{br}喜ぶんでしょ？！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0002d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 724,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは、まあそうだが……しかし、状況にもよってだな。{br}というか、なに怒ってんだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000328",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 808,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1280,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それは……イベントの{br}参考にしようと思ったのに{br}使えないからよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00036a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 874,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1312,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だいたいあんたは{br}ムダ飯食うぐらいしか{br}とりえないんだから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0003ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 940,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（む……こりゃ完全に怒らせちまったか？{br}機嫌をとっておいた方がよさそうだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0003fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1018,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、待て。やっぱりその弁当くれないか？{br}そういえば、なんだかちょうど腹が減ってきた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000452",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1106,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1360,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "本当に？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00045c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1116,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "本当、本当。どれ、うわぁ！{br}美味そうじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00048e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1166,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1400,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "食べたいなら{br}最初からそう言えば{br}いいのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0004bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1212,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1408,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いただきます。……む、うぐ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0004de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1246,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今日はもう弁当食べたから、腹はいっぱいなのに……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000514",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1300,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そっか！　最初に断って{br}でも喜んで食べる。これが{br}ツンデレってやつなのね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000560",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1376,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1496,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なるほど、{br}参考になるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00057c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1404,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（誰がツンデレだ、誰が。{br}俺は少なくともデレじゃないぞ……うぐ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0005c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1474,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1948,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ふぅ……。さすがに満腹だな。{br}結局、今日は２人分食べたわけだから……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00060c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1548,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1956,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（満腹で……なんか、眠くなってきた……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000636",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1590,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 2168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ちょっと、キョン！{br}ちゃんと作業に{br}集中しなさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@00066c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1644,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 2176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うわっと。いや、その……{br}さっきの弁当、急いで食ったら眠くなってな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0006b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1714,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 2208,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いじきたなく{br}慌てて食べるからよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0006d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1750,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 2216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、美味かったもんだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0006f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1782,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 2256,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……えっ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000706",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1798,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 2288,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……ま、まぁ、当然よ！{br}このあたしが作った{br}お弁当なんだから！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000746",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1862,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 2312,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "おなかが一杯になったら{br}眠くなっちゃうのはまぁ、{br}人間だから仕方ないわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@000792",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1938,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 2336,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "でもここは我慢して{br}とにかく、作業だけは{br}しっかりやりなさいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev361001.bin:1.0@0007d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2004,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 2532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ふぅ。なんとかハルヒの機嫌は取れたみたいだな。{br}今の内に少し休んで、後で挽回するか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

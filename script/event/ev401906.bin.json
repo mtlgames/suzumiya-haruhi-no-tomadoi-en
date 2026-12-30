@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev401906.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんの提出してきてくれたデータは、{br}残念ながら半分以上が使えないものだった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev401906.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（もうちょっと前にフォローするべきだったかな？{br}まぁ、この程度だったら俺のほうで修正できるから構わんか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

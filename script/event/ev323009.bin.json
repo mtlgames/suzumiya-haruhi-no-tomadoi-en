@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev323009.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 328,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……あぁ、もう……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev323009.bin:1.0@000016",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 22,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 360,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "また肩こりか？{br}そんなにこるなら、少し休憩したらどうだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev323009.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 396,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "休んでる暇なんて{br}ないわよ。ここの部分を{br}一気に終わらせたいの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev323009.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうやって張り切ってるから、肩がこるんだって。{br}少し肩の力を抜けよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

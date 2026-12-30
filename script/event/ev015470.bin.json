@@ -1,0 +1,1012 @@
+[
+ {
+  "id": "event/ev015470.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ここかなぁ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『あれ？　古泉？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『どうしたんだ？{br}あの手紙って……古泉なのか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『あれ？　古泉君？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『どうしたの？{br}あの手紙って……古泉君なの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 600,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『その通りです。名前を隠すような{br}ことをして、申し訳ありません。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0000e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 624,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『僕の呼び出しでは{br}来てもらえないのではと思ったもので。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000120",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 288,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『いや、そんなことはないけど……{br}それでなんの用？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000156",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 342,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 668,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『ぜひ、あなたに伝えて{br}おきたいことがありまして。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00018c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 396,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 692,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『唐突で驚かれるとは思いますが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 724,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『僕はあなたのことを好きなんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0001d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 472,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 748,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『できることなら、あなたと{br}お付き合いをしたいと思っています。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00021a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 538,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 764,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……差し支えなければ、あなたの返事を{br}聞きたいのですが。いかがでしょう？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000268",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 616,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『え……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000274",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 628,
+  "max": 10,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 788,
+  "choice": 0,
+  "jp": "ＯＫする",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 6,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 796,
+  "choice": 1,
+  "jp": "断る",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 888,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『ありがとうございます。{br}あなたのその気持ち、とても嬉しく思います。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0002cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 716,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 980,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『しかし……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0002dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 732,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 996,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『内緒にしていたのですが、{br}僕には重大な秘密があるのです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00031a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『そうなの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00032a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 810,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1028,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『すみませんが、その秘密の詳細を{br}話すことは出来ません。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000366",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 870,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1052,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『勝手な言い草になりますが、僕はあなたに{br}自分の想いを伝えたかっただけなんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1076,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『しかし、やはり、あなたを巻き込むわけには{br}いきません。申し訳ありませんが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00040c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1036,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1084,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……気にしないよ。{br}どんな秘密があったとしても。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000442",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1090,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1108,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『あなたを危険に巻き込むかもしれない。{br}……そうだとしてもですか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000488",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1160,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『古泉君がそばにいて{br}くれない方が心細いよ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0004ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1210,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1148,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……あなたには驚かされます。こんな話を{br}すれば、離れていくと思ったのですが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00050e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1294,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1176,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『………』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00051a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1306,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1212,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……わかりました。{br}僕も覚悟を決めましょう。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00054c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1356,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『古泉君……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00055c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1372,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1252,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『さて、僕の悩みも吹っ切れましたし、{br}今から遊びにでも行きませんか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0005a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1444,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『うん！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0005b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1456,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1284,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……どんなことがあっても、{br}僕はあなたを全力でお守りします……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0005f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1526,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1432,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『誓って、この気持ちに嘘はありません。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000620",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1568,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1456,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『しかし残念ながら、お付き合いすることは{br}できないのです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00065e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1630,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1480,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『ミステリーであればこんな告白は{br}反則であり、心苦しいのですが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0006a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1700,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1504,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『そういうことですので、{br}申し訳ないですが、ご了承ください。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0006e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1764,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1636,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『えーと……恋人になりたいって言われたと{br}思ったら、付き合えないって……？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000732",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1842,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『なんだったんだろう、一体……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000754",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1876,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1652,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『…………帰るか。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00076a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1898,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1784,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……そうですか。{br}まぁ、仕方ありませんね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00079a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1946,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1808,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『ああ、そうだ。どうか僕を{br}傷つけたなどと気に病まないでください。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0007e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2016,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1832,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『僕としてもこの告白は、{br}少々の下心あってのことです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@00081a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2074,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1856,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『詳しくは言えませんが、あなたが心を{br}痛めるようなことではないのですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@000866",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2150,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 1880,
+  "speaker": "ID 4A",
+  "flags": 74,
+  "jp": "『……それでは、縁があったら{br}またいつかお会いしましょう。さようなら。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015470.bin:1.0@0008b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2224,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 2004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『気に病まないでとは言ってるけど……{br}やっぱり悪いことしたかなぁ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

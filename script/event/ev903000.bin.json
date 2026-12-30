@@ -1,0 +1,1014 @@
+[
+ {
+  "id": "event/ev903000.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ある意味、噂をすれば影というやつだろうか。{br}俺は帰りの下駄箱で、妙な人物に出会った）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あれ？　長門、なにやってんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00007c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 124,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 108,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（下駄箱の前にたたずむ長門は俺の反応に、{br}どこか非難めいた粒子を含む視線をじっと向けた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0000d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 214,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんなんだろう。俺、なにかまずいことでもしたっけ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 160,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……帰り？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00011a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 282,
+  "max": 6,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "へ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000120",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 288,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 184,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "今、帰り？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そりゃ、放課後に鞄持って下駄箱の前に来てれば、{br}後はもう帰るしかなかろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00017a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 378,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんかよくわからんが、ここにこうして立ってるということは、{br}俺を待ってたんだろうか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0001d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あー、なんだ。用が無いんだったら、一緒に帰るか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00020a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 240,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "帰る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（イエスかノーかわかりにくい返答だったが、{br}俺の後に続いたところをみると肯定だったんだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 392,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00027a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 634,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（わざわざ俺を待っていたんだからなにか用かと思ったが、{br}長門は黙って歩き続けるだけだった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0002d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 726,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それとも待っていたというのは俺の勘違いで、{br}たまたま通りがかっただけなのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんにしろ、このまま沈黙を続けるのは耐えられなかったので、{br}とにかく話題を探してみる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000380",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 896,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なぁ長門。今朝部室で、結局なにをしてたんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0003ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 942,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（話が弾みそうなネタとは言い難いが、さっきのリプレイのことしか{br}浮かばなかったんだから仕方がない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000412",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1042,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 476,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……問題はない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000424",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1060,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 484,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝と全く同じ答えが返ってきた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000446",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1094,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 492,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、それはわかったが。{br}具体的にはなにをしてたんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00047e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1150,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 524,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ひみつ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000488",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1160,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ひみつ、ときたか。{br}まさか、本当にあの俺攻略プレイは長門だったのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0004d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1238,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや待て、長門があのリプレイ機能に気付かないとも思えない。{br}仮にプレイしてても、記録を消すなんて簡単にできたはずだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00054e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1358,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 548,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（データが残ってる以上、長門ではないのか？　しかし単に{br}その辺に無頓着で、ほっといただけかもしれないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0005b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1464,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 556,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（でもそれなら、今わざわざ隠すのも変か……{br}うーん、なんだかこんがらがってきたな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00060c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1548,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そもそも長門的にはあのゲームってどうなんだ？{br}好みのジャンルとも思えないのだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000660",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1632,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういえば、俺たちの作ったゲーム。{br}あれ、どう思う？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000696",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1686,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 588,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……現実をシミュレート{br}しているとは言い難い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0006c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1734,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そりゃそうだ。大体ゲームなら、{br}下校時はもうちょっと会話が弾んでるはずだしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000718",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1816,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……と言おうとして気付いた。そういえば下駄箱での長門、{br}あれはゲームでの下校時の応答そのままじゃなかったか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00078a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1930,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 612,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（つまり長門はゲームを再現しようとしていたのか？{br}下駄箱での視線は、俺の反応が違うことへの失望だったのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0007f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2040,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんな想像が浮かんで、長門の顔をまじまじと{br}見つめてしまった俺になにを思ったのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00084e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2126,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 664,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000858",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2136,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 684,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（制服の袖に、軽い違和感が生じた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00087c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2172,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 804,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "こっち。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000886",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2182,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 812,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（違和感の発生源は、一言だけ発してすたすたと歩き出す）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0008be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2238,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 820,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、どうした？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0008d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2256,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 848,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "行きたいところがある。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0008e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2280,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そりゃまた、えらい唐突だな。{br}まるで今の話題をさっさと打ち切りたかったかのようだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@00093e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2366,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とはいえ、その顔は相変わらずの無表情で、長門なりに照れてる{br}のかもという仮説を補強する材料はなかなか見つからない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@0009b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2484,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 872,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（恥じらいに頬を染めつつ俺の袖を引っ張ってくれたりするのは、{br}いったいいつになるんだろうな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000a12",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2578,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（けれども俺は、それが遥か遠い未来であるとは思えなかった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000a4e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2638,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門も少しずつ変わってきてる。{br}ループでリセットされた時間も無駄だったわけじゃない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000aa6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2726,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 916,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "来て。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev903000.bin:1.0@000aae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2734,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 924,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今の、俺にしかわからないような微妙な表情も、{br}これはこれで悪くないんだけど、な）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev021020.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（お、来たな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021020.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 276,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さてと、{br}さっそく始めましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

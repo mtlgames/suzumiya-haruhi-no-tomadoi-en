@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017134.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "今日は失敗ばかりだったわね。{br}ある意味、そういうメイドも{br}需要はあるんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017134.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "すみません。{br}次はもっとうまくやります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

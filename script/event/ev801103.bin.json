@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev801103.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 144,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もうちょっと上手く{br}やれた気もするけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev801103.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ま、このぐらいでも{br}充分だわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

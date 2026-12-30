@@ -1,0 +1,354 @@
+[
+ {
+  "id": "event/ev141114.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 444,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、古泉。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@00000e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 14,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 580,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000018",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 24,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 600,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、聞こえないのか。{br}古泉！　こら！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 848,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おっと、すみません。{br}作業に没頭していて声が{br}聞こえませんでした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 872,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こうしてひたすらに細かい{br}作業を続けていると、{br}無心になってきませんか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@0000ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 880,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ドット打ち程度でか？　……ってお前、キャラクターだけ{br}作ればいいんだぞ。なんで自動車だのコタツだの作ってるんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000140",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 320,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 888,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この辺りのはお前が作ったんだろう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 920,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あ、わかりましたか。{br}ちょっと自信が{br}なかったのですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 936,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "わかってもらえると{br}嬉しいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@0001c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 450,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 944,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "細かい割りには、かなりわかりやすく特徴を捉えてるからな。{br}立体的にも見えるし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000212",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 952,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうじゃなくてな。今はとりあえずキャラクターの{br}ドット絵が欲しいんだ。なんで他のものまで作って遊んでる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000280",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 640,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 984,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "試作品を作り出したら、{br}楽しくなってしまって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@0002b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 688,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1000,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "点を打っているだけなの{br}ですが、時間の感覚が{br}失われて面白いですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@0002f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 758,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前な……時間は有限なんだぞ。脱線するのもいいが、{br}締め切りは守れ。頼んだものは全部出来てるのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@00035a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 858,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1040,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろんですよ。{br}さて、こちらの{br}チェックをお願いします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev141114.bin:1.0@000396",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 918,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1048,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こいつは本当に抜け目がないな……。真面目にやってるんだが、{br}遊んでるように見えるのが時々腹立たしいぜ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev614900.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "昼休みが終わりますね。{br}名残惜しいですが、{br}教室に戻りましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev614900.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺はちっとも名残惜しくないぞ。{br}ていうか疲れた。戻って授業中に寝るとするか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

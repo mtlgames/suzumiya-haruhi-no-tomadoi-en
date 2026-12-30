@@ -1,0 +1,728 @@
+[
+ {
+  "id": "event/ev408303.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "このイベントの演出は{br}こうではないでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ここは、主人公たちが{br}感じる恐怖や緊張感を{br}もっと強調すべきです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "古泉、お前の言うこともわからなくはないんだが{br}ここはこれでいいんだよ。ホラーじゃないんだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0000d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 212,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どうしたのよ？{br}２人が口論なんて{br}珍しいわね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000104",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 260,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 236,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これは失礼しました。{br}ちょっとした{br}見解の相違ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@00013c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 316,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "実は演出方針で意見が食い違ってな。{br}このイベントについてなんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 296,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なるほどね。ふーん、{br}こっちが古泉くんの案で{br}こっちがキョンのね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0001c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 452,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 328,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こういう時は、{br}我らがＳＯＳ団団長に{br}決めていただきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000204",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 516,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな、２人で言い争ってても結論が出ないし。{br}ハルヒ、お前はどっちがいいと思う？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000258",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 600,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 364,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "本当は副団長の古泉くんの{br}いう事を聞くのが{br}いいんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000298",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 664,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "内容じゃなく地位で決まるのかよ？　オイッ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0002c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 708,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 404,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……そうねぇ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0002d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 728,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 436,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "うん、男同士、{br}腕相撲でもして{br}決めれば？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000304",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 772,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 452,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "もちろん、勝った方の{br}演出方針を採用よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@00032e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 814,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前、面白がってるだけだろ？{br}そこまでさせられるぐらいなら、俺は別に退いてもいいんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@00038c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 908,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 488,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まあまあ涼宮さんが{br}そうおっしゃって{br}いるのですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0003c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 964,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんだ？　古泉のヤツ、妙にやる気だな。{br}こういうことはむしろ嫌がるかと思ったんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000420",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1056,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しょうがない。じゃあ、腕相撲するか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000446",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1094,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1132,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうそう、{br}手加減はなしですよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000468",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1128,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、もちろん本気でやってやるよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@00048c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1164,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "用意はいい？{br}それじゃ、スタート！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0004b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1200,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1404,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "むっ……んんっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0004c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1218,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ええいっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0004ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1230,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1648,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "接戦ね。いい勝負だわ。{br}どっちも頑張って！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0004fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1274,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1884,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ああっと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@00050a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1290,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1952,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そこまで！{br}この勝負、キョンの勝ち！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000530",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1328,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2124,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "おめでとう、キョン。{br}んじゃ、キョンの方針を{br}採用でいいわね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000570",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1392,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2156,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん文句は{br}ありませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000590",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1424,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2196,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "では、これにて{br}一件落着！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0005ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1452,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 2244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……古泉。お前、わざと負けたんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@0005d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1496,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 2260,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いえいえ、手を抜いて{br}などいませんよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000600",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1536,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 2288,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんもあなたの案を{br}支持していたようですし、{br}結果オーライです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408303.bin:1.0@000646",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1606,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 2296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なんか、上と下に気を使う中間管理職の{br}悲哀みたいだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

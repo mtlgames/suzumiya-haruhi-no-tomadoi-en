@@ -1,0 +1,794 @@
+[
+ {
+  "id": "event/ev405002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃ、あたしは{br}用事があるから{br}先に帰るわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、俺ももう少ししたら帰る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたもあんまり{br}無理するんじゃないわよ。{br}じゃ、また明日。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ん？　“あんたも”？　あんた“も”ってことは、{br}やっぱりあいつも無理してるってことか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0000fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 254,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……朝比奈さんに言われたこと、気になるんだよな。{br}あいつも、人に見せないだけで疲れてるって……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000162",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 354,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 232,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（確かに、あいつの疲れた顔なんて見た日には、{br}周りに居る俺たちも一気に疲れが表に出てきそうだからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0001c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 456,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（その辺を考慮してそういう顔を見せないようにしてるって{br}可能性もあるだろうが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00021c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 540,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし、そういうのって余計に疲れるんじゃないのか？{br}うーむ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ん？　……そうだ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00027a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 634,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 360,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（疲れを癒すってお題目のリラックスグッズってのも、{br}思ったよりけっこういろいろあるもんだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0002dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 732,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 368,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ま、それだけ、そういう商品の需要があるってことだな。{br}日本中、みんな疲れてるんだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（おかげでどれにするか迷ったが、ちょうどいいのがあって{br}よかったよ。後は、なんて言って渡すかだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00039a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 922,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 384,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まともに“お前も疲れてるだろ？”なんて言って渡したら{br}“疲れてなんかないわよ！”とか言って怒り出しそうだしな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00040c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1036,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……となると、“面白いグッズを見つけたんで……”とかか？{br}でもそれだと、あいつに渡す理由が不明確だよな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000478",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1144,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 420,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……あれ？{br}キョンじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000496",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1174,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 476,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なにしてんの、{br}こんなところで？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0004b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1208,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（おいおい、噂をすれば影ってヤツか？{br}厳密には噂したわけじゃないんだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000502",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1282,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 504,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……お前こそ、用事があって先に帰ったんじゃなかったのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00053c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1340,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 536,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "その用事ってのが、{br}ちょっとした{br}買い物だったのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000572",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1394,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 568,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、商店街に買い物に{br}来ちゃ悪い？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00059a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1434,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 576,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "別に悪いなんて言ってないだろ？{br}俺だって同じようなもんだしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0005da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1498,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 628,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ま、商店街に来る用なんて{br}他にないもんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000606",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1542,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 660,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "で、あんたは{br}なに買ったの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000624",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1572,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 668,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それは……ええと……なんでもいいだろ。{br}おまえこそ、なに買ったんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00066a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1642,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 700,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "べつに……{br}なんでもいいじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00068e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1678,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 708,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……なんだ？　どうもいつものキレがないみたいだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0006c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1732,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 760,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "よけいなお世話よ！{br}人の買い物をあれこれ{br}詮索するんじゃないの！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000706",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1798,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 768,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前が先に詮索したんだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000722",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1826,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 796,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "とにかく、まあ、{br}なんていうか……{br}じゃあ、また明日ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00075c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1884,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（行っちまった。相変わらずわけのわからんやつだ……{br}しかし、あいつの買い物ってなんだったんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0007be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1982,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ああ、男の俺が詮索しちゃまずいような物だったんだな。{br}それで怒らせちまったんだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00081a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2074,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 840,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなことより、あいつのためにせっかく買ったグッズ、{br}結局渡しそびれちまった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@00086c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2156,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（考えてみりゃ、なに買ったか聞かれた時は{br}いいチャンスだったのかもしれん。まぁ、仕方あるまい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@0008cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2252,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえず、またその内に渡す機会ぐらいあるだろ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405002.bin:1.0@000900",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2304,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 864,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とはいえ、明日また会う時には、笑いながらハミングするぐらい{br}元気で、とても必要なさそうだって可能性もあるがな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

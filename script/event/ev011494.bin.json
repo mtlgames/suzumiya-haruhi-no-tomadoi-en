@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev011494.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "反撃開始といきましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011494.bin:1.0@00001c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 28,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "さて、お返しをしなくては{br}なりませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011494.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 84,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これ以上はやらせません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

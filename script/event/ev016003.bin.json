@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev016003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ねぇ、いつ見てもお父様ったら{br}なんか貧相な顔つきよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016003.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "お父様みたいな父親に、{br}あたしみたいな可愛い娘が{br}居ること、もっと感謝しなさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016003.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 76,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……別にだからって、{br}嫌いだとか恥ずかしいとか{br}そんなこと言ってないんだから！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

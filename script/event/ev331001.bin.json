@@ -1,0 +1,640 @@
+[
+ {
+  "id": "event/ev331001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ふぅ。これで音楽準備室に戻す楽器は全部か。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（連続の重い楽器を背負っての音楽準備室までの遠征は、{br}古泉の手助けもあったとはいえ、２回もやりたいものじゃないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……おや、{br}顔色が優れませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0000c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 194,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、不運なことに、ハルヒに同じようなことを{br}やらされてきたばかりでな。すまんがちょっと休ませてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00012a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 298,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 268,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "熱を計りましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000140",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 320,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、単なる疲労さ。少し休めば治るだろう。{br}病気とかじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000180",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 384,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 320,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "しかし、風邪を{br}ひかれても困ります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0001a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 422,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 336,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ここは、大事をとって{br}おくにこしたことは{br}ないですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0001de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 478,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前もしつこいな。子供じゃないんだ。具合が悪ければ{br}自分でなんとかできる分別くらい、ついている。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 384,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "聞けない、{br}というわけですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 400,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ならば、少し、{br}強硬手段に{br}なってしまいますが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000292",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 658,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その口をふさいで{br}差し上げますよ。{br}体温計で。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0002c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 706,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ちょ、やめろって、お前……！{br}病人扱いしておいてその仕打ちか？　俺は疲れてるんだと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00031c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 796,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 704,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ただいまー。ちょうど{br}そこでみんなと一緒に{br}なったんだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1020,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よ、よう……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1048,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000376",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 886,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1584,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なに……してるの{br}あんたたち？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000396",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 918,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1612,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "え、えっと、ということは{br}おふたりは、その、そ、{br}そんな、えっ？　えっ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0003e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 992,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1640,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0003f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1012,
+  "max": 122,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい待て長門、何がわかったんだ？　朝比奈さんも落ち着いて、{br}そして俺の話を聞いてください。くれぐれも鶴屋さんに会う前に！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00046e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1134,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1676,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いいんですキョンくん、{br}無理にお話して{br}くれなくても……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0004aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1194,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1692,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたし、{br}見なかったことに{br}しますから……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0004d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1240,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いいわよみくるちゃん、{br}言っちゃいなさい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000504",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1284,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "世間に白眼視されても、{br}手に手を取り合って強く{br}生きていくんですって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00054c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1356,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "言ってないだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00055e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1374,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1772,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これは、見られて{br}しまいましたね。{br}困りました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@000590",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1424,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1780,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "古泉！　お前困ってないだろ！{br}誤解を増強させるような言い方をしない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@0005d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1494,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1932,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この後俺が誤解を解くために使った気力体力は、このところの{br}重労働に換算しておよそ３往復分くらいだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev331001.bin:1.0@00063c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1596,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ああ、それにしても疲れた。{br}今度こそ本当に、発熱しそうなくらいにな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

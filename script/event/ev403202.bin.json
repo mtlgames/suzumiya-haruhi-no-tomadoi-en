@@ -1,0 +1,926 @@
+[
+ {
+  "id": "event/ev403202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "方眼紙が必要ね。{br}買出しに行ってくるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 212,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "俺は残る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 244,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あたしも、まだ前の{br}作業が終わってないので、{br}残ります。すみません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 280,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000088",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 388,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃあ……{br}あたしも残ろうかしら。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0000ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 440,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんは来て{br}くださらないと、方眼紙を{br}選ぶ基準に困ります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 472,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんなの、古泉くんが{br}ちゃっちゃと決めちゃって{br}いいわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 296,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前は行っとけ。行かないで後で文句が出ても知らないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 520,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……わかったわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 580,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたたち、あたしの目が{br}ないからって遊んでたら{br}容赦しないんだから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0001bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 444,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 640,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ひ……は、はい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいから早く行って来い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 852,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "むむむ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0001fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 506,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 924,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "うーん……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000208",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 520,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 960,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今日も描いては消し、描いては消し……{br}しかし、ハルヒのツボなんて誰にもわかるわけはないんだからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00026e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 968,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺は、適当に描いて出してしまって、{br}没をくらったら描き直せばいいと思うんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0002c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 708,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 976,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さん的には納得のいくものを提出したいのだろう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0002fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 764,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1008,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あっ……{br}消しゴムが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000318",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 792,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1016,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（俺の方が近いな。拾ってあげよう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000340",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 832,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1356,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……っ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00034c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 844,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1364,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あっ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000358",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 856,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1396,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こ、これは……！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（たまたま２人の手が重なり合ってしまった。{br}しかも、まったく予期してなかったので体が固まっちまう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0003d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 982,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1464,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0003e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 994,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1504,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……ごっ、{br}ごめんなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0003fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1022,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、いや……その……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000416",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1046,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1520,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こちらこそすみません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00042e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1070,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……や、やっと体が動かせるようになった……{br}まったく、俺はなにをやってるんだ……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000486",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1158,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1716,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000490",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1168,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1736,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（手を触ってしまっただけなのに、{br}なんだか意識してしまってやりづらいな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0004de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1246,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん、そう思っているのは俺だけなのか、{br}それとも朝比奈さんも同じ、なのか……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000534",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1332,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……っと、すみません、そちらに今落とした鉛筆が……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00056a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1386,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まったく、下らんことをぼんやり考えてたからだな。{br}いかんいかん……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0005b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1458,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1792,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっ、鉛筆ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0005c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1478,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すみません、俺が……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0005de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1502,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 2184,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0005e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1510,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 2216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……あ、いや、これは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000602",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1538,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 2224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……って、なにをやってるんだ。{br}またもやこれか？　進歩のない俺たちだな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000652",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1618,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 2260,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ご、ごめんなさい……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@00066a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1642,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 2268,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こちらこそ……すみません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@000686",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1670,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 2432,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……最早作業どころの話ではない。今の俺の頭に浮ぶのは、{br}朝比奈さんの手が暖かくて柔らかくてどうのということのみ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev403202.bin:1.0@0006fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1786,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 2440,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……こりゃ、ダメだな。少なくとも、２人っきりで居る間は{br}他のことなんて考えてられそうにないぞ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

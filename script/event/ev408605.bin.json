@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev408605.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（正直言って、学校にいる間のわずかな時間で{br}デバッグを完璧にやろうなんて無理がある）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408605.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こりゃノーパソを持って帰って{br}家でもデバッグをしなきゃならんな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

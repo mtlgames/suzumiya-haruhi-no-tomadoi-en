@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev010090.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 476,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "おお、勇者ハルにゃんよ。{br}倒されてしまうとはなにごとにょろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010090.bin:1.0@00003e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 512,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "しかたないにゃあ。もう一度チャンスを……{br}あれ？　おかしいにゃ。復活しないにょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010090.bin:1.0@000092",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 556,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "ごめんにょろ。なんかの手違いで、復活{br}できないにょろよ。あきらめてほしいにょろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

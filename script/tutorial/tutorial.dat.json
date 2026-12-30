@@ -1,0 +1,12080 @@
+[
+ {
+  "id": "tutorial/tutorial.dat:1@000000",
+  "bank": [
+   1
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   0
+  ],
+  "jp": "作業表の操作説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00001e",
+  "bank": [
+   1
+  ],
+  "offset": 30,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000030",
+  "bank": [
+   1
+  ],
+  "offset": 48,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000034",
+  "bank": [
+   1
+  ],
+  "offset": 52,
+  "max": 8,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   12
+  ],
+  "jp": "作業表",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00003c",
+  "bank": [
+   1
+  ],
+  "offset": 60,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00005c",
+  "bank": [
+   1
+  ],
+  "offset": 92,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000060",
+  "bank": [
+   1
+  ],
+  "offset": 96,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   24
+  ],
+  "jp": "１．担当者を変更して気になるイベントを発生させよう",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000094",
+  "bank": [
+   1
+  ],
+  "offset": 148,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   28
+  ],
+  "jp": "２．作業タスクを変更して気になるイベントを発生させよう",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0000cc",
+  "bank": [
+   1
+  ],
+  "offset": 204,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   32
+  ],
+  "jp": "３．イベント一覧の見方について",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0000ec",
+  "bank": [
+   1
+  ],
+  "offset": 236,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   36
+  ],
+  "jp": "４．イベント中に取得するパラメーターについて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00011a",
+  "bank": [
+   1
+  ],
+  "offset": 282,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   40
+  ],
+  "jp": "５．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000124",
+  "bank": [
+   1
+  ],
+  "offset": 292,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   44
+  ],
+  "jp": "第１週火曜日の昼休みの作業【資料探し背景】の担当者を",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00015a",
+  "bank": [
+   1
+  ],
+  "offset": 346,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   48
+  ],
+  "jp": "別の人に変えて、気になるイベントを発生させてみましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000194",
+  "bank": [
+   1
+  ],
+  "offset": 404,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   52
+  ],
+  "jp": "【資料探し背景】の上にチョークカーソルを合わせて○ボタンを",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0001d0",
+  "bank": [
+   1
+  ],
+  "offset": 464,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   56
+  ],
+  "jp": "押してメニューを表示します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0001ee",
+  "bank": [
+   1
+  ],
+  "offset": 494,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   60
+  ],
+  "jp": "担当者の変更から【ハルヒ】を選択すると【資料探し背景】の",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000228",
+  "bank": [
+   1
+  ],
+  "offset": 552,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   64
+  ],
+  "jp": "左横に気になるイベントが発生する、　が表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00025e",
+  "bank": [
+   1
+  ],
+  "offset": 606,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   68
+  ],
+  "jp": "これで準備は完了です。昼休みに一緒に作業をしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000296",
+  "bank": [
+   1
+  ],
+  "offset": 662,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   72
+  ],
+  "jp": "第１週火曜日の放課後の作業【タイトルロゴラフ】の作業を",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0002ce",
+  "bank": [
+   1
+  ],
+  "offset": 718,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   76
+  ],
+  "jp": "別の作業に変更して、気になるイベントを発生させてみましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00030c",
+  "bank": [
+   1
+  ],
+  "offset": 780,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   80
+  ],
+  "jp": "【タイトルロゴラフ】の上にチョークカーソルを合わせて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000342",
+  "bank": [
+   1
+  ],
+  "offset": 834,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   84
+  ],
+  "jp": "○ボタンを押してメニューを表示します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00036a",
+  "bank": [
+   1
+  ],
+  "offset": 874,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   88
+  ],
+  "jp": "作業を変更から【イベントキャラ構図】を選択すると左横に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0003a2",
+  "bank": [
+   1
+  ],
+  "offset": 930,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   92
+  ],
+  "jp": "気になるイベントが発生する、　が表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0003d2",
+  "bank": [
+   1
+  ],
+  "offset": 978,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   96
+  ],
+  "jp": "放課後にハルヒと一緒に作業をしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0003fc",
+  "bank": [
+   1
+  ],
+  "offset": 1020,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   100
+  ],
+  "jp": "第１週水曜日の昼休みの作業【世界設定考案】の上にチョーク",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000436",
+  "bank": [
+   1
+  ],
+  "offset": 1078,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   104
+  ],
+  "jp": "カーソルを合わせて○ボタンを押してメニューを表示します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000470",
+  "bank": [
+   1
+  ],
+  "offset": 1136,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   108
+  ],
+  "jp": "作業のイベント一覧を選択して【作業のイベント一覧】画面を",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0004aa",
+  "bank": [
+   1
+  ],
+  "offset": 1194,
+  "max": 14,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   112
+  ],
+  "jp": "表示します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0004b8",
+  "bank": [
+   1
+  ],
+  "offset": 1208,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   116
+  ],
+  "jp": "画面左側にあるイベントルートを見ると、シナリオに　が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0004ee",
+  "bank": [
+   1
+  ],
+  "offset": 1262,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   120
+  ],
+  "jp": "表示されています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000502",
+  "bank": [
+   1
+  ],
+  "offset": 1282,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   124
+  ],
+  "jp": "その下にはサウンドと書かれています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000528",
+  "bank": [
+   1
+  ],
+  "offset": 1320,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   128
+  ],
+  "jp": "画面下にはイベントを発生させるためのヒントが書かれています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000566",
+  "bank": [
+   1
+  ],
+  "offset": 1382,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   132
+  ],
+  "jp": "サウンドの作業【環境音を録るために屋上に行く】を長門と一緒に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0005a4",
+  "bank": [
+   1
+  ],
+  "offset": 1444,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   136
+  ],
+  "jp": "することにより、気になるイベントが発生するようです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0005da",
+  "bank": [
+   1
+  ],
+  "offset": 1498,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   140
+  ],
+  "jp": "×ボタンで戻って第１週水曜日の放課後の作業【楽器練習】の上に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000618",
+  "bank": [
+   1
+  ],
+  "offset": 1560,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   144
+  ],
+  "jp": "チョークカーソルを合わせて○ボタンを押してメニューを表示します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00065a",
+  "bank": [
+   1
+  ],
+  "offset": 1626,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   148
+  ],
+  "jp": "作業を変更から【環境音】を選択すると左横に気になるイベントが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000698",
+  "bank": [
+   1
+  ],
+  "offset": 1688,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   152
+  ],
+  "jp": "発生する、　が表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0006b6",
+  "bank": [
+   1
+  ],
+  "offset": 1718,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   156
+  ],
+  "jp": "放課後に長門と一緒に作業をしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0006de",
+  "bank": [
+   1
+  ],
+  "offset": 1758,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   160
+  ],
+  "jp": "このような流れで作業や担当者を入れ替えながら、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00070e",
+  "bank": [
+   1
+  ],
+  "offset": 1806,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   164
+  ],
+  "jp": "気になるイベントを発生させて、作業を大きく進めましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000748",
+  "bank": [
+   1
+  ],
+  "offset": 1864,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   168
+  ],
+  "jp": "（一部の気になるイベントは、作業を遅らせるものもあります）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000784",
+  "bank": [
+   1
+  ],
+  "offset": 1924,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   172
+  ],
+  "jp": "イベント中に色々なパラメーターを取得することがあります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0007be",
+  "bank": [
+   1
+  ],
+  "offset": 1982,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   176
+  ],
+  "jp": "“気になる度”はＳＯＳ団団員がキョン（プレイヤーキャラクター）に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000800",
+  "bank": [
+   1
+  ],
+  "offset": 2048,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   180
+  ],
+  "jp": "対して思っている度合いを表しています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000828",
+  "bank": [
+   1
+  ],
+  "offset": 2088,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   184
+  ],
+  "jp": "“タスクＧＥＴ！”は、【作業表画面】で使用します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00085c",
+  "bank": [
+   1
+  ],
+  "offset": 2140,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   188
+  ],
+  "jp": "ハルヒの作った作業スケジュール表を書き換えるためにも",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000892",
+  "bank": [
+   1
+  ],
+  "offset": 2194,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   192
+  ],
+  "jp": "色々な作業を行い“タスク＝（作業）”を取得しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0008ca",
+  "bank": [
+   1
+  ],
+  "offset": 2250,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   196
+  ],
+  "jp": "作業イベント中の場の空気の種類により、取得するパラメーターの",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000908",
+  "bank": [
+   1
+  ],
+  "offset": 2312,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   200
+  ],
+  "jp": "一部に“場の空気補正”がかかります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@00092e",
+  "bank": [
+   1
+  ],
+  "offset": 2350,
+  "max": 68,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   204
+  ],
+  "jp": "良い方向にかかる場の空気や悪い方向にかかる場の空気がありますので、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000972",
+  "bank": [
+   1
+  ],
+  "offset": 2418,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   208
+  ],
+  "jp": "場の空気をうまく操作して補正をかけてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0009a2",
+  "bank": [
+   1
+  ],
+  "offset": 2466,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   212
+  ],
+  "jp": "“やる気ＵＰ！”は、【作業表画面】で覚悟に変換されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@0009dc",
+  "bank": [
+   1
+  ],
+  "offset": 2524,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   216
+  ],
+  "jp": "ハルヒの作成したスケジュールを書き換えるにはそれなりの覚悟が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000a1a",
+  "bank": [
+   1
+  ],
+  "offset": 2586,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   220
+  ],
+  "jp": "必要です。多く集めるに越したことは無いでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000a4c",
+  "bank": [
+   1
+  ],
+  "offset": 2636,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   224
+  ],
+  "jp": "“作業の進捗”は、一緒に作業を行うと取得することができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000a8a",
+  "bank": [
+   1
+  ],
+  "offset": 2698,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   228
+  ],
+  "jp": "より多く作業を進めようと思うのなら一緒に作業をすることです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000ac8",
+  "bank": [
+   1
+  ],
+  "offset": 2760,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   232
+  ],
+  "jp": "“完成予想パネル”は、完成したゲームの出来に影響を与えます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000b06",
+  "bank": [
+   1
+  ],
+  "offset": 2822,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   236
+  ],
+  "jp": "取得する作業は決まっていますので、完成したゲームで起こしたくない",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:1@000b48",
+  "bank": [
+   1
+  ],
+  "offset": 2888,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   0,
+   240
+  ],
+  "jp": "現象の作業は一緒に作業をしないか　　させる作業を見つけましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000000",
+  "bank": [
+   3
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   0
+  ],
+  "jp": "ゲームの説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00001a",
+  "bank": [
+   3
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00002c",
+  "bank": [
+   3
+  ],
+  "offset": 44,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000030",
+  "bank": [
+   3
+  ],
+  "offset": 48,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   12
+  ],
+  "jp": "ＳＯＳ団クエスト～勇者と導かれし従者～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000058",
+  "bank": [
+   3
+  ],
+  "offset": 88,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000078",
+  "bank": [
+   3
+  ],
+  "offset": 120,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00007c",
+  "bank": [
+   3
+  ],
+  "offset": 124,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   24
+  ],
+  "jp": "１．ゲームの目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00008e",
+  "bank": [
+   3
+  ],
+  "offset": 142,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   28
+  ],
+  "jp": "２．バトルシーン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0000a0",
+  "bank": [
+   3
+  ],
+  "offset": 160,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   32
+  ],
+  "jp": "３．必殺技とテンションについて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0000c0",
+  "bank": [
+   3
+  ],
+  "offset": 192,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   36
+  ],
+  "jp": "４．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0000ca",
+  "bank": [
+   3
+  ],
+  "offset": 202,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0000ce",
+  "bank": [
+   3
+  ],
+  "offset": 206,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   44
+  ],
+  "jp": "主人公は戦士キョンとなって、超勇者ハルヒと一緒に壮大な冒険に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00010c",
+  "bank": [
+   3
+  ],
+  "offset": 268,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   48
+  ],
+  "jp": "旅立つことになるのですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00012c",
+  "bank": [
+   3
+  ],
+  "offset": 300,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   52
+  ],
+  "jp": "画面上部の剣の先、黄色い部分に戦士キョンの顔アイコンが来ると",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00016a",
+  "bank": [
+   3
+  ],
+  "offset": 362,
+  "max": 34,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   56
+  ],
+  "jp": "コマンドを選択する事が出来ます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00018c",
+  "bank": [
+   3
+  ],
+  "offset": 396,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   60
+  ],
+  "jp": "その場にあわせた行動をして、敵を倒してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0001be",
+  "bank": [
+   3
+  ],
+  "offset": 446,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   64
+  ],
+  "jp": "画面下部のキャラクターのステータスに【ＴＳ】と言う",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0001f2",
+  "bank": [
+   3
+  ],
+  "offset": 498,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   68
+  ],
+  "jp": "パラメータがあり、この数値は攻撃力に関係します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000224",
+  "bank": [
+   3
+  ],
+  "offset": 548,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   72
+  ],
+  "jp": "必殺技を使用することにより減り、防御をすることで増えます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000260",
+  "bank": [
+   3
+  ],
+  "offset": 608,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   76
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00029e",
+  "bank": [
+   3
+  ],
+  "offset": 670,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   80
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002a4",
+  "bank": [
+   3
+  ],
+  "offset": 676,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   84
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002aa",
+  "bank": [
+   3
+  ],
+  "offset": 682,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   88
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002b0",
+  "bank": [
+   3
+  ],
+  "offset": 688,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   92
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002b6",
+  "bank": [
+   3
+  ],
+  "offset": 694,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   96
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002bc",
+  "bank": [
+   3
+  ],
+  "offset": 700,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   100
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002c2",
+  "bank": [
+   3
+  ],
+  "offset": 706,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   104
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002c8",
+  "bank": [
+   3
+  ],
+  "offset": 712,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   108
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002ce",
+  "bank": [
+   3
+  ],
+  "offset": 718,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   112
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002d4",
+  "bank": [
+   3
+  ],
+  "offset": 724,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   116
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002da",
+  "bank": [
+   3
+  ],
+  "offset": 730,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   120
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002e0",
+  "bank": [
+   3
+  ],
+  "offset": 736,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   124
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002e6",
+  "bank": [
+   3
+  ],
+  "offset": 742,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   128
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002ec",
+  "bank": [
+   3
+  ],
+  "offset": 748,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   132
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002f2",
+  "bank": [
+   3
+  ],
+  "offset": 754,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   136
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002f8",
+  "bank": [
+   3
+  ],
+  "offset": 760,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   140
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@0002fe",
+  "bank": [
+   3
+  ],
+  "offset": 766,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   144
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000304",
+  "bank": [
+   3
+  ],
+  "offset": 772,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   148
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00030a",
+  "bank": [
+   3
+  ],
+  "offset": 778,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   152
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000310",
+  "bank": [
+   3
+  ],
+  "offset": 784,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000316",
+  "bank": [
+   3
+  ],
+  "offset": 790,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00031c",
+  "bank": [
+   3
+  ],
+  "offset": 796,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000322",
+  "bank": [
+   3
+  ],
+  "offset": 802,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000328",
+  "bank": [
+   3
+  ],
+  "offset": 808,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00032e",
+  "bank": [
+   3
+  ],
+  "offset": 814,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000334",
+  "bank": [
+   3
+  ],
+  "offset": 820,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00033a",
+  "bank": [
+   3
+  ],
+  "offset": 826,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000340",
+  "bank": [
+   3
+  ],
+  "offset": 832,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000346",
+  "bank": [
+   3
+  ],
+  "offset": 838,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00034c",
+  "bank": [
+   3
+  ],
+  "offset": 844,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000352",
+  "bank": [
+   3
+  ],
+  "offset": 850,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000358",
+  "bank": [
+   3
+  ],
+  "offset": 856,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00035e",
+  "bank": [
+   3
+  ],
+  "offset": 862,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000364",
+  "bank": [
+   3
+  ],
+  "offset": 868,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00036a",
+  "bank": [
+   3
+  ],
+  "offset": 874,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000370",
+  "bank": [
+   3
+  ],
+  "offset": 880,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000376",
+  "bank": [
+   3
+  ],
+  "offset": 886,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00037c",
+  "bank": [
+   3
+  ],
+  "offset": 892,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000382",
+  "bank": [
+   3
+  ],
+  "offset": 898,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@000388",
+  "bank": [
+   3
+  ],
+  "offset": 904,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:3@00038e",
+  "bank": [
+   3
+  ],
+  "offset": 910,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   2,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000000",
+  "bank": [
+   5
+  ],
+  "offset": 0,
+  "max": 28,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   0
+  ],
+  "jp": "ゲームの説明を聞きますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00001c",
+  "bank": [
+   5
+  ],
+  "offset": 28,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00002e",
+  "bank": [
+   5
+  ],
+  "offset": 46,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000032",
+  "bank": [
+   5
+  ],
+  "offset": 50,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   12
+  ],
+  "jp": "スーパーＳＯＳ大戦　～地球が情報操作される日～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000062",
+  "bank": [
+   5
+  ],
+  "offset": 98,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000082",
+  "bank": [
+   5
+  ],
+  "offset": 130,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000086",
+  "bank": [
+   5
+  ],
+  "offset": 134,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   24
+  ],
+  "jp": "１．ゲームの目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000098",
+  "bank": [
+   5
+  ],
+  "offset": 152,
+  "max": 16,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   28
+  ],
+  "jp": "２．戦闘の流れ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0000a8",
+  "bank": [
+   5
+  ],
+  "offset": 168,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   32
+  ],
+  "jp": "３．感情コマンド",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0000ba",
+  "bank": [
+   5
+  ],
+  "offset": 186,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   36
+  ],
+  "jp": "４．援護システム",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0000cc",
+  "bank": [
+   5
+  ],
+  "offset": 204,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   40
+  ],
+  "jp": "５．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0000d6",
+  "bank": [
+   5
+  ],
+  "offset": 214,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   44
+  ],
+  "jp": "ＳＯＳ団のメンバーを操り、様々な技や",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0000fc",
+  "bank": [
+   5
+  ],
+  "offset": 252,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   48
+  ],
+  "jp": "特殊な効果をもたらす感情コマンドを駆使して",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000128",
+  "bank": [
+   5
+  ],
+  "offset": 296,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   52
+  ],
+  "jp": "悪の異星人を倒し、地球を危機から救いましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000158",
+  "bank": [
+   5
+  ],
+  "offset": 344,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   56
+  ],
+  "jp": "行動させたいユニットにカーソルを合わせ、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000182",
+  "bank": [
+   5
+  ],
+  "offset": 386,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   60
+  ],
+  "jp": "○ボタンを押すと、各種行動コマンドが表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0001b6",
+  "bank": [
+   5
+  ],
+  "offset": 438,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   64
+  ],
+  "jp": "ここからユニットにとらせたい行動を選択しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0001ea",
+  "bank": [
+   5
+  ],
+  "offset": 490,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   68
+  ],
+  "jp": "敵を攻撃可能な範囲まで「移動」し、「攻撃」しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000222",
+  "bank": [
+   5
+  ],
+  "offset": 546,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   72
+  ],
+  "jp": "技と攻撃対象を選択すると戦闘準備画面に移り、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000250",
+  "bank": [
+   5
+  ],
+  "offset": 592,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   76
+  ],
+  "jp": "戦闘の詳細な情報を知ることができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000278",
+  "bank": [
+   5
+  ],
+  "offset": 632,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   80
+  ],
+  "jp": "何もユニットがいない場所にカーソルを合わせ、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0002a6",
+  "bank": [
+   5
+  ],
+  "offset": 678,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   84
+  ],
+  "jp": "○ボタンを押すと、全体コマンドが表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0002d6",
+  "bank": [
+   5
+  ],
+  "offset": 726,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   88
+  ],
+  "jp": "ここではターンの終了や作戦目的の確認を行うことができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000312",
+  "bank": [
+   5
+  ],
+  "offset": 786,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   92
+  ],
+  "jp": "敵ターンに攻撃を受けた場合、戦闘準備画面で",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00033e",
+  "bank": [
+   5
+  ],
+  "offset": 830,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   96
+  ],
+  "jp": "「反撃」、受けるダメージを半分にする「防御」、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00036e",
+  "bank": [
+   5
+  ],
+  "offset": 878,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   100
+  ],
+  "jp": "敵の攻撃の命中率を半分にする「回避」の",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000396",
+  "bank": [
+   5
+  ],
+  "offset": 918,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   104
+  ],
+  "jp": "３つの行動を選択することができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0003bc",
+  "bank": [
+   5
+  ],
+  "offset": 956,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   108
+  ],
+  "jp": "敵の行動が終了すると１ターン終了となります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0003ea",
+  "bank": [
+   5
+  ],
+  "offset": 1002,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   112
+  ],
+  "jp": "３ターン以内に敵を倒すことができればゲームクリア。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00041e",
+  "bank": [
+   5
+  ],
+  "offset": 1054,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   116
+  ],
+  "jp": "４ターン目を迎えるかキョンが倒されるとゲームオーバーです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00045a",
+  "bank": [
+   5
+  ],
+  "offset": 1114,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   120
+  ],
+  "jp": "「感情」コマンドを選択すると各ユニットが使用できる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00048e",
+  "bank": [
+   5
+  ],
+  "offset": 1166,
+  "max": 36,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   124
+  ],
+  "jp": "感情コマンドリストが表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0004b2",
+  "bank": [
+   5
+  ],
+  "offset": 1202,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   128
+  ],
+  "jp": "感情コマンドはＫＰと引き換えに様々な効果をもたらします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0004ec",
+  "bank": [
+   5
+  ],
+  "offset": 1260,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   132
+  ],
+  "jp": "援護攻撃技能をもったユニットが他のユニットに隣接している場合",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00052a",
+  "bank": [
+   5
+  ],
+  "offset": 1322,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   136
+  ],
+  "jp": "一定の条件下で攻撃対象を選択する際に援護アイコンが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00055e",
+  "bank": [
+   5
+  ],
+  "offset": 1374,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   140
+  ],
+  "jp": "表示され、援護攻撃が可能になります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000584",
+  "bank": [
+   5
+  ],
+  "offset": 1412,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   144
+  ],
+  "jp": "援護攻撃が可能な場合、戦闘準備画面に援護の詳細が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0005b6",
+  "bank": [
+   5
+  ],
+  "offset": 1462,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   148
+  ],
+  "jp": "表示され、援護コマンドで援護攻撃の詳細を",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0005e0",
+  "bank": [
+   5
+  ],
+  "offset": 1504,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   152
+  ],
+  "jp": "設定することができるようになります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000606",
+  "bank": [
+   5
+  ],
+  "offset": 1542,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   156
+  ],
+  "jp": "援護攻撃が有効な状態で戦闘に入ると、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00062c",
+  "bank": [
+   5
+  ],
+  "offset": 1580,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   160
+  ],
+  "jp": "敵の反撃が終了した後に援護攻撃可能なユニットが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00065c",
+  "bank": [
+   5
+  ],
+  "offset": 1628,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   164
+  ],
+  "jp": "追加で攻撃をしかけてくれます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00067c",
+  "bank": [
+   5
+  ],
+  "offset": 1660,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   168
+  ],
+  "jp": "援護防御技能をもったユニットが他のユニットに隣接している場合",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0006ba",
+  "bank": [
+   5
+  ],
+  "offset": 1722,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   172
+  ],
+  "jp": "一定の条件下で敵から攻撃を受ける際に援護アイコンが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0006ee",
+  "bank": [
+   5
+  ],
+  "offset": 1774,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   176
+  ],
+  "jp": "表示され、援護防御が可能になります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000714",
+  "bank": [
+   5
+  ],
+  "offset": 1812,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   180
+  ],
+  "jp": "援護防御が可能な場合、戦闘準備画面に援護の詳細が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000746",
+  "bank": [
+   5
+  ],
+  "offset": 1862,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   184
+  ],
+  "jp": "表示され、援護コマンドで援護防御の詳細を",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000770",
+  "bank": [
+   5
+  ],
+  "offset": 1904,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   188
+  ],
+  "jp": "設定することができるようになります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000796",
+  "bank": [
+   5
+  ],
+  "offset": 1942,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   192
+  ],
+  "jp": "援護防御が有効な状態で戦闘に入ると、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0007bc",
+  "bank": [
+   5
+  ],
+  "offset": 1980,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   196
+  ],
+  "jp": "援護防御可能なユニットが攻撃を受けたユニットの",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@0007ec",
+  "bank": [
+   5
+  ],
+  "offset": 2028,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   200
+  ],
+  "jp": "ダメージを代わりに受けてくれるようになります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00081c",
+  "bank": [
+   5
+  ],
+  "offset": 2076,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   204
+  ],
+  "jp": "４．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000826",
+  "bank": [
+   5
+  ],
+  "offset": 2086,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   208
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000864",
+  "bank": [
+   5
+  ],
+  "offset": 2148,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00086a",
+  "bank": [
+   5
+  ],
+  "offset": 2154,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000870",
+  "bank": [
+   5
+  ],
+  "offset": 2160,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000876",
+  "bank": [
+   5
+  ],
+  "offset": 2166,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00087c",
+  "bank": [
+   5
+  ],
+  "offset": 2172,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000882",
+  "bank": [
+   5
+  ],
+  "offset": 2178,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@000888",
+  "bank": [
+   5
+  ],
+  "offset": 2184,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:5@00088e",
+  "bank": [
+   5
+  ],
+  "offset": 2190,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   4,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000000",
+  "bank": [
+   7
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   0
+  ],
+  "jp": "ゲームの説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00001a",
+  "bank": [
+   7
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00002c",
+  "bank": [
+   7
+  ],
+  "offset": 44,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000030",
+  "bank": [
+   7
+  ],
+  "offset": 48,
+  "max": 34,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   12
+  ],
+  "jp": "ハルヒといっしょ　～娘舞踏日記～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000052",
+  "bank": [
+   7
+  ],
+  "offset": 82,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000072",
+  "bank": [
+   7
+  ],
+  "offset": 114,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000076",
+  "bank": [
+   7
+  ],
+  "offset": 118,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   24
+  ],
+  "jp": "１．ゲームの目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000088",
+  "bank": [
+   7
+  ],
+  "offset": 136,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   28
+  ],
+  "jp": "２．コマンド解説",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00009a",
+  "bank": [
+   7
+  ],
+  "offset": 154,
+  "max": 14,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   32
+  ],
+  "jp": "３．娘の状態",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0000a8",
+  "bank": [
+   7
+  ],
+  "offset": 168,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   36
+  ],
+  "jp": "４．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0000b2",
+  "bank": [
+   7
+  ],
+  "offset": 178,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   40
+  ],
+  "jp": "王国主催の大会が開催される事になりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0000de",
+  "bank": [
+   7
+  ],
+  "offset": 222,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   44
+  ],
+  "jp": "様々なコマンドを使って娘を立派に育てあげ、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00010a",
+  "bank": [
+   7
+  ],
+  "offset": 266,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   48
+  ],
+  "jp": "四ヶ月後の大会での優勝を目指しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000134",
+  "bank": [
+   7
+  ],
+  "offset": 308,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   52
+  ],
+  "jp": "娘と色々な話題で会話をする事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00015e",
+  "bank": [
+   7
+  ],
+  "offset": 350,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   56
+  ],
+  "jp": "週の初めの会話の一回のみパラメーターが上昇します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000192",
+  "bank": [
+   7
+  ],
+  "offset": 402,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   60
+  ],
+  "jp": "話題によって上昇する物が違うので、色々試してみましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0001cc",
+  "bank": [
+   7
+  ],
+  "offset": 460,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   64
+  ],
+  "jp": "一週間の教育方針を設定する事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0001f6",
+  "bank": [
+   7
+  ],
+  "offset": 502,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   68
+  ],
+  "jp": "教育方針によって一週間の間に増減するパラメーターに",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00022a",
+  "bank": [
+   7
+  ],
+  "offset": 554,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   72
+  ],
+  "jp": "補正がかかりますが、お金もかかるので注意しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000260",
+  "bank": [
+   7
+  ],
+  "offset": 608,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   76
+  ],
+  "jp": "一週間のスケジュールを設定して娘を働かせる事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00029a",
+  "bank": [
+   7
+  ],
+  "offset": 666,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   80
+  ],
+  "jp": "仕事によって増減するパラメーターや給料が違うので、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0002ce",
+  "bank": [
+   7
+  ],
+  "offset": 718,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   84
+  ],
+  "jp": "よく考えて仕事を選ぶようにしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0002f6",
+  "bank": [
+   7
+  ],
+  "offset": 758,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   88
+  ],
+  "jp": "ストレスが溜まり過ぎると娘は病気になってしまいます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00032c",
+  "bank": [
+   7
+  ],
+  "offset": 812,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   92
+  ],
+  "jp": "お小遣いを上げたり休ませることによって娘のストレスを",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000362",
+  "bank": [
+   7
+  ],
+  "offset": 866,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   96
+  ],
+  "jp": "下げる事ができるので、娘が病気にならないよう注意しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0003a0",
+  "bank": [
+   7
+  ],
+  "offset": 928,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   100
+  ],
+  "jp": "パラメーターが一定の条件を満たすと娘の状態が変化し、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0003d6",
+  "bank": [
+   7
+  ],
+  "offset": 982,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   104
+  ],
+  "jp": "甘えんぼうになったり非行に走ることがあります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000406",
+  "bank": [
+   7
+  ],
+  "offset": 1030,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   108
+  ],
+  "jp": "いつもと少し違う娘とのコミュニケーションを楽しんでください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000444",
+  "bank": [
+   7
+  ],
+  "offset": 1092,
+  "max": 34,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   112
+  ],
+  "jp": "ミクルといっしょ　～娘歌唱日記～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000466",
+  "bank": [
+   7
+  ],
+  "offset": 1126,
+  "max": 34,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   116
+  ],
+  "jp": "ユキといっしょ　～娘大食い日記～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000488",
+  "bank": [
+   7
+  ],
+  "offset": 1160,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   120
+  ],
+  "jp": "王国主催の舞踏大会が開催される事になりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0004b8",
+  "bank": [
+   7
+  ],
+  "offset": 1208,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   124
+  ],
+  "jp": "様々なコマンドを使い、四ヶ月後の大会で優勝出来るような",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0004f0",
+  "bank": [
+   7
+  ],
+  "offset": 1264,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   128
+  ],
+  "jp": "明るくて、リズム感の良い、美しいダンサーを目指して",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000524",
+  "bank": [
+   7
+  ],
+  "offset": 1316,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   132
+  ],
+  "jp": "娘を育てていきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00053e",
+  "bank": [
+   7
+  ],
+  "offset": 1342,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   136
+  ],
+  "jp": "王国主催の歌姫大会が開催される事になりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00056e",
+  "bank": [
+   7
+  ],
+  "offset": 1390,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   140
+  ],
+  "jp": "様々なコマンドを使い、四ヶ月後の大会で優勝出来るような",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0005a6",
+  "bank": [
+   7
+  ],
+  "offset": 1446,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   144
+  ],
+  "jp": "可愛くて、品のいい、センス豊かな歌姫を目指して",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0005d6",
+  "bank": [
+   7
+  ],
+  "offset": 1494,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   148
+  ],
+  "jp": "娘を育てていきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0005f0",
+  "bank": [
+   7
+  ],
+  "offset": 1520,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   152
+  ],
+  "jp": "王国主催の大食い大会が開催される事になりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000622",
+  "bank": [
+   7
+  ],
+  "offset": 1570,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   156
+  ],
+  "jp": "様々なコマンドを使い、四ヶ月後の大会で優勝出来るような",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00065a",
+  "bank": [
+   7
+  ],
+  "offset": 1626,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   160
+  ],
+  "jp": "素直で、ガッツのある、たくましい大食い姫を目指して",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00068e",
+  "bank": [
+   7
+  ],
+  "offset": 1678,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   164
+  ],
+  "jp": "娘を育てていきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006a8",
+  "bank": [
+   7
+  ],
+  "offset": 1704,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006ae",
+  "bank": [
+   7
+  ],
+  "offset": 1710,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006b4",
+  "bank": [
+   7
+  ],
+  "offset": 1716,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006ba",
+  "bank": [
+   7
+  ],
+  "offset": 1722,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006c0",
+  "bank": [
+   7
+  ],
+  "offset": 1728,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006c6",
+  "bank": [
+   7
+  ],
+  "offset": 1734,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006cc",
+  "bank": [
+   7
+  ],
+  "offset": 1740,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006d2",
+  "bank": [
+   7
+  ],
+  "offset": 1746,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@0006d8",
+  "bank": [
+   7
+  ],
+  "offset": 1752,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   200
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000716",
+  "bank": [
+   7
+  ],
+  "offset": 1814,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00071c",
+  "bank": [
+   7
+  ],
+  "offset": 1820,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000722",
+  "bank": [
+   7
+  ],
+  "offset": 1826,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000728",
+  "bank": [
+   7
+  ],
+  "offset": 1832,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00072e",
+  "bank": [
+   7
+  ],
+  "offset": 1838,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000734",
+  "bank": [
+   7
+  ],
+  "offset": 1844,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00073a",
+  "bank": [
+   7
+  ],
+  "offset": 1850,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000740",
+  "bank": [
+   7
+  ],
+  "offset": 1856,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@000746",
+  "bank": [
+   7
+  ],
+  "offset": 1862,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:7@00074c",
+  "bank": [
+   7
+  ],
+  "offset": 1868,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   6,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000000",
+  "bank": [
+   9
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   0
+  ],
+  "jp": "ゲームの説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00001a",
+  "bank": [
+   9
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00002c",
+  "bank": [
+   9
+  ],
+  "offset": 44,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000030",
+  "bank": [
+   9
+  ],
+  "offset": 48,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   12
+  ],
+  "jp": "北高の不思議発見！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000044",
+  "bank": [
+   9
+  ],
+  "offset": 68,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000064",
+  "bank": [
+   9
+  ],
+  "offset": 100,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000068",
+  "bank": [
+   9
+  ],
+  "offset": 104,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   24
+  ],
+  "jp": "１．ゲームの目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00007a",
+  "bank": [
+   9
+  ],
+  "offset": 122,
+  "max": 28,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   28
+  ],
+  "jp": "２．キャラクターときりふだ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000096",
+  "bank": [
+   9
+  ],
+  "offset": 150,
+  "max": 22,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   32
+  ],
+  "jp": "３．ボーナスについて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0000ac",
+  "bank": [
+   9
+  ],
+  "offset": 172,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   36
+  ],
+  "jp": "４．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0000b6",
+  "bank": [
+   9
+  ],
+  "offset": 182,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0000ba",
+  "bank": [
+   9
+  ],
+  "offset": 186,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   44
+  ],
+  "jp": "このゲームでは、不思議ポイントを多く集める事が目的となります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0000fa",
+  "bank": [
+   9
+  ],
+  "offset": 250,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   48
+  ],
+  "jp": "集合時間までの間に不思議な出来事が発生している場所に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000130",
+  "bank": [
+   9
+  ],
+  "offset": 304,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   52
+  ],
+  "jp": "早くたどり着く事によって多くの不思議ポイントをゲットできます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000170",
+  "bank": [
+   9
+  ],
+  "offset": 368,
+  "max": 40,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   56
+  ],
+  "jp": "ゴールすると次の目的地が設定されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000198",
+  "bank": [
+   9
+  ],
+  "offset": 408,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   60
+  ],
+  "jp": "集合時間まで、繰り返してゴールをしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0001c6",
+  "bank": [
+   9
+  ],
+  "offset": 454,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   64
+  ],
+  "jp": "最終的に不思議ポイントの多い方が勝ちになります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0001f8",
+  "bank": [
+   9
+  ],
+  "offset": 504,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   68
+  ],
+  "jp": "自分の分身となるキャラクターを選択してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00022a",
+  "bank": [
+   9
+  ],
+  "offset": 554,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   72
+  ],
+  "jp": "各キャラクターには【きりふだ】があります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000256",
+  "bank": [
+   9
+  ],
+  "offset": 598,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   76
+  ],
+  "jp": "【きりふだ】を使用することによって逆転を狙うことも可能です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000294",
+  "bank": [
+   9
+  ],
+  "offset": 660,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   80
+  ],
+  "jp": "【きりふだ】を使用するには【きりふだゲージ】を満タンに",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0002cc",
+  "bank": [
+   9
+  ],
+  "offset": 716,
+  "max": 24,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   84
+  ],
+  "jp": "しなくてはいけません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0002e4",
+  "bank": [
+   9
+  ],
+  "offset": 740,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   88
+  ],
+  "jp": "【きりふだゲージ】は、それぞれのマスの右下に溜まる数が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00031c",
+  "bank": [
+   9
+  ],
+  "offset": 796,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   92
+  ],
+  "jp": "表示されています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000330",
+  "bank": [
+   9
+  ],
+  "offset": 816,
+  "max": 34,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   96
+  ],
+  "jp": "集合時間になったら結果発表です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000352",
+  "bank": [
+   9
+  ],
+  "offset": 850,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   100
+  ],
+  "jp": "各マスに止まった回数が多い方へボーナスポイントが発生します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000390",
+  "bank": [
+   9
+  ],
+  "offset": 912,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   104
+  ],
+  "jp": "ゲーム中に負けていても諦めないで色々なマスに止まりましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0003ce",
+  "bank": [
+   9
+  ],
+  "offset": 974,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   108
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0003d2",
+  "bank": [
+   9
+  ],
+  "offset": 978,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   112
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0003d6",
+  "bank": [
+   9
+  ],
+  "offset": 982,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   116
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000414",
+  "bank": [
+   9
+  ],
+  "offset": 1044,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   120
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00041a",
+  "bank": [
+   9
+  ],
+  "offset": 1050,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   124
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000420",
+  "bank": [
+   9
+  ],
+  "offset": 1056,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   128
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000426",
+  "bank": [
+   9
+  ],
+  "offset": 1062,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   132
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00042c",
+  "bank": [
+   9
+  ],
+  "offset": 1068,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   136
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000432",
+  "bank": [
+   9
+  ],
+  "offset": 1074,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   140
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000438",
+  "bank": [
+   9
+  ],
+  "offset": 1080,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   144
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00043e",
+  "bank": [
+   9
+  ],
+  "offset": 1086,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   148
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000444",
+  "bank": [
+   9
+  ],
+  "offset": 1092,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   152
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00044a",
+  "bank": [
+   9
+  ],
+  "offset": 1098,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000450",
+  "bank": [
+   9
+  ],
+  "offset": 1104,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000456",
+  "bank": [
+   9
+  ],
+  "offset": 1110,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00045c",
+  "bank": [
+   9
+  ],
+  "offset": 1116,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000462",
+  "bank": [
+   9
+  ],
+  "offset": 1122,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000468",
+  "bank": [
+   9
+  ],
+  "offset": 1128,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00046e",
+  "bank": [
+   9
+  ],
+  "offset": 1134,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000474",
+  "bank": [
+   9
+  ],
+  "offset": 1140,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00047a",
+  "bank": [
+   9
+  ],
+  "offset": 1146,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000480",
+  "bank": [
+   9
+  ],
+  "offset": 1152,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000486",
+  "bank": [
+   9
+  ],
+  "offset": 1158,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00048c",
+  "bank": [
+   9
+  ],
+  "offset": 1164,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000492",
+  "bank": [
+   9
+  ],
+  "offset": 1170,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@000498",
+  "bank": [
+   9
+  ],
+  "offset": 1176,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@00049e",
+  "bank": [
+   9
+  ],
+  "offset": 1182,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004a4",
+  "bank": [
+   9
+  ],
+  "offset": 1188,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004aa",
+  "bank": [
+   9
+  ],
+  "offset": 1194,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004b0",
+  "bank": [
+   9
+  ],
+  "offset": 1200,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004b6",
+  "bank": [
+   9
+  ],
+  "offset": 1206,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004bc",
+  "bank": [
+   9
+  ],
+  "offset": 1212,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004c2",
+  "bank": [
+   9
+  ],
+  "offset": 1218,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:9@0004c8",
+  "bank": [
+   9
+  ],
+  "offset": 1224,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   8,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000000",
+  "bank": [
+   11
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   0
+  ],
+  "jp": "ゲームの説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00001a",
+  "bank": [
+   11
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00002c",
+  "bank": [
+   11
+  ],
+  "offset": 44,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000030",
+  "bank": [
+   11
+  ],
+  "offset": 48,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   12
+  ],
+  "jp": "ＳＯＳ団カードバトル　～お色直しパニック～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00005c",
+  "bank": [
+   11
+  ],
+  "offset": 92,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00007c",
+  "bank": [
+   11
+  ],
+  "offset": 124,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000080",
+  "bank": [
+   11
+  ],
+  "offset": 128,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   24
+  ],
+  "jp": "１．ゲームの目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000092",
+  "bank": [
+   11
+  ],
+  "offset": 146,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   28
+  ],
+  "jp": "２．攻撃について",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0000a4",
+  "bank": [
+   11
+  ],
+  "offset": 164,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   32
+  ],
+  "jp": "３．防御について",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0000b6",
+  "bank": [
+   11
+  ],
+  "offset": 182,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   36
+  ],
+  "jp": "４．お色直し（着替え）について",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0000d6",
+  "bank": [
+   11
+  ],
+  "offset": 214,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   40
+  ],
+  "jp": "５．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0000e0",
+  "bank": [
+   11
+  ],
+  "offset": 224,
+  "max": 28,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   44
+  ],
+  "jp": "３対３のカードバトルです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0000fc",
+  "bank": [
+   11
+  ],
+  "offset": 252,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   48
+  ],
+  "jp": "相手のチームを全員ＨＰ＝０にし退場させれば勝ちです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000132",
+  "bank": [
+   11
+  ],
+  "offset": 306,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   52
+  ],
+  "jp": "戦う種目は、【料理】【踊り】【歌】の３つから選択します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00016c",
+  "bank": [
+   11
+  ],
+  "offset": 364,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   56
+  ],
+  "jp": "キャラクターや服装によって得手／不得手があります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0001a0",
+  "bank": [
+   11
+  ],
+  "offset": 416,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   60
+  ],
+  "jp": "コスト１０以内で、キャラクターカード（３枚）を選びます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0001da",
+  "bank": [
+   11
+  ],
+  "offset": 474,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   64
+  ],
+  "jp": "まずは、リーダーカードを選択しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000204",
+  "bank": [
+   11
+  ],
+  "offset": 516,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   68
+  ],
+  "jp": "続いて、残りの２キャラクターを選んでバトルスタートです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00023e",
+  "bank": [
+   11
+  ],
+  "offset": 574,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   72
+  ],
+  "jp": "攻撃側はバトルカードを選んで能力にブーストをする事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00027e",
+  "bank": [
+   11
+  ],
+  "offset": 638,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   76
+  ],
+  "jp": "カードによってブースト内容が変わりますので慎重に選んでください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0002c0",
+  "bank": [
+   11
+  ],
+  "offset": 704,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   80
+  ],
+  "jp": "ゲーム画面に表示されるバトル種目と３つのボタンが対応しています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000302",
+  "bank": [
+   11
+  ],
+  "offset": 770,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   84
+  ],
+  "jp": "押すボタンによって戦う種目を選択できます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00032e",
+  "bank": [
+   11
+  ],
+  "offset": 814,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   88
+  ],
+  "jp": "相手にガードされなければ、相手キャラクターにダメージを与えます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000370",
+  "bank": [
+   11
+  ],
+  "offset": 880,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   92
+  ],
+  "jp": "相手チームのキャラクタ－を全滅させれば、勝利です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0003a4",
+  "bank": [
+   11
+  ],
+  "offset": 932,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   96
+  ],
+  "jp": "防御側は、相手と同じ色（種目）のボタンを予想して押しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0003e4",
+  "bank": [
+   11
+  ],
+  "offset": 996,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   100
+  ],
+  "jp": "押したボタンが攻撃側と同じ色（種目）ならばガード成功です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000420",
+  "bank": [
+   11
+  ],
+  "offset": 1056,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   104
+  ],
+  "jp": "キャラクターは自分の攻撃力分はダメージを受けません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000456",
+  "bank": [
+   11
+  ],
+  "offset": 1110,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   108
+  ],
+  "jp": "相手の攻撃をうまくガードし、バトルの主導権を握りましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000492",
+  "bank": [
+   11
+  ],
+  "offset": 1170,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   112
+  ],
+  "jp": "画面中央左右にあるお色直しゲージに注目してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0004c8",
+  "bank": [
+   11
+  ],
+  "offset": 1224,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   116
+  ],
+  "jp": "このゲージは、ガードに成功するとドンドン上昇していきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000504",
+  "bank": [
+   11
+  ],
+  "offset": 1284,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   120
+  ],
+  "jp": "このゲージがＭＡＸになると、別の服装に着替える事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000542",
+  "bank": [
+   11
+  ],
+  "offset": 1346,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   124
+  ],
+  "jp": "ゲージがＭＡＸになったら着替えさせたいキャラクターを",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000578",
+  "bank": [
+   11
+  ],
+  "offset": 1400,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   128
+  ],
+  "jp": "選ぶ事ができます。別の服装に着替え、着替え後の服装に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0005ae",
+  "bank": [
+   11
+  ],
+  "offset": 1454,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   132
+  ],
+  "jp": "設定されているＭＡＸＨＰ分、ＨＰが回復します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0005de",
+  "bank": [
+   11
+  ],
+  "offset": 1502,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   136
+  ],
+  "jp": "さらに攻撃力もアップし大逆転のチャンスとなります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000612",
+  "bank": [
+   11
+  ],
+  "offset": 1554,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   140
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000650",
+  "bank": [
+   11
+  ],
+  "offset": 1616,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   144
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000656",
+  "bank": [
+   11
+  ],
+  "offset": 1622,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   148
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00065c",
+  "bank": [
+   11
+  ],
+  "offset": 1628,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   152
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000662",
+  "bank": [
+   11
+  ],
+  "offset": 1634,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000668",
+  "bank": [
+   11
+  ],
+  "offset": 1640,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00066e",
+  "bank": [
+   11
+  ],
+  "offset": 1646,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000674",
+  "bank": [
+   11
+  ],
+  "offset": 1652,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00067a",
+  "bank": [
+   11
+  ],
+  "offset": 1658,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000680",
+  "bank": [
+   11
+  ],
+  "offset": 1664,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000686",
+  "bank": [
+   11
+  ],
+  "offset": 1670,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00068c",
+  "bank": [
+   11
+  ],
+  "offset": 1676,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000692",
+  "bank": [
+   11
+  ],
+  "offset": 1682,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@000698",
+  "bank": [
+   11
+  ],
+  "offset": 1688,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@00069e",
+  "bank": [
+   11
+  ],
+  "offset": 1694,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006a4",
+  "bank": [
+   11
+  ],
+  "offset": 1700,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006aa",
+  "bank": [
+   11
+  ],
+  "offset": 1706,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006b0",
+  "bank": [
+   11
+  ],
+  "offset": 1712,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006b6",
+  "bank": [
+   11
+  ],
+  "offset": 1718,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006bc",
+  "bank": [
+   11
+  ],
+  "offset": 1724,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006c2",
+  "bank": [
+   11
+  ],
+  "offset": 1730,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006c8",
+  "bank": [
+   11
+  ],
+  "offset": 1736,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006ce",
+  "bank": [
+   11
+  ],
+  "offset": 1742,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006d4",
+  "bank": [
+   11
+  ],
+  "offset": 1748,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006da",
+  "bank": [
+   11
+  ],
+  "offset": 1754,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:11@0006e0",
+  "bank": [
+   11
+  ],
+  "offset": 1760,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   10,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000000",
+  "bank": [
+   13
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   0
+  ],
+  "jp": "ゲームの説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00001a",
+  "bank": [
+   13
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00002c",
+  "bank": [
+   13
+  ],
+  "offset": 44,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000030",
+  "bank": [
+   13
+  ],
+  "offset": 48,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   12
+  ],
+  "jp": "ＳＯＳ団がおくる最高にして至高のラブストーリー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000060",
+  "bank": [
+   13
+  ],
+  "offset": 96,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000080",
+  "bank": [
+   13
+  ],
+  "offset": 128,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000084",
+  "bank": [
+   13
+  ],
+  "offset": 132,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   24
+  ],
+  "jp": "１．ゲームの目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000096",
+  "bank": [
+   13
+  ],
+  "offset": 150,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   28
+  ],
+  "jp": "２．スケジュール",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0000a8",
+  "bank": [
+   13
+  ],
+  "offset": 168,
+  "max": 16,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   32
+  ],
+  "jp": "３．妹コマンド",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0000b8",
+  "bank": [
+   13
+  ],
+  "offset": 184,
+  "max": 12,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   36
+  ],
+  "jp": "４．デート",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0000c4",
+  "bank": [
+   13
+  ],
+  "offset": 196,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   40
+  ],
+  "jp": "５．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0000ce",
+  "bank": [
+   13
+  ],
+  "offset": 206,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   44
+  ],
+  "jp": "物語はあなたが「ＳＯＳ学園」に転入するところから始まります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00010c",
+  "bank": [
+   13
+  ],
+  "offset": 268,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   48
+  ],
+  "jp": "学園生活では涼宮ハルヒを始め、多くの人と出会います。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000142",
+  "bank": [
+   13
+  ],
+  "offset": 322,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   52
+  ],
+  "jp": "卒業までの二ヶ月の間に仲良くなり、恋人ゲットを目指しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000182",
+  "bank": [
+   13
+  ],
+  "offset": 386,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   56
+  ],
+  "jp": "一週間の始めにスケジュールを決めていきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0001b4",
+  "bank": [
+   13
+  ],
+  "offset": 436,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   60
+  ],
+  "jp": "まず、スケジュールを決めたい「曜日」を選択します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0001e8",
+  "bank": [
+   13
+  ],
+  "offset": 488,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   64
+  ],
+  "jp": "次にあてはめたい「コマンド」を選択します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000214",
+  "bank": [
+   13
+  ],
+  "offset": 532,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   68
+  ],
+  "jp": "各コマンドには増減するパラメーターや、使用できる回数が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00024c",
+  "bank": [
+   13
+  ],
+  "offset": 588,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   72
+  ],
+  "jp": "決まっています。よく考えてあてはめていきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000280",
+  "bank": [
+   13
+  ],
+  "offset": 640,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   76
+  ],
+  "jp": "休日以外の全てのスケジュールを決めたら「実行」しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0002bc",
+  "bank": [
+   13
+  ],
+  "offset": 700,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   80
+  ],
+  "jp": "「実行」することで、一日ずつスケジュールが進行していきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0002fa",
+  "bank": [
+   13
+  ],
+  "offset": 762,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   84
+  ],
+  "jp": "スケジュールに「妹コマンド」を入れることで、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000328",
+  "bank": [
+   13
+  ],
+  "offset": 808,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   88
+  ],
+  "jp": "妹からキャラクターの情報を聞くことができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000358",
+  "bank": [
+   13
+  ],
+  "offset": 856,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   92
+  ],
+  "jp": "まずプロフィールを見たいキャラクターの名前を選択します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000392",
+  "bank": [
+   13
+  ],
+  "offset": 914,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   96
+  ],
+  "jp": "登場していないキャラクターは選択することができません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0003ca",
+  "bank": [
+   13
+  ],
+  "offset": 970,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   100
+  ],
+  "jp": "プロフィールを見ることで、あなたに対する好感度や",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0003fc",
+  "bank": [
+   13
+  ],
+  "offset": 1020,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   104
+  ],
+  "jp": "電話番号を知る事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00041a",
+  "bank": [
+   13
+  ],
+  "offset": 1050,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   108
+  ],
+  "jp": "妹コマンドは週に一度しか実行できないので上手に活用しましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00045a",
+  "bank": [
+   13
+  ],
+  "offset": 1114,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   112
+  ],
+  "jp": "キャラクターとデートをするには、あらかじめ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000486",
+  "bank": [
+   13
+  ],
+  "offset": 1158,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   116
+  ],
+  "jp": "「電話」をしてデートの約束をする必要があります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0004b8",
+  "bank": [
+   13
+  ],
+  "offset": 1208,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   120
+  ],
+  "jp": "「電話」コマンドを実行し、デートをしたい相手を選択します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0004f4",
+  "bank": [
+   13
+  ],
+  "offset": 1268,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   124
+  ],
+  "jp": "この時、電話番号を知らない相手は選択できません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000526",
+  "bank": [
+   13
+  ],
+  "offset": 1318,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   128
+  ],
+  "jp": "デートの誘いがＯＫされると、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000544",
+  "bank": [
+   13
+  ],
+  "offset": 1348,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   132
+  ],
+  "jp": "休日のスケジュールにデートの予定が入ります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000572",
+  "bank": [
+   13
+  ],
+  "offset": 1394,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   136
+  ],
+  "jp": "デート中には選択肢が表示される場合があります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0005a2",
+  "bank": [
+   13
+  ],
+  "offset": 1442,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   140
+  ],
+  "jp": "選んだセリフによって相手のあなたに対する印象や",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0005d2",
+  "bank": [
+   13
+  ],
+  "offset": 1490,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   144
+  ],
+  "jp": "デート後の感想が変化するので、慎重に選びましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000606",
+  "bank": [
+   13
+  ],
+  "offset": 1542,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   148
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000644",
+  "bank": [
+   13
+  ],
+  "offset": 1604,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   152
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00064a",
+  "bank": [
+   13
+  ],
+  "offset": 1610,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000650",
+  "bank": [
+   13
+  ],
+  "offset": 1616,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000656",
+  "bank": [
+   13
+  ],
+  "offset": 1622,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00065c",
+  "bank": [
+   13
+  ],
+  "offset": 1628,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000662",
+  "bank": [
+   13
+  ],
+  "offset": 1634,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000668",
+  "bank": [
+   13
+  ],
+  "offset": 1640,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00066e",
+  "bank": [
+   13
+  ],
+  "offset": 1646,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000674",
+  "bank": [
+   13
+  ],
+  "offset": 1652,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00067a",
+  "bank": [
+   13
+  ],
+  "offset": 1658,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000680",
+  "bank": [
+   13
+  ],
+  "offset": 1664,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000686",
+  "bank": [
+   13
+  ],
+  "offset": 1670,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00068c",
+  "bank": [
+   13
+  ],
+  "offset": 1676,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000692",
+  "bank": [
+   13
+  ],
+  "offset": 1682,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@000698",
+  "bank": [
+   13
+  ],
+  "offset": 1688,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@00069e",
+  "bank": [
+   13
+  ],
+  "offset": 1694,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006a4",
+  "bank": [
+   13
+  ],
+  "offset": 1700,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006aa",
+  "bank": [
+   13
+  ],
+  "offset": 1706,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006b0",
+  "bank": [
+   13
+  ],
+  "offset": 1712,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006b6",
+  "bank": [
+   13
+  ],
+  "offset": 1718,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006bc",
+  "bank": [
+   13
+  ],
+  "offset": 1724,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006c2",
+  "bank": [
+   13
+  ],
+  "offset": 1730,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:13@0006c8",
+  "bank": [
+   13
+  ],
+  "offset": 1736,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   12,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000000",
+  "bank": [
+   15
+  ],
+  "offset": 0,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   0
+  ],
+  "jp": "作業結果の操作説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000020",
+  "bank": [
+   15
+  ],
+  "offset": 32,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000032",
+  "bank": [
+   15
+  ],
+  "offset": 50,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000036",
+  "bank": [
+   15
+  ],
+  "offset": 54,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   12
+  ],
+  "jp": "作業結果（リザルト）画面",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000050",
+  "bank": [
+   15
+  ],
+  "offset": 80,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000070",
+  "bank": [
+   15
+  ],
+  "offset": 112,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000074",
+  "bank": [
+   15
+  ],
+  "offset": 116,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   24
+  ],
+  "jp": "１．詳細画面の見方",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000088",
+  "bank": [
+   15
+  ],
+  "offset": 136,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   28
+  ],
+  "jp": "２．作業結果の全体画面の見方",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0000a6",
+  "bank": [
+   15
+  ],
+  "offset": 166,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   32
+  ],
+  "jp": "３．完成予想パネル一覧の見方",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0000c4",
+  "bank": [
+   15
+  ],
+  "offset": 196,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   36
+  ],
+  "jp": "４．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0000ce",
+  "bank": [
+   15
+  ],
+  "offset": 206,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0000d2",
+  "bank": [
+   15
+  ],
+  "offset": 210,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   44
+  ],
+  "jp": "作業表での作業を担当しているＳＯＳ団メンバーの作業内容の",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00010c",
+  "bank": [
+   15
+  ],
+  "offset": 268,
+  "max": 22,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   48
+  ],
+  "jp": "詳細が表示されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000122",
+  "bank": [
+   15
+  ],
+  "offset": 290,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   52
+  ],
+  "jp": "このゲームでは、作業結果（＝以後“進捗”と言います）を",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00015a",
+  "bank": [
+   15
+  ],
+  "offset": 346,
+  "max": 22,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   56
+  ],
+  "jp": "　で表現しています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000170",
+  "bank": [
+   15
+  ],
+  "offset": 368,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   60
+  ],
+  "jp": "【製作進捗】は作業で取得した　（進捗）で表されており１つの作業で",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0001b2",
+  "bank": [
+   15
+  ],
+  "offset": 434,
+  "max": 68,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   64
+  ],
+  "jp": "２つの要素が発生し、１つの要素で最高５つの　を得ることが可能です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0001f6",
+  "bank": [
+   15
+  ],
+  "offset": 502,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   68
+  ],
+  "jp": "【作業によって起こった出来事】は作業中に発生したイベント名が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000234",
+  "bank": [
+   15
+  ],
+  "offset": 564,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   72
+  ],
+  "jp": "表示されていて、発生した“気になるイベント”も確認できます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000272",
+  "bank": [
+   15
+  ],
+  "offset": 626,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   76
+  ],
+  "jp": "詳細画面は【昼休み】と【放課後】をそれぞれ別の画面で",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0002a8",
+  "bank": [
+   15
+  ],
+  "offset": 680,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   80
+  ],
+  "jp": "見る事が可能です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0002bc",
+  "bank": [
+   15
+  ],
+  "offset": 700,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   84
+  ],
+  "jp": "画面一番下には、作業の担当になっていないＳＯＳ団メンバーや",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0002f8",
+  "bank": [
+   15
+  ],
+  "offset": 760,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   88
+  ],
+  "jp": "メンバー以外の人の進捗を見る事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000324",
+  "bank": [
+   15
+  ],
+  "offset": 804,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   92
+  ],
+  "jp": "その時間帯ごとのまとめた進捗をグラフで見る事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00035e",
+  "bank": [
+   15
+  ],
+  "offset": 862,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   96
+  ],
+  "jp": "方向キー左右を押すことで別の時間帯の進捗を見る事ができますので",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00039e",
+  "bank": [
+   15
+  ],
+  "offset": 926,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   100
+  ],
+  "jp": "これまでしてきた作業の思い出として見るのもいいでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0003d8",
+  "bank": [
+   15
+  ],
+  "offset": 984,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   104
+  ],
+  "jp": "進捗は３０種類の要素に分類されて管理されています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00040c",
+  "bank": [
+   15
+  ],
+  "offset": 1036,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   108
+  ],
+  "jp": "行った作業によって得られる要素は違いますので、平均的に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000444",
+  "bank": [
+   15
+  ],
+  "offset": 1092,
+  "max": 36,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   112
+  ],
+  "jp": "作業をするように気をつけましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000468",
+  "bank": [
+   15
+  ],
+  "offset": 1128,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   116
+  ],
+  "jp": "要素ごとの集まった　の数によって、完成するゲームの",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00049c",
+  "bank": [
+   15
+  ],
+  "offset": 1180,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   120
+  ],
+  "jp": "完成度が変化します。より多くの　を集めてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0004d0",
+  "bank": [
+   15
+  ],
+  "offset": 1232,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   124
+  ],
+  "jp": "イベント中に“完成予想パネル”を取得する事があります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000508",
+  "bank": [
+   15
+  ],
+  "offset": 1288,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   128
+  ],
+  "jp": "このパネルが溜まることにより完成したゲームにとって良い事、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000544",
+  "bank": [
+   15
+  ],
+  "offset": 1348,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   132
+  ],
+  "jp": "良くない事（バグ）が発生することになります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000572",
+  "bank": [
+   15
+  ],
+  "offset": 1394,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   136
+  ],
+  "jp": "新しく取得した“完成予想パネル”には　　が表示されています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0005b0",
+  "bank": [
+   15
+  ],
+  "offset": 1456,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   140
+  ],
+  "jp": "イベントによっては“完成予想パネル”を外す事ができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0005ea",
+  "bank": [
+   15
+  ],
+  "offset": 1514,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   144
+  ],
+  "jp": "外された“完成予想パネル”には　　が表示されています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000622",
+  "bank": [
+   15
+  ],
+  "offset": 1570,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   148
+  ],
+  "jp": "逆に外すことによってゲームにとってよくない事（バグ）が",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00065a",
+  "bank": [
+   15
+  ],
+  "offset": 1626,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   152
+  ],
+  "jp": "発生する可能性もありますので、気をつけましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00068c",
+  "bank": [
+   15
+  ],
+  "offset": 1676,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000692",
+  "bank": [
+   15
+  ],
+  "offset": 1682,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000698",
+  "bank": [
+   15
+  ],
+  "offset": 1688,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00069e",
+  "bank": [
+   15
+  ],
+  "offset": 1694,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006a4",
+  "bank": [
+   15
+  ],
+  "offset": 1700,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006aa",
+  "bank": [
+   15
+  ],
+  "offset": 1706,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006b0",
+  "bank": [
+   15
+  ],
+  "offset": 1712,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006b6",
+  "bank": [
+   15
+  ],
+  "offset": 1718,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006bc",
+  "bank": [
+   15
+  ],
+  "offset": 1724,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006c2",
+  "bank": [
+   15
+  ],
+  "offset": 1730,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006c8",
+  "bank": [
+   15
+  ],
+  "offset": 1736,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006ce",
+  "bank": [
+   15
+  ],
+  "offset": 1742,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006d4",
+  "bank": [
+   15
+  ],
+  "offset": 1748,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006da",
+  "bank": [
+   15
+  ],
+  "offset": 1754,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006e0",
+  "bank": [
+   15
+  ],
+  "offset": 1760,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006e6",
+  "bank": [
+   15
+  ],
+  "offset": 1766,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006ec",
+  "bank": [
+   15
+  ],
+  "offset": 1772,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006f2",
+  "bank": [
+   15
+  ],
+  "offset": 1778,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006f8",
+  "bank": [
+   15
+  ],
+  "offset": 1784,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@0006fe",
+  "bank": [
+   15
+  ],
+  "offset": 1790,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@000704",
+  "bank": [
+   15
+  ],
+  "offset": 1796,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:15@00070a",
+  "bank": [
+   15
+  ],
+  "offset": 1802,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   14,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000000",
+  "bank": [
+   17
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   0
+  ],
+  "jp": "作業表の説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00001a",
+  "bank": [
+   17
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00002c",
+  "bank": [
+   17
+  ],
+  "offset": 44,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   8
+  ],
+  "jp": "キョンの主な仕事となるこの画面を【作業表】と呼びます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000064",
+  "bank": [
+   17
+  ],
+  "offset": 100,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   12
+  ],
+  "jp": "ハルヒの作成したこの表を書き換えることにより、ゲーム製作の",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0000a0",
+  "bank": [
+   17
+  ],
+  "offset": 160,
+  "max": 36,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   16
+  ],
+  "jp": "完成度に影響を与える事が出来ます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0000c4",
+  "bank": [
+   17
+  ],
+  "offset": 196,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   20
+  ],
+  "jp": "キョンの出来る事は大きく２つ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0000e4",
+  "bank": [
+   17
+  ],
+  "offset": 228,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   24
+  ],
+  "jp": "【作業の担当者を変更する】と【作業を変更する】です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00011a",
+  "bank": [
+   17
+  ],
+  "offset": 282,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   28
+  ],
+  "jp": "ただし【作業を変更する】には、どんな作業があるかをキョンが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000156",
+  "bank": [
+   17
+  ],
+  "offset": 342,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   32
+  ],
+  "jp": "知らないと変更する事はできません。色々な作業をする事により",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000192",
+  "bank": [
+   17
+  ],
+  "offset": 402,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   36
+  ],
+  "jp": "新しい作業の必要性をキョンが理解して書き込む事が出来るように",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0001d0",
+  "bank": [
+   17
+  ],
+  "offset": 464,
+  "max": 12,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   40
+  ],
+  "jp": "なります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0001dc",
+  "bank": [
+   17
+  ],
+  "offset": 476,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   44
+  ],
+  "jp": "作業表を書き換える事により発生するイベントもありますので、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000218",
+  "bank": [
+   17
+  ],
+  "offset": 536,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   48
+  ],
+  "jp": "どんどん書き換えてイベントを起こしましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000246",
+  "bank": [
+   17
+  ],
+  "offset": 582,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   52
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00024c",
+  "bank": [
+   17
+  ],
+  "offset": 588,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   56
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000252",
+  "bank": [
+   17
+  ],
+  "offset": 594,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   60
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000258",
+  "bank": [
+   17
+  ],
+  "offset": 600,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   64
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00025e",
+  "bank": [
+   17
+  ],
+  "offset": 606,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   68
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000264",
+  "bank": [
+   17
+  ],
+  "offset": 612,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   72
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00026a",
+  "bank": [
+   17
+  ],
+  "offset": 618,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   76
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000270",
+  "bank": [
+   17
+  ],
+  "offset": 624,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   80
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000276",
+  "bank": [
+   17
+  ],
+  "offset": 630,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   84
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00027c",
+  "bank": [
+   17
+  ],
+  "offset": 636,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   88
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000282",
+  "bank": [
+   17
+  ],
+  "offset": 642,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   92
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000288",
+  "bank": [
+   17
+  ],
+  "offset": 648,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   96
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00028e",
+  "bank": [
+   17
+  ],
+  "offset": 654,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   100
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000294",
+  "bank": [
+   17
+  ],
+  "offset": 660,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   104
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00029a",
+  "bank": [
+   17
+  ],
+  "offset": 666,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   108
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002a0",
+  "bank": [
+   17
+  ],
+  "offset": 672,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   112
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002a6",
+  "bank": [
+   17
+  ],
+  "offset": 678,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   116
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002ac",
+  "bank": [
+   17
+  ],
+  "offset": 684,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   120
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002b2",
+  "bank": [
+   17
+  ],
+  "offset": 690,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   124
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002b8",
+  "bank": [
+   17
+  ],
+  "offset": 696,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   128
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002be",
+  "bank": [
+   17
+  ],
+  "offset": 702,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   132
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002c4",
+  "bank": [
+   17
+  ],
+  "offset": 708,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   136
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002ca",
+  "bank": [
+   17
+  ],
+  "offset": 714,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   140
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002d0",
+  "bank": [
+   17
+  ],
+  "offset": 720,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   144
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002d6",
+  "bank": [
+   17
+  ],
+  "offset": 726,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   148
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002dc",
+  "bank": [
+   17
+  ],
+  "offset": 732,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   152
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002e2",
+  "bank": [
+   17
+  ],
+  "offset": 738,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002e8",
+  "bank": [
+   17
+  ],
+  "offset": 744,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002ee",
+  "bank": [
+   17
+  ],
+  "offset": 750,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002f4",
+  "bank": [
+   17
+  ],
+  "offset": 756,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@0002fa",
+  "bank": [
+   17
+  ],
+  "offset": 762,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000300",
+  "bank": [
+   17
+  ],
+  "offset": 768,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000306",
+  "bank": [
+   17
+  ],
+  "offset": 774,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00030c",
+  "bank": [
+   17
+  ],
+  "offset": 780,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000312",
+  "bank": [
+   17
+  ],
+  "offset": 786,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000318",
+  "bank": [
+   17
+  ],
+  "offset": 792,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00031e",
+  "bank": [
+   17
+  ],
+  "offset": 798,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000324",
+  "bank": [
+   17
+  ],
+  "offset": 804,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00032a",
+  "bank": [
+   17
+  ],
+  "offset": 810,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000330",
+  "bank": [
+   17
+  ],
+  "offset": 816,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000336",
+  "bank": [
+   17
+  ],
+  "offset": 822,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00033c",
+  "bank": [
+   17
+  ],
+  "offset": 828,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000342",
+  "bank": [
+   17
+  ],
+  "offset": 834,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000348",
+  "bank": [
+   17
+  ],
+  "offset": 840,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00034e",
+  "bank": [
+   17
+  ],
+  "offset": 846,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000354",
+  "bank": [
+   17
+  ],
+  "offset": 852,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@00035a",
+  "bank": [
+   17
+  ],
+  "offset": 858,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:17@000360",
+  "bank": [
+   17
+  ],
+  "offset": 864,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   16,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000000",
+  "bank": [
+   19
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   0
+  ],
+  "jp": "ゲームのせつめいをみますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00001e",
+  "bank": [
+   19
+  ],
+  "offset": 30,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   4
+  ],
+  "jp": "はい　　　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000030",
+  "bank": [
+   19
+  ],
+  "offset": 48,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000034",
+  "bank": [
+   19
+  ],
+  "offset": 52,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   12
+  ],
+  "jp": "ＳＯＳだんクエスト～ゆうしゃとみちびかれしじゅうしゃ～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00006c",
+  "bank": [
+   19
+  ],
+  "offset": 108,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   16
+  ],
+  "jp": "（みたいこうもくをえらんでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000092",
+  "bank": [
+   19
+  ],
+  "offset": 146,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000096",
+  "bank": [
+   19
+  ],
+  "offset": 150,
+  "max": 22,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   24
+  ],
+  "jp": "１．ゲームのもくてき",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0000ac",
+  "bank": [
+   19
+  ],
+  "offset": 172,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   28
+  ],
+  "jp": "２．バトルシーン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0000be",
+  "bank": [
+   19
+  ],
+  "offset": 190,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   32
+  ],
+  "jp": "３．ひっさつわざとテンションについて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0000e4",
+  "bank": [
+   19
+  ],
+  "offset": 228,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   36
+  ],
+  "jp": "４．しゅうりょう",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0000f6",
+  "bank": [
+   19
+  ],
+  "offset": 246,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0000fa",
+  "bank": [
+   19
+  ],
+  "offset": 250,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   44
+  ],
+  "jp": "しゅじんこうはせんしきょんとなって、ちょうゆうしゃはるひと",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000136",
+  "bank": [
+   19
+  ],
+  "offset": 310,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   48
+  ],
+  "jp": "いっしょにそうだいなぼうけんにたびだつことになるのですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000176",
+  "bank": [
+   19
+  ],
+  "offset": 374,
+  "max": 36,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   52
+  ],
+  "jp": "まいターン、コマンドをせんたくして",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00019a",
+  "bank": [
+   19
+  ],
+  "offset": 410,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   56
+  ],
+  "jp": "せんしきょんのこうどうをけっていします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0001c4",
+  "bank": [
+   19
+  ],
+  "offset": 452,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   60
+  ],
+  "jp": "そのばにあわせたこうどうをして、てきをたおしてください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0001fe",
+  "bank": [
+   19
+  ],
+  "offset": 510,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   64
+  ],
+  "jp": "がめんかぶのキャラクターのステータスに【ＴＰ】という",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000234",
+  "bank": [
+   19
+  ],
+  "offset": 564,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   68
+  ],
+  "jp": "パラメータがあり、このすうちはこうげきりょくにかんけいします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000274",
+  "bank": [
+   19
+  ],
+  "offset": 628,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   72
+  ],
+  "jp": "ひっさつわざをしようするとへり、ぼうぎょをすることでふえます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0002b4",
+  "bank": [
+   19
+  ],
+  "offset": 692,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   76
+  ],
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0002f2",
+  "bank": [
+   19
+  ],
+  "offset": 754,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   80
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0002f8",
+  "bank": [
+   19
+  ],
+  "offset": 760,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   84
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0002fe",
+  "bank": [
+   19
+  ],
+  "offset": 766,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   88
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000304",
+  "bank": [
+   19
+  ],
+  "offset": 772,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   92
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00030a",
+  "bank": [
+   19
+  ],
+  "offset": 778,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   96
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000310",
+  "bank": [
+   19
+  ],
+  "offset": 784,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   100
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000316",
+  "bank": [
+   19
+  ],
+  "offset": 790,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   104
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00031c",
+  "bank": [
+   19
+  ],
+  "offset": 796,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   108
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000322",
+  "bank": [
+   19
+  ],
+  "offset": 802,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   112
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000328",
+  "bank": [
+   19
+  ],
+  "offset": 808,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   116
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00032e",
+  "bank": [
+   19
+  ],
+  "offset": 814,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   120
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000334",
+  "bank": [
+   19
+  ],
+  "offset": 820,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   124
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00033a",
+  "bank": [
+   19
+  ],
+  "offset": 826,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   128
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000340",
+  "bank": [
+   19
+  ],
+  "offset": 832,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   132
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000346",
+  "bank": [
+   19
+  ],
+  "offset": 838,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   136
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00034c",
+  "bank": [
+   19
+  ],
+  "offset": 844,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   140
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000352",
+  "bank": [
+   19
+  ],
+  "offset": 850,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   144
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000358",
+  "bank": [
+   19
+  ],
+  "offset": 856,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   148
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00035e",
+  "bank": [
+   19
+  ],
+  "offset": 862,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   152
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000364",
+  "bank": [
+   19
+  ],
+  "offset": 868,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   156
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00036a",
+  "bank": [
+   19
+  ],
+  "offset": 874,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   160
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000370",
+  "bank": [
+   19
+  ],
+  "offset": 880,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   164
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000376",
+  "bank": [
+   19
+  ],
+  "offset": 886,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   168
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00037c",
+  "bank": [
+   19
+  ],
+  "offset": 892,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   172
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000382",
+  "bank": [
+   19
+  ],
+  "offset": 898,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   176
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000388",
+  "bank": [
+   19
+  ],
+  "offset": 904,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   180
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00038e",
+  "bank": [
+   19
+  ],
+  "offset": 910,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   184
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@000394",
+  "bank": [
+   19
+  ],
+  "offset": 916,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   188
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@00039a",
+  "bank": [
+   19
+  ],
+  "offset": 922,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   192
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003a0",
+  "bank": [
+   19
+  ],
+  "offset": 928,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   196
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003a6",
+  "bank": [
+   19
+  ],
+  "offset": 934,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   200
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003ac",
+  "bank": [
+   19
+  ],
+  "offset": 940,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   204
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003b2",
+  "bank": [
+   19
+  ],
+  "offset": 946,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   208
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003b8",
+  "bank": [
+   19
+  ],
+  "offset": 952,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   212
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003be",
+  "bank": [
+   19
+  ],
+  "offset": 958,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   216
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003c4",
+  "bank": [
+   19
+  ],
+  "offset": 964,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   220
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003ca",
+  "bank": [
+   19
+  ],
+  "offset": 970,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   224
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003d0",
+  "bank": [
+   19
+  ],
+  "offset": 976,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   228
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003d6",
+  "bank": [
+   19
+  ],
+  "offset": 982,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   232
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003dc",
+  "bank": [
+   19
+  ],
+  "offset": 988,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   236
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:19@0003e2",
+  "bank": [
+   19
+  ],
+  "offset": 994,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   18,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000000",
+  "bank": [
+   22
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   0
+  ],
+  "jp": "よそ見の説明を見ますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00001a",
+  "bank": [
+   22
+  ],
+  "offset": 26,
+  "max": 18,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   4
+  ],
+  "jp": "はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00002c",
+  "bank": [
+   22
+  ],
+  "offset": 44,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000030",
+  "bank": [
+   22
+  ],
+  "offset": 48,
+  "max": 8,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   12
+  ],
+  "jp": "よそ見",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000038",
+  "bank": [
+   22
+  ],
+  "offset": 56,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   16
+  ],
+  "jp": "（見たい項目を選んでください）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000058",
+  "bank": [
+   22
+  ],
+  "offset": 88,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   20
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00005c",
+  "bank": [
+   22
+  ],
+  "offset": 92,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   24
+  ],
+  "jp": "１．よそ見について",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000070",
+  "bank": [
+   22
+  ],
+  "offset": 112,
+  "max": 28,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   28
+  ],
+  "jp": "２．一緒に作業する人の決定",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00008c",
+  "bank": [
+   22
+  ],
+  "offset": 140,
+  "max": 20,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   32
+  ],
+  "jp": "３．感情と場の空気",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0000a0",
+  "bank": [
+   22
+  ],
+  "offset": 160,
+  "max": 24,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   36
+  ],
+  "jp": "４．キャラクターの反応",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0000b8",
+  "bank": [
+   22
+  ],
+  "offset": 184,
+  "max": 16,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   40
+  ],
+  "jp": "５．作業に集中",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0000c8",
+  "bank": [
+   22
+  ],
+  "offset": 200,
+  "max": 10,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   44
+  ],
+  "jp": "６．終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0000d2",
+  "bank": [
+   22
+  ],
+  "offset": 210,
+  "max": 4,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   48
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0000d6",
+  "bank": [
+   22
+  ],
+  "offset": 214,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   52
+  ],
+  "jp": "イベント中、左スティックを使用することで視点を移動させることが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000116",
+  "bank": [
+   22
+  ],
+  "offset": 278,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   56
+  ],
+  "jp": "できます。視点をプレイヤーが動かしている時は画面左上に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00014e",
+  "bank": [
+   22
+  ],
+  "offset": 334,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   60
+  ],
+  "jp": "“よそ見”と表示されています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00016e",
+  "bank": [
+   22
+  ],
+  "offset": 366,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   64
+  ],
+  "jp": "また、“よそ見”中にＲ１ボタンを押すと通常の演出視点に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0001a6",
+  "bank": [
+   22
+  ],
+  "offset": 422,
+  "max": 22,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   68
+  ],
+  "jp": "戻すことができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0001bc",
+  "bank": [
+   22
+  ],
+  "offset": 444,
+  "max": 68,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   72
+  ],
+  "jp": "ミーティングの最後に誰と一緒に作業をするかを決めることがあります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000200",
+  "bank": [
+   22
+  ],
+  "offset": 512,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   76
+  ],
+  "jp": "一緒に作業をしたいキャラクターに視点を合わせていることで",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00023a",
+  "bank": [
+   22
+  ],
+  "offset": 570,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   80
+  ],
+  "jp": "そのキャラクターと一緒に作業をすることができます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00026e",
+  "bank": [
+   22
+  ],
+  "offset": 622,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   84
+  ],
+  "jp": "（もちろんそのキャラクターに作業が担当されていれば、ですが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0002b0",
+  "bank": [
+   22
+  ],
+  "offset": 688,
+  "max": 50,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   88
+  ],
+  "jp": "一緒に作業をすることが決まるとそのキャラクターの",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0002e2",
+  "bank": [
+   22
+  ],
+  "offset": 738,
+  "max": 30,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   92
+  ],
+  "jp": "“気になる度”がＵＰします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000300",
+  "bank": [
+   22
+  ],
+  "offset": 768,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   96
+  ],
+  "jp": "キョンの視点次第でキャラクターたちの感情が変化していきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00033e",
+  "bank": [
+   22
+  ],
+  "offset": 830,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   100
+  ],
+  "jp": "見つめていれば喜んでくれますし、視点を逸らして無視していれば、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00037e",
+  "bank": [
+   22
+  ],
+  "offset": 894,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   104
+  ],
+  "jp": "悲しませる、あるいは怒らせることになります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0003ac",
+  "bank": [
+   22
+  ],
+  "offset": 940,
+  "max": 54,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   108
+  ],
+  "jp": "キャラクターたちの感情で、場の空気が作り出されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0003e2",
+  "bank": [
+   22
+  ],
+  "offset": 994,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   112
+  ],
+  "jp": "みんなが喜んでいれば、“リラックス”や“ほのぼの”した空気に",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000420",
+  "bank": [
+   22
+  ],
+  "offset": 1056,
+  "max": 44,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   116
+  ],
+  "jp": "なりますが、悲しんだり怒ったりしていれば、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00044c",
+  "bank": [
+   22
+  ],
+  "offset": 1100,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   120
+  ],
+  "jp": "“憂鬱”や“憤慨”な空気になります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000472",
+  "bank": [
+   22
+  ],
+  "offset": 1138,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   124
+  ],
+  "jp": "また、キャラクターによって場の空気に与える影響力が違うため、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0004b0",
+  "bank": [
+   22
+  ],
+  "offset": 1200,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   128
+  ],
+  "jp": "１人のキャラクターを怒らせるだけで、場の空気が変わることも",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0004ec",
+  "bank": [
+   22
+  ],
+  "offset": 1260,
+  "max": 12,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   132
+  ],
+  "jp": "あります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0004f8",
+  "bank": [
+   22
+  ],
+  "offset": 1272,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   136
+  ],
+  "jp": "場の空気が変わると、やる気や進捗の取得に影響を与えます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000532",
+  "bank": [
+   22
+  ],
+  "offset": 1330,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   140
+  ],
+  "jp": "場の空気は作業表にも影響を与えます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000558",
+  "bank": [
+   22
+  ],
+  "offset": 1368,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   144
+  ],
+  "jp": "書き込みや“気になるイベント”の発生条件にもなっているので、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000596",
+  "bank": [
+   22
+  ],
+  "offset": 1430,
+  "max": 52,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   148
+  ],
+  "jp": "色々な場の空気にして作業表画面へ行ってみましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0005ca",
+  "bank": [
+   22
+  ],
+  "offset": 1482,
+  "max": 56,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   152
+  ],
+  "jp": "また、ＳＯＳ団以外のキャラクターも感情を持っています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000602",
+  "bank": [
+   22
+  ],
+  "offset": 1538,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   156
+  ],
+  "jp": "会うことが少ないといって怒らせたり、悲しませたりすると後で",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00063e",
+  "bank": [
+   22
+  ],
+  "offset": 1598,
+  "max": 34,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   160
+  ],
+  "jp": "困ったことになるかもしれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000660",
+  "bank": [
+   22
+  ],
+  "offset": 1632,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   164
+  ],
+  "jp": "よそ見をしてフォーカスを合わせていると、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00068a",
+  "bank": [
+   22
+  ],
+  "offset": 1674,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   168
+  ],
+  "jp": "キャラクターたちは様々な反応を返してきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0006b8",
+  "bank": [
+   22
+  ],
+  "offset": 1720,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   172
+  ],
+  "jp": "特に、【喋っているキャラクターを見ない】",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0006e2",
+  "bank": [
+   22
+  ],
+  "offset": 1762,
+  "max": 46,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   176
+  ],
+  "jp": "　　　【喋っていないキャラクターを見続ける】",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000710",
+  "bank": [
+   22
+  ],
+  "offset": 1808,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   180
+  ],
+  "jp": "といったことをしていると、キョンの視線に気付き、悲しんだり、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00074e",
+  "bank": [
+   22
+  ],
+  "offset": 1870,
+  "max": 42,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   184
+  ],
+  "jp": "怒ったり、喜んだりと感情を表に出します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000778",
+  "bank": [
+   22
+  ],
+  "offset": 1912,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   188
+  ],
+  "jp": "最初は、表情が変わる、感情を示すアイコンが出る程度ですが、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0007b4",
+  "bank": [
+   22
+  ],
+  "offset": 1972,
+  "max": 48,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   192
+  ],
+  "jp": "感情が大きく揺れ動いた時などポーズを変えたり、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0007e4",
+  "bank": [
+   22
+  ],
+  "offset": 2020,
+  "max": 38,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   196
+  ],
+  "jp": "独り言を喋ったりすることもあります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00080a",
+  "bank": [
+   22
+  ],
+  "offset": 2058,
+  "max": 68,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   200
+  ],
+  "jp": "さらに感情が頂点に達すると、強制的に振り向かされることがあります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00084e",
+  "bank": [
+   22
+  ],
+  "offset": 2126,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   204
+  ],
+  "jp": "そこでは気になる度が変動しますので、積極的に見つめて喜ばせて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00088c",
+  "bank": [
+   22
+  ],
+  "offset": 2188,
+  "max": 62,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   208
+  ],
+  "jp": "あげましょう。ただし、１人を見続けて他のキャラクターを疎かに",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0008ca",
+  "bank": [
+   22
+  ],
+  "offset": 2250,
+  "max": 32,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   212
+  ],
+  "jp": "しないように注意してください。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0008ea",
+  "bank": [
+   22
+  ],
+  "offset": 2282,
+  "max": 66,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   216
+  ],
+  "jp": "キャラクターと一緒に作業している時に、視点を一番下にすることで、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@00092c",
+  "bank": [
+   22
+  ],
+  "offset": 2348,
+  "max": 68,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   220
+  ],
+  "jp": "作業に集中することができ、ゲーム製作の進行が少しだけ追加されます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000970",
+  "bank": [
+   22
+  ],
+  "offset": 2416,
+  "max": 60,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   224
+  ],
+  "jp": "しかし、作業に集中しているとコミュニケーションがおざなりに",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0009ac",
+  "bank": [
+   22
+  ],
+  "offset": 2476,
+  "max": 58,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   228
+  ],
+  "jp": "なるのでキャラクターの感情がいつもより大きく変化します。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@0009e6",
+  "bank": [
+   22
+  ],
+  "offset": 2534,
+  "max": 64,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   232
+  ],
+  "jp": "集中しすぎることなく目の前にいるキャラクターにも視点を合わせて",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000a26",
+  "bank": [
+   22
+  ],
+  "offset": 2598,
+  "max": 28,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   236
+  ],
+  "jp": "安心させることが必要です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "tutorial/tutorial.dat:22@000a42",
+  "bank": [
+   22
+  ],
+  "offset": 2626,
+  "max": 6,
+  "charset": "cs2",
+  "box": "tutorial",
+  "ptr": [
+   21,
+   240
+  ],
+  "jp": "予備",
+  "status": "data",
+  "notes": "Reserved tutorial slot or width ruler",
+  "en": ""
+ }
+]

@@ -1,0 +1,992 @@
+[
+ {
+  "id": "event/ev408802.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうしました？{br}顔色がすぐれない{br}ようですが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000030",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 48,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 128,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……いや……ちょっと午後に入ってから、なんだか気分が悪くてな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 160,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それはいけませんね。{br}よかったらちょっと{br}診てみましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "診るって……お前が？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 200,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "仕事柄、少しは医療の{br}心得もあるんですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0000f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 244,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか。じゃあ、頼むか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 376,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まず眼を診せて……{br}……ふむ……{br}口も開けてみて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000142",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 322,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 392,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "気分が悪いのは、胸？{br}それとも腹の方ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000170",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 368,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うーん、胃のあたりかな……{br}なんか胸がムカムカして気持ちが悪いんだ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0001ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 442,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 552,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それは……もしや……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、いったいどうしたんだ？{br}そんな深刻な顔をして……不安になるじゃねぇか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000220",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 544,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……って、マジに、なんかまずい病気なのか！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00024e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 590,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 600,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いいですか、落ち着いて{br}よく聞いてください。{br}この症状は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00028e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 654,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この症状は……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0002a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 672,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、長門。お前なら古泉よりも詳しくわかるはずだ！{br}俺の症状って……いったいなんの病気なんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0002fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 766,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 760,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 816,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "有害細菌の活性化した{br}食物を摂取したことによる{br}消化管の機能不全。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00034c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 844,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 824,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すまんが、もっとわかりやすく言ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000376",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 886,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 840,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}食あたり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00038a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 906,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 860,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "食あたり……？　ただの食あたり？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0003ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 940,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 896,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……古泉！　さっきの思わせぶりはなんだったんだ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0003e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 992,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 948,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まぁ、{br}冗談のつもりでしたが、",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 976,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ネタばらしの前に長門さん{br}が来てしまいましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000432",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1074,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 984,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、言っていい冗談と悪い冗談が……{br}こっちは苦しんでるんだ、いい加減にしろ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000482",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1154,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1016,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたの気が少しでも{br}紛れればと思いまして。{br}それに言ってたでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0004ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1226,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1044,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "苦しんでいる人も{br}思わず笑うような{br}冗談を言えって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000500",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1280,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1052,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ええい、この野郎、どうしてくれようか。{br}……って、うう、気分がますます悪くなってきた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00055a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1370,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今日はもう帰って休むか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00057a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1402,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1076,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "治療は可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000588",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1416,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　そうなのか、長門？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0005a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1442,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "もちろん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0005ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1454,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そいつは助かる。{br}頼む、治療してくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0005d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1494,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1172,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "なら、腕を露出させて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0005ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1518,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　こうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000602",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1538,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1688,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うわっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@00060e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1550,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いきなり噛みついてくるとはな……びっくりした）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000640",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1600,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ああ、そうか、これっていつか朝比奈さんに{br}やったのと同じ、ナノマシンってやつを使った治療……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0006a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1704,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1732,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "正確には同じではない。{br}バクテリア抗体生成用{br}ナノマシン。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0006e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1764,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1740,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（って、説明した後でまた噛みつくのかよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000712",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1810,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（痛いし、くすぐったいし、長門に上目遣いに見られて{br}恥ずかしいし、早く終わってほしいんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000774",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1908,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1940,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "治療終了。{br}同時に、体調保全用{br}ナノマシンも注入した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0007ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1964,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1956,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……どう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@0007b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1976,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1964,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ああ、確かに体調が戻ってる。腹の調子も良くなった。{br}ありがとう、長門。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000804",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2052,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 2020,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "良かったですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev408802.bin:1.0@000816",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2070,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 2028,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（お前はなにもしとらんがな……{br}いや、むしろ悪化させたといっても言いすぎじゃない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

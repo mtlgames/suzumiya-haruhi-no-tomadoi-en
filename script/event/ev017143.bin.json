@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017143.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "お疲れさま。{br}まあまあでしたよ。{br}大変だったんじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017143.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "つい“いらっしゃいませ”って{br}言いそうになりますね。“お帰り{br}なさいませ”でしたよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

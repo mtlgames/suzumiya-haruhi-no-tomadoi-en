@@ -1,0 +1,860 @@
+[
+ {
+  "id": "event/ev000030.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 126,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（下駄箱の中なんて普通、上履きかスニーカーかの２択なわけだが、{br}その日は事情が違い、俺はある懸案事項を抱え込むことになった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "早速、いつもの男子トイレの中で手紙の中身を確認する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "中には、何が書いているのか良く分からないメモが１枚と{br}手紙が入っていた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0000fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 254,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よく分からないメモはとりあえず置いて、手紙に目を落とすと、{br}そこには、かわいい文字で短くこう書かれていた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@00016a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 362,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 348,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "“必要になるまで持っていて　朝比奈みくる”",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 356,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うーん、朝比奈さん（大）。{br}今度は俺に何をさせようというんですか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0001de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 478,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 556,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、冴えない顔してる{br}わねぇ。朝食に古い牛乳{br}でも飲んだんじゃないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@00022a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 554,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういうハルヒこそ、トーストに間違えて脂身でも{br}塗ったような、消化不良な顔をしている）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000284",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 644,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 588,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（万年核融合炉なハルヒにしちゃ珍しいローテンションだが、{br}見た感じこりゃ先ほどの件とは今のところ関係無さそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0002f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 758,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（単に騒ぐネタを思いつかず、退屈してるだけっぽい。{br}俺からしてみれば平和で結構なことだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000350",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 848,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 664,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、あんた{br}ちょっと最近{br}たるんでるわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000380",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 896,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 680,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "団員たるもの、いつでも{br}２５０％の力を出せる{br}状態にしておかないと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0003c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 966,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そんな、血管にアドレナリンしか流れてないような倍率を{br}常時維持してられるか。ちったぁ休ませやがれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@00042e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1070,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 704,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "というかだ。お前もこの機会に、静かに過ごすことを学習して{br}みたらどうだ？　退屈だが平穏な日常ってのも結構悪くないぞ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0004a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1188,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 744,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "はぁ？　なにバカなこと{br}言ってんの。そんなの{br}人生のムダづかいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0004e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1256,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 792,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "普通じゃ体験できない{br}ような非日常があってこそ{br}面白いんじゃないの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@00052e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1326,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 816,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（わかってはいたが、多少テンションが低くても{br}ハルヒは揺ぎなくハルヒのままであった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000584",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1412,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 852,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この女はありふれてるとか普通とか平穏無事とかそういうものが{br}なによりも我慢できないタチなのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0005e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1510,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 860,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だからいつも、とんでもなく面白い非日常ってのを求めて暴走し、{br}周囲に多大な迷惑をかけるわけだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@00064e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1614,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 868,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（常に俺が思いっきり巻き込まれてしまうのはなんでだろな。{br}この世界の神様はとんでもないロクデナシに違いない）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0006bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1724,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ともあれ、俺はさっさと会話を打ち切ることにした。せっかく{br}ハルヒが静かなのに、わざわざ蛇をつつきだすこともあるまい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000734",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1844,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1032,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、キョンくん！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000746",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1862,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1052,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒは静かだし、偶然朝比奈さんに出会うし、{br}実はラッキーデーかもしれない。神もようやく改心したか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0007ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1966,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1092,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ちょうどよかった。{br}涼宮さんに{br}伝えてくれませんか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0007e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2020,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1108,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "今日の放課後は{br}部室へ行くのが{br}少し遅れますって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000818",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2072,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（前言撤回。部室で朝比奈さんの御姿を拝む時間が減るとは{br}とてつもない不幸だ。やっぱり神はロクデナシか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000880",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2176,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とはいえ、ここで出会った偶然は有効に活用しておこう。{br}俺も朝比奈さんにはそれなりに用事もあった）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0008e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2276,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ところで朝比奈さん。あの、上の人からなにか聞いてませんか？{br}もうすぐなにか起こりそう、とか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000942",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2370,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1176,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "え？　キョンくん、{br}それは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000964",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2404,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1208,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ごめんなさい、そういう{br}のは教えられないんです。{br}禁則事項で……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@0009a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2472,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ予想通りの返答ではあったものの、雰囲気からして{br}どうも朝比奈さんはなにも聞いていないっぽい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000a0c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2572,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1232,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この朝比奈みくるさんは、見た目はうっかりすると中学生にも{br}間違えるような童顔だが、意外にも高２、上級生だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000a7a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2682,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そしてさらに意外なことに、この人は未来人なのだ。{br}いや、マジで）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000abe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2750,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（実際、俺は朝比奈さんと時間移動をした経験がある）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000af2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2802,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（それに下駄箱に入っていた手紙の主は更に未来、{br}大人になった朝比奈さんから送られてきた手紙なのだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000b56",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2902,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（大人の朝比奈さんは前にも会ったが、今以上に美人であり、{br}手紙だけでなくまた直接に会いたかったものである）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000bc2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3010,
+  "max": 124,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうしたら、この手紙がどういう意味かも聞けたしな。なにしろ{br}中身は日本語かも怪しい文字がぎっしり書かれたメモだったから）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000c3e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3134,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "分かりました、朝比奈さん。{br}放課後の件はハルヒにちゃんと伝えておきますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev000030.bin:1.0@000c8a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3210,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1312,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "じゃあ、お願いしますね、{br}キョンくん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

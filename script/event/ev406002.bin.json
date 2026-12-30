@@ -1,0 +1,860 @@
+[
+ {
+  "id": "event/ev406002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃ今日はもう{br}みんな帰っていいわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……さて、あたしも{br}帰るとしましょっか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 332,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……うっ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00006a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、大丈夫か！？{br}やっぱりお前、その足、実はかなり痛いんじゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 456,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "平気よ、平気！{br}これぐらい、ちょっと{br}休めば……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 464,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "仮にねんざだったとしたら、少し休んだところでどうにも{br}ならないぞ。それに、ぜんぜん平気には見えないんだが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000154",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 340,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 528,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……外にタクシーを{br}用意させました。{br}病院まで行かせます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000190",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 400,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 536,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さすが古泉、気がきくじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0001b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 434,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 544,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（例のタクシーだろうが、こういう時はありがたいな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0001e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 486,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 616,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "大げさねぇ。{br}そんなの必要ないってば。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00020e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 526,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいから一応、検査してもらえ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00022e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 558,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 664,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……もう、{br}しょうがないわね。{br}みんな心配性なんだから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000268",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 616,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 728,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ともあれ、まずは{br}外まで出ましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000290",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 656,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 776,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 816,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、ハルヒ、無理するな！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0002ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 698,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……外までは、俺が運んでいってやる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0002e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 736,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1024,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "え……？{br}だからそんな気遣いは{br}いらないって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 788,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1032,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいから。ほら、早く。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00032c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 812,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1084,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "しょうがないわね。{br}じゃあ、特別に背負われて{br}あげるわ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00036a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 874,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よっと。それじゃ運ぶぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000384",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 900,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1556,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……やっぱり{br}自分で歩くわ。{br}降ろしなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0003b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 946,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1564,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まだ校門までは遠いだろ。ここで降ろしたらなんのために{br}お前を運んで来たのか、むしろわからなくなるだろうが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00041e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1054,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……さ、急ぐから、しっかり捕まってろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000446",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1094,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1600,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なによ、{br}別に急ぐ必要なんて{br}ないでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000472",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1138,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1608,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ゆっくり行くと、俺に運ばれる時間が長くなるわけだが、{br}それでもいいのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0004bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1212,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1636,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "つまりあんたは{br}１秒でもはやくあたしを{br}降ろしたいワケ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0004f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1270,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1644,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "先に降ろせと言ったのはお前なんだが。{br}……それとも、俺、なにか変なこと言ったか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000548",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1352,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1672,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "別に……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000554",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1364,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1700,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "床が滑るんだから{br}ゆっくり安全に{br}運んでよね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000584",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1412,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1708,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はいはい、わかったわかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0005a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1442,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ほら、着いたぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0005b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1464,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1944,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0005c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1474,
+  "max": 6,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1964,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ん？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0005c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1480,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1996,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたって、割と{br}力、強いのね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0005ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1518,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 2004,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "え？　なにか言ったか？{br}声が小さくてよく聞こえなかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@000628",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1576,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 2036,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……なにも言ってないわ。{br}それじゃ、ありがと。{br}後は大丈夫だから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00066c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1644,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 2088,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そういい残し、ハルヒは古泉の手配したタクシーの乗って{br}病院へと向かって行った）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@0006be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1726,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 2136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ま、後で聞いた話では、ちょっと足首をひねっただけで、{br}ねんざとかの面倒なことにはなっていなかったらしい）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406002.bin:1.0@00072a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1834,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 2144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえず、大事にならなくて良かったといったところだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

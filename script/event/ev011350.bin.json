@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev011350.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『いつまで歯向かうつもり？{br}この空間では、{br}あたしには絶対に勝てないのに。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011350.bin:1.0@000052",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『それはわかってる。{br}でも……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011350.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『まだあきらめないということ？{br}別に構わないわよ。なにをどうしても{br}結末は変わらないんだから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

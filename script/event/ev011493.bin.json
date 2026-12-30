@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev011493.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "単純な攻撃ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011493.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕に当てたいのなら、{br}もう少しよく狙っていただかないと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011493.bin:1.0@00004e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 78,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 84,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おっと{br}、危ないところでしたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

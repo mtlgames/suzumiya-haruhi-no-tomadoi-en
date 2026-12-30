@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev803201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "作業進行度が目標値に{br}わずかに届いていない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev803201.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……次はより効果的な{br}作業プランを作成する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

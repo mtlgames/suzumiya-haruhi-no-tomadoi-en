@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016144.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "ちょっと失敗が多かったかな。{br}うちは怪しい客が多いから{br}もっと気をつけたほうがいいよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016144.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今日はたまたまよ。{br}次はもっとうまくやるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

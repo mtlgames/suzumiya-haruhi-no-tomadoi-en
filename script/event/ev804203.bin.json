@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev804203.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 148,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "いやぁ、今日は{br}随分進みましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev804203.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 176,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたのアシストの{br}おかげですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

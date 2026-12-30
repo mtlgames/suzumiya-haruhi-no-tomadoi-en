@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev804001.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もう少し{br}進めておきたかった{br}ところですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev804001.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "次はもう少し{br}上手くやりましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

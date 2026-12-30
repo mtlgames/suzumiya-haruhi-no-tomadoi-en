@@ -1,0 +1,2070 @@
+[
+ {
+  "id": "event/ev600011.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 104,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうねぇ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000010",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 16,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あっ、そうだわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 144,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（あいつ今、思いついただろう！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 68,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 1984,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "システム周りの{br}見た目の作業よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 2000,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "各画面に意味を与える、{br}目立たないけど{br}重要な作業よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00009e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 2016,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "心血を注ぎ込んでの{br}作業を期待するわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0000c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 200,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 2024,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（お前の意気込みは分かったが、あんまり期待しすぎるなよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 2072,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "グラフィック用の{br}資料集めね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000122",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 290,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 2088,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "絵とはなにか！{br}……を知るためにも{br}この作業は重要よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 2104,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今後の作業の進み具合は、{br}これにかかってると{br}言っても過言じゃないわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 2112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、言い過ぎだろう。そんなにプレッシャーを与えて{br}あいつはなにがしたいんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 2160,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キャラクターの{br}グラフィックの作成ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00021e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 542,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 2176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームの中でも{br}重要な作業だわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 2192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キャラクターの表情１つで{br}ゲームの印象は{br}大きく変わるものよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000280",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 640,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 2208,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "目立つ部分でもあるし、{br}頑張って作業して{br}ちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0002b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 696,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 2216,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（確かに、言ってることは合っていると思う。{br}しかし、言うとやるとじゃ全然違うんだがなぁ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000312",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 786,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 2224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……まぁ、そう言って聞いてくれるような{br}お前じゃないんだよな。やれやれ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00035e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 862,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 2272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "背景の作成ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00036e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 878,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 2288,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "背景はプレイヤーに{br}その世界をイメージさせる{br}入り口よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0003a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 936,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 2304,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "だから大袈裟なぐらいが{br}丁度いいと思うの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0003d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 980,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 2320,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ダイナミックな発想で{br}作業してちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000400",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1024,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 2328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなことを言ってると、ダイナミックなヤツらばかりだから{br}大変なことになるぞ、ハルヒ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00045a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1114,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2376,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "イベント絵の作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000470",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1136,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 2392,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "重要なシーンで{br}見ることになるものだから{br}派手に作成して。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0004ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1196,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 2408,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "どーんと１０画面ぐらい{br}スクロールするぐらいの{br}勢いは欲しいところね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0004f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1268,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 2416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そんなイベント絵を表示したら、それだけで５分は{br}かかるじゃないか？　物事には限度ってもんがあるだろ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00055c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1372,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、あいつにそんな論理が通用しないのは{br}わかっているんだが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00059e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1438,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2472,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ＢＧＭ、曲の作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0005b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1460,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2488,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "場面場面に合った曲を{br}イメージしてちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0005e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1508,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 2504,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "その際に、あくまで{br}後ろで流れる物だと{br}いうことは忘れずに。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000622",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1570,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 2512,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（相変わらず難しいことをサラッと言いやがる。{br}少しは一般人の事も考えてくれ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000670",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1648,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 2560,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "効果音の作成ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000682",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1666,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 2576,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "たかが効果音と{br}侮らないできっちり{br}作成してほしいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0006ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1722,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 2584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（侮っているつもりは無いが、{br}この作業も難しい事だらけだ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0006fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1786,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 2632,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "声に関する作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00070e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1806,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 2648,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "声のイメージでゲームの{br}イメージが決まると言って{br}も大袈裟じゃないわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000756",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1878,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 2664,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "担当の場所で{br}全力を尽くすように。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00077a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1914,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 2672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まぁ、なるべく頑張るようにはするが……{br}みんなそんなにたいしたことは出来ないと思うぞ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0007d4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2004,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 2720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "サウンドの勉強を{br}お願いするわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0007f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2038,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 2736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "何事もはじめの一歩が{br}大事って言うじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000824",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2084,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 2752,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ここで参考にする物で、{br}完成品の持つ深みが違って{br}くるような気がするわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00086e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2158,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 2760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（気がするだけなのか？{br}少しは根拠のあることをやらせろよ……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0008ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2222,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 2808,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "シナリオのネタを{br}探してきて欲しいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0008d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2262,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 2824,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "考えられる全ての{br}パターンを出す勢いで{br}お願いね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00090a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2314,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 2832,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（全てのパターンって。相変わらず無茶を言うな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00093a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2362,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 2880,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "シナリオのあらすじを{br}考えてもらうわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000962",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2402,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 2896,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "これまで生きてきて得た{br}人生経験がついに、{br}ここで役立つのよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0009a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2466,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 2912,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "思う存分イメージを{br}膨らませて{br}考えてちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0009d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2518,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 2920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（この無茶なゲームのシナリオのどこに、{br}人生経験が役に立つ場所があるって言うんだ？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000a2c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2604,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 2968,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "シナリオの設定を{br}考える作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000a4e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2638,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 2984,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうねぇ、{br}１つのことばかり{br}考えていてはダメよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000a82",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2690,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 3000,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そう、トータル的に{br}物事を考えて{br}つながりを大切にするの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000abe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2750,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 3008,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（トータル的ね……{br}しかしまぁ、言っていることは間違っちゃいないな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000b04",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2820,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 3056,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "シナリオを{br}実際に書く作業よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000b24",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2852,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 3072,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今までの思いを{br}その手にあるペンで{br}叩き込むのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000b58",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2904,
+  "max": 120,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 3080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今までの思いは関係無いし、手にあるのはペンじゃなくパソコン{br}なんだが……あいつの比喩は時々理解しづらいものがあるな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000bd0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3024,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 3128,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "説明やヘルプ系の{br}文章作成よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000bf0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3056,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 3144,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "説明は分かりやすく{br}簡潔に！　を第一に、{br}作業に向かって欲しいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000c34",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3124,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 3192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "スクリプトの演出ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000c4a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3146,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 3208,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "演出は命よ。{br}この作業で、このゲームの{br}出来が決まるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000c84",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3204,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 3224,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "思いを込めて{br}作業に入ってちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000cac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3244,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 3232,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（命とはまた重くきたな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000cc6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3270,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 3240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし、言っている事は正しいと思うので、{br}ここはおとなしく言うことを聞いておこう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000d1c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3356,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   252
+  ],
+  "pc": 3288,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "スクリプト用の{br}資料集めね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000d3a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3386,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   256
+  ],
+  "pc": 3304,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "資料集めと言っても{br}侮らないこと。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000d5e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3422,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   260
+  ],
+  "pc": 3320,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "この準備が後の作業で{br}役立つことだって{br}あるかもしれないのよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000d9e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3486,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   264
+  ],
+  "pc": 3328,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（珍しく良いことを言うな、ハルヒ。{br}その意見には俺も賛成だ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000ddc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3548,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   268
+  ],
+  "pc": 3376,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "スクリプトの設定作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000df6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3574,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   272
+  ],
+  "pc": 3392,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "スクリプトを作成する上で{br}決めなきゃいけないことが{br}たくさんあるの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000e3c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3644,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   276
+  ],
+  "pc": 3408,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それだけじゃなく、{br}後の作業を楽にする{br}作業でもあるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000e76",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3702,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   280
+  ],
+  "pc": 3416,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（その後の作業を楽にしてくれない張本人がよく言うよ。{br}こいつはそこがわかっていないよな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000ed0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3792,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   284
+  ],
+  "pc": 3464,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームの調整よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000ee2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3810,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   288
+  ],
+  "pc": 3480,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "見た目から操作性まで、{br}多岐に渡って{br}調整をお願いね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000f1a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3866,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   292
+  ],
+  "pc": 3488,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（調整か。これはこれで大変なんだろうなぁ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000f46",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3910,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   296
+  ],
+  "pc": 3536,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "シナリオの{br}チェック作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000f64",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3940,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   300
+  ],
+  "pc": 3552,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "誤字脱字はもちろん、{br}文脈も考えてのチェックを{br}心がけてちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@000faa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4010,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   304
+  ],
+  "pc": 3560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（誤字脱字チェックか……俺としては苦手な作業だな。{br}やらないですませられればいいんだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001008",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4104,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   308
+  ],
+  "pc": 3608,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "絵のチェック作業ね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00101e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4126,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   312
+  ],
+  "pc": 3624,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "いい？　見た目の{br}チェックだけで{br}満足しちゃダメよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4180,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   316
+  ],
+  "pc": 3640,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "その奥から感じられる{br}製作者の意図までも{br}チェックしなくちゃね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001096",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4246,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   320
+  ],
+  "pc": 3648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（無茶言うな。{br}製作者の意図なんて、テレパシーでもなきゃわからんだろ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0010de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4318,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   324
+  ],
+  "pc": 3696,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "サウンドのチェックね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0010f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4342,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   328
+  ],
+  "pc": 3712,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ＢＧＭから効果音、声に{br}至るまで全てのチェックを{br}抜かりなく行うように。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001140",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4416,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   332
+  ],
+  "pc": 3720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（抜かりなくチェックすることにしましょ。{br}可能な範囲でな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00117c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4476,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   336
+  ],
+  "pc": 3768,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "スクリプトのチェックね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4502,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   340
+  ],
+  "pc": 3784,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "このチェックは重要よ。{br}ちゃんと動いているか、は{br}言うに及ばずだけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0011e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4578,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   344
+  ],
+  "pc": 3800,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "判定がきちんと働いてるか{br}のチェックも、全身全霊を{br}かけて行ってちょうだい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4656,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   348
+  ],
+  "pc": 3808,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（全身全霊、まではかけたくないな。{br}ハルヒよ、普通に作業しちゃダメなのか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00127e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4734,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   352
+  ],
+  "pc": 3836,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まぁ、この作業は{br}適当でいいわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0012a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4768,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   356
+  ],
+  "pc": 3852,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ぱーっとやっちゃって。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0012b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4792,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   360
+  ],
+  "pc": 3860,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（適当って！　ぱーっとって……そんな指示でいいのか？！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@0012f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4850,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   364
+  ],
+  "pc": 3888,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "この作業は……{br}なんか面倒ねぇ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@001314",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4884,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   368
+  ],
+  "pc": 3904,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まぁ良い感じに{br}仕上げてくれればＯＫよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev600011.bin:1.0@00133e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4926,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   372
+  ],
+  "pc": 3912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今、面倒とか言わなかったか？{br}大丈夫なのか、このゲーム作りは！！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

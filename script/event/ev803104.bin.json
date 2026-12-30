@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev803104.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "目標値より{br}大幅に高い進捗を達成。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev803104.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたのアシストで{br}作業の効率化を{br}計ることができた。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

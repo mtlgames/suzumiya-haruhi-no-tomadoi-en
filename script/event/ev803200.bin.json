@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev803200.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "作業進行度が{br}目標値を大幅に下回った。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev803200.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 124,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "作業方法の改善が{br}必要と思われる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

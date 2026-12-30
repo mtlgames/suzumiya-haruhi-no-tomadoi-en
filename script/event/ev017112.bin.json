@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev017112.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "ご苦労様。みんなかわいくて{br}いい子だったでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017112.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "今回は頑張ってくれたから{br}特別ボーナスよ。{br}これからもよろしくね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017112.bin:1.0@000076",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 118,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 76,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ありがとうございます。{br}かわいい子供ばかりだし{br}またお世話になりますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

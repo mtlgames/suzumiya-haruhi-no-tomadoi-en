@@ -1,0 +1,1388 @@
+[
+ {
+  "id": "event/ev406803.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 160,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、ハルヒ。そろそろ一旦休憩しないか？{br}来てからずっと作業しっぱなしだろう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね。確かに{br}ちょっと疲れたわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし。だったら、なにか飲み物でも取ってくるか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 304,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "お～や～つ～。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0000be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 388,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おっ、いいタイミングだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 416,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ケーキとジュースを{br}持ってきて{br}くれたんですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 432,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ありがとうございます。{br}ちょっと待って下さい、{br}すぐに場所を――。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000150",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 336,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 480,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "えへへー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00015c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 516,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、こら、おい、ちゃんと運び終えるまで、{br}油断しちゃ――。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000198",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 408,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 532,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……危険。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 628,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "わぁっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 432,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 696,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 442,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 712,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "きゃっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 728,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あっ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 836,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "有希！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 852,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "大丈夫ですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0001ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 492,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 884,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "長門さんにケーキが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000206",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 518,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "妹が転びそうになったのをうまく助けてくれたのに、{br}ものの見事に直撃しちまった……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "すまん。そして、ありがとうな、長門。{br}ドジっちまった妹を助けてくれて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 952,
+  "speaker": "Haruhi",
+  "flags": 4097,
+  "jp": "有希が支えてくれてなきゃ{br}紅茶もこぼれて大変な{br}ことになってたわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 968,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さすがね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0002f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 758,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1016,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "有希ちゃん、ありがとー。{br}それと、ごめんねー……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00032a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 810,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1032,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "大丈夫。{br}怪我はない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1048,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（うん。確かにそうなんだが……{br}怪我はなくても被害はあからさまに甚大だろう……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000394",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 916,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1080,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00039e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 926,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1088,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、わかってる。{br}長門、髪がケーキまみれになってるぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0003d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 984,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1096,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ウチの風呂を使ってくれ。ほら、バスタオルだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000406",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1030,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "バスタオル……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000418",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1048,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おい、長門を風呂に案内してやれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00043a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1082,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1204,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "うん、わかったー。{br}有希ちゃん、{br}お風呂場はこっちだよー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000476",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1142,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1312,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "さて、この間に我々は{br}部屋の方の掃除を{br}してしまいましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0004b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1206,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1364,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そうね。なんなら、{br}あたしたちが来る前より{br}キレイにしてあげるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0004fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1276,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "別にそこまでしてもらう必要はないぞ。{br}とりあえず散らばったケーキだけ片付ければそれで構わん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00055a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1370,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1564,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……ふぅ。とりあえず{br}キレイになりましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000588",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1416,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1596,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン、あんた、後で{br}妹ちゃんを怒ったりなんか{br}しちゃダメよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0005c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1480,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1612,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ。すぐに置き場所を{br}用意してあげられなかった{br}我々にも否はありますし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000614",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1556,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1620,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、わかってる。妹も妹なりに反省してたみたいだからな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00064e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1614,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1652,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "さて、後は、長門さんが{br}戻ってくれば本当に{br}元通りということで……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000694",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1684,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1692,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "有希が戻って来たら、{br}今度こそおやつね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0006be",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1726,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おっ？　戻ってきたみたいだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0006de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1758,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1856,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0006ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1774,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "なっ、長門！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0006fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1790,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1908,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええええっっ！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000710",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1808,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1924,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "これはまた、{br}どうして……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00072e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1838,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 1940,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "お前、なんでそんな格好のまま……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000752",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1874,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 2008,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "な、長門さんっ、{br}それはダメですっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000778",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1912,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 2024,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ちゃんと服を着てから{br}戻ってきて下さい……っ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0007a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1960,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 2056,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ほら、有希！{br}早く戻りなさい！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0007ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1994,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 2128,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0007d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2002,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 2388,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "有希ちゃん、{br}さっきはごめんねー。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0007f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2038,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 2404,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "大丈夫。{br}もう完全に問題は無い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000818",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2072,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 2440,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それに、おかげで{br}バスタオル姿になる{br}ことができた。感謝。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000854",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2132,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 2456,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "感謝……って、お前なぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000872",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2162,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 2488,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたがよからぬことを{br}吹き込んだんじゃないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0008a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2212,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 2496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "誰がそんなことするか！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0008bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2236,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 2532,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "でも、驚きましたよ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0008d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2262,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 2576,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしもです……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0008ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2282,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 2604,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しかし、なんでまた、あんな格好で部屋に戻ってきたんだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000924",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2340,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 2620,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "バスタオル姿の{br}資料が必要。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000942",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2370,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 2628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……もしかして、絵を描く参考のためにってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@000974",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2420,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 2644,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@00097c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2428,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 2752,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョン……{br}やっぱり、あんたが{br}原因じゃないの……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev406803.bin:1.0@0009b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2482,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 2760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうじゃない！　……ちょっと朝比奈さん、誤解です。{br}だから変な目で俺をみるのはやめて下さい……！）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

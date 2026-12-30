@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "event/ev404704.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "……あー、もう！{br}やっぱりいいのが{br}思いつかない！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 184,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "今日はもうダメっぽいから{br}家に帰ってから{br}考えてみることにするわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 236,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "というわけで今日は、{br}先に帰らせてもらうわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 244,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "おう、お疲れさん。……いいもの作ろうと考え込むのもいいが、{br}ほどほどにしとけよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0000fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 250,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 300,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "お疲れ様でした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00010c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 268,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 344,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "お疲れ様ですぅ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00011e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 286,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 380,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "んじゃ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00012c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　なんだ、この異音は？{br}パソコンがつけっぱなしなのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00016c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハルヒのヤツ、ＰＣの電源入れっぱなしで帰りやがったな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0001a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 420,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 504,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、だったらあたしが{br}消しておきますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0001ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 462,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よろしくお願いします、朝比奈さん。{br}まったく……いよいよ心配になってきたじゃないか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000224",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 548,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 576,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あのぉ～。{br}これ、本当に消しちゃって{br}いいんですか……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000262",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 610,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いいですよ、ハルヒはもう帰っちゃってるわけですし。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000296",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 662,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 616,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "で、でも……{br}なんだかすごい勢いで{br}動いてるんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0002d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 722,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 660,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どれ、ちょっと僕にも{br}見せてもらえますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0002fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 766,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 704,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……これは……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000310",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 784,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 736,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なにかしらのプログラムが{br}走ってるのと同時に{br}エラーが出ていますね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000356",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 854,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 744,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "確かに、こりゃひどいな。熱暴走でも起こしたか？{br}とにかく、ＰＣを止めちまわないと……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0003ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 942,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 752,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……って、ダメだ。コマンドを受け付けないか。{br}しょうがない、電源を落とすしかないか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000408",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1032,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハードディスクに良くないから、{br}あんまりこの手は使いたくなかったんだが……あ、あれ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00045e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1118,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 828,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ど、どういうこと{br}なんでしょう……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000484",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1156,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 892,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……あまり{br}いい予感はしませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 924,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "念のため、コンセントを{br}抜いてみますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0004d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1234,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 940,
+  "speaker": "Kyon",
+  "flags": 5120,
+  "jp": "ああ、そうしよう。頼むぜ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0004f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1266,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1040,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……ダメですね。{br}これは、なんとも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00051c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1308,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1072,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ノート型ならいざ知らず、{br}デスクトップタイプで{br}これはありえませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000564",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1380,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、どう考えても変だ。{br}となると、答は１つか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000596",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1430,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1124,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なぁ、長門。{br}お前なら、この現象……わかってるんだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0005d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1490,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1192,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかる。{br}これは“世界構築兵器”が{br}自動稼働している状態。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00060e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1550,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1224,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "涼宮ハルヒが組んだ{br}スクリプトの産物。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000636",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1590,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1240,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "偶然に偶然が重なり、{br}生み出された。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00065c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1628,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、元凶がハルヒだろうってことは俺たちにもすぐ{br}わかったんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0006a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1700,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しかし、なんだその、“世界構築兵器”っていうのは。{br}世界を構築する兵器って、意味がわからんぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000704",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1796,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1272,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "この兵器は、{br}位相空間内に新たな世界を{br}構築することが可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000742",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1858,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もしかして、俺たちが作ってるゲームみたいに、{br}なんか架空の世界を本当に作ることができるってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0007a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1958,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "でも、それのどこが兵器になるんだ？{br}こっちの世界に影響が及ぶというのならわかるが。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0007fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2042,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1304,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "世界構築が完了した時点で{br}その世界は現実世界に{br}取って代わる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00083a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2106,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1320,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "既に完成した世界を{br}都合のいい形に差し替える{br}ために、非常に有効。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00087e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2174,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1336,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "言い換えれば、世界を{br}丸ごと滅ぼすことも可能な{br}究極兵器。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0008ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2234,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1404,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そんなことになったら{br}未来が大変なことに{br}なっちゃいます～っ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0008fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2302,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、朝比奈さん。未来以前に、今ここにいる俺たちが{br}まず大変なことになっちゃうとおもうんですが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000966",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2406,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1464,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "このままではこの世界が{br}危険にさらされる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000992",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2450,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1472,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……しかし、長門。お前がこのことを知っているってことは、{br}他にも似たようなものがあるってことなんだろ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0009fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2554,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "こんな物騒な物が、日常的に作られてるっていうのか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000a2e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2606,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 1496,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "否。実際に目にするのは{br}わたしもこの個体では{br}初めて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000a66",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2662,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 1512,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "現在実行されている{br}プログラムから完成形を{br}予想しただけ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000aa2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2722,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 1528,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "この兵器を構築するには、{br}涼宮ハルヒの力の１部が{br}不可欠。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000ade",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2782,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 1544,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "だから、{br}作ろうとしたところで、{br}作れるものではない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000b16",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2838,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 1580,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "世界構築するプログラムが{br}走っているということは{br}理解できました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000b5a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2906,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 1596,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "では、この膨大なエラーは{br}なにを示しているのです？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000b8e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2958,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 1632,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "エラーではなく、{br}世界構築のログ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000bb2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2994,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 1704,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "なるほど、{br}世界構築と同じ勢いで{br}ログが出ていた訳ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000bee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3054,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 1732,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……で、どうすればこの物騒なことをしでかしてるＰＣを{br}きっちり止めることができるんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000c46",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3142,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 1764,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ＰＣを止めたところで{br}位相空間での世界構築を{br}止めることは不可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000c8a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3210,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 1772,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはつまり、{br}こちらからは手出しのしようがないということか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000cca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3274,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 1788,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "現状、この世界から{br}干渉することは不可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000cf6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3318,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 1804,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "しかし、現在構築中の{br}位相空間に行けば、{br}干渉が可能となる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000d34",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3380,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 1820,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そして、位相空間には、{br}このＰＣを介して{br}侵入することが可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000d74",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3444,
+  "max": 106,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 1828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはひょっとして、俺たちがその位相空間に乗り込んで、{br}世界構築兵器を止めるしかない……ってことなのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000dde",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3550,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 1844,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "兵器を止めるには、{br}空間内にある構成情報を{br}崩壊させるしかない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000e20",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3616,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 1852,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうか、となると、やっぱり行くしかないのか……{br}……で、やっぱり俺も行かなきゃダメなのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000e7c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3708,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 1868,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "できるならば、{br}なるべく多人数で{br}行くべき。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000eaa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3754,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 1876,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それはつまり、同行しろってことなんだよな。{br}わかったよ、一緒に行くよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000ef2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3826,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   252
+  ],
+  "pc": 1956,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もちろん僕も{br}行かせていただきます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000f18",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3864,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   256
+  ],
+  "pc": 2016,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あたしも行きます！{br}なんの役にも立てないかも{br}しれませんけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000f60",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3936,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   260
+  ],
+  "pc": 2032,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "が、頑張りますから！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000f76",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3958,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   264
+  ],
+  "pc": 2060,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし。それじゃ、長門。{br}その位相世界とやらに、俺たちを送ってくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000fba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4026,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   268
+  ],
+  "pc": 2068,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ただし、出来る限り、穏便にな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000fde",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4062,
+  "max": 8,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   272
+  ],
+  "pc": 2092,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000fe6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4070,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   276
+  ],
+  "pc": 2336,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……ひゃああっ……！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@000ffe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4094,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   280
+  ],
+  "pc": 2352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ここがあのＰＣが構築してる世界なのか？{br}なんだかファンタジーっぽい世界になってるんだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00105c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4188,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   284
+  ],
+  "pc": 2420,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうやら我々が作っている{br}あのＲＰＧ世界が{br}反映されているようです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0010a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4258,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   288
+  ],
+  "pc": 2428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ、あのゲームのイベントで悩みすぎてこんなもん{br}作り出しちまったんだから、当然か。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0010f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4344,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   292
+  ],
+  "pc": 2436,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "で、問題は……{br}なにをどうすればこの世界を崩壊させられるかなんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001142",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4418,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   296
+  ],
+  "pc": 2460,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そのことなんですが、{br}アレを倒せばいいのではと{br}僕は考えますが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001188",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4488,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   300
+  ],
+  "pc": 2784,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（アレか。……朝比奈さんが真っ先に悲鳴をあげた元凶が、{br}最初っから俺たちをにらんでいる）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0011e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4578,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   304
+  ],
+  "pc": 2792,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（正直、見なかったことにしたかったんだが、{br}やはりそうもいかないということか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001236",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4662,
+  "max": 114,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   308
+  ],
+  "pc": 2800,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ん？　あのデザイン、見覚えがあると思ったら、もしかして{br}ハルヒがパラメーター調節してた“魔王”じゃないのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0012a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4776,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   312
+  ],
+  "pc": 2828,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "おそらくそう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0012b8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4792,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   316
+  ],
+  "pc": 2856,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あ、あのぉ……{br}その魔王さんが{br}こっち見てますよぉ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0012f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4850,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   320
+  ],
+  "pc": 2884,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "むき出しの敵意を{br}感じます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001310",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4880,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   324
+  ],
+  "pc": 2912,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "どうやら我々を{br}異物として排除しようと{br}しているようですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00134e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4942,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   328
+  ],
+  "pc": 2920,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "要するに、そろそろ俺たちに襲いかかってくる頃合だと{br}いうことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001390",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5008,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   332
+  ],
+  "pc": 2948,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そういうことに{br}なりそうですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0013b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5042,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   336
+  ],
+  "pc": 2976,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "大丈夫。{br}あの敵性対象こそが{br}情報の核。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0013dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5084,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   340
+  ],
+  "pc": 2992,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "破壊しさえすれば、{br}位相空間は消滅し、{br}世界の崩壊は免れる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00141a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5146,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   344
+  ],
+  "pc": 3000,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "やれやれ、コンピ研の部長のときと{br}ほぼ同じシチュエーションじゃないか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001466",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5222,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   348
+  ],
+  "pc": 3028,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あっ！？　キョンくん！{br}逃げた方がいいですよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001496",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5270,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   352
+  ],
+  "pc": 3036,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "うおっ！？{br}早速、襲いかかって来やがった！？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0014c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5316,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   356
+  ],
+  "pc": 3064,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "下がっていてください！{br}ここは僕が{br}なんとかしてみます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0014fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5374,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   360
+  ],
+  "pc": 3224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（こういうときの古泉は、場慣れしている。{br}普段からヘンな空間で戦っているだけあって、頼もしいぜ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001560",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5472,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   364
+  ],
+  "pc": 3252,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたは、{br}わたしの後ろにいて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001582",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5506,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   368
+  ],
+  "pc": 3260,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わ、わかった！{br}朝比奈さんもこっちへ！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0015ac",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5548,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   372
+  ],
+  "pc": 3288,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "喜んでください。{br}どうやら、今の僕の力でも{br}なんとかなるようです！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0015f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5616,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   376
+  ],
+  "pc": 3296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど、ここも位相空間だから、{br}古泉の力はかなりのもんってことになるんだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001642",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5698,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   380
+  ],
+  "pc": 3324,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "防御の必要がなくなった。{br}これより、位相空間の{br}除去を開始する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001684",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5764,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   384
+  ],
+  "pc": 3332,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門も攻撃に転じたか。{br}これなら魔王といえども時間の問題だな……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0016ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5834,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   388
+  ],
+  "pc": 3476,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あっ！　魔王さんの姿が、{br}消えて行きますよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0016f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5880,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   392
+  ],
+  "pc": 3504,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ええ。どうやら無事、{br}なんとかなったようです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001728",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5928,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   396
+  ],
+  "pc": 3848,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "よし。本当に勝てたみたいだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001748",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5960,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   400
+  ],
+  "pc": 3856,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "しかし……魔王だけじゃなく、目に見えてる景色も一緒に{br}崩壊し始めてるぞ。ということは……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0017a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6052,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   404
+  ],
+  "pc": 3904,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "全ての情報連結の{br}解除を開始。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0017c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6084,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   408
+  ],
+  "pc": 3920,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "この位相空間は、{br}まもなく完全に崩壊する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0017f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6128,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   412
+  ],
+  "pc": 3944,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そ、そうか！　だったら早く、俺たちも部室へ戻してくれ。{br}一緒に崩壊してしまいそうで怖いぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00184c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6220,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   416
+  ],
+  "pc": 3960,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001858",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6232,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   420
+  ],
+  "pc": 4152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……どうやら無事に戻ってこられたみたいだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001886",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6278,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   424
+  ],
+  "pc": 4184,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "みなさん、{br}お疲れ様でした。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0018a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6308,
+  "max": 118,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   428
+  ],
+  "pc": 4240,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（お疲れだったのは、お前と長門だけだったような気がするが、{br}俺と朝比奈さんの存在意義に関わってくるので黙っておこう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00191a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6426,
+  "max": 112,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   432
+  ],
+  "pc": 4248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ま、長門が必要だって言ってたんだから、俺たちには{br}わからないところでなにかいいことがあったのかもしれないが）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@00198a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6538,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   436
+  ],
+  "pc": 4280,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "見てください！{br}ＰＣがちゃんと、{br}止まってます。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0019bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6588,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   440
+  ],
+  "pc": 4308,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "向こうへ行く前に、{br}電源は落として{br}いましたからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@0019f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6642,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   444
+  ],
+  "pc": 4316,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "さて、どうする？　魔王を倒したはいいが、{br}またハルヒが、世界構築兵器を作り出さないともかぎらないぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001a58",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6744,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   448
+  ],
+  "pc": 4344,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "今回と同様のケースが{br}発生してしまわないよう、{br}ＰＣに手を加えておく。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001aa0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6816,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   452
+  ],
+  "pc": 4396,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "じゃあ、これでもう{br}大丈夫なんですね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001ac8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6856,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   456
+  ],
+  "pc": 4412,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "大丈夫。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001ad2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6866,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   460
+  ],
+  "pc": 4444,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あとは涼宮さんが{br}落ち着いてくれていれば{br}いいのですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001b10",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 6928,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   464
+  ],
+  "pc": 4452,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。{br}ハルヒのヤツ、シナリオのことでずいぶん悩んでたからな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001b58",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 7000,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   468
+  ],
+  "pc": 4460,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……ま、その辺は俺からうまくフォローしておくさ。{br}実際、いつまでも考え込まれても困るしな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001bb4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 7092,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   472
+  ],
+  "pc": 4492,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}お願い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev404704.bin:1.0@001bc6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 7110,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   476
+  ],
+  "pc": 4644,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "＄％＃＊※＆{br}＊※＆＄％＃{br}＄※＃＊＆♪",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

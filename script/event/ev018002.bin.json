@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev018002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "もっと早く起こして{br}ほしかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018002.bin:1.0@000022",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 34,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……本当は起こすつもりだったが{br}わたしが昨日の夜遅かったから{br}気を遣っていた、ということ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018002.bin:1.0@00007e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 100,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そのぐらいの理由で{br}納得したりなんか……しない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

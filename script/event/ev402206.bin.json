@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev402206.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（朝比奈さんとグラフィックの教本探しをしたが、元々この手の分野は{br}門外漢なものだから、いいのかどうか判断がつかん）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev402206.bin:1.0@000074",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（他の連中もこれで大丈夫だろうか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

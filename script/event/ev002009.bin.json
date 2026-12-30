@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev002009.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 24,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……４時１２分。{br}全プログラム・データを{br}ＦＩＸする。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev002009.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 40,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これで、{br}このゲームは完成。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

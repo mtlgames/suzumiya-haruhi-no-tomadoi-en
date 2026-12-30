@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017114.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "あらあら、ちょっと{br}難しかったかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017114.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ほんとに子供の世話って{br}難しいですね。{br}勉強になりました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

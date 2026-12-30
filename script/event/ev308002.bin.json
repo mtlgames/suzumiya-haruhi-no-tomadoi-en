@@ -1,0 +1,772 @@
+[
+ {
+  "id": "event/ev308002.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（長門の演技練習を早めに切り上げて、{br}部室に戻ってきたわけだが……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000046",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 70,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キャラのボイス、もう少し練習しないと{br}やっぱりダメかもな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000082",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 130,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "プロの声優みたいにとは言わんが、もう少し演技してくれ。{br}声に感情を込めるんだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0000d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 164,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}声に、感情？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0000e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 172,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "む……改めて問われると説明しづらいんだが……{br}そうだな、もういっぺん、ここのセリフやってみてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00014c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 332,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 188,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたくしはすべてを失って{br}しまいました。国も、民も{br}家族も、すべて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00019e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 414,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "む……やっぱりイマイチだな……{br}なんていうか、こう、もっとそのキャラになりきって……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0001f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 502,
+  "max": 100,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 296,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そうだな。だったらなんか、キャラになりきるための手助けに{br}なるようなものでもあればいいんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00025a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 602,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 312,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "これは役に立つ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00026c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 620,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……なんだ、それ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000280",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 640,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 336,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "涼宮ハルヒがどこからか{br}持ってきたウィッグ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0002ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 686,
+  "max": 96,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 344,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あいつ、また変なもんを。演劇部あたりから調達してきたのか？{br}って、うちに演劇部ってあったっけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00030e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 782,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、ちょうどいいか。演技は、やっぱり形から入るのが{br}いいからな。この亡国のお姫様の設定は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 368,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長髪で神秘的。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000380",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 896,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういうこと。じゃ、ウィッグつけて長髪にして、{br}神秘的なお姫様になりきってみてくれ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0003d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 982,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 392,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "了解した。{br}やってみる。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0003f0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1008,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 964,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……ああ、なんという{br}ことでしょう……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00041a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1050,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 992,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "わたくしはすべてを失って{br}しまいました。国も、民も{br}家族も、すべて。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000460",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1120,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1020,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "もうわたくしには、なにも{br}残っていないのです。{br}あなたがたをのぞいては。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0004aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1194,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1036,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……って、ウィッグをつけてもやっぱりイマイチだな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0004de",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1246,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1044,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まあ、そりゃそうか……{br}それぐらいで演技力がついたら苦労はしないよな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000526",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1318,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1084,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000532",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1330,
+  "max": 88,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（いや、しかしこうして見ると、長髪の長門ってのも新鮮だな。{br}どこか神秘的というか……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00058a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1418,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1112,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……ああ、なるほどな。{br}逆光でそれっぽい雰囲気が出てたのか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0005ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1482,
+  "max": 116,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1120,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（だいたい考えてみたら、情報統合思念体のインターフェース{br}以上に神秘的な女性なんて、そうそういるもんでもないか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00063e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1598,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………{br}なにか変？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000652",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1618,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1156,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あ、いや、変というわけじゃないんだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@00067e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1662,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1220,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "たっだいまーっ！{br}あら？　なにしてんの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0006a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1704,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1248,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ああ、有希に{br}ウィッグつけてみたんだ。{br}なかなか似合うじゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@0006ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1770,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああ、いや、これはだな……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000708",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1800,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1468,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あれ、もう{br}はずしちゃうの？{br}もったいない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000736",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1846,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1504,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "…………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000742",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1858,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1524,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もったいないって、なんだよ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev308002.bin:1.0@000760",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1888,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1532,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ、似合うってのは同意見だけどな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

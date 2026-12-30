@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev011491.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたがどれだけ{br}強大であろうと、諦めるつもりは{br}ありませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011491.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "呪うなら……{br}我々と出会ってしまった{br}その身の不幸を呪うことです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

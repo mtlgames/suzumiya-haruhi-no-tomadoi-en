@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev405407.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 92,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とりあえずデバッグ作業は終わったが……{br}ハルヒは相変わらず退屈そうな表情をしているな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev405407.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（まあ、デバッグを退屈だと感じる気持ちはわかる。{br}ハルヒも人の子だってことだな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

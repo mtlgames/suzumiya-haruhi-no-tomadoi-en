@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev021100.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……さてと、今日は家に集まって作業だったな。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev021100.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 72,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……うーん。{br}もう一度、簡単に掃除でもしとくか……？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

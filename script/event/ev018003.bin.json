@@ -1,0 +1,68 @@
+[
+ {
+  "id": "event/ev018003.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "父上は父親として、{br}頼りなくて失格寸前。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018003.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "そんな父上に、わたしのような{br}しっかりした娘が居ることを{br}もっと感謝すべき。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018003.bin:1.0@000078",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 100,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……でも、別にわたしは父上を{br}嫌いとか恥ずかしいとか考えたりは{br}していない。してないから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

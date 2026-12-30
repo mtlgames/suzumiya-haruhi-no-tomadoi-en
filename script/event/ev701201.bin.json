@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev701201.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "キョンッ！　飲みなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701201.bin:1.0@00001a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 26,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "だから、ネクタイを引っ張るなと何度言えば……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701201.bin:1.0@00004a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 74,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 324,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "男がグチグチ{br}言い訳なんて{br}みっともないわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev701201.bin:1.0@00007a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 122,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 340,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、だから、お前がそうやってると{br}飲みたくても飲めないだろうがっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

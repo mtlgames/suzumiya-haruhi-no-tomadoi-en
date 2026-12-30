@@ -1,0 +1,486 @@
+[
+ {
+  "id": "event/ev010370.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "北の帝国に向かうことを提案する。古代の{br}飛行要塞を発掘しているという情報が気がかり。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000056",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それが古代遺跡なら、{br}他にも多くの財宝が眠っていると推測される。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000098",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 152,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 76,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なるほど、北の帝国の覇王を{br}ブチのめしに行くのね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@0000cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 204,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "いやいや、ちょっと待て。覇王はここの王様並に{br}強いって噂のある、化け物みたいなヤツだぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000126",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 294,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 108,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "それに、そうなると相手は国になる。{br}軍隊なんかも相手にする羽目になりかねん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 124,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "目立つことを極力回避すれば、{br}最低限の戦闘行為のみで目標に到達可能。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@0001ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 442,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 160,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたしは勇者だから目立たないというのは{br}無理だと思うけど、大丈夫、きっとなんとかなるわ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 192,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それに、遺跡ってことは、伝説の剣とか鎧とかも{br}もしかして眠ってたりするんじゃないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@00026a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 618,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 208,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "風説によればある。飛行要塞を発掘しているという{br}情報と合わせれば、その可能性は非常に高い。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@0002c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 710,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 244,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "じゃあ、そこで従者の装備も整えられて{br}一石二鳥じゃない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000300",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 768,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 260,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "お前……もしかして、俺のために……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000324",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 804,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 292,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたじゃ、装備で補強しないことには{br}いつまでたっても使えないままでしょ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000370",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 880,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 308,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "……そういうことかよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000388",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 904,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 344,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "とにかく！　伝説の装備を大量ゲットして、{br}北の覇王をぶったおすわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@0003ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 974,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 376,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "噂の飛行要塞とやらも、{br}できれば手に入れたいわね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000402",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1026,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 408,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "さすがは勇者。{br}盗賊のわたしですら、その発想はなかった。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@00043c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1084,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 532,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "さーて、だったらグズグズしてらんないわね。{br}とっとと行くわよ！　目標、北の帝国！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000490",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1168,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 548,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "協力する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@00049c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1180,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 564,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "従者キョン！　ぼーっとしてないで、{br}あんたもあたしについて来なさい！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@0004e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1252,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 580,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "お、おい……本当に本気なのか？{br}まったく、危なっかしくて放ってられないぜ……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@000532",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1330,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 596,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "だが、１つだけ言っとくぞ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev010370.bin:1.0@00054e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1358,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 612,
+  "speaker": "ID 5A",
+  "flags": 90,
+  "jp": "俺を従者って言うな……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

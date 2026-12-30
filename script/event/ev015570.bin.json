@@ -1,0 +1,924 @@
+[
+ {
+  "id": "event/ev015570.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ここかなぁ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 412,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『あれ？　鶴屋さん？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『どうしたの？{br}あの手紙って……鶴屋さんなの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00005e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 94,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 460,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『あれっ？　名前書いてなかったっけ？{br}うっかりしてたなぁ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 484,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『でも来てくれて、めがっさ嬉しいよっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0000c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 198,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 520,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『とっても大事な話を{br}するつもりだったからさっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0000fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 250,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 528,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『大事な話って……なんですか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00011c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 284,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 552,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『うん！{br}あたしと付き合ってくれって話さっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00014c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 332,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 560,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……ええっ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 576,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『キミとはいっぱい遊んでさっ、{br}すっげー楽しかったからさっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0001a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 416,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 592,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『出会って２ヶ月も経ってないのにねっ。{br}びっくりだよ、ほんと！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0001e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 482,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 616,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『今日は卒業式だしさ、{br}いい機会だと思ったのさっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000218",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 536,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 632,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『どうかなっ。{br}付き合ってくれちゃう？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 10,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 656,
+  "choice": 0,
+  "jp": "ＯＫする",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00024c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 6,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 664,
+  "choice": 1,
+  "jp": "断る",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000252",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 756,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『あははっ、いい返事だねっ。{br}そいじゃ、行こっか！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000288",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 648,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 764,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『え？　行くって、どこに？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0002a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 678,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 828,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『色々さっ。{br}今日は付き合ってくれるんでしょ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0002d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 728,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 836,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……今日は？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 860,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『いっつも、色々連れてって{br}もらってるからさ。今日はあたしの番さっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000332",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 818,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1072,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『いや～、遊んだ遊んだっ！{br}完全燃焼ってヤツだよっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00036a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 874,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ひ、非常に疲れました……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000388",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 904,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1096,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『やっぱり、キミと一緒に遊ぶのが、{br}一番面白いっさ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0003c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 960,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1128,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『だから、これからも{br}あたしの１番でいて欲しいんだよねっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0003fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1022,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1160,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『……どうだい？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000412",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1042,
+  "max": 14,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ええっ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000420",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1056,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1176,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『そりゃ、鶴屋さんの１番でいられるなら{br}ずっと１番でいたいけど。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000464",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1124,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1212,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『おおー、それはプロポーズかいっ！{br}大胆だねぇ、キミもっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0004a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1186,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『ああ、いや、その……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0004bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1212,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1256,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『大丈夫、あたしもずっとキミが{br}１番でいて欲しいさっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0004f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1270,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1284,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『……ということで、今後とも{br}末永くよろしくだよっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00052e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1326,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1416,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『卒業後は当分会えなさそうだし、{br}今日会えてほんと良かったよっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000572",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1394,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1440,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『……あっれー？　教室に鞄忘れちゃったよ！{br}ちょいと取ってくるねっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0005ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1466,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1464,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『キミは下駄箱んとこで待っててよっ。{br}じゃあっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0005ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1518,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1580,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……つまり、付き合うって恋人同士じゃ{br}なくて、今日一緒に遊ぶってだけのこと？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000640",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1600,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1588,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『勘違いしたこっちが悪い……のかなぁ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@00066a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1642,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1596,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『……まぁいいや。早く行かなきゃ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000690",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1680,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1720,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『そう？　そっかー、{br}残念ーっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0006b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1716,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 1744,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『でも仕方ないかー。{br}誰にも都合ってもんはあるんだしねっ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@0006f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1778,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 1760,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『余計な手間取らせちゃったねっ。{br}ごめん！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000720",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1824,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 1784,
+  "speaker": "ID 4B",
+  "flags": 75,
+  "jp": "『じゃ、また今度ね。{br}そいじゃま、バイバイッ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015570.bin:1.0@000752",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1874,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "『なんか……結構サバサバしてたなぁ。{br}鶴屋さんらしいな……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016113.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "お疲れ様。{br}大変だったでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016113.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "まあね。子供の世話って{br}けっこう大変ねぇ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

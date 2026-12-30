@@ -1,0 +1,596 @@
+[
+ {
+  "id": "event/ev011041.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『きゃああああっっっ！！？？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000024",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 36,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 100,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『やった！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 124,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『……今の攻撃なら、{br}さすがに勝ったでしょ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 112,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 148,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『回復しようとする様子は{br}確認できない。{br}わたしたちの勝利。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 172,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『や……やったんですね！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0000d8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 216,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 196,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『ええ、これでようやく{br}この長い戦いにも終止符が……！？{br}ちょっと待ってください！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000132",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 306,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……さすが、{br}たいしたものね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@00015a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 346,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 296,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『あーあ、残念。{br}しょせんわたしは、{br}バックアップだったかあ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0001a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 416,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 320,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『えっ？　えっ！？{br}まだしゃべってますよぉ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0001d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『まさか、{br}今の一撃に耐えるなんて……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000206",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 518,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 360,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……怯えなくたっていいわよ、{br}わたしの負け。{br}よかったわね、少しだけ延命出来て。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 384,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『延命？{br}それって、どういうことよ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000290",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 656,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 408,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『だってそうでしょ？{br}あなたたちはトーゴー本星から{br}危険分子と見なされるんだもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 424,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『だが、それでも俺たちは、{br}お前たちを蹴散らすことができた。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000330",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 816,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 448,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『わたしの艦隊なんて{br}本星の戦力ほんの一部。{br}第七艦隊だもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000376",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 886,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 472,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それも、長門さんの{br}裏切りもあってやっと……でしょ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0003b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 948,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 496,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でもきっとこの先、{br}本星から、たくさんの艦隊が{br}差し向けられるでしょうね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000408",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1032,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 520,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『ううん、{br}トーゴー星だけじゃない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000434",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1076,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 544,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『この時間軸上の地球にはね、{br}さまざまな脅威が迫ってるの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000476",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1142,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 560,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『違う世界から様子を伺っている{br}人たちだって居るだろうしね……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0004bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1212,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 584,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それに、この時間軸の{br}存在だけがすべてじゃないわ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0004f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1272,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 608,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『まぁ、そのときが来るまで、{br}せいぜいお幸せにね……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000534",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1332,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 624,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『うふふふふ……{br}……うふふ、うふふふふっ…。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@00056a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1386,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『き、消えた……か？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@000588",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1416,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 760,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『空間が歪み始めました。{br}彼女の死と共に我々も超空間から{br}戻れそうですね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0005da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1498,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 784,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『そう、その通り。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011041.bin:1.0@0005f4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1524,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 808,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『みんな、衝撃が来るわよ！{br}気をしっかり持って、備えなさい！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

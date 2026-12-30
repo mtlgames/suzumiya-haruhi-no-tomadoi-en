@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev011051.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『悪いけど、{br}全力で倒させてもらうからな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011051.bin:1.0@000034",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 36,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『くっ！{br}ちょっと応援されたくらいで……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011051.bin:1.0@000064",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 52,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『俺たち地球人はな。{br}その応援ってやつで……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011051.bin:1.0@00009a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 68,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『いくらでも力が{br}湧き出てくるもんなんだよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

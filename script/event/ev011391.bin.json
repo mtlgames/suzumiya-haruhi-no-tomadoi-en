@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev011391.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "敵性対象、朝倉涼子を確認。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011391.bin:1.0@00001c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 28,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "あなたには……負けない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

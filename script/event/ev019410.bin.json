@@ -1,0 +1,530 @@
+[
+ {
+  "id": "event/ev019410.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『……ぼくになにか{br}　　　　　ごようでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『たてごとをもってるってことは{br}　　　　　あんた　ぎんゆうしじんってやつ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@00008e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 142,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 44,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『ええ　いちおう　そうですが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0000b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 180,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 60,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『いろいろおもしろいわざを{br}　　　　　もっていそうね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0000f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 124,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『まおうをたおしにいくから{br}　　　　　きょうりょくしなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000138",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 140,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『ほほう　まおうですか",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000158",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 344,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 156,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『なかなか　おもしろそう{br}　　　　　ではあるのですが",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 406,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 228,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『そうおもうでしょ！{br}　　　　　だったらきまりね！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0001d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 244,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『いまなら　ふくだんちょうに{br}　　　　　にんめいするわよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000214",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 532,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 316,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『しんいりが　いきなり{br}　　　　　ふくだんちょうって",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000252",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 332,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『おれのたちば　は？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000270",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 624,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 396,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『つーか　たった３にんのぱーてぃーに{br}　　　　　ふくだんちょうも　なにもねーだろ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0002ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 714,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 412,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『こうえいですね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0002e4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 428,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『しかし　ぼくは　ぎんゆうしじん{br}　　　　　なのでたたかいは　にがて　でして",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@00033a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 826,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 444,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『どうしても　なかまになれと{br}　　　　　いうのであれば",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@00037a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 890,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 508,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『ぼくをまもるちからが　あることを{br}　　　　　しょうめいしてください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0003c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 968,
+  "max": 74,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 524,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『つまり　あなたよりも　つよいことを{br}　　　　　しめせばいいのね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000412",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1042,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 588,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『それってあなたに{br}　　　　　かてばいいってことよね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000450",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1104,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 604,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "こいすみ『はい　そういうことです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000472",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1138,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 620,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『おい　おまえら{br}　　　　　いってることがむじゅんしてるぞ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0004b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1206,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 636,
+  "speaker": "Narration",
+  "flags": 12,
+  "jp": "　きょん『たたかいが　にがてなのに{br}　　　　　じぶんとたたかえって……",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@0004fe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1278,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 652,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『いいじゃない",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000516",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1302,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 668,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『ほんにんが　たたかうって{br}　　　　　いってんだから",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev019410.bin:1.0@000554",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1364,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 732,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "　はるひ『ほら　あんたもてつだいなさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

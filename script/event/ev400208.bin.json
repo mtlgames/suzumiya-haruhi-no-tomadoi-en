@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev400208.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 104,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 76,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒのシナリオ設定もそろそろ終わりつつあるな。{br}あと１回ぐらい作業すれば、良い感じで終わりそうだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev400208.bin:1.0@000068",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 104,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 84,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今のところ遅れも無いし、{br}最近の作業はトラブルも無くて何よりだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

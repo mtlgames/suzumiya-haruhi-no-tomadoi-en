@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev801202.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "このぐらいできて、{br}当たり前だけど……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev801202.bin:1.0@00002a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 42,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 140,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたはやる気を出せば、{br}もっとできるんじゃない？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

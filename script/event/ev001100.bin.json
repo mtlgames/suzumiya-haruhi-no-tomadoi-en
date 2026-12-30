@@ -1,0 +1,107 @@
+[
+ {
+  "id": "event/ev001100.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 252,
+  "choice": 0,
+  "jp": "朝比奈さん（大）がキョンに託したメモを渡す",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001100.bin:1.0@00002c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 44,
+  "max": 44,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 260,
+  "choice": 1,
+  "jp": "最初のメモを見せて新たに誕生したメモを渡す",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001100.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 44,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 288,
+  "choice": 0,
+  "jp": "朝比奈さん（大）がキョンに託したメモを渡す",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001100.bin:1.0@000084",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 132,
+  "max": 44,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 296,
+  "choice": 1,
+  "jp": "最初のメモを見せて新たに誕生したメモを渡す",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001100.bin:1.0@0000b0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 46,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 304,
+  "choice": 2,
+  "jp": "二枚目のメモを見せて新たに誕生したメモを渡す",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

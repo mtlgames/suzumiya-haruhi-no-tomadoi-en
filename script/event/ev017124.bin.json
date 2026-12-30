@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev017124.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "……もう少し{br}しっかりして欲しかったなぁ～。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev017124.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "どうもすみません。{br}次はもっとうまくやります。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

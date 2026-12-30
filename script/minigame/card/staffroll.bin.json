@@ -1,0 +1,4695 @@
+[
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000000",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 0,
+  "max": 44,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   0
+  ],
+  "jp": "エグゼクティブプロデューサー　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00002c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 44,
+  "max": 28,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   4
+  ],
+  "jp": "　企画・原案　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000048",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 72,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   8
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00004e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 78,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   12
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000054",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 84,
+  "max": 48,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   16
+  ],
+  "jp": "　ＳＯＳ団カードバトル　～お色直しパニック～　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000084",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 132,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   20
+  ],
+  "jp": "　　スタッフロール　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00009a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 154,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   24
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0000a0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 160,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   28
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0000a6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 166,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   32
+  ],
+  "jp": "　キャスト　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0000b4",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 180,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   36
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0000ba",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 186,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   40
+  ],
+  "jp": "　涼宮ハルヒ　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0000dc",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 220,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   44
+  ],
+  "jp": "　長門有希　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0000fe",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 254,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   48
+  ],
+  "jp": "　朝比奈みくる　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000120",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 288,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   52
+  ],
+  "jp": "　古泉一樹　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000142",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 322,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   56
+  ],
+  "jp": "　鶴屋さん　　　　　鶴屋さん　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000164",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 356,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   60
+  ],
+  "jp": "　キョン妹　　　　　キョン妹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000186",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 390,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   64
+  ],
+  "jp": "　キョン　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0001a8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 424,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   68
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0001ae",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 430,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   72
+  ],
+  "jp": "　谷口　　　　　　　谷口　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0001d0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 464,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   76
+  ],
+  "jp": "　国木田　　　　　　国木田　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0001f2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 498,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   80
+  ],
+  "jp": "　コンピ研部長　　　コンピ研部長",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000214",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 532,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   84
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00021a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 538,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   88
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000220",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 544,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   92
+  ],
+  "jp": "　カードデザイン　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000242",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 578,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   96
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000264",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 612,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   100
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000286",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 646,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   104
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0002a8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 680,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   108
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0002ca",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 714,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   112
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0002d0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 720,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   116
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0002d6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 726,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   120
+  ],
+  "jp": "　キャラクターＣＧ　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0002f8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 760,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   124
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00031a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 794,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   128
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00033c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 828,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   132
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00035e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 862,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   136
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000380",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 896,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   140
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000386",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 902,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   144
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00038c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 908,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   148
+  ],
+  "jp": "　画面レイアウト　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0003ae",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 942,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   152
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0003d0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 976,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   156
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0003f2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1010,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   160
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000414",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1044,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   164
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000436",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1078,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   168
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00043c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1084,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   172
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000442",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1090,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   176
+  ],
+  "jp": "　音楽　　　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000464",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1124,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   180
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000486",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1158,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   184
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0004a8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1192,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   188
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0004ca",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1226,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   192
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0004ec",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1260,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   196
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0004f2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1266,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   200
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0004f8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1272,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   204
+  ],
+  "jp": "　エフェクト　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00051a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1306,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   208
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00053c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1340,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   212
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00055e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1374,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   216
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000580",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1408,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   220
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0005a2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1442,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   224
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0005a8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1448,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   228
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0005ae",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1454,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   232
+  ],
+  "jp": "　音声編集　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0005d0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1488,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   236
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0005f2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1522,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   240
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000614",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1556,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   244
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000636",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1590,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   248
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000658",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1624,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   252
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00065e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1630,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   256
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000664",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1636,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   260
+  ],
+  "jp": "　イラストＣＧ　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000686",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1670,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   264
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0006a8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1704,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   268
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0006ca",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1738,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   272
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0006ec",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1772,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   276
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00070e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1806,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   280
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000714",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1812,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   284
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00071a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1818,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   288
+  ],
+  "jp": "　スクリプト　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00073c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1852,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   292
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00075e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1886,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   296
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000780",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1920,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   300
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0007a2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1954,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   304
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0007c4",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1988,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   308
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0007ca",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 1994,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   312
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0007d0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2000,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   316
+  ],
+  "jp": "　デバッグ　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0007f2",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2034,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   320
+  ],
+  "jp": "　　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000814",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2068,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   324
+  ],
+  "jp": "　　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000836",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2102,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   328
+  ],
+  "jp": "　　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000858",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2136,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   332
+  ],
+  "jp": "　　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00087a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2170,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   336
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000880",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2176,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   340
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000886",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2182,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   344
+  ],
+  "jp": "主題歌　　　　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0008a6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2214,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   348
+  ],
+  "jp": "「恋のミクル伝説」　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0008c6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2246,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   352
+  ],
+  "jp": "作詞・作曲・編曲：　涼宮ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0008e6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2278,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   356
+  ],
+  "jp": "歌：　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0008fa",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2298,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   360
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000900",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2304,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   364
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000906",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2310,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   368
+  ],
+  "jp": "　製作協力　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000914",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2324,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   372
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00091a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2330,
+  "max": 24,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   376
+  ],
+  "jp": "　コンピュータ研究部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000932",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2354,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   380
+  ],
+  "jp": "　美術部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00093e",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2366,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   384
+  ],
+  "jp": "　軽音部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00094a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2378,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   388
+  ],
+  "jp": "　演劇部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000956",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2390,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   392
+  ],
+  "jp": "　手芸部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000962",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2402,
+  "max": 16,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   396
+  ],
+  "jp": "　映画研究会　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000972",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2418,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   400
+  ],
+  "jp": "　家庭科部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000980",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2432,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   404
+  ],
+  "jp": "　写真部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@00098c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2444,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   408
+  ],
+  "jp": "　科学部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000998",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2456,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   412
+  ],
+  "jp": "　放送部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009a4",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2468,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   416
+  ],
+  "jp": "　漫画部　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009b0",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2480,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   420
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009b6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2486,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   424
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009bc",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2492,
+  "max": 24,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   428
+  ],
+  "jp": "　スペシャルサンクス　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009d4",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2516,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   432
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009da",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2522,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   436
+  ],
+  "jp": "　鶴屋さん　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009e8",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2536,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   440
+  ],
+  "jp": "　ＥＮＯＺ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@0009f6",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2550,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   444
+  ],
+  "jp": "　谷口　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a00",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2560,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   448
+  ],
+  "jp": "　国木田　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a0c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2572,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   452
+  ],
+  "jp": "　キョン妹　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a1a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2586,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   456
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a20",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2592,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   460
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a26",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2598,
+  "max": 30,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   464
+  ],
+  "jp": "　ディレクター　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a44",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2628,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   468
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a4a",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2634,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   472
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a50",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2640,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   476
+  ],
+  "jp": "　アシスタントディレクター　キョン　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a76",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2678,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   480
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a7c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2684,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   484
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a82",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2690,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   488
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a88",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2696,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   492
+  ],
+  "jp": "　製作　ＳＯＳ団　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:0.0@000a9c",
+  "bank": [
+   0,
+   0
+  ],
+  "offset": 2716,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   496
+  ],
+  "jp": "　　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   0
+  ],
+  "jp": "エグゼクティブプロデューサー　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   4
+  ],
+  "jp": "キカク・ゲンアン　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000050",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   8
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000054",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 84,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   12
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000058",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   16
+  ],
+  "jp": "ＳＯＳダンカードバトル　～オイロナオシパニック～",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00008a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 138,
+  "max": 18,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   20
+  ],
+  "jp": "　スタッフロール",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00009c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 156,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   24
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0000a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 160,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   28
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0000a4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 164,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   32
+  ],
+  "jp": "ＣＡＳＴ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0000ae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   36
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0000b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 178,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   40
+  ],
+  "jp": "スズミヤハルヒ　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0000da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 218,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   44
+  ],
+  "jp": "ナガトユキ　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   48
+  ],
+  "jp": "アサヒナミクル　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00012a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 298,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   52
+  ],
+  "jp": "コイズミイツキ　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000152",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 338,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   56
+  ],
+  "jp": "ツルヤサン　　　　　ツルヤサン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00017a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 378,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   60
+  ],
+  "jp": "キョン　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0001a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 418,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   64
+  ],
+  "jp": "キョンイモウト　　　キョンイモウト　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0001ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 458,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   68
+  ],
+  "jp": "タニグチ　　　　　　タニグチ　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0001f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   72
+  ],
+  "jp": "クニキダ　　　　　　クニキダ　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00021a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 538,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   76
+  ],
+  "jp": "コンピケンブチョウ　コンピケンブチョウ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   80
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000246",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 582,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   84
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00024a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 586,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   88
+  ],
+  "jp": "カードデザイン　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000272",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   92
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00029a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 666,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   96
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0002c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 706,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   100
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0002ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 746,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   104
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000312",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 786,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   108
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000316",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 790,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   112
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00031a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   116
+  ],
+  "jp": "キャラクターＣＧ　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000342",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 834,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   120
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00036a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 874,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   124
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000392",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 914,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   128
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0003ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 954,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   132
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0003e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 994,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   136
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0003e6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 998,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   140
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0003ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1002,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   144
+  ],
+  "jp": "ガメンレイアウト　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000412",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1042,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   148
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00043a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1082,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   152
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000462",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1122,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   156
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00048a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1162,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   160
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0004b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1202,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   164
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0004b6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1206,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   168
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0004ba",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1210,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   172
+  ],
+  "jp": "オンガク　　　　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0004e2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1250,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   176
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00050a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1290,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   180
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000532",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1330,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   184
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00055a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1370,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   188
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000582",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1410,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   192
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000586",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1414,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   196
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00058a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1418,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   200
+  ],
+  "jp": "エフェクト　　　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0005b2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1458,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   204
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0005da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1498,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   208
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000602",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1538,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   212
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00062a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1578,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   216
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000652",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1618,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   220
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000656",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1622,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   224
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00065a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1626,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   228
+  ],
+  "jp": "オンセイヘンシュウ　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000682",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1666,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   232
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0006aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1706,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   236
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0006d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1746,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   240
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0006fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1786,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   244
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000722",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1826,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   248
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000726",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1830,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   252
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00072a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1834,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   256
+  ],
+  "jp": "イラストＣＧ　　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000752",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1874,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   260
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00077a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1914,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   264
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0007a2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1954,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   268
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0007ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1994,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   272
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0007f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2034,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   276
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0007f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2038,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   280
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0007fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2042,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   284
+  ],
+  "jp": "スクリプト　　　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000822",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2082,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   288
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00084a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2122,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   292
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000872",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2162,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   296
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00089a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2202,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   300
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0008c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2242,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   304
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0008c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2246,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   308
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0008ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2250,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   312
+  ],
+  "jp": "デバッグ　　　　　　スズミヤハルヒ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0008f2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2290,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   316
+  ],
+  "jp": "　　　　　　　　　　アサヒナミクル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00091a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2330,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   320
+  ],
+  "jp": "　　　　　　　　　　ナガトユキ　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000942",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2370,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   324
+  ],
+  "jp": "　　　　　　　　　　コイズミイツキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00096a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2410,
+  "max": 40,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   328
+  ],
+  "jp": "　　　　　　　　　　キョン　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000992",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2450,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   332
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000996",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2454,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   336
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@00099a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2458,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   340
+  ],
+  "jp": "シュダイカ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0009a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2472,
+  "max": 28,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   344
+  ],
+  "jp": "「コイノミクルデンセツ」　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0009c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2500,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   348
+  ],
+  "jp": "サクシ・サッキョク・ヘンキョク：　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@0009f6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2550,
+  "max": 24,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   352
+  ],
+  "jp": "ウタ：　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a0e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2574,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   356
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a12",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2578,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   360
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a16",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2582,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   364
+  ],
+  "jp": "セイサクキョウリョク",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a2c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2604,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   368
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a30",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2608,
+  "max": 26,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   372
+  ],
+  "jp": "コンピュータケンキュウブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a4a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2634,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   376
+  ],
+  "jp": "ビジュツブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a56",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2646,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   380
+  ],
+  "jp": "ケイオンブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a62",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2658,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   384
+  ],
+  "jp": "エンゲキブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a6e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2670,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   388
+  ],
+  "jp": "シュゲイブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a7a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2682,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   392
+  ],
+  "jp": "エイガケンキュウカイ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a90",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2704,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   396
+  ],
+  "jp": "カテイカブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000a9c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2716,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   400
+  ],
+  "jp": "シャシンブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000aa8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2728,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   404
+  ],
+  "jp": "カガクブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000ab2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2738,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   408
+  ],
+  "jp": "ホウソウブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000abe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2750,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   412
+  ],
+  "jp": "マンガブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000ac8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2760,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   416
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000acc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2764,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   420
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000ad0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2768,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   424
+  ],
+  "jp": "スペシャルサンクス",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000ae4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2788,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   428
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000ae8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2792,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   432
+  ],
+  "jp": "ツルヤサン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000af4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2804,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   436
+  ],
+  "jp": "ＥＮＯＺ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000afe",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2814,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   440
+  ],
+  "jp": "タニグチ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b08",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2824,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   444
+  ],
+  "jp": "クニキダ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b12",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2834,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   448
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b16",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2838,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   452
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b1a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2842,
+  "max": 30,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   456
+  ],
+  "jp": "ディレクター　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b38",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2872,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   460
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b3c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2876,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   464
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b40",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2880,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   468
+  ],
+  "jp": "アシスタントディレクター　キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b62",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2914,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   472
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b66",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2918,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   476
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b6a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2922,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   480
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/card/staffroll.bin:1.0@000b6e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2926,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   484
+  ],
+  "jp": "セイサク　ＳＯＳダン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

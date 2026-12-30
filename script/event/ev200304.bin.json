@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev200304.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 102,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 96,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒのやつ、６時間目の授業サボったまま帰ってこないな……{br}いったいなにをやってんだ、あいつは？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev200304.bin:1.0@000066",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 108,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 104,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしもう時間だ。先にあいつが部室に行ってたら、{br}またいろいろうるさいしな。早く部室に行くことにしよう）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

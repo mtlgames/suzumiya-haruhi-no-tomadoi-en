@@ -1,0 +1,153 @@
+[
+ {
+  "id": "event/ev000008.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 160,
+  "choice": 0,
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ },
+ {
+  "id": "event/ev000008.bin:1.0@000040",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 64,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 168,
+  "choice": 1,
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ },
+ {
+  "id": "event/ev000008.bin:1.0@000080",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 128,
+  "max": 64,
+  "charset": "cs2",
+  "box": "choice",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 176,
+  "choice": 2,
+  "jp": "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ },
+ {
+  "id": "event/ev000008.bin:1.0@0000c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 192,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "関係関係関係関係関係関係関係関係関係関係関係関係関係{br}関係関係関係関係関係関係関係関係関係関係関係関係関係。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ },
+ {
+  "id": "event/ev000008.bin:1.0@00012e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 302,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 224,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "この文は係り結びにさえ　雑用係。{br}関傾　軍係　係傾。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ },
+ {
+  "id": "event/ev000008.bin:1.0@000164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 280,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああああああ。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ },
+ {
+  "id": "event/ev000008.bin:1.0@000174",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 372,
+  "max": 16,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 308,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ああああああ。",
+  "status": "data",
+  "notes": "Developer test scene",
+  "en": ""
+ }
+]

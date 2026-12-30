@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev011795.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 52,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "ウソ……{br}なんなの？　この力は……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011795.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 68,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "そんな……{br}わたしじゃ、勝てないの？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

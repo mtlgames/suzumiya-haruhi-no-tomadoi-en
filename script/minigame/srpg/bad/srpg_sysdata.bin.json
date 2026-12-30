@@ -1,0 +1,9614 @@
+[
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000000",
+  "bank": [
+   1
+  ],
+  "offset": 0,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   0
+  ],
+  "jp": "ターン終了",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00000c",
+  "bank": [
+   1
+  ],
+  "offset": 12,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   4
+  ],
+  "jp": "作戦目的",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000016",
+  "bank": [
+   1
+  ],
+  "offset": 22,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   8
+  ],
+  "jp": "ターン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00001e",
+  "bank": [
+   1
+  ],
+  "offset": 30,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   12
+  ],
+  "jp": "資金",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000024",
+  "bank": [
+   1
+  ],
+  "offset": 36,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   16
+  ],
+  "jp": "湾曲空間",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00002e",
+  "bank": [
+   1
+  ],
+  "offset": 46,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   20
+  ],
+  "jp": "防御率",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000036",
+  "bank": [
+   1
+  ],
+  "offset": 54,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   24
+  ],
+  "jp": "回避率",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00003e",
+  "bank": [
+   1
+  ],
+  "offset": 62,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   28
+  ],
+  "jp": "ＨＰ回復",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000048",
+  "bank": [
+   1
+  ],
+  "offset": 72,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   32
+  ],
+  "jp": "ＭＰ回復",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000052",
+  "bank": [
+   1
+  ],
+  "offset": 82,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   36
+  ],
+  "jp": "変化なし",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00005c",
+  "bank": [
+   1
+  ],
+  "offset": 92,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   40
+  ],
+  "jp": "移動",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000062",
+  "bank": [
+   1
+  ],
+  "offset": 98,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   44
+  ],
+  "jp": "攻撃",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000068",
+  "bank": [
+   1
+  ],
+  "offset": 104,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   48
+  ],
+  "jp": "感情",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00006e",
+  "bank": [
+   1
+  ],
+  "offset": 110,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   52
+  ],
+  "jp": "癒し",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000074",
+  "bank": [
+   1
+  ],
+  "offset": 116,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   56
+  ],
+  "jp": "能力",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00007a",
+  "bank": [
+   1
+  ],
+  "offset": 122,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   60
+  ],
+  "jp": "待機",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000080",
+  "bank": [
+   1
+  ],
+  "offset": 128,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   64
+  ],
+  "jp": "戦闘開始",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00008a",
+  "bank": [
+   1
+  ],
+  "offset": 138,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   68
+  ],
+  "jp": "行動",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000090",
+  "bank": [
+   1
+  ],
+  "offset": 144,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   72
+  ],
+  "jp": "援護",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000096",
+  "bank": [
+   1
+  ],
+  "offset": 150,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   76
+  ],
+  "jp": "反撃",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00009c",
+  "bank": [
+   1
+  ],
+  "offset": 156,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   80
+  ],
+  "jp": "防御",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000a2",
+  "bank": [
+   1
+  ],
+  "offset": 162,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   84
+  ],
+  "jp": "回避",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000a8",
+  "bank": [
+   1
+  ],
+  "offset": 168,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   88
+  ],
+  "jp": "ーーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000b4",
+  "bank": [
+   1
+  ],
+  "offset": 180,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   92
+  ],
+  "jp": "ーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000be",
+  "bank": [
+   1
+  ],
+  "offset": 190,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   96
+  ],
+  "jp": "援護",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000c4",
+  "bank": [
+   1
+  ],
+  "offset": 196,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   100
+  ],
+  "jp": "ー／ー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000cc",
+  "bank": [
+   1
+  ],
+  "offset": 204,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   104
+  ],
+  "jp": "はい",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000d2",
+  "bank": [
+   1
+  ],
+  "offset": 210,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   108
+  ],
+  "jp": "いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000da",
+  "bank": [
+   1
+  ],
+  "offset": 218,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   112
+  ],
+  "jp": "／",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0000de",
+  "bank": [
+   1
+  ],
+  "offset": 222,
+  "max": 42,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   116
+  ],
+  "jp": "行動終了していないユニットが０体あります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000108",
+  "bank": [
+   1
+  ],
+  "offset": 264,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   120
+  ],
+  "jp": "ターンを終了しますか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000120",
+  "bank": [
+   1
+  ],
+  "offset": 288,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   124
+  ],
+  "jp": "最終話　朝倉涼子の野望",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000138",
+  "bank": [
+   1
+  ],
+  "offset": 312,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   128
+  ],
+  "jp": "ＳＯＳ団勝利条件",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00014a",
+  "bank": [
+   1
+  ],
+  "offset": 330,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   132
+  ],
+  "jp": "１．朝倉の撃破",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00015a",
+  "bank": [
+   1
+  ],
+  "offset": 346,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   136
+  ],
+  "jp": "ＳＯＳ団敗北条件",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00016c",
+  "bank": [
+   1
+  ],
+  "offset": 364,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   140
+  ],
+  "jp": "１．キョンが戦闘不能になる{br}２．４ターン目を迎える",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001a0",
+  "bank": [
+   1
+  ],
+  "offset": 416,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   144
+  ],
+  "jp": "集",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001a4",
+  "bank": [
+   1
+  ],
+  "offset": 420,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   148
+  ],
+  "jp": "閃",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001a8",
+  "bank": [
+   1
+  ],
+  "offset": 424,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   152
+  ],
+  "jp": "必",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001ac",
+  "bank": [
+   1
+  ],
+  "offset": 428,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   156
+  ],
+  "jp": "熱",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001b0",
+  "bank": [
+   1
+  ],
+  "offset": 432,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   160
+  ],
+  "jp": "撹",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001b4",
+  "bank": [
+   1
+  ],
+  "offset": 436,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   164
+  ],
+  "jp": "覚",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001b8",
+  "bank": [
+   1
+  ],
+  "offset": 440,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   168
+  ],
+  "jp": "Ｌｖ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001be",
+  "bank": [
+   1
+  ],
+  "offset": 446,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   172
+  ],
+  "jp": "やる気",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001c6",
+  "bank": [
+   1
+  ],
+  "offset": 454,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   176
+  ],
+  "jp": "ＫＰ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001cc",
+  "bank": [
+   1
+  ],
+  "offset": 460,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   180
+  ],
+  "jp": "［　　］",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001d6",
+  "bank": [
+   1
+  ],
+  "offset": 470,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   184
+  ],
+  "jp": "Ｌｖ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001dc",
+  "bank": [
+   1
+  ],
+  "offset": 476,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   188
+  ],
+  "jp": "次のレベルまで",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001ec",
+  "bank": [
+   1
+  ],
+  "offset": 492,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   192
+  ],
+  "jp": "やる気",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001f4",
+  "bank": [
+   1
+  ],
+  "offset": 500,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   196
+  ],
+  "jp": "経験値",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0001fc",
+  "bank": [
+   1
+  ],
+  "offset": 508,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   200
+  ],
+  "jp": "ＫＰ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000202",
+  "bank": [
+   1
+  ],
+  "offset": 514,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   204
+  ],
+  "jp": "撃墜数",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00020a",
+  "bank": [
+   1
+  ],
+  "offset": 522,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   208
+  ],
+  "jp": "機",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00020e",
+  "bank": [
+   1
+  ],
+  "offset": 526,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   212
+  ],
+  "jp": "特殊技能",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000218",
+  "bank": [
+   1
+  ],
+  "offset": 536,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   216
+  ],
+  "jp": "ーーーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000226",
+  "bank": [
+   1
+  ],
+  "offset": 550,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   220
+  ],
+  "jp": "感情／ＫＰ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000232",
+  "bank": [
+   1
+  ],
+  "offset": 562,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   224
+  ],
+  "jp": "激励（６０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000240",
+  "bank": [
+   1
+  ],
+  "offset": 576,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   228
+  ],
+  "jp": "集中（１５）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00024e",
+  "bank": [
+   1
+  ],
+  "offset": 590,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   232
+  ],
+  "jp": "閃き（１０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00025c",
+  "bank": [
+   1
+  ],
+  "offset": 604,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   236
+  ],
+  "jp": "必中（２０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00026a",
+  "bank": [
+   1
+  ],
+  "offset": 618,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   240
+  ],
+  "jp": "熱血（４０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000278",
+  "bank": [
+   1
+  ],
+  "offset": 632,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   244
+  ],
+  "jp": "撹乱（５５）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000286",
+  "bank": [
+   1
+  ],
+  "offset": 646,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   248
+  ],
+  "jp": "愛　（６０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000294",
+  "bank": [
+   1
+  ],
+  "offset": 660,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   252
+  ],
+  "jp": "気合（３０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002a2",
+  "bank": [
+   1
+  ],
+  "offset": 674,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   256
+  ],
+  "jp": "覚醒（６５）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002b0",
+  "bank": [
+   1
+  ],
+  "offset": 688,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   260
+  ],
+  "jp": "友情（４０）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002be",
+  "bank": [
+   1
+  ],
+  "offset": 702,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   264
+  ],
+  "jp": "素早さ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002c6",
+  "bank": [
+   1
+  ],
+  "offset": 710,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   268
+  ],
+  "jp": "根性",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002cc",
+  "bank": [
+   1
+  ],
+  "offset": 716,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   272
+  ],
+  "jp": "技量",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002d2",
+  "bank": [
+   1
+  ],
+  "offset": 722,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   276
+  ],
+  "jp": "移動力",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002da",
+  "bank": [
+   1
+  ],
+  "offset": 730,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   280
+  ],
+  "jp": "強化装備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002e4",
+  "bank": [
+   1
+  ],
+  "offset": 740,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   284
+  ],
+  "jp": "技名",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002ea",
+  "bank": [
+   1
+  ],
+  "offset": 746,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   288
+  ],
+  "jp": "攻撃力",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002f2",
+  "bank": [
+   1
+  ],
+  "offset": 754,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   292
+  ],
+  "jp": "射程",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002f8",
+  "bank": [
+   1
+  ],
+  "offset": 760,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   296
+  ],
+  "jp": "命中",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0002fe",
+  "bank": [
+   1
+  ],
+  "offset": 766,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   300
+  ],
+  "jp": "弾数",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000304",
+  "bank": [
+   1
+  ],
+  "offset": 772,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   304
+  ],
+  "jp": "消費ＭＰ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00030e",
+  "bank": [
+   1
+  ],
+  "offset": 782,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   308
+  ],
+  "jp": "やる気",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000316",
+  "bank": [
+   1
+  ],
+  "offset": 790,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   312
+  ],
+  "jp": "クリティカル補正",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000328",
+  "bank": [
+   1
+  ],
+  "offset": 808,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   316
+  ],
+  "jp": "地形適応",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000332",
+  "bank": [
+   1
+  ],
+  "offset": 818,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   320
+  ],
+  "jp": "必要技能",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00033c",
+  "bank": [
+   1
+  ],
+  "offset": 828,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   324
+  ],
+  "jp": "ーーーーーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00034e",
+  "bank": [
+   1
+  ],
+  "offset": 846,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   328
+  ],
+  "jp": "空",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000352",
+  "bank": [
+   1
+  ],
+  "offset": 850,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   332
+  ],
+  "jp": "地",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000356",
+  "bank": [
+   1
+  ],
+  "offset": 854,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   336
+  ],
+  "jp": "海",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00035a",
+  "bank": [
+   1
+  ],
+  "offset": 858,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   340
+  ],
+  "jp": "宇",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00035e",
+  "bank": [
+   1
+  ],
+  "offset": 862,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   344
+  ],
+  "jp": "Ａ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000362",
+  "bank": [
+   1
+  ],
+  "offset": 866,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   348
+  ],
+  "jp": "Ｂ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000366",
+  "bank": [
+   1
+  ],
+  "offset": 870,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   352
+  ],
+  "jp": "Ｃ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00036a",
+  "bank": [
+   1
+  ],
+  "offset": 874,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   356
+  ],
+  "jp": "Ｄ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00036e",
+  "bank": [
+   1
+  ],
+  "offset": 878,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   360
+  ],
+  "jp": "Ｅ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000372",
+  "bank": [
+   1
+  ],
+  "offset": 882,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   364
+  ],
+  "jp": "Ｆ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000376",
+  "bank": [
+   1
+  ],
+  "offset": 886,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   368
+  ],
+  "jp": "Ｓ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00037a",
+  "bank": [
+   1
+  ],
+  "offset": 890,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   372
+  ],
+  "jp": "ユニット",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000384",
+  "bank": [
+   1
+  ],
+  "offset": 900,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   376
+  ],
+  "jp": "技名",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00038a",
+  "bank": [
+   1
+  ],
+  "offset": 906,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   380
+  ],
+  "jp": "攻撃力",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000392",
+  "bank": [
+   1
+  ],
+  "offset": 914,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   384
+  ],
+  "jp": "命中",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000398",
+  "bank": [
+   1
+  ],
+  "offset": 920,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   388
+  ],
+  "jp": "援護攻撃なし",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003a6",
+  "bank": [
+   1
+  ],
+  "offset": 934,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   392
+  ],
+  "jp": "弾数",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003ac",
+  "bank": [
+   1
+  ],
+  "offset": 940,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   396
+  ],
+  "jp": "消費ＭＰ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003b6",
+  "bank": [
+   1
+  ],
+  "offset": 950,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   400
+  ],
+  "jp": "ーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003c0",
+  "bank": [
+   1
+  ],
+  "offset": 960,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   404
+  ],
+  "jp": "ーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003c8",
+  "bank": [
+   1
+  ],
+  "offset": 968,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   408
+  ],
+  "jp": "ユニット",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003d2",
+  "bank": [
+   1
+  ],
+  "offset": 978,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   412
+  ],
+  "jp": "ＨＰ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003d8",
+  "bank": [
+   1
+  ],
+  "offset": 984,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   416
+  ],
+  "jp": "援護回数",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003e2",
+  "bank": [
+   1
+  ],
+  "offset": 994,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   420
+  ],
+  "jp": "援護防御なし",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003f0",
+  "bank": [
+   1
+  ],
+  "offset": 1008,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   424
+  ],
+  "jp": "根性",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@0003f6",
+  "bank": [
+   1
+  ],
+  "offset": 1014,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   428
+  ],
+  "jp": "ーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@000400",
+  "bank": [
+   1
+  ],
+  "offset": 1024,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   432
+  ],
+  "jp": "ーーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:1@00040a",
+  "bank": [
+   1
+  ],
+  "offset": 1034,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_menu",
+  "ptr": [
+   0,
+   436
+  ],
+  "jp": "ーーー",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@000000",
+  "bank": [
+   3
+  ],
+  "offset": 0,
+  "max": 36,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   0
+  ],
+  "jp": "隣接した味方の{br}やる気を１０上げる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@000024",
+  "bank": [
+   3
+  ],
+  "offset": 36,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   4
+  ],
+  "jp": "１ターンの間、{br}命中率と回避率が３０％上昇する",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@000054",
+  "bank": [
+   3
+  ],
+  "offset": 84,
+  "max": 46,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   8
+  ],
+  "jp": "１度だけ敵ユニットの{br}攻撃を１００％回避する",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@000082",
+  "bank": [
+   3
+  ],
+  "offset": 130,
+  "max": 40,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   12
+  ],
+  "jp": "１ターンの間、{br}命中率が１００％になる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@0000aa",
+  "bank": [
+   3
+  ],
+  "offset": 170,
+  "max": 32,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   16
+  ],
+  "jp": "１度だけ技の攻撃力が２倍になる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@0000ca",
+  "bank": [
+   3
+  ],
+  "offset": 202,
+  "max": 46,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   20
+  ],
+  "jp": "１ターンの間敵ユニットの{br}命中率を半減させる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@0000f8",
+  "bank": [
+   3
+  ],
+  "offset": 248,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   24
+  ],
+  "jp": "味方全員のＨＰを全回復",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@000110",
+  "bank": [
+   3
+  ],
+  "offset": 272,
+  "max": 26,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   28
+  ],
+  "jp": "自分のやる気を１０上げる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@00012a",
+  "bank": [
+   3
+  ],
+  "offset": 298,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   32
+  ],
+  "jp": "行動終了後に{br}もう１度行動できるようになる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:3@000156",
+  "bank": [
+   3
+  ],
+  "offset": 342,
+  "max": 28,
+  "charset": "cs2",
+  "box": "srpg_help",
+  "ptr": [
+   2,
+   36
+  ],
+  "jp": "味方全員のＨＰを５０％回復",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000000",
+  "bank": [
+   5
+  ],
+  "offset": 0,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   0
+  ],
+  "jp": "キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000008",
+  "bank": [
+   5
+  ],
+  "offset": 8,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   4
+  ],
+  "jp": "涼宮　ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000016",
+  "bank": [
+   5
+  ],
+  "offset": 22,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   8
+  ],
+  "jp": "朝比奈　みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000026",
+  "bank": [
+   5
+  ],
+  "offset": 38,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   12
+  ],
+  "jp": "長門　有希",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000032",
+  "bank": [
+   5
+  ],
+  "offset": 50,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   16
+  ],
+  "jp": "古泉　一樹",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00003e",
+  "bank": [
+   5
+  ],
+  "offset": 62,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   20
+  ],
+  "jp": "朝倉　涼子",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00004a",
+  "bank": [
+   5
+  ],
+  "offset": 74,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   24
+  ],
+  "jp": "キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000052",
+  "bank": [
+   5
+  ],
+  "offset": 82,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   28
+  ],
+  "jp": "ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00005a",
+  "bank": [
+   5
+  ],
+  "offset": 90,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   32
+  ],
+  "jp": "みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000062",
+  "bank": [
+   5
+  ],
+  "offset": 98,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   36
+  ],
+  "jp": "長門",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000068",
+  "bank": [
+   5
+  ],
+  "offset": 104,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   40
+  ],
+  "jp": "古泉",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00006e",
+  "bank": [
+   5
+  ],
+  "offset": 110,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   44
+  ],
+  "jp": "朝倉",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000074",
+  "bank": [
+   5
+  ],
+  "offset": 116,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   48
+  ],
+  "jp": "一般人",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00007c",
+  "bank": [
+   5
+  ],
+  "offset": 124,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   52
+  ],
+  "jp": "団長",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000082",
+  "bank": [
+   5
+  ],
+  "offset": 130,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   56
+  ],
+  "jp": "天才",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000088",
+  "bank": [
+   5
+  ],
+  "offset": 136,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   60
+  ],
+  "jp": "癒し系",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000090",
+  "bank": [
+   5
+  ],
+  "offset": 144,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   64
+  ],
+  "jp": "体力回復（大）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000a0",
+  "bank": [
+   5
+  ],
+  "offset": 160,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   68
+  ],
+  "jp": "精神回復（大）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000b0",
+  "bank": [
+   5
+  ],
+  "offset": 176,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   72
+  ],
+  "jp": "援護防御Ｌｖ１",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000c0",
+  "bank": [
+   5
+  ],
+  "offset": 192,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   76
+  ],
+  "jp": "バリア",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000c8",
+  "bank": [
+   5
+  ],
+  "offset": 200,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   80
+  ],
+  "jp": "情報操作",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000d2",
+  "bank": [
+   5
+  ],
+  "offset": 210,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   84
+  ],
+  "jp": "超能力",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000da",
+  "bank": [
+   5
+  ],
+  "offset": 218,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   88
+  ],
+  "jp": "援護攻撃Ｌｖ１",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000ea",
+  "bank": [
+   5
+  ],
+  "offset": 234,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   92
+  ],
+  "jp": "バックアップ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0000f8",
+  "bank": [
+   5
+  ],
+  "offset": 248,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   96
+  ],
+  "jp": "体力回復（小）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000108",
+  "bank": [
+   5
+  ],
+  "offset": 264,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   100
+  ],
+  "jp": "なし",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00010e",
+  "bank": [
+   5
+  ],
+  "offset": 270,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   104
+  ],
+  "jp": "援護攻撃Ｌｖ４",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00011e",
+  "bank": [
+   5
+  ],
+  "offset": 286,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   108
+  ],
+  "jp": "援護防御Ｌｖ４",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00012e",
+  "bank": [
+   5
+  ],
+  "offset": 302,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   112
+  ],
+  "jp": "勇者",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000134",
+  "bank": [
+   5
+  ],
+  "offset": 308,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   116
+  ],
+  "jp": "魔法",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00013a",
+  "bank": [
+   5
+  ],
+  "offset": 314,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   120
+  ],
+  "jp": "盗む",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000140",
+  "bank": [
+   5
+  ],
+  "offset": 320,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   124
+  ],
+  "jp": "歌",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000144",
+  "bank": [
+   5
+  ],
+  "offset": 324,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   128
+  ],
+  "jp": "格闘",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00014a",
+  "bank": [
+   5
+  ],
+  "offset": 330,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   132
+  ],
+  "jp": "激励",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000150",
+  "bank": [
+   5
+  ],
+  "offset": 336,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   136
+  ],
+  "jp": "集中",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000156",
+  "bank": [
+   5
+  ],
+  "offset": 342,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   140
+  ],
+  "jp": "閃き",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00015c",
+  "bank": [
+   5
+  ],
+  "offset": 348,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   144
+  ],
+  "jp": "必中",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000162",
+  "bank": [
+   5
+  ],
+  "offset": 354,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   148
+  ],
+  "jp": "熱血",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000168",
+  "bank": [
+   5
+  ],
+  "offset": 360,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   152
+  ],
+  "jp": "撹乱",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00016e",
+  "bank": [
+   5
+  ],
+  "offset": 366,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   156
+  ],
+  "jp": "愛　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000174",
+  "bank": [
+   5
+  ],
+  "offset": 372,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   160
+  ],
+  "jp": "気合",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00017a",
+  "bank": [
+   5
+  ],
+  "offset": 378,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   164
+  ],
+  "jp": "覚醒",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000180",
+  "bank": [
+   5
+  ],
+  "offset": 384,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   168
+  ],
+  "jp": "友情",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000186",
+  "bank": [
+   5
+  ],
+  "offset": 390,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   172
+  ],
+  "jp": "ネクタイ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000190",
+  "bank": [
+   5
+  ],
+  "offset": 400,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   176
+  ],
+  "jp": "団長の腕章",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00019c",
+  "bank": [
+   5
+  ],
+  "offset": 412,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   180
+  ],
+  "jp": "超監督のメガホン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001ae",
+  "bank": [
+   5
+  ],
+  "offset": 430,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   184
+  ],
+  "jp": "メイド服",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001b8",
+  "bank": [
+   5
+  ],
+  "offset": 440,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   188
+  ],
+  "jp": "モデルガン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001c4",
+  "bank": [
+   5
+  ],
+  "offset": 452,
+  "max": 8,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   192
+  ],
+  "jp": "メガネ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001cc",
+  "bank": [
+   5
+  ],
+  "offset": 460,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   196
+  ],
+  "jp": "ユニークな本",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001da",
+  "bank": [
+   5
+  ],
+  "offset": 474,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   200
+  ],
+  "jp": "携帯電話",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001e4",
+  "bank": [
+   5
+  ],
+  "offset": 484,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   204
+  ],
+  "jp": "ゲームの駒",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0001f0",
+  "bank": [
+   5
+  ],
+  "offset": 496,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   208
+  ],
+  "jp": "サバイバルナイフ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000202",
+  "bank": [
+   5
+  ],
+  "offset": 514,
+  "max": 6,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   212
+  ],
+  "jp": "なし",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000208",
+  "bank": [
+   5
+  ],
+  "offset": 520,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   216
+  ],
+  "jp": "戦士の斧",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000212",
+  "bank": [
+   5
+  ],
+  "offset": 530,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   220
+  ],
+  "jp": "戦士の盾",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00021c",
+  "bank": [
+   5
+  ],
+  "offset": 540,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   224
+  ],
+  "jp": "勇者の剣",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000226",
+  "bank": [
+   5
+  ],
+  "offset": 550,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   228
+  ],
+  "jp": "勇者の鎧",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000230",
+  "bank": [
+   5
+  ],
+  "offset": 560,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   232
+  ],
+  "jp": "魔法の杖",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00023a",
+  "bank": [
+   5
+  ],
+  "offset": 570,
+  "max": 10,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   236
+  ],
+  "jp": "魔法の衣",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000244",
+  "bank": [
+   5
+  ],
+  "offset": 580,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   240
+  ],
+  "jp": "盗賊のナイフ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000252",
+  "bank": [
+   5
+  ],
+  "offset": 594,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   244
+  ],
+  "jp": "盗賊のマント",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000260",
+  "bank": [
+   5
+  ],
+  "offset": 608,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   248
+  ],
+  "jp": "詩人の竪琴",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00026c",
+  "bank": [
+   5
+  ],
+  "offset": 620,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   252
+  ],
+  "jp": "詩人の衣装",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000278",
+  "bank": [
+   5
+  ],
+  "offset": 632,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   256
+  ],
+  "jp": "キョン超乱舞",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000286",
+  "bank": [
+   5
+  ],
+  "offset": 646,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   260
+  ],
+  "jp": "グレートドロップキック",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00029e",
+  "bank": [
+   5
+  ],
+  "offset": 670,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   264
+  ],
+  "jp": "みくるビーム",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0002ac",
+  "bank": [
+   5
+  ],
+  "offset": 684,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   268
+  ],
+  "jp": "Ｓ・インフェルノ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0002be",
+  "bank": [
+   5
+  ],
+  "offset": 702,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   272
+  ],
+  "jp": "超能力タックル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0002ce",
+  "bank": [
+   5
+  ],
+  "offset": 718,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   276
+  ],
+  "jp": "攻撃プログラム・Ａ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0002e2",
+  "bank": [
+   5
+  ],
+  "offset": 738,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   280
+  ],
+  "jp": "キョン超乱舞",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0002f0",
+  "bank": [
+   5
+  ],
+  "offset": 752,
+  "max": 26,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   284
+  ],
+  "jp": "ザ・デイオブサジタリウス",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00030a",
+  "bank": [
+   5
+  ],
+  "offset": 778,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   288
+  ],
+  "jp": "コスプレアタック",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00031c",
+  "bank": [
+   5
+  ],
+  "offset": 796,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   292
+  ],
+  "jp": "攻撃プログラム・Ｗ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000330",
+  "bank": [
+   5
+  ],
+  "offset": 816,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   296
+  ],
+  "jp": "超能力者総攻撃",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000340",
+  "bank": [
+   5
+  ],
+  "offset": 832,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   300
+  ],
+  "jp": "キョン超乱舞",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00034e",
+  "bank": [
+   5
+  ],
+  "offset": 846,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   304
+  ],
+  "jp": "キョンナックル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00035e",
+  "bank": [
+   5
+  ],
+  "offset": 862,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   308
+  ],
+  "jp": "キョンブラスター",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000370",
+  "bank": [
+   5
+  ],
+  "offset": 880,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   312
+  ],
+  "jp": "キョン式必殺拳",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000380",
+  "bank": [
+   5
+  ],
+  "offset": 896,
+  "max": 26,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   316
+  ],
+  "jp": "ザ・デイオブサジタリウス",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00039a",
+  "bank": [
+   5
+  ],
+  "offset": 922,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   320
+  ],
+  "jp": "グレートドロップキック",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0003b2",
+  "bank": [
+   5
+  ],
+  "offset": 946,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   324
+  ],
+  "jp": "キョン艦隊突撃",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0003c2",
+  "bank": [
+   5
+  ],
+  "offset": 962,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   328
+  ],
+  "jp": "ＳＯＳバスターキャノン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0003da",
+  "bank": [
+   5
+  ],
+  "offset": 986,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   332
+  ],
+  "jp": "コスプレアタック",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0003ec",
+  "bank": [
+   5
+  ],
+  "offset": 1004,
+  "max": 12,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   336
+  ],
+  "jp": "マシンガン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0003f8",
+  "bank": [
+   5
+  ],
+  "offset": 1016,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   340
+  ],
+  "jp": "みくるビーム",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000406",
+  "bank": [
+   5
+  ],
+  "offset": 1030,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   344
+  ],
+  "jp": "ツインみくるビーム",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00041a",
+  "bank": [
+   5
+  ],
+  "offset": 1050,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   348
+  ],
+  "jp": "攻撃プログラム・Ｗ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@00042e",
+  "bank": [
+   5
+  ],
+  "offset": 1070,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   352
+  ],
+  "jp": "Ｓ・インフェルノ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000440",
+  "bank": [
+   5
+  ],
+  "offset": 1088,
+  "max": 22,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   356
+  ],
+  "jp": "ソニックスピンキック",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000456",
+  "bank": [
+   5
+  ],
+  "offset": 1110,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   360
+  ],
+  "jp": "ＭＰドレイン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000464",
+  "bank": [
+   5
+  ],
+  "offset": 1124,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   364
+  ],
+  "jp": "超能力者総攻撃",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000474",
+  "bank": [
+   5
+  ],
+  "offset": 1140,
+  "max": 14,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   368
+  ],
+  "jp": "マッガーレ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000482",
+  "bank": [
+   5
+  ],
+  "offset": 1154,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   372
+  ],
+  "jp": "ファーストレイド",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@000494",
+  "bank": [
+   5
+  ],
+  "offset": 1172,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   376
+  ],
+  "jp": "セカンドレイド",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004a4",
+  "bank": [
+   5
+  ],
+  "offset": 1188,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   380
+  ],
+  "jp": "－－－－－－－－",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004b6",
+  "bank": [
+   5
+  ],
+  "offset": 1206,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   384
+  ],
+  "jp": "Ａ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004ba",
+  "bank": [
+   5
+  ],
+  "offset": 1210,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   388
+  ],
+  "jp": "Ｂ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004be",
+  "bank": [
+   5
+  ],
+  "offset": 1214,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   392
+  ],
+  "jp": "Ｃ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004c2",
+  "bank": [
+   5
+  ],
+  "offset": 1218,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   396
+  ],
+  "jp": "Ｄ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004c6",
+  "bank": [
+   5
+  ],
+  "offset": 1222,
+  "max": 4,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   400
+  ],
+  "jp": "Ｓ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:5@0004ca",
+  "bank": [
+   5
+  ],
+  "offset": 1226,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_name",
+  "ptr": [
+   4,
+   404
+  ],
+  "jp": "キヨサップ・鈴木",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000000",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 48,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『うっ、ううっ……{br}こ、ここは、どこだ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000032",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 108,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『ここはね――{br}私の情報制御下にある超空間。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000066",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 102,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 132,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『脱出しようとしても無駄。{br}出ることも入ることも出来ない{br}密室状態の空間だから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0000be",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 190,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 148,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『……その声はっ！？{br}トーゴー星人の朝倉総司令かっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0000fc",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 252,
+  "max": 96,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 164,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なぜこんなことをする！？{br}俺を閉じ込めたところで、{br}ＳＯＳ団に大した影響は出ないぞ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00015c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 348,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 188,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『あなたって、自分の価値を{br}まったく理解していないのね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00019c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 412,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 212,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『いいわ、教えてあげる。{br}だってＳＯＳ団は、{br}わたしが作らせたようなものだし。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0001f2",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 498,
+  "max": 36,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なっ、なんだってぇっ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000216",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 534,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 252,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『わたしたちの目的は、{br}地球人の中で特に秀でた者を集めて{br}配下にすることなの……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00026e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 622,
+  "max": 70,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 276,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そのために、{br}地球で混乱が起こるよう、{br}わたしが仕向けたの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0002b4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 692,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『ま、まさか、{br}コンピ剣が突然反乱を{br}起こしたのは……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0002f4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 756,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 308,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そう、わたしの仕業。{br}超能力秘密結社が作られたのも……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000334",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 820,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『くっ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000348",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 840,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 340,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『つまり俺たちは、{br}お前たちの手のひらの上で{br}踊らされていたということか……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0003a0",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 928,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 364,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そう。{br}全ては、わたしの思惑通り。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0003cc",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 972,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 388,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でもね、そんなわたしたちの{br}思惑に反し、イレギュラーなことが{br}起こったの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000420",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1056,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 404,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『長門がお前たちを{br}裏切ったこと……そうだな？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000458",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1112,
+  "max": 76,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 428,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そう、その通り。{br}これはまったく予期していなかった{br}ことだったわ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0004a4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1188,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 452,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『だからわたしたちは、{br}その原因がなんなのかを調べ、{br}突き止めることにした。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0004f8",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1272,
+  "max": 72,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 468,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『そんなものは決まっている。{br}長門は俺たちの仲間だったからだ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000540",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1344,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 492,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……そうとも言えるかも{br}しれないわね。{br}でも、正しくはそうじゃない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00058e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1422,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 516,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『すべての原因は、あなたという{br}存在だったのよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0005c6",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1478,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 532,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『あなたさえいなければ、予定が{br}狂うことはなかった。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000602",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1538,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 556,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『ＳＯＳ団も、当初の予定通り、{br}わたしたちトーゴー星人に従っていた{br}はずなのに……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00065c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1628,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 572,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『おい、過大評価しすぎだっ！{br}俺はＳＯＳ団の中でも{br}１番の小物なんだぞっ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0006b2",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1714,
+  "max": 74,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 596,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……やっぱり分かってないのね。{br}あなた自身が持つ、人を導く力を。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0006fc",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1788,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 612,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『いや、{br}だから俺にそんな力は……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000728",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1832,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 636,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そうやって、{br}油断を誘おうとしても無駄。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00075a",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1882,
+  "max": 68,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 660,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『この逃げ場のない超空間内で、{br}確実に始末させてもらうから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00079e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 1950,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 676,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『……冗談じゃないっ！{br}誰が始末されてやるものか！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0007da",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2010,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 700,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『いいえ、無駄なのよ。{br}わたしのこの一撃は、{br}あなたには耐えられない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000828",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2088,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 724,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そしてもちろん、{br}避けることもできないのだから……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000864",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2148,
+  "max": 58,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 748,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『くっ、これは……{br}さすがにもう駄目か……っ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00089e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2206,
+  "max": 26,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 840,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『……長門っ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0008b8",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2232,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 864,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『どうしてここに！？{br}わたしの情報制御下にあるのに……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0008f6",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2294,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 888,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『ひとつひとつの{br}プログラムが甘い。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000922",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2338,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 904,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『超空間との痕跡が残っていたし、{br}情報封鎖も甘かった。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000960",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2400,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 928,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『だからわたしに気づかれる。{br}侵入を許す。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000992",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2450,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 952,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『邪魔をする気？{br}同じトーゴー星人なのに。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0009c4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2500,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 968,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『そう。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@0009d4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2516,
+  "max": 58,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 992,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『この超空間では、{br}わたしの有利が揺るがないのに？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000a0e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2574,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 1016,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『それでも。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000a22",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2594,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 1032,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『おい、向こうが有利ってのは、{br}本当のことなのか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000a5e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2654,
+  "max": 70,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 1056,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『本当。{br}この超空間に侵入できたこと自体、{br}奇跡のようなもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000aa4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2724,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 1072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『じゃあ、お前が助けに{br}来てくれた今も、俺がピンチだという{br}ことに変わりはないのか……？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000b06",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2822,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 1096,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『そう。{br}でも、あなたのことは守る。{br}絶対に。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000b3c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2876,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 1120,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そいつを守りながら、{br}いつまで耐えられるかしらね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000b78",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2936,
+  "max": 36,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 1136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『確かに俺は足手まといだ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000b9c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 2972,
+  "max": 80,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 1152,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『それでも長門は{br}助けに来てくれた。{br}だから俺があきらめるわけには……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000bec",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3052,
+  "max": 32,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 1168,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『けど、どうすれば……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000c0c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3084,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 1192,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『好きなだけ抵抗すれば？{br}どうせ、あと３分でおしまい。{br}あなた達は終わりなの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000c62",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3170,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 1208,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『あと３分って、{br}いったいどういうことなんだ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000c9a",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3226,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 1232,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『３分後には、{br}この超空間が崩壊して{br}消滅するということ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000cdc",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3292,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 1248,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『消滅って……{br}つまり、この俺も空間もろとも、{br}そういうことなのか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000d2a",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3370,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 1272,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『そう。{br}わたしもあなたと一緒に消滅する。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000d5c",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3420,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 1288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『マジかよ……{br}いや、待て。そうなると朝倉、お前も{br}消滅するんじゃないのか！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000db4",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3508,
+  "max": 72,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 1312,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そうね。{br}でも、わたしたちにとっては{br}たいしたことじゃないわ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000dfc",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3580,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 1336,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『トーゴー星人にとって、{br}個々の存在なんて簡単に代わりが{br}用意できるものだもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000e54",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3668,
+  "max": 82,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 1360,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『裏切った長門さんの代わりに、{br}わたしが艦隊総司令となった時の{br}ようにね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000ea6",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3750,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 1376,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『正気で言ってんのか？{br}まったく、付き合ってらんねぇ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000ee8",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3816,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 1392,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『長門、ここに入って来た時{br}みたいに、脱出することは{br}できないのか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000f36",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3894,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 1416,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『できない。{br}この超空間を制御しているのが{br}向こうだから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000f78",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 3960,
+  "max": 100,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 1440,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『わたしを倒さない限り無理なの。{br}ここから出られるだなんて考え、{br}捨てちゃった方がいいわよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@000fdc",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 4060,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   252
+  ],
+  "pc": 1464,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でも、安心して。３分も待たせ{br}たりはしないわ。すぐ、その存在を{br}消去してあげるから……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@00103e",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 4158,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   256
+  ],
+  "pc": 1480,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『いや、まだだ！{br}まだあきらめたりはしない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.0.1.0@001074",
+  "bank": [
+   7,
+   0,
+   1,
+   0
+  ],
+  "offset": 4212,
+  "max": 94,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   260
+  ],
+  "pc": 1496,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『時間を稼げば、{br}なにか状況が変わるかもしれない。{br}最後の一瞬まであきらめるものか！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000000",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 136,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『……見つけたわっ！！{br}もう、バカキョン！{br}こんなとこでなにやってんのっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000056",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 160,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『キョンくん！{br}だ、大丈夫でしたか……？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000088",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 136,
+  "max": 100,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 184,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『あまり大丈夫とは言えない{br}状況のようですが、とりあえずは{br}まだ生きていてくれたようですね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0000ec",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 200,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『ハルヒ、朝比奈さん、古泉！{br}どうしてこんなとこに……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00012c",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 300,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 224,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『そんなこと、{br}決まってるじゃないですか。{br}あなたを助けるためですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00017a",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 378,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 248,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『ホ、ホントに{br}心配したんですから……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0001ae",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 430,
+  "max": 100,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 272,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『まぁ、あんたはついで{br}なんだけどね。有希があんた助けに{br}行っちゃったから、仕方なく、よ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000212",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 530,
+  "max": 96,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 296,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『とりあえず、あんたもまだ{br}生きてるみたいで良かったじゃない。{br}さすがにしぶといわね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000272",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 626,
+  "max": 94,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『まぁ、長門のおかげでな。{br}それでも、そろそろヤバイことに{br}なりそうだったんだが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0002d0",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 720,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『だから、３人が助けに{br}来てくれて本当に助かった。{br}ありがとよ……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00031e",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 798,
+  "max": 46,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 336,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『しかし、{br}どうやってこの空間に……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00034c",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 844,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 360,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『有希が手がかりを{br}残しておいてくれたのよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000382",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 92,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 384,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『僕らは長門さんが残した{br}かすかな痕跡をたどることで、{br}ようやくやってこれたんです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0003de",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 990,
+  "max": 42,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『そうか……{br}さすがだな、長門。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000408",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1032,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 424,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『別に。{br}……それに、まだ助かったと{br}判断するには、早い。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00044a",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1098,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 448,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そう、その通りよ。{br}ここにたどりついたことは{br}たいしたものだとは思うけど……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0004a0",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1184,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 472,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でも、その様子じゃ、ここまで{br}くるのにほとんど体力を使い果たして{br}しまってるんじゃない？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000502",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1282,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 496,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『ううっ……{br}見破られちゃってます……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000532",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1330,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 520,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『大丈夫よみくるちゃん。{br}あんな女相手ならこのぐらい、{br}丁度いいハンデよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000586",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1414,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 544,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『本気で言ってるの？{br}だとしたら、救いようがないわね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0005c4",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1476,
+  "max": 76,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 568,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『今の涼宮さんの発言は{br}さすがに言い過ぎだとは{br}僕も思いますけどね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000610",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1552,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 592,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『しかし、それでも僕らが来る前{br}よりは、ＳＯＳ団側に天秤が傾きつつ{br}あるんじゃないですか？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000672",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1650,
+  "max": 72,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 616,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『そのとおり。{br}わたしたちが勝利する確率は{br}間違いなく上昇した。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0006ba",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1722,
+  "max": 74,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 640,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そうね。{br}限りなく０に近かったものが、{br}１％ほどにはなったかも。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000704",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1796,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 664,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でも、そんなものは{br}やっぱり０みたいなものよ。{br}それを今から証明してあげる。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00075a",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1882,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 680,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『そんな簡単に{br}ことが運ぶと思ったら{br}大間違いだからな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00079c",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 1948,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 696,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なんといっても、{br}ＳＯＳ団が全員揃ったんだ。{br}これまでと同じだとは思うなよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0007f4",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 2036,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『そうよ、キョン！{br}たまにはいいこと言うじゃない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000830",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 2096,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 744,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『どんなとんでもない状況でも{br}あたしたちＳＯＳ団は、{br}絶対に負けないんだからね！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@00088a",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 2186,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 768,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『随分と余裕ありそうなことを{br}言ってるみたいだけど、この超空間は{br}あと２分で崩壊するのよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@0008ec",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 2284,
+  "max": 70,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 792,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それまでに、{br}わたしを倒せるなら、{br}助かるかもしれないけど。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000932",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 2354,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 816,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『２分……か。{br}なかなか面白いじゃないの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.1.1.0@000966",
+  "bank": [
+   7,
+   1,
+   1,
+   0
+  ],
+  "offset": 2406,
+  "max": 80,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 840,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『だったら{br}のんびりもしていられないわね。{br}みんな、全力でいくわよっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000000",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 132,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『……ダメです。{br}もう時間が……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000028",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 156,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『あと１分で{br}あの人を倒すなんて、{br}さすがにちょっと……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@00006a",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 106,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 180,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『状況は絶望的。{br}私たちが打つことのできる{br}対応策は皆無。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0000ac",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 172,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 204,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『……悔しいっ！{br}でも、今のあたしたちの力だけじゃ{br}どうにもならない……！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000102",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 68,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 244,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『どう？{br}愚かなあなたたちにもそろそろ{br}わかったんじゃない？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000146",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 326,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 268,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『今のあなたたちが{br}わたしに勝つことなんて、{br}ありえないということが。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000194",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なんてこった……{br}くそっ、なにかないのか。{br}なにか……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0001d6",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 470,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 308,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『ようやく観念したようね。{br}最初からそう物分りが良ければ{br}余計な手間もかからなかったのに。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000238",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 568,
+  "max": 46,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 332,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でも、これでおしまい。{br}それじゃ……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000266",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 614,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 356,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "鶴屋さん『――みんな、聞こえる？{br}聞こえてるなら返事して！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0002a4",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 676,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 372,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『鶴屋さんか！？{br}いったいどうやって通信を？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0002da",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 730,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 388,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "鶴屋さん『それはハルにゃんたちが{br}そっちへ行ったときに{br}ちょちょいのちょーい、ってね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000334",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 820,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 404,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "鶴屋さん『そんなことより、{br}みんながどうしてもＳＯＳ団を{br}応援したいって！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000382",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 898,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 428,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "谷口『おーい、聞こえるかーっ！{br}絶対負けんじゃねぇぞーっ！{br}応援してっからなぁーっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0003dc",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 988,
+  "max": 70,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 452,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "国木田『そんなに怒鳴らなくても、{br}ちゃんと向こうに聞こえてるって。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000422",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1058,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 468,
+  "speaker": "Taniguchi",
+  "flags": 6,
+  "jp": "谷口『気合だよ、気合！{br}俺たちの想いを気合に乗せて{br}あいつらに伝えるんだ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000470",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1136,
+  "max": 68,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 484,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "国木田『そうだね。{br}みんな、負けないで。{br}僕らも応援してるから！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0004b4",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1204,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 516,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "キョンの妹『キョンくん、ハルにゃん、{br}みくるちゃん、有希ちゃん、{br}古泉くん、みんな頑張ってー！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000516",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1302,
+  "max": 36,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 540,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『お前もそこに居るのか！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@00053a",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1338,
+  "max": 92,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 572,
+  "speaker": "Kyon's Sister",
+  "flags": 9,
+  "jp": "キョンの妹『あたしたちだけじゃないよ？{br}地球のみんな、キョンくんたちを{br}応援してるって。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000596",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1430,
+  "max": 74,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 588,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "鶴屋さん『そうそう。{br}だからみんなもあきらめたりしたら{br}ダメにょろよ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0005e0",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1504,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 604,
+  "speaker": "Tsuruya-san",
+  "flags": 5,
+  "jp": "鶴屋さん『なんてったって、地球の命運は{br}ＳＯＳ団の肩にかかっちゃったり{br}してるんだからさっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000642",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1602,
+  "max": 80,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 628,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『サンキューな、国木田……{br}ありがとよ、谷口……{br}鶴屋さんも、妹も……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000692",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1682,
+  "max": 94,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 636,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『それに、地球のみんな……{br}そうだよな。この戦いは、{br}俺たちだけの戦いじゃないんだ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0006f0",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1776,
+  "max": 22,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 804,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『……ふん。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000706",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1798,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 848,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『こんなことされちゃ、{br}負けるわけにはいかないわね！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000744",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1860,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 972,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『ええ、弱気を見せてる{br}場合じゃないですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000778",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1912,
+  "max": 18,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 996,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『はい！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@00078a",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1930,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1020,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『………{br}わたし達の体から{br}力があふれてくる……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0007c2",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 1986,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1120,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『嘘……{br}いったい、どこにそんな力が……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0007f2",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2034,
+  "max": 96,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 1136,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『おまえたちみたいに、{br}自分の代わりが居るなんて言ってる{br}ヤツらにはわからないかもな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@000852",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2130,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 1196,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『俺たち地球人は、{br}大事な誰かのためになら、{br}いくらでも力を出せるんだよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0008a6",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2214,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 1220,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それでも……{br}結果は絶対に変わらないわ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0008d8",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2264,
+  "max": 98,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 1244,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『あなたたちもわかってるはず。{br}この空間が崩壊するまで、{br}後たったの１分しかないんだから！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@00093a",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2362,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 1296,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『……ふーん。{br}残り１分ですって？{br}聞いた？　キョン。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@00097a",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2426,
+  "max": 80,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 1312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『ああ、聞いた。{br}こりゃ参ったな。１分なんて……{br}余裕、ありすぎだろ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0009ca",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2506,
+  "max": 22,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 1336,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『なっ……！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.2.1.0@0009e0",
+  "bank": [
+   7,
+   2,
+   1,
+   0
+  ],
+  "offset": 2528,
+  "max": 92,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 1360,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『まったくだわ。{br}１分もあれば楽勝間違いなしね。{br}……さぁ、みんな、行くわよっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000000",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 72,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『これくらいで……{br}これくらいのことで、{br}このわたしが……っ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000048",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 72,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 204,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『どう？　参ったでしょ？{br}あんたの負けよ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@00007e",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 126,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 220,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なんとか無事に{br}この超空間の外に出られそうだな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0000ba",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 186,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『……って、その割には{br}なにも様子が変わらんが……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0000f6",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 246,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 276,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『これで俺たちの勝ちだな。{br}……おい、みんな、大丈夫か？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000138",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 312,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 452,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『あたたた……{br}ええ、なんとかね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000164",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 356,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 616,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『ううっ……{br}とりあえず生きてます……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000194",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 404,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 752,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『生命活動に対する{br}深刻な問題は解消した。{br}もう大丈夫。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0001d4",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 468,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 868,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『まぁ、かろうじてでは{br}ありますがね……{br}ご心配ありがとうございます。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000222",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 546,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『そうか。なら良かった。{br}安心したよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000252",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 594,
+  "max": 70,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 916,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『……で、いつになったら{br}この超空間から外に{br}出られるんだ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000298",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 664,
+  "max": 76,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 992,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……ふふ……{br}……ふふふふ……っ！{br}いい気にならないで欲しいわね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0002e4",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 740,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1016,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『わたしが全力を尽くしていたと{br}思っていたの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@00031a",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 794,
+  "max": 76,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1040,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『見当ハズレにも程があるわ。{br}見なさい。{br}この程度のダメージなど……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000366",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 870,
+  "max": 26,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1080,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なんだ……！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000380",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 896,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1104,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『も、ものすごい気合です！{br}みるみるうちに{br}体力が回復しちゃっていきます！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0003d4",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 980,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1128,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『いけませんね。{br}このままではキリがありません。{br}時間ももうありませんし……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000428",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1064,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1152,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『大丈夫。{br}回復力を上回るエネルギーを{br}ぶつければいい。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000468",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1128,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1176,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『いいわ、有希！{br}そのアイディア、いただきっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0004a0",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1184,
+  "max": 68,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1200,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『みんなで{br}タイミングを合わせて{br}一斉に全力攻撃するわよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0004e4",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1252,
+  "max": 20,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1224,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『なるほど。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0004f8",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1272,
+  "max": 28,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1248,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『わかりましたっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000514",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1300,
+  "max": 16,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 1272,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『了解。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000524",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1316,
+  "max": 32,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 1288,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『それじゃあいくぞっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000544",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1348,
+  "max": 46,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 1496,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『なに？{br}なにをするつもりなの……！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000572",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1394,
+  "max": 34,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 1520,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『地球の平和を守るため……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000594",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1428,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 1544,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『この星に住む、{br}みんなのため……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0005c0",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1472,
+  "max": 40,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 1568,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『まだ見ぬ未来を{br}つかむため……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@0005e8",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1512,
+  "max": 42,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 1584,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『お前を倒して、{br}俺たちが勝つ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.3.1.0@000612",
+  "bank": [
+   7,
+   3,
+   1,
+   0
+  ],
+  "offset": 1554,
+  "max": 96,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 1608,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『朝倉、くらいなさいっ！{br}これが本当、最後の最後！！{br}すべて、終わりよ―――っっ！！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.4.1.0@000000",
+  "bank": [
+   7,
+   4,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『くっ、たしかに{br}勝ち目はないかもしれないが……{br}ダメ元でもやるしかない……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.4.1.0@00005a",
+  "bank": [
+   7,
+   4,
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 80,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 36,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『無駄な抵抗をするより、{br}今すぐあきらめた方が{br}きっと楽になれるのに……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.4.1.0@0000aa",
+  "bank": [
+   7,
+   4,
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 52,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『誰があきらめるものか、{br}冗談じゃない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.4.1.0@0000dc",
+  "bank": [
+   7,
+   4,
+   1,
+   0
+  ],
+  "offset": 220,
+  "max": 82,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 76,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『どうせすぐにその足掻きが{br}無意味だったと知ることに{br}なると思うけど……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.5.1.0@000000",
+  "bank": [
+   7,
+   5,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『悪いけど、{br}全力で倒させてもらうからな。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.5.1.0@000034",
+  "bank": [
+   7,
+   5,
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 36,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『くっ！{br}ちょっと応援されたくらいで……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.5.1.0@000064",
+  "bank": [
+   7,
+   5,
+   1,
+   0
+  ],
+  "offset": 100,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 52,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『俺たち地球人はな。{br}その応援ってやつで……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.5.1.0@00009a",
+  "bank": [
+   7,
+   5,
+   1,
+   0
+  ],
+  "offset": 154,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 68,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『いくらでも力が{br}湧き出てくるもんなんだよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.6.1.0@000000",
+  "bank": [
+   7,
+   6,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『くっ、しまった！？{br}こんなところで俺は……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.7.1.0@000000",
+  "bank": [
+   7,
+   7,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『これぐらいの抵抗は、{br}予想通りなの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.7.1.0@00002e",
+  "bank": [
+   7,
+   7,
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 28,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 88,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……がっかりした？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.8.1.0@000000",
+  "bank": [
+   7,
+   8,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 30,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『あら、その程度なの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.8.1.0@00001e",
+  "bank": [
+   7,
+   8,
+   1,
+   0
+  ],
+  "offset": 30,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 88,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それじゃあ、{br}わたしを倒そうだなんて、{br}無理な話なのよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.9.1.0@000000",
+  "bank": [
+   7,
+   9,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『まだまだね。{br}今度こそ、って思ってたでしょ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.9.1.0@000036",
+  "bank": [
+   7,
+   9,
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 36,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 88,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『いい加減、あきらめなさい。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.10.1.0@000000",
+  "bank": [
+   7,
+   10,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 28,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……やるじゃない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.10.1.0@00001c",
+  "bank": [
+   7,
+   10,
+   1,
+   0
+  ],
+  "offset": 28,
+  "max": 68,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 88,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『でもね、{br}それくらいはやってくれなきゃ{br}張り合いがないの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@000000",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 52,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『はい、時間切れー。{br}これでＳＯＳ団は消滅確定ね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@00003a",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 22,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 76,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『えええっ？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@000050",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 80,
+  "max": 36,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 100,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『あとちょっとだったのに。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@000074",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 42,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 116,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『長門！{br}なにか手はないのか！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@00009e",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 158,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 140,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『この空間はまもなく消滅する。{br}もう手遅れ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@0000d2",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 210,
+  "max": 22,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 164,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『残念です……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@0000e8",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 232,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 180,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『なんてこった！{br}みんなが応援してくれてたのに、{br}これじゃあ、合わす顔がない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@000140",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 320,
+  "max": 44,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 204,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そんな心配、{br}しなくてもいいわよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@00016c",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 364,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 228,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『だって、もう誰とも顔を{br}合わせることもなくなるわけだし。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@0001ae",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 430,
+  "max": 92,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 252,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『後のことは心配しないでね。{br}わたしたちトーゴー星人が、{br}上手く管理してあげるから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@00020a",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 522,
+  "max": 66,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 276,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それじゃあ、あなたたちは、{br}この超空間と共に消滅してね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.11.1.0@00024c",
+  "bank": [
+   7,
+   11,
+   1,
+   0
+  ],
+  "offset": 588,
+  "max": 26,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 292,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『くっ……！！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.12.1.0@000000",
+  "bank": [
+   7,
+   12,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『あんたを倒さなきゃ{br}ここから出られないって言うのなら、{br}むしろ都合がいいわ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.12.1.0@000058",
+  "bank": [
+   7,
+   12,
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 36,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『だって、あんたさえ倒せば{br}この戦いも終わりになんのよ。{br}一石二鳥じゃない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.12.1.0@0000ae",
+  "bank": [
+   7,
+   12,
+   1,
+   0
+  ],
+  "offset": 174,
+  "max": 96,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 60,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『倒せれば、の話よね？{br}もちろん、ここまでたどり着けたこと{br}については、ほめてあげる……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.12.1.0@00010e",
+  "bank": [
+   7,
+   12,
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 82,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 84,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『だけどもう、{br}戦う力なんてないんでしょ？{br}だって見るからに辛そうだもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.12.1.0@000160",
+  "bank": [
+   7,
+   12,
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 108,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『くっ……それでも負けないわ！{br}あたしたちは、絶対に{br}負けてらんないのよっっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.13.1.0@000000",
+  "bank": [
+   7,
+   13,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 64,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『さぁ、いくわよーっ！{br}この一撃で決まっちゃうかもね！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.13.1.0@000040",
+  "bank": [
+   7,
+   13,
+   1,
+   0
+  ],
+  "offset": 64,
+  "max": 82,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『なんなのっ！？{br}さっきまでとは全然違うっ……{br}この気迫はいったいなに！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.13.1.0@000092",
+  "bank": [
+   7,
+   13,
+   1,
+   0
+  ],
+  "offset": 146,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『わかんないの？{br}気合の入り方が違ってるのよ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.14.1.0@000000",
+  "bank": [
+   7,
+   14,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ハルヒ『なっ、なんであたしが{br}やられちゃうのよーっ！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.15.1.0@000000",
+  "bank": [
+   7,
+   15,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 88,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『こ……怖いです……でも……{br}あ、あなたなんかには{br}負けられないんです……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.15.1.0@000058",
+  "bank": [
+   7,
+   15,
+   1,
+   0
+  ],
+  "offset": 88,
+  "max": 80,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『それじゃあダメね。{br}虚勢にすらなってないわよ。{br}そんなことで戦えるの？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.15.1.0@0000a8",
+  "bank": [
+   7,
+   15,
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『たっ、戦えます！{br}戦えるんですからね、本当に……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.15.1.0@0000e4",
+  "bank": [
+   7,
+   15,
+   1,
+   0
+  ],
+  "offset": 228,
+  "max": 70,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『じゃあ、どれだけ戦えるのか、{br}確かめさせてもらおうかしら……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.16.1.0@000000",
+  "bank": [
+   7,
+   16,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 62,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『えーい、いっちゃいますよ！{br}本気なんですからねっ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.16.1.0@00003e",
+  "bank": [
+   7,
+   16,
+   1,
+   0
+  ],
+  "offset": 62,
+  "max": 86,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『なんであなたみたいな{br}人にまで、このわたしが{br}気圧されなきゃならないんだろ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.17.1.0@000000",
+  "bank": [
+   7,
+   17,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "みくる『きゃああーっ！？{br}ごめんなさいっっ！！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.18.1.0@000000",
+  "bank": [
+   7,
+   18,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 82,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『いつまで歯向かうつもり？{br}この空間では、{br}あたしには絶対に勝てないのに。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.18.1.0@000052",
+  "bank": [
+   7,
+   18,
+   1,
+   0
+  ],
+  "offset": 82,
+  "max": 38,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『それはわかってる。{br}でも……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.18.1.0@000078",
+  "bank": [
+   7,
+   18,
+   1,
+   0
+  ],
+  "offset": 120,
+  "max": 102,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『まだあきらめないということ？{br}別に構わないわよ。なにをどうしても{br}結末は変わらないんだから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@000000",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『覚悟して。{br}あなたが勝つ確率は{br}現状では０％。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@000038",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 60,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『同じトーゴー星人の癖に……{br}いったい、どうして……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@000074",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 116,
+  "max": 32,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『わたしとあなたは違う。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@000094",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 148,
+  "max": 94,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『なにが違うというの？{br}あなたのバックアップであるわたしは{br}能力的に同等であるはず……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@0000f2",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 242,
+  "max": 68,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 108,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『あなたがバックアップしていた{br}のは以前のわたしに過ぎない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@000136",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 310,
+  "max": 84,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 124,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『わたしは地球人と{br}接触することで変化した。{br}以前のわたしとは大きく異なる。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@00018a",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 72,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 148,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『そんなはずは無いわ。{br}そのような差異は{br}検出されていないもの。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@0001d2",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 466,
+  "max": 58,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 172,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『……この相違点は、{br}あなたには理解すらできない。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.19.1.0@00020c",
+  "bank": [
+   7,
+   19,
+   1,
+   0
+  ],
+  "offset": 524,
+  "max": 92,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 196,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『きっと、トーゴー星人で{br}ある限り、未来永劫理解できない。{br}これが、地球人の……力。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.20.1.0@000000",
+  "bank": [
+   7,
+   20,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 24,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "長門『……行動不能。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.21.1.0@000000",
+  "bank": [
+   7,
+   21,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 52,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『残念ながら、{br}現状はこちらの方が不利です。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.21.1.0@000034",
+  "bank": [
+   7,
+   21,
+   1,
+   0
+  ],
+  "offset": 52,
+  "max": 34,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『よくわかってるじゃない？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.21.1.0@000056",
+  "bank": [
+   7,
+   21,
+   1,
+   0
+  ],
+  "offset": 86,
+  "max": 90,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『ですが、諦めませんよ。{br}あきらめることさえしなければ、{br}必ず勝機はありますから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.21.1.0@0000b0",
+  "bank": [
+   7,
+   21,
+   1,
+   0
+  ],
+  "offset": 176,
+  "max": 54,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『……どうやら、{br}なにもわかっていないようね。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.22.1.0@000000",
+  "bank": [
+   7,
+   22,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 78,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 20,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『すみませんが、{br}覚悟してください。{br}本気でやらせていただきますから。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.22.1.0@00004e",
+  "bank": [
+   7,
+   22,
+   1,
+   0
+  ],
+  "offset": 78,
+  "max": 56,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『本気って……{br}今までのは本気じゃなかったの！？』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.22.1.0@000086",
+  "bank": [
+   7,
+   22,
+   1,
+   0
+  ],
+  "offset": 134,
+  "max": 72,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 68,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『ふふふっ、知らないんですか？{br}人の本気には数段階あるんですよ。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.22.1.0@0000ce",
+  "bank": [
+   7,
+   22,
+   1,
+   0
+  ],
+  "offset": 206,
+  "max": 102,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 92,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『そしてどうやら、みなさんの{br}声援が、僕の本気を上のレベルに{br}押し上げてくれたようです……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/srpg/bad/srpg_sysdata.bin:7.23.1.0@000000",
+  "bank": [
+   7,
+   23,
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 48,
+  "charset": "cs2",
+  "box": "srpg_dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "古泉『すみません、{br}僕はここまでのようです。』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

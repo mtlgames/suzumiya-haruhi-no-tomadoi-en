@@ -1,0 +1,5618 @@
+[
+ {
+  "id": "minigame/common/srpg.bin:0@000000",
+  "bank": [
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   0
+  ],
+  "jp": "エグゼクティブプロデューサー　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000026",
+  "bank": [
+   0
+  ],
+  "offset": 38,
+  "max": 30,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   4
+  ],
+  "jp": "　　　　　　　　　涼宮ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000044",
+  "bank": [
+   0
+  ],
+  "offset": 68,
+  "max": 30,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   8
+  ],
+  "jp": "企画・原案　　　　涼宮ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000062",
+  "bank": [
+   0
+  ],
+  "offset": 98,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   12
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000066",
+  "bank": [
+   0
+  ],
+  "offset": 102,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   16
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00006a",
+  "bank": [
+   0
+  ],
+  "offset": 106,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   20
+  ],
+  "jp": "スーパーＳＯＳ大戦",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00007e",
+  "bank": [
+   0
+  ],
+  "offset": 126,
+  "max": 16,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   24
+  ],
+  "jp": "スタッフロール",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00008e",
+  "bank": [
+   0
+  ],
+  "offset": 142,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   28
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000092",
+  "bank": [
+   0
+  ],
+  "offset": 146,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   32
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000096",
+  "bank": [
+   0
+  ],
+  "offset": 150,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   36
+  ],
+  "jp": "キャスト",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0000a0",
+  "bank": [
+   0
+  ],
+  "offset": 160,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0000a4",
+  "bank": [
+   0
+  ],
+  "offset": 164,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   44
+  ],
+  "jp": "涼宮ハルヒ　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0000c4",
+  "bank": [
+   0
+  ],
+  "offset": 196,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   48
+  ],
+  "jp": "長門有希　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0000e4",
+  "bank": [
+   0
+  ],
+  "offset": 228,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   52
+  ],
+  "jp": "朝比奈みくる　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000104",
+  "bank": [
+   0
+  ],
+  "offset": 260,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   56
+  ],
+  "jp": "古泉一樹　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000124",
+  "bank": [
+   0
+  ],
+  "offset": 292,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   60
+  ],
+  "jp": "鶴屋さん　　　　　鶴屋さん　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000144",
+  "bank": [
+   0
+  ],
+  "offset": 324,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   64
+  ],
+  "jp": "キョン　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000164",
+  "bank": [
+   0
+  ],
+  "offset": 356,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   68
+  ],
+  "jp": "キョン妹　　　　　キョン妹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000184",
+  "bank": [
+   0
+  ],
+  "offset": 388,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   72
+  ],
+  "jp": "谷口　　　　　　　谷口　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0001a4",
+  "bank": [
+   0
+  ],
+  "offset": 420,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   76
+  ],
+  "jp": "国木田　　　　　　国木田　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0001c4",
+  "bank": [
+   0
+  ],
+  "offset": 452,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   80
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0001c8",
+  "bank": [
+   0
+  ],
+  "offset": 456,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   84
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0001cc",
+  "bank": [
+   0
+  ],
+  "offset": 460,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   88
+  ],
+  "jp": "シナリオ　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0001ec",
+  "bank": [
+   0
+  ],
+  "offset": 492,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   92
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00020c",
+  "bank": [
+   0
+  ],
+  "offset": 524,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   96
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00022c",
+  "bank": [
+   0
+  ],
+  "offset": 556,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   100
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00024c",
+  "bank": [
+   0
+  ],
+  "offset": 588,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   104
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00026c",
+  "bank": [
+   0
+  ],
+  "offset": 620,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   108
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000270",
+  "bank": [
+   0
+  ],
+  "offset": 624,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   112
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000274",
+  "bank": [
+   0
+  ],
+  "offset": 628,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   116
+  ],
+  "jp": "キャラクターＣＧ　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000294",
+  "bank": [
+   0
+  ],
+  "offset": 660,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   120
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0002b4",
+  "bank": [
+   0
+  ],
+  "offset": 692,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   124
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0002d4",
+  "bank": [
+   0
+  ],
+  "offset": 724,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   128
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0002f4",
+  "bank": [
+   0
+  ],
+  "offset": 756,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   132
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000314",
+  "bank": [
+   0
+  ],
+  "offset": 788,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   136
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000318",
+  "bank": [
+   0
+  ],
+  "offset": 792,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   140
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00031c",
+  "bank": [
+   0
+  ],
+  "offset": 796,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   144
+  ],
+  "jp": "背景作成　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00033c",
+  "bank": [
+   0
+  ],
+  "offset": 828,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   148
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00035c",
+  "bank": [
+   0
+  ],
+  "offset": 860,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   152
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00037c",
+  "bank": [
+   0
+  ],
+  "offset": 892,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   156
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00039c",
+  "bank": [
+   0
+  ],
+  "offset": 924,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   160
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0003bc",
+  "bank": [
+   0
+  ],
+  "offset": 956,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   164
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0003c0",
+  "bank": [
+   0
+  ],
+  "offset": 960,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   168
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0003c4",
+  "bank": [
+   0
+  ],
+  "offset": 964,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   172
+  ],
+  "jp": "音楽　　　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0003e4",
+  "bank": [
+   0
+  ],
+  "offset": 996,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   176
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000404",
+  "bank": [
+   0
+  ],
+  "offset": 1028,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   180
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000424",
+  "bank": [
+   0
+  ],
+  "offset": 1060,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   184
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000444",
+  "bank": [
+   0
+  ],
+  "offset": 1092,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   188
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000464",
+  "bank": [
+   0
+  ],
+  "offset": 1124,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   192
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000468",
+  "bank": [
+   0
+  ],
+  "offset": 1128,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   196
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00046c",
+  "bank": [
+   0
+  ],
+  "offset": 1132,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   200
+  ],
+  "jp": "エフェクト　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00048c",
+  "bank": [
+   0
+  ],
+  "offset": 1164,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   204
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0004ac",
+  "bank": [
+   0
+  ],
+  "offset": 1196,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   208
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0004cc",
+  "bank": [
+   0
+  ],
+  "offset": 1228,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   212
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0004ec",
+  "bank": [
+   0
+  ],
+  "offset": 1260,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   216
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00050c",
+  "bank": [
+   0
+  ],
+  "offset": 1292,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   220
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000510",
+  "bank": [
+   0
+  ],
+  "offset": 1296,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   224
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000514",
+  "bank": [
+   0
+  ],
+  "offset": 1300,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   228
+  ],
+  "jp": "音声編集　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000534",
+  "bank": [
+   0
+  ],
+  "offset": 1332,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   232
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000554",
+  "bank": [
+   0
+  ],
+  "offset": 1364,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   236
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000574",
+  "bank": [
+   0
+  ],
+  "offset": 1396,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   240
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000594",
+  "bank": [
+   0
+  ],
+  "offset": 1428,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   244
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0005b4",
+  "bank": [
+   0
+  ],
+  "offset": 1460,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   248
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0005b8",
+  "bank": [
+   0
+  ],
+  "offset": 1464,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   252
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0005bc",
+  "bank": [
+   0
+  ],
+  "offset": 1468,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   256
+  ],
+  "jp": "バトルシーン作成　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0005dc",
+  "bank": [
+   0
+  ],
+  "offset": 1500,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   260
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0005fc",
+  "bank": [
+   0
+  ],
+  "offset": 1532,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   264
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00061c",
+  "bank": [
+   0
+  ],
+  "offset": 1564,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   268
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00063c",
+  "bank": [
+   0
+  ],
+  "offset": 1596,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   272
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00065c",
+  "bank": [
+   0
+  ],
+  "offset": 1628,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   276
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000660",
+  "bank": [
+   0
+  ],
+  "offset": 1632,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   280
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000664",
+  "bank": [
+   0
+  ],
+  "offset": 1636,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   284
+  ],
+  "jp": "スクリプト　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000684",
+  "bank": [
+   0
+  ],
+  "offset": 1668,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   288
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0006a4",
+  "bank": [
+   0
+  ],
+  "offset": 1700,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   292
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0006c4",
+  "bank": [
+   0
+  ],
+  "offset": 1732,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   296
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0006e4",
+  "bank": [
+   0
+  ],
+  "offset": 1764,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   300
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000704",
+  "bank": [
+   0
+  ],
+  "offset": 1796,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   304
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000708",
+  "bank": [
+   0
+  ],
+  "offset": 1800,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   308
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00070c",
+  "bank": [
+   0
+  ],
+  "offset": 1804,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   312
+  ],
+  "jp": "デバッグ　　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00072c",
+  "bank": [
+   0
+  ],
+  "offset": 1836,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   316
+  ],
+  "jp": "　　　　　　　　　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00074c",
+  "bank": [
+   0
+  ],
+  "offset": 1868,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   320
+  ],
+  "jp": "　　　　　　　　　長門有希　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00076c",
+  "bank": [
+   0
+  ],
+  "offset": 1900,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   324
+  ],
+  "jp": "　　　　　　　　　古泉一樹　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00078c",
+  "bank": [
+   0
+  ],
+  "offset": 1932,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   328
+  ],
+  "jp": "　　　　　　　　　キョン　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0007ac",
+  "bank": [
+   0
+  ],
+  "offset": 1964,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   332
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0007b0",
+  "bank": [
+   0
+  ],
+  "offset": 1968,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   336
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0007b4",
+  "bank": [
+   0
+  ],
+  "offset": 1972,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   340
+  ],
+  "jp": "主題歌",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0007bc",
+  "bank": [
+   0
+  ],
+  "offset": 1980,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   344
+  ],
+  "jp": "「恋のミクル伝説」",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0007d0",
+  "bank": [
+   0
+  ],
+  "offset": 2000,
+  "max": 32,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   348
+  ],
+  "jp": "作詞・作曲・編曲：　涼宮ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0007f0",
+  "bank": [
+   0
+  ],
+  "offset": 2032,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   352
+  ],
+  "jp": "歌：　朝比奈みくる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000804",
+  "bank": [
+   0
+  ],
+  "offset": 2052,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   356
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000808",
+  "bank": [
+   0
+  ],
+  "offset": 2056,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   360
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00080c",
+  "bank": [
+   0
+  ],
+  "offset": 2060,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   364
+  ],
+  "jp": "製作協力",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000816",
+  "bank": [
+   0
+  ],
+  "offset": 2070,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   368
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00081a",
+  "bank": [
+   0
+  ],
+  "offset": 2074,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   372
+  ],
+  "jp": "コンピュータ研究部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00082e",
+  "bank": [
+   0
+  ],
+  "offset": 2094,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   376
+  ],
+  "jp": "美術部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000836",
+  "bank": [
+   0
+  ],
+  "offset": 2102,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   380
+  ],
+  "jp": "軽音部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00083e",
+  "bank": [
+   0
+  ],
+  "offset": 2110,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   384
+  ],
+  "jp": "演劇部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000846",
+  "bank": [
+   0
+  ],
+  "offset": 2118,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   388
+  ],
+  "jp": "手芸部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00084e",
+  "bank": [
+   0
+  ],
+  "offset": 2126,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   392
+  ],
+  "jp": "映画研究会",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00085a",
+  "bank": [
+   0
+  ],
+  "offset": 2138,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   396
+  ],
+  "jp": "家庭科部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000864",
+  "bank": [
+   0
+  ],
+  "offset": 2148,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   400
+  ],
+  "jp": "写真部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00086c",
+  "bank": [
+   0
+  ],
+  "offset": 2156,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   404
+  ],
+  "jp": "科学部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000874",
+  "bank": [
+   0
+  ],
+  "offset": 2164,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   408
+  ],
+  "jp": "放送部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00087c",
+  "bank": [
+   0
+  ],
+  "offset": 2172,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   412
+  ],
+  "jp": "漫画部",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000884",
+  "bank": [
+   0
+  ],
+  "offset": 2180,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   416
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000888",
+  "bank": [
+   0
+  ],
+  "offset": 2184,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   420
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00088c",
+  "bank": [
+   0
+  ],
+  "offset": 2188,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   424
+  ],
+  "jp": "スペシャルサンクス",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008a0",
+  "bank": [
+   0
+  ],
+  "offset": 2208,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   428
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008a4",
+  "bank": [
+   0
+  ],
+  "offset": 2212,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   432
+  ],
+  "jp": "鶴屋さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008ae",
+  "bank": [
+   0
+  ],
+  "offset": 2222,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   436
+  ],
+  "jp": "ＥＮＯＺ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008b8",
+  "bank": [
+   0
+  ],
+  "offset": 2232,
+  "max": 6,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   440
+  ],
+  "jp": "谷口",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008be",
+  "bank": [
+   0
+  ],
+  "offset": 2238,
+  "max": 8,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   444
+  ],
+  "jp": "国木田",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008c6",
+  "bank": [
+   0
+  ],
+  "offset": 2246,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   448
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008ca",
+  "bank": [
+   0
+  ],
+  "offset": 2250,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   452
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008ce",
+  "bank": [
+   0
+  ],
+  "offset": 2254,
+  "max": 34,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   456
+  ],
+  "jp": "ディレクター　　　　涼宮ハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008f0",
+  "bank": [
+   0
+  ],
+  "offset": 2288,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   460
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008f4",
+  "bank": [
+   0
+  ],
+  "offset": 2292,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   464
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0008f8",
+  "bank": [
+   0
+  ],
+  "offset": 2296,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   468
+  ],
+  "jp": "アシスタントディレクター　　　　キョン　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000932",
+  "bank": [
+   0
+  ],
+  "offset": 2354,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   472
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000936",
+  "bank": [
+   0
+  ],
+  "offset": 2358,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   476
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00093a",
+  "bank": [
+   0
+  ],
+  "offset": 2362,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   480
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00093e",
+  "bank": [
+   0
+  ],
+  "offset": 2366,
+  "max": 26,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   484
+  ],
+  "jp": "　　製作　　　　ＳＯＳ団",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000958",
+  "bank": [
+   0
+  ],
+  "offset": 2392,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   488
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00095c",
+  "bank": [
+   0
+  ],
+  "offset": 2396,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   492
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000960",
+  "bank": [
+   0
+  ],
+  "offset": 2400,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   496
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000964",
+  "bank": [
+   0
+  ],
+  "offset": 2404,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   500
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000968",
+  "bank": [
+   0
+  ],
+  "offset": 2408,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   504
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00096c",
+  "bank": [
+   0
+  ],
+  "offset": 2412,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   508
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000970",
+  "bank": [
+   0
+  ],
+  "offset": 2416,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   512
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000974",
+  "bank": [
+   0
+  ],
+  "offset": 2420,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   516
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000978",
+  "bank": [
+   0
+  ],
+  "offset": 2424,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   520
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00097c",
+  "bank": [
+   0
+  ],
+  "offset": 2428,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   524
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000980",
+  "bank": [
+   0
+  ],
+  "offset": 2432,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   528
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000984",
+  "bank": [
+   0
+  ],
+  "offset": 2436,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   532
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000988",
+  "bank": [
+   0
+  ],
+  "offset": 2440,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   536
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00098c",
+  "bank": [
+   0
+  ],
+  "offset": 2444,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   540
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000990",
+  "bank": [
+   0
+  ],
+  "offset": 2448,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   544
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000994",
+  "bank": [
+   0
+  ],
+  "offset": 2452,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   548
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@000998",
+  "bank": [
+   0
+  ],
+  "offset": 2456,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   552
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@00099c",
+  "bank": [
+   0
+  ],
+  "offset": 2460,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   556
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009a0",
+  "bank": [
+   0
+  ],
+  "offset": 2464,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   560
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009a4",
+  "bank": [
+   0
+  ],
+  "offset": 2468,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   564
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009a8",
+  "bank": [
+   0
+  ],
+  "offset": 2472,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   568
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009ac",
+  "bank": [
+   0
+  ],
+  "offset": 2476,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   572
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009b0",
+  "bank": [
+   0
+  ],
+  "offset": 2480,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   576
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009b4",
+  "bank": [
+   0
+  ],
+  "offset": 2484,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   580
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009b8",
+  "bank": [
+   0
+  ],
+  "offset": 2488,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   584
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009bc",
+  "bank": [
+   0
+  ],
+  "offset": 2492,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   588
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009c0",
+  "bank": [
+   0
+  ],
+  "offset": 2496,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   592
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009c4",
+  "bank": [
+   0
+  ],
+  "offset": 2500,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   596
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009c8",
+  "bank": [
+   0
+  ],
+  "offset": 2504,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   600
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009cc",
+  "bank": [
+   0
+  ],
+  "offset": 2508,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   604
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009d0",
+  "bank": [
+   0
+  ],
+  "offset": 2512,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   608
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009d4",
+  "bank": [
+   0
+  ],
+  "offset": 2516,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   612
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009d8",
+  "bank": [
+   0
+  ],
+  "offset": 2520,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   616
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:0@0009dc",
+  "bank": [
+   0
+  ],
+  "offset": 2524,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   1,
+   620
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000000",
+  "bank": [
+   2
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   0
+  ],
+  "jp": "エグゼクティブプロデューサー　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000026",
+  "bank": [
+   2
+  ],
+  "offset": 38,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   4
+  ],
+  "jp": "　　　　　　　　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00004c",
+  "bank": [
+   2
+  ],
+  "offset": 76,
+  "max": 42,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   8
+  ],
+  "jp": "キカク・ゲンアン　　　　スズミヤハルヒ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000076",
+  "bank": [
+   2
+  ],
+  "offset": 118,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   12
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00007a",
+  "bank": [
+   2
+  ],
+  "offset": 122,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   16
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00007e",
+  "bank": [
+   2
+  ],
+  "offset": 126,
+  "max": 24,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   20
+  ],
+  "jp": "スーパーＳＯＳタイセン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000096",
+  "bank": [
+   2
+  ],
+  "offset": 150,
+  "max": 16,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   24
+  ],
+  "jp": "スタッフロール",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0000a6",
+  "bank": [
+   2
+  ],
+  "offset": 166,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   28
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0000aa",
+  "bank": [
+   2
+  ],
+  "offset": 170,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   32
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0000ae",
+  "bank": [
+   2
+  ],
+  "offset": 174,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   36
+  ],
+  "jp": "ＣＡＳＴ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0000b8",
+  "bank": [
+   2
+  ],
+  "offset": 184,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   40
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0000bc",
+  "bank": [
+   2
+  ],
+  "offset": 188,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   44
+  ],
+  "jp": "スズミヤハルヒ　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0000e2",
+  "bank": [
+   2
+  ],
+  "offset": 226,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   48
+  ],
+  "jp": "ナガトユキ　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000108",
+  "bank": [
+   2
+  ],
+  "offset": 264,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   52
+  ],
+  "jp": "アサヒナミクル　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00012e",
+  "bank": [
+   2
+  ],
+  "offset": 302,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   56
+  ],
+  "jp": "コイズミイツキ　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000154",
+  "bank": [
+   2
+  ],
+  "offset": 340,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   60
+  ],
+  "jp": "ツルヤサン　　　　　　ツルヤサン　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00017a",
+  "bank": [
+   2
+  ],
+  "offset": 378,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   64
+  ],
+  "jp": "キョン　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0001a0",
+  "bank": [
+   2
+  ],
+  "offset": 416,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   68
+  ],
+  "jp": "キョンイモウト　　　　キョンイモウト",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0001c6",
+  "bank": [
+   2
+  ],
+  "offset": 454,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   72
+  ],
+  "jp": "タニグチ　　　　　　　タニグチ　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0001ec",
+  "bank": [
+   2
+  ],
+  "offset": 492,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   76
+  ],
+  "jp": "クニキダ　　　　　　　クニキダ　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000212",
+  "bank": [
+   2
+  ],
+  "offset": 530,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   80
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000216",
+  "bank": [
+   2
+  ],
+  "offset": 534,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   84
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00021a",
+  "bank": [
+   2
+  ],
+  "offset": 538,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   88
+  ],
+  "jp": "シナリオ　　　　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000240",
+  "bank": [
+   2
+  ],
+  "offset": 576,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   92
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000266",
+  "bank": [
+   2
+  ],
+  "offset": 614,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   96
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00028c",
+  "bank": [
+   2
+  ],
+  "offset": 652,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   100
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0002b2",
+  "bank": [
+   2
+  ],
+  "offset": 690,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   104
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0002d8",
+  "bank": [
+   2
+  ],
+  "offset": 728,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   108
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0002dc",
+  "bank": [
+   2
+  ],
+  "offset": 732,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   112
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0002e0",
+  "bank": [
+   2
+  ],
+  "offset": 736,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   116
+  ],
+  "jp": "キャラクターＣＧ　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000306",
+  "bank": [
+   2
+  ],
+  "offset": 774,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   120
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00032c",
+  "bank": [
+   2
+  ],
+  "offset": 812,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   124
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000352",
+  "bank": [
+   2
+  ],
+  "offset": 850,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   128
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000378",
+  "bank": [
+   2
+  ],
+  "offset": 888,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   132
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00039e",
+  "bank": [
+   2
+  ],
+  "offset": 926,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   136
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0003a2",
+  "bank": [
+   2
+  ],
+  "offset": 930,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   140
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0003a6",
+  "bank": [
+   2
+  ],
+  "offset": 934,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   144
+  ],
+  "jp": "ハイケイサクセイ　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0003cc",
+  "bank": [
+   2
+  ],
+  "offset": 972,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   148
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0003f2",
+  "bank": [
+   2
+  ],
+  "offset": 1010,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   152
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000418",
+  "bank": [
+   2
+  ],
+  "offset": 1048,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   156
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00043e",
+  "bank": [
+   2
+  ],
+  "offset": 1086,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   160
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000464",
+  "bank": [
+   2
+  ],
+  "offset": 1124,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   164
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000468",
+  "bank": [
+   2
+  ],
+  "offset": 1128,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   168
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00046c",
+  "bank": [
+   2
+  ],
+  "offset": 1132,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   172
+  ],
+  "jp": "オンガク　　　　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000492",
+  "bank": [
+   2
+  ],
+  "offset": 1170,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   176
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0004b8",
+  "bank": [
+   2
+  ],
+  "offset": 1208,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   180
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0004de",
+  "bank": [
+   2
+  ],
+  "offset": 1246,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   184
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000504",
+  "bank": [
+   2
+  ],
+  "offset": 1284,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   188
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00052a",
+  "bank": [
+   2
+  ],
+  "offset": 1322,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   192
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00052e",
+  "bank": [
+   2
+  ],
+  "offset": 1326,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   196
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000532",
+  "bank": [
+   2
+  ],
+  "offset": 1330,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   200
+  ],
+  "jp": "エフェクト　　　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000558",
+  "bank": [
+   2
+  ],
+  "offset": 1368,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   204
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00057e",
+  "bank": [
+   2
+  ],
+  "offset": 1406,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   208
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0005a4",
+  "bank": [
+   2
+  ],
+  "offset": 1444,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   212
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0005ca",
+  "bank": [
+   2
+  ],
+  "offset": 1482,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   216
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0005f0",
+  "bank": [
+   2
+  ],
+  "offset": 1520,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   220
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0005f4",
+  "bank": [
+   2
+  ],
+  "offset": 1524,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   224
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0005f8",
+  "bank": [
+   2
+  ],
+  "offset": 1528,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   228
+  ],
+  "jp": "オンセイヘンシュウ　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00061e",
+  "bank": [
+   2
+  ],
+  "offset": 1566,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   232
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000644",
+  "bank": [
+   2
+  ],
+  "offset": 1604,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   236
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00066a",
+  "bank": [
+   2
+  ],
+  "offset": 1642,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   240
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000690",
+  "bank": [
+   2
+  ],
+  "offset": 1680,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   244
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0006b6",
+  "bank": [
+   2
+  ],
+  "offset": 1718,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   248
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0006ba",
+  "bank": [
+   2
+  ],
+  "offset": 1722,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   252
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0006be",
+  "bank": [
+   2
+  ],
+  "offset": 1726,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   256
+  ],
+  "jp": "バトルシーンサクセイ　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0006e4",
+  "bank": [
+   2
+  ],
+  "offset": 1764,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   260
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00070a",
+  "bank": [
+   2
+  ],
+  "offset": 1802,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   264
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000730",
+  "bank": [
+   2
+  ],
+  "offset": 1840,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   268
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000756",
+  "bank": [
+   2
+  ],
+  "offset": 1878,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   272
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00077c",
+  "bank": [
+   2
+  ],
+  "offset": 1916,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   276
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000780",
+  "bank": [
+   2
+  ],
+  "offset": 1920,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   280
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000784",
+  "bank": [
+   2
+  ],
+  "offset": 1924,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   284
+  ],
+  "jp": "スクリプト　　　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0007aa",
+  "bank": [
+   2
+  ],
+  "offset": 1962,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   288
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0007d0",
+  "bank": [
+   2
+  ],
+  "offset": 2000,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   292
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0007f6",
+  "bank": [
+   2
+  ],
+  "offset": 2038,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   296
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00081c",
+  "bank": [
+   2
+  ],
+  "offset": 2076,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   300
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000842",
+  "bank": [
+   2
+  ],
+  "offset": 2114,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   304
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000846",
+  "bank": [
+   2
+  ],
+  "offset": 2118,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   308
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00084a",
+  "bank": [
+   2
+  ],
+  "offset": 2122,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   312
+  ],
+  "jp": "デバッグ　　　　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000870",
+  "bank": [
+   2
+  ],
+  "offset": 2160,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   316
+  ],
+  "jp": "　　　　　　　　　　　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000896",
+  "bank": [
+   2
+  ],
+  "offset": 2198,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   320
+  ],
+  "jp": "　　　　　　　　　　　ナガトユキ　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0008bc",
+  "bank": [
+   2
+  ],
+  "offset": 2236,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   324
+  ],
+  "jp": "　　　　　　　　　　　コイズミイツキ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0008e2",
+  "bank": [
+   2
+  ],
+  "offset": 2274,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   328
+  ],
+  "jp": "　　　　　　　　　　　キョン　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000908",
+  "bank": [
+   2
+  ],
+  "offset": 2312,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   332
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00090c",
+  "bank": [
+   2
+  ],
+  "offset": 2316,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   336
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000910",
+  "bank": [
+   2
+  ],
+  "offset": 2320,
+  "max": 14,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   340
+  ],
+  "jp": "シュダイカ　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00091e",
+  "bank": [
+   2
+  ],
+  "offset": 2334,
+  "max": 28,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   344
+  ],
+  "jp": "「コイノミクルデンセツ」　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00093a",
+  "bank": [
+   2
+  ],
+  "offset": 2362,
+  "max": 50,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   348
+  ],
+  "jp": "サクシ・サッキョク・ヘンキョク：　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00096c",
+  "bank": [
+   2
+  ],
+  "offset": 2412,
+  "max": 24,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   352
+  ],
+  "jp": "ウタ：　アサヒナミクル",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000984",
+  "bank": [
+   2
+  ],
+  "offset": 2436,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   356
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000988",
+  "bank": [
+   2
+  ],
+  "offset": 2440,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   360
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@00098c",
+  "bank": [
+   2
+  ],
+  "offset": 2444,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   364
+  ],
+  "jp": "セイサクキョウリョク",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009a2",
+  "bank": [
+   2
+  ],
+  "offset": 2466,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   368
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009a6",
+  "bank": [
+   2
+  ],
+  "offset": 2470,
+  "max": 26,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   372
+  ],
+  "jp": "コンピュータケンキュウブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009c0",
+  "bank": [
+   2
+  ],
+  "offset": 2496,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   376
+  ],
+  "jp": "ビジュツブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009cc",
+  "bank": [
+   2
+  ],
+  "offset": 2508,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   380
+  ],
+  "jp": "ケイオンブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009d8",
+  "bank": [
+   2
+  ],
+  "offset": 2520,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   384
+  ],
+  "jp": "エンゲキブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009e4",
+  "bank": [
+   2
+  ],
+  "offset": 2532,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   388
+  ],
+  "jp": "シュゲイブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@0009f0",
+  "bank": [
+   2
+  ],
+  "offset": 2544,
+  "max": 22,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   392
+  ],
+  "jp": "エイガケンキュウカイ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a06",
+  "bank": [
+   2
+  ],
+  "offset": 2566,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   396
+  ],
+  "jp": "カテイカブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a12",
+  "bank": [
+   2
+  ],
+  "offset": 2578,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   400
+  ],
+  "jp": "シャシンブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a1e",
+  "bank": [
+   2
+  ],
+  "offset": 2590,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   404
+  ],
+  "jp": "カガクブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a28",
+  "bank": [
+   2
+  ],
+  "offset": 2600,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   408
+  ],
+  "jp": "ホウソウブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a34",
+  "bank": [
+   2
+  ],
+  "offset": 2612,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   412
+  ],
+  "jp": "マンガブ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a3e",
+  "bank": [
+   2
+  ],
+  "offset": 2622,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   416
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a42",
+  "bank": [
+   2
+  ],
+  "offset": 2626,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   420
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a46",
+  "bank": [
+   2
+  ],
+  "offset": 2630,
+  "max": 20,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   424
+  ],
+  "jp": "スペシャルサンクス",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a5a",
+  "bank": [
+   2
+  ],
+  "offset": 2650,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   428
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a5e",
+  "bank": [
+   2
+  ],
+  "offset": 2654,
+  "max": 12,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   432
+  ],
+  "jp": "ツルヤサン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a6a",
+  "bank": [
+   2
+  ],
+  "offset": 2666,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   436
+  ],
+  "jp": "ＥＮＯＺ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a74",
+  "bank": [
+   2
+  ],
+  "offset": 2676,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   440
+  ],
+  "jp": "タニグチ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a7e",
+  "bank": [
+   2
+  ],
+  "offset": 2686,
+  "max": 10,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   444
+  ],
+  "jp": "クニキダ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a88",
+  "bank": [
+   2
+  ],
+  "offset": 2696,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   448
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a8c",
+  "bank": [
+   2
+  ],
+  "offset": 2700,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   452
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000a90",
+  "bank": [
+   2
+  ],
+  "offset": 2704,
+  "max": 38,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   456
+  ],
+  "jp": "　ディレクター　　　　スズミヤハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000ab6",
+  "bank": [
+   2
+  ],
+  "offset": 2742,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   460
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000aba",
+  "bank": [
+   2
+  ],
+  "offset": 2746,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   464
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000abe",
+  "bank": [
+   2
+  ],
+  "offset": 2750,
+  "max": 58,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   468
+  ],
+  "jp": "アシスタントディレクター　　　　キョン　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000af8",
+  "bank": [
+   2
+  ],
+  "offset": 2808,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   472
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000afc",
+  "bank": [
+   2
+  ],
+  "offset": 2812,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   476
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b00",
+  "bank": [
+   2
+  ],
+  "offset": 2816,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   480
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b04",
+  "bank": [
+   2
+  ],
+  "offset": 2820,
+  "max": 30,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   484
+  ],
+  "jp": "　セイサク　　　　ＳＯＳダン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b22",
+  "bank": [
+   2
+  ],
+  "offset": 2850,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   488
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b26",
+  "bank": [
+   2
+  ],
+  "offset": 2854,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   492
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b2a",
+  "bank": [
+   2
+  ],
+  "offset": 2858,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   496
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b2e",
+  "bank": [
+   2
+  ],
+  "offset": 2862,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   500
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b32",
+  "bank": [
+   2
+  ],
+  "offset": 2866,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   504
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b36",
+  "bank": [
+   2
+  ],
+  "offset": 2870,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   508
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b3a",
+  "bank": [
+   2
+  ],
+  "offset": 2874,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   512
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b3e",
+  "bank": [
+   2
+  ],
+  "offset": 2878,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   516
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b42",
+  "bank": [
+   2
+  ],
+  "offset": 2882,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   520
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b46",
+  "bank": [
+   2
+  ],
+  "offset": 2886,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   524
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b4a",
+  "bank": [
+   2
+  ],
+  "offset": 2890,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   528
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b4e",
+  "bank": [
+   2
+  ],
+  "offset": 2894,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   532
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b52",
+  "bank": [
+   2
+  ],
+  "offset": 2898,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   536
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b56",
+  "bank": [
+   2
+  ],
+  "offset": 2902,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   540
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b5a",
+  "bank": [
+   2
+  ],
+  "offset": 2906,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   544
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b5e",
+  "bank": [
+   2
+  ],
+  "offset": 2910,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   548
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b62",
+  "bank": [
+   2
+  ],
+  "offset": 2914,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   552
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b66",
+  "bank": [
+   2
+  ],
+  "offset": 2918,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   556
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b6a",
+  "bank": [
+   2
+  ],
+  "offset": 2922,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   560
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b6e",
+  "bank": [
+   2
+  ],
+  "offset": 2926,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   564
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b72",
+  "bank": [
+   2
+  ],
+  "offset": 2930,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   568
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b76",
+  "bank": [
+   2
+  ],
+  "offset": 2934,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   572
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b7a",
+  "bank": [
+   2
+  ],
+  "offset": 2938,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   576
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b7e",
+  "bank": [
+   2
+  ],
+  "offset": 2942,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   580
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b82",
+  "bank": [
+   2
+  ],
+  "offset": 2946,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   584
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b86",
+  "bank": [
+   2
+  ],
+  "offset": 2950,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   588
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b8a",
+  "bank": [
+   2
+  ],
+  "offset": 2954,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   592
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b8e",
+  "bank": [
+   2
+  ],
+  "offset": 2958,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   596
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b92",
+  "bank": [
+   2
+  ],
+  "offset": 2962,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   600
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b96",
+  "bank": [
+   2
+  ],
+  "offset": 2966,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   604
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b9a",
+  "bank": [
+   2
+  ],
+  "offset": 2970,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   608
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000b9e",
+  "bank": [
+   2
+  ],
+  "offset": 2974,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   612
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000ba2",
+  "bank": [
+   2
+  ],
+  "offset": 2978,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   616
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ },
+ {
+  "id": "minigame/common/srpg.bin:2@000ba6",
+  "bank": [
+   2
+  ],
+  "offset": 2982,
+  "max": 4,
+  "charset": "cs2",
+  "box": "mg_credits",
+  "ptr": [
+   3,
+   620
+  ],
+  "jp": "　",
+  "status": "data",
+  "notes": "Blank layout slot",
+  "en": ""
+ }
+]

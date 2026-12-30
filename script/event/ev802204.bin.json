@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev802204.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 108,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "キョンくんのおかげで{br}こんなに、{br}はかどっちゃいました！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev802204.bin:1.0@00003a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 58,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 136,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "いつも手伝ってくれて、{br}ありがとう！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

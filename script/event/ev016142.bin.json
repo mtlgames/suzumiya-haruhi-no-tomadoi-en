@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016142.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kunikida",
+  "flags": 7,
+  "jp": "ご苦労さま。{br}おかげで今日は怪しく{br}大盛況だったよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016142.bin:1.0@000036",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 54,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふふん、怪しい客も{br}あたしの魅力は{br}わかるみたいね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

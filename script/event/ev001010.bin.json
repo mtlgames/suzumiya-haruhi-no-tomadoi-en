@@ -1,0 +1,1916 @@
+[
+ {
+  "id": "event/ev001010.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 612,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ゲームを作るわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000014",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 20,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 632,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "はぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000020",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 32,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 640,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（言うまでもないだろう。{br}俺たちはまた４週間前のこの日にいた）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000060",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 96,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 648,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（ハルヒのこの能天気な宣言を聞くのも、{br}これで何度目だったろうか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0000a6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 166,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 656,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（とにかく、今度こそはハルヒの満足するゲームを作って、{br}この４週間から脱出しなくては……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000102",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 258,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 800,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ま、そういうことだから。{br}さぁ、明日から{br}忙しくなるわよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00013e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 318,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 876,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "……また、{br}戻っちゃいましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000160",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 352,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 892,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "一体なにが{br}いけなかったんで{br}しょうか……？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00018e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 398,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 928,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。{br}それは考察してみる{br}必要があるでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0001c6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 454,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 2312,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "わざわざ考察するまでもなく、{br}理由は明らかだろ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0001f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 504,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 2320,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あんなひどい出来じゃ、ハルヒじゃなくても{br}ダメ出ししたくなるだろうよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000240",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 576,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 2348,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。前回の我々は{br}あまりにもミスが{br}多すぎました。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00027c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 636,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 2364,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "クオリティの維持は{br}大前提です。しっかり肝に{br}銘じておきましょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0002c0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 704,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 2380,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その上で、今回どんな{br}ゲームを目指すべきか、{br}ですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0002fc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 764,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 2400,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "出来自体は良かったと思うんだがなぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000326",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 806,
+  "max": 20,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 2428,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "そ、そうですよね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00033a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 826,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 2456,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それは僕も同感です。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000350",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 848,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 2544,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "となると、問題は{br}そこではないと{br}考えるべきでしょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00038a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 906,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 2560,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "思うに、涼宮さんが{br}欲する要素があのゲームに{br}欠けていたのでは？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0003cc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 972,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 2588,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "ええっと……つまり{br}それはどういうこと{br}なんですかぁ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000404",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1028,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 2616,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "作ったゲームのジャンルに{br}問題があったと{br}僕は予想しています。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000444",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1092,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 2632,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "一口にゲームと言っても{br}様々な種類が{br}ありますからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00047c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1148,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2648,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "将棋を欲する人にメンコを{br}やらせても、満足はして{br}もらえないでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0004c4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1220,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 2688,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "となると、やはり{br}ジャンルの問題{br}なのでしょうね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0004f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1272,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 2900,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そう考えると、前に作ったことのあるジャンルの{br}ゲームってのは失敗だったかな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000546",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1350,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 2928,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そうですね。違った{br}ジャンルを狙った方が{br}可能性がありそうです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000588",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1416,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2948,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前回、俺たちが作ったのは……{br}あれ？　そういえばジャンルはなんだっけ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0005d0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1488,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2976,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あの……あたし、{br}ジャンルとかって{br}よくわからなくて……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00060c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1548,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2992,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "いや、そういうことじゃなくてですね……{br}何故か前回作ったゲームがはっきり思い出せないなぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000668",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1640,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 3020,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕もですよ。なんだか既に{br}問題をクリアしたような{br}既視感がありますし……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0006b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1716,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 3036,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "時間が飛んでいる影響で{br}記憶が混乱してるんで{br}しょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0006ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1774,
+  "max": 10,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 3064,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "………。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0006f8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1784,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 3072,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁいいさ。とにかく失敗したんだろ。{br}大切なのはこれからどうするかだ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000740",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1856,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 3092,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前回、俺たちが作ったのはＲＰＧだったわけだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000774",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1908,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 3120,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ＲＰＧといえば、{br}冒険のゲームです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00079a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1946,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 3140,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前回、俺たちが作ったのは育成ゲームだったわけだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0007d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2002,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 3168,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ペットを例に出すまでも{br}なく、なにかを育てるのは{br}楽しいことですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000818",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2072,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 3188,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前回、俺たちが作ったのは{br}シミュレーションＲＰＧだったわけだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00085e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2142,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 3216,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "まぁヒーロー物ですね。{br}その魅力は説明する{br}までもないでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0008a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2208,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 3236,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前回、俺たちが作ったのはボードゲームだったわけだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0008da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2266,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 3264,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "皆で競い合うという要素は{br}他のジャンルにはあまり{br}ない物ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00091c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2332,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 3284,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "前回、俺たちが作ったのはカードゲームだったわけだが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000956",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2390,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 3312,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "高い戦略性を楽しめる物に{br}仕上がったはずです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000986",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2438,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 3352,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんがそこを欲して{br}いれば、満足してもらえた{br}と思うのですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0009ce",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2510,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 3360,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかし結果から見れば、そうではなかったってわけだ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000a04",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2564,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 3564,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "やはり、冒険の要素を{br}前面に押し出すのが{br}有望ではないでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000a48",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2632,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 3580,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんはあの通り、{br}冒険心あふれる人な{br}わけですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000a82",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2690,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 3608,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと……{br}そういうゲームって{br}どんなのがあるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000abc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2748,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 3616,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "まぁ普通に考えればＲＰＧかなぁ。{br}勇者が魔王を倒しに行くとか、そんな感じの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000b0a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2826,
+  "max": 94,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 3624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（剣１本引っ担いで強大な敵に単身突撃するその姿は、{br}ある意味ハルヒにはぴったりとも言えるな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000b68",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2920,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 3664,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そういえば、{br}涼宮さんは家庭教師を{br}していましたね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000b9e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2974,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   204
+  ],
+  "pc": 3672,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（普段のハルヒの性格からすると想像もつかないが、そうらしい。{br}ま、あいつ成績はいいからな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000bfa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3066,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   208
+  ],
+  "pc": 3700,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "実は、他人を育てることに{br}喜びを感じているのかも{br}しれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000c3a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3130,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   212
+  ],
+  "pc": 3716,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "その要素で攻めてみるのは{br}いかがでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000c68",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3176,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   216
+  ],
+  "pc": 3744,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと……{br}そういうゲームって{br}どんなのがあるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000ca2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3234,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   220
+  ],
+  "pc": 3760,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "それがメインとなると、育成ゲームかな。{br}ペットとかロボットとか育てて強くするゲーム。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000cf8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3320,
+  "max": 52,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   224
+  ],
+  "pc": 3800,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "もっとシンプルに{br}考えていいのかも{br}しれませんね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000d2c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3372,
+  "max": 70,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   228
+  ],
+  "pc": 3816,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ヒーロー物で大活躍、が{br}涼宮さんが求めている{br}物じゃないでしょうか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000d72",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3442,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   232
+  ],
+  "pc": 3844,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと、でもそれなら{br}ＲＰＧでやってるんじゃ{br}ないですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000dae",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3502,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   236
+  ],
+  "pc": 3872,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "ＲＰＧは、レベルが{br}低いうちはあまり強く{br}ないですからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000dea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3562,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   240
+  ],
+  "pc": 3888,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それに涼宮さんはあれで{br}現実主義ですから。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000e16",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3606,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   244
+  ],
+  "pc": 3904,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "実はファンタジーは{br}相性がよくないのかも{br}しれません。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000e4e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3662,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   248
+  ],
+  "pc": 3912,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ＳＦ方面がいいってことか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000e6a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3690,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   252
+  ],
+  "pc": 3940,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "ＳＦ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000e76",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3702,
+  "max": 86,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   256
+  ],
+  "pc": 3956,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "となると、あれかな？　スーパーでロボットな感じの、{br}シミュレーションＲＰＧとか……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000ecc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3788,
+  "max": 48,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   260
+  ],
+  "pc": 3996,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "派手に戦うゲームは{br}軒並み{br}外してますからね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000efc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3836,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   264
+  ],
+  "pc": 4012,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "意外と、日常的な舞台で{br}和気あいあいと楽しむのを{br}求めてるのかも……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000f44",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3908,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   268
+  ],
+  "pc": 4040,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっと……{br}そういうゲームって{br}どんなのがあるんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000f7e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 3966,
+  "max": 84,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   272
+  ],
+  "pc": 4056,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "そういう路線だと……パーティーでみんなと遊ぶ{br}ボードゲーム系かな。すごろくとかの。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@000fd2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4050,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   276
+  ],
+  "pc": 4084,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そのジャンルだと、{br}僕も色々と{br}貢献できそうですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001008",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4104,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   280
+  ],
+  "pc": 4124,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そろそろ、僕が思いつく{br}ジャンルも尽きて{br}きましたね……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001044",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4164,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   284
+  ],
+  "pc": 4140,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あとは……カードゲーム{br}くらいでしょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001070",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4208,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   288
+  ],
+  "pc": 4168,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それって、{br}ボードゲームとは{br}違うんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00109e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4254,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   292
+  ],
+  "pc": 4184,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "最近のカードゲームは、{br}戦略性の強い物が主流になってるからなぁ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0010e0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4320,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   296
+  ],
+  "pc": 4192,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハルヒがその辺の戦略性を求めてるってのは、{br}可能性としてはあるかもな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001128",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4392,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   300
+  ],
+  "pc": 4232,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "思いつくようなジャンルは{br}全て試したと{br}思うんですが……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001164",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4452,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   304
+  ],
+  "pc": 4248,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "他にまだ、作っていない{br}ジャンルはありますかね？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001196",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4502,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   308
+  ],
+  "pc": 4256,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "あるかと言われれば、まぁあるけどなぁ……。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0011c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4546,
+  "max": 110,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   312
+  ],
+  "pc": 4264,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（細かく見ればマイナージャンルがたくさんあるんだが、{br}ゲームに疎い者に説明しても混乱を招きそうな気がするな）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001230",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4656,
+  "max": 92,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   316
+  ],
+  "pc": 4272,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "もうこうなったら、とにかく今までとは違うゲームを{br}目指して作っていくしかないんじゃないか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00128c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4748,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   320
+  ],
+  "pc": 4352,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……とは言っても、ジャンル決定はハルヒがやるんだし、{br}ここで話し合ってもあまり意味はないかもな。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0012ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4846,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   324
+  ],
+  "pc": 4380,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "そんなことも{br}ありませんよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00130c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4876,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   328
+  ],
+  "pc": 4396,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "涼宮さんも、瞬間の{br}思いつきで決めてるわけ{br}ではないでしょう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@00134c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 4940,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   332
+  ],
+  "pc": 4412,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それまで進めてきた{br}作業の内容に影響{br}されているはずです。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001388",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5000,
+  "max": 98,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   336
+  ],
+  "pc": 4420,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（作業の配置などから、誘導は可能ってことか？{br}そうそう上手い具合には行かなそうな気がするがなぁ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@0013ea",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5098,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   340
+  ],
+  "pc": 4428,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（しかしそれでも、なにもしないよりはマシか）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev001010.bin:1.0@001418",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 5144,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   344
+  ],
+  "pc": 4460,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "……さて、この辺が{br}妥当な結論のようですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

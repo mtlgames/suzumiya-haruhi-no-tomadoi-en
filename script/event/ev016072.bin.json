@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016072.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "別にほしいなんて{br}言ってないでしょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016072.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "仕方が無いから{br}もらってあげるって言ってるのよ。{br}それだけよっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

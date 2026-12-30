@@ -1,0 +1,1124 @@
+[
+ {
+  "id": "event/ev610010.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 32,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "ハルヒ、お前はなんの作業をするんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000026",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 38,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 420,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたし？{br}グラフィックよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000042",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 66,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 448,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたし？{br}サウンドよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 24,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 476,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたし？{br}シナリオよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000072",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 114,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   16
+  ],
+  "pc": 504,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたし？{br}スクリプトよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00008c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 140,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   20
+  ],
+  "pc": 532,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あたし？{br}チェック作業よ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0000a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 168,
+  "max": 68,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   24
+  ],
+  "pc": 576,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "なに、手伝ってでも{br}くれるの？　あたしは別に{br}どっちでもいいけど。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0000ec",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 236,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   28
+  ],
+  "pc": 624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "朝比奈さんはなにをするんですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00010e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 270,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   32
+  ],
+  "pc": 1012,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしは、えーと{br}グラフィック作業ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00013a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 314,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   36
+  ],
+  "pc": 1040,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしは、えーと{br}サウンド作業ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000162",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 354,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   40
+  ],
+  "pc": 1068,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしは、えーと{br}シナリオ作業ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00018a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 394,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   44
+  ],
+  "pc": 1096,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしは、えーと{br}スクリプト作業ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0001b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 436,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   48
+  ],
+  "pc": 1124,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "あたしは、えーと{br}チェック作業ですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0001dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 476,
+  "max": 38,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   52
+  ],
+  "pc": 1180,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "大変ですけど、{br}頑張らなくちゃ……！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000202",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 514,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   56
+  ],
+  "pc": 1228,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "長門、お前はなにをするんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000220",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 544,
+  "max": 34,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   60
+  ],
+  "pc": 1588,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "グラフィックに{br}分類される作業。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000242",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 578,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   64
+  ],
+  "pc": 1616,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "サウンドに{br}分類される作業。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000260",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 608,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   68
+  ],
+  "pc": 1644,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "シナリオに{br}分類される作業。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00027e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 638,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   72
+  ],
+  "pc": 1672,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "スクリプトに{br}分類される作業。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00029e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 670,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   76
+  ],
+  "pc": 1700,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "チェックに{br}分類される作業。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0002bc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 700,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   80
+  ],
+  "pc": 1728,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……現段階では{br}特に問題は{br}認められない。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0002e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 744,
+  "max": 32,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   84
+  ],
+  "pc": 1776,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "古泉、お前の作業はなんなんだ？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000308",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 776,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   88
+  ],
+  "pc": 2164,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕ですか？　そうですね、{br}グラフィック作業の{br}予定ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000344",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 836,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   92
+  ],
+  "pc": 2192,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕ですか？　そうですね、{br}サウンド作業の{br}予定ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00037c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 892,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   96
+  ],
+  "pc": 2220,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕ですか？　そうですね、{br}シナリオ作業の{br}予定ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0003b4",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 948,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   100
+  ],
+  "pc": 2248,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕ですか？　そうですね、{br}スクリプト作業の{br}予定ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0003ee",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1006,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   104
+  ],
+  "pc": 2276,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "僕ですか？　そうですね、{br}チェック作業の{br}予定ですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000426",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1062,
+  "max": 66,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   108
+  ],
+  "pc": 2304,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "１人で間に合うとは{br}思いますが、お手伝いが{br}あれば嬉しいですね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000468",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1128,
+  "max": 64,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   112
+  ],
+  "pc": 2324,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（なるほど……じゃあ、この昼休みに{br}俺が作業を手伝うのは……）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0004a8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1192,
+  "max": 26,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   116
+  ],
+  "pc": 2568,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（……誰を手伝おうか？）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0004c2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1218,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   120
+  ],
+  "pc": 2624,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ、ハルヒ。{br}俺はお前の作業を手伝うことにするぜ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0004fa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1274,
+  "max": 62,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   124
+  ],
+  "pc": 2656,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あら、そう？　ま、{br}あんたがそうしたいなら、{br}別にいいわよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000538",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1336,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   128
+  ],
+  "pc": 2720,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ、俺は朝比奈さんの作業を手伝いますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000566",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1382,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   132
+  ],
+  "pc": 2764,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "えっ、ホントですか？{br}ありがとうございます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000594",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1428,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   136
+  ],
+  "pc": 2828,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "じゃあ、長門。{br}俺はお前の作業を手伝うことにするよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0005ca",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1482,
+  "max": 12,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   140
+  ],
+  "pc": 2844,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……そう。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0005d6",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1494,
+  "max": 72,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   144
+  ],
+  "pc": 2908,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "……そうだな。今回は古泉、{br}お前の作業を手伝ってやる。ありがたく思え。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00061e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1566,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   148
+  ],
+  "pc": 2952,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "おや、これはこれは。{br}もちろん感謝させて{br}いただきますよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00065a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1626,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   152
+  ],
+  "pc": 3088,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "ふーん……{br}じゃ、あたしは{br}先に行くわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000686",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1670,
+  "max": 36,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   156
+  ],
+  "pc": 3132,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "あんたたちも{br}さっさと来なさいよ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0006aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1706,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   160
+  ],
+  "pc": 3280,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それじゃ、キョンくん{br}また。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0006c8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1736,
+  "max": 18,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   164
+  ],
+  "pc": 3400,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……作業に入る。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0006da",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1754,
+  "max": 54,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   168
+  ],
+  "pc": 3548,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それでは僕は、{br}自分の作業に行きます。{br}では、また。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000710",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1808,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   172
+  ],
+  "pc": 3720,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "それじゃ、あたしたちも{br}さっさと行きましょ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00073e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1854,
+  "max": 58,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   176
+  ],
+  "pc": 3736,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "昼休みの残りは多く{br}ないわ。急がなきゃ。{br}そら、駆け足！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000778",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1912,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   180
+  ],
+  "pc": 3804,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "それじゃ、行きましょうか{br}キョンくん。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0007a0",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 1952,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   184
+  ],
+  "pc": 3820,
+  "speaker": "Mikuru",
+  "flags": 2,
+  "jp": "一緒に頑張りましょうね。{br}よろしくお願いします。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0007d2",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2002,
+  "max": 22,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   188
+  ],
+  "pc": 3860,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……支援に感謝する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@0007e8",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2024,
+  "max": 30,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   192
+  ],
+  "pc": 3876,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それでは、{br}作業を開始する。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@000806",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2054,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   196
+  ],
+  "pc": 3932,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "それでは、僕らも{br}行くとしましょうか。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev610010.bin:1.0@00082e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 2094,
+  "max": 42,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   200
+  ],
+  "pc": 3976,
+  "speaker": "Koizumi",
+  "flags": 4,
+  "jp": "あなたと一緒に作業できて{br}嬉しいですよ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

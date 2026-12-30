@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016013.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 56,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "別にやさしくされても{br}うれしくともなんともないわよっ。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016013.bin:1.0@000038",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 56,
+  "max": 76,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "そんな言葉ぐらいで{br}わたしがうれしがると思ったら{br}大間違いなんだからねっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

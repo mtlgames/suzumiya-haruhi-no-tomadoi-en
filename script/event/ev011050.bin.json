@@ -1,0 +1,90 @@
+[
+ {
+  "id": "event/ev011050.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 90,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『くっ、たしかに{br}勝ち目はないかもしれないが……{br}ダメ元でもやるしかない……っ！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011050.bin:1.0@00005a",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 90,
+  "max": 80,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 36,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『無駄な抵抗をするより、{br}今すぐあきらめた方が{br}きっと楽になれるのに……』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011050.bin:1.0@0000aa",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 170,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   8
+  ],
+  "pc": 52,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "キョン『誰があきらめるものか、{br}冗談じゃない！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev011050.bin:1.0@0000dc",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 220,
+  "max": 82,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   12
+  ],
+  "pc": 76,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "朝倉『どうせすぐにその足掻きが{br}無意味だったと知ることに{br}なると思うけど……！』",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

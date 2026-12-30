@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev016032.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 60,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "わたしもお父様の事が……{br}……なによその{br}うれしそうな顔！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev016032.bin:1.0@00003c",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 60,
+  "max": 78,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Haruhi",
+  "flags": 1,
+  "jp": "バカじゃないの！？{br}別にお父様のことなんて{br}なんとも思ってないんだからねっ！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

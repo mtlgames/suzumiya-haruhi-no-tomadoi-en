@@ -1,0 +1,5762 @@
+[
+ {
+  "id": "minigame/board/board_cs.dat:29@000000",
+  "bank": [
+   29
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   0
+  ],
+  "jp": "誰かの家",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00000a",
+  "bank": [
+   29
+  ],
+  "offset": 10,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   4
+  ],
+  "jp": "北高校",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000012",
+  "bank": [
+   29
+  ],
+  "offset": 18,
+  "max": 12,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   8
+  ],
+  "jp": "マンション",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00001e",
+  "bank": [
+   29
+  ],
+  "offset": 30,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   12
+  ],
+  "jp": "喫茶店",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000026",
+  "bank": [
+   29
+  ],
+  "offset": 38,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   16
+  ],
+  "jp": "図書館",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00002e",
+  "bank": [
+   29
+  ],
+  "offset": 46,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   20
+  ],
+  "jp": "ルーレットを回して移動します",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00004c",
+  "bank": [
+   29
+  ],
+  "offset": 76,
+  "max": 62,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   24
+  ],
+  "jp": "特技を使用します（ゲージがいっぱいじゃないと発動できません）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00008a",
+  "bank": [
+   29
+  ],
+  "offset": 138,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   28
+  ],
+  "jp": "キョン：ルーレットが２つになります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0000ae",
+  "bank": [
+   29
+  ],
+  "offset": 174,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   32
+  ],
+  "jp": "ハルヒ：他の人を自分の位置にワープさせます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0000da",
+  "bank": [
+   29
+  ],
+  "offset": 218,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   36
+  ],
+  "jp": "みくるちゃん：どこかにワープします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0000fe",
+  "bank": [
+   29
+  ],
+  "offset": 254,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   40
+  ],
+  "jp": "有希：ルーレットの数値を選ぶ事ができます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000128",
+  "bank": [
+   29
+  ],
+  "offset": 296,
+  "max": 54,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   44
+  ],
+  "jp": "古泉君：１分だけ自分の「ふしぎ」収支が２倍になります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00015e",
+  "bank": [
+   29
+  ],
+  "offset": 350,
+  "max": 40,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   48
+  ],
+  "jp": "鶴屋さん：カードを１枚引く事ができます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000186",
+  "bank": [
+   29
+  ],
+  "offset": 390,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   52
+  ],
+  "jp": "谷口：ルーレットの数値が１か６になります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0001b0",
+  "bank": [
+   29
+  ],
+  "offset": 432,
+  "max": 58,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   56
+  ],
+  "jp": "国木田：１分だけ自分の「ふしぎ」収支が１．５倍になります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0001ea",
+  "bank": [
+   29
+  ],
+  "offset": 490,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   60
+  ],
+  "jp": "妹さん：相手の場所にワープします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00020c",
+  "bank": [
+   29
+  ],
+  "offset": 524,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   64
+  ],
+  "jp": "朝倉涼子：相手のルーレットの数値を１にします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00023a",
+  "bank": [
+   29
+  ],
+  "offset": 570,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   68
+  ],
+  "jp": "よろしいですか？　　はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000260",
+  "bank": [
+   29
+  ],
+  "offset": 608,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   72
+  ],
+  "jp": "プレイヤーのキャラクターを選択してください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00028c",
+  "bank": [
+   29
+  ],
+  "offset": 652,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   76
+  ],
+  "jp": "ライバルのキャラクターを選択してください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0002b6",
+  "bank": [
+   29
+  ],
+  "offset": 694,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   80
+  ],
+  "jp": "この組み合わせでよろしいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0002d8",
+  "bank": [
+   29
+  ],
+  "offset": 728,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   84
+  ],
+  "jp": "　今回の目的地は【誰かの家】です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0002fa",
+  "bank": [
+   29
+  ],
+  "offset": 762,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   88
+  ],
+  "jp": "　今回の目的地は【北高校です】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00031c",
+  "bank": [
+   29
+  ],
+  "offset": 796,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   92
+  ],
+  "jp": "今回の目的地は【マンション】です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00033e",
+  "bank": [
+   29
+  ],
+  "offset": 830,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   96
+  ],
+  "jp": "　今回の目的地は【喫茶店】です　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000360",
+  "bank": [
+   29
+  ],
+  "offset": 864,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   100
+  ],
+  "jp": "　今回の目的地は【図書館】です　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000382",
+  "bank": [
+   29
+  ],
+  "offset": 898,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   104
+  ],
+  "jp": "不思議な現象が起きていると言う報告があります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0003b0",
+  "bank": [
+   29
+  ],
+  "offset": 944,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   108
+  ],
+  "jp": "早くたどり着いてたくさん不思議を集めましょう",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0003de",
+  "bank": [
+   29
+  ],
+  "offset": 990,
+  "max": 20,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   112
+  ],
+  "jp": "プレイヤーの番です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0003f2",
+  "bank": [
+   29
+  ],
+  "offset": 1010,
+  "max": 18,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   116
+  ],
+  "jp": "ライバルの番です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000404",
+  "bank": [
+   29
+  ],
+  "offset": 1028,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   120
+  ],
+  "jp": "キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00040c",
+  "bank": [
+   29
+  ],
+  "offset": 1036,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   124
+  ],
+  "jp": "ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000414",
+  "bank": [
+   29
+  ],
+  "offset": 1044,
+  "max": 14,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   128
+  ],
+  "jp": "みくるちゃん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000422",
+  "bank": [
+   29
+  ],
+  "offset": 1058,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   132
+  ],
+  "jp": "有希",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000428",
+  "bank": [
+   29
+  ],
+  "offset": 1064,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   136
+  ],
+  "jp": "古泉君",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000430",
+  "bank": [
+   29
+  ],
+  "offset": 1072,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   140
+  ],
+  "jp": "鶴屋さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00043a",
+  "bank": [
+   29
+  ],
+  "offset": 1082,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   144
+  ],
+  "jp": "谷口",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000440",
+  "bank": [
+   29
+  ],
+  "offset": 1088,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   148
+  ],
+  "jp": "国木田",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000448",
+  "bank": [
+   29
+  ],
+  "offset": 1096,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   152
+  ],
+  "jp": "妹さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000450",
+  "bank": [
+   29
+  ],
+  "offset": 1104,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   156
+  ],
+  "jp": "朝倉涼子",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00045a",
+  "bank": [
+   29
+  ],
+  "offset": 1114,
+  "max": 22,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   160
+  ],
+  "jp": "集合時間になりました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000470",
+  "bank": [
+   29
+  ],
+  "offset": 1136,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   164
+  ],
+  "jp": "これで不思議探しは終了です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00048c",
+  "bank": [
+   29
+  ],
+  "offset": 1164,
+  "max": 40,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   168
+  ],
+  "jp": "一番、不思議な体験をしたのは誰なのか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0004b4",
+  "bank": [
+   29
+  ],
+  "offset": 1204,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   172
+  ],
+  "jp": "それでは、発表です！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0004cc",
+  "bank": [
+   29
+  ],
+  "offset": 1228,
+  "max": 20,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   176
+  ],
+  "jp": "目的地に着きました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0004e0",
+  "bank": [
+   29
+  ],
+  "offset": 1248,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   180
+  ],
+  "jp": "不思議な出来事を体感！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0004fa",
+  "bank": [
+   29
+  ],
+  "offset": 1274,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   184
+  ],
+  "jp": "不思議ポイントを大量にゲット！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00051c",
+  "bank": [
+   29
+  ],
+  "offset": 1308,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   188
+  ],
+  "jp": "不思議な出来事が発生！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000534",
+  "bank": [
+   29
+  ],
+  "offset": 1332,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   192
+  ],
+  "jp": "不思議ポイントがプラス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000550",
+  "bank": [
+   29
+  ],
+  "offset": 1360,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   196
+  ],
+  "jp": "常識的な出来事が発生！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000568",
+  "bank": [
+   29
+  ],
+  "offset": 1384,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   200
+  ],
+  "jp": "不思議ポイントがマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000586",
+  "bank": [
+   29
+  ],
+  "offset": 1414,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   204
+  ],
+  "jp": "カードを引く事ができます！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0005a2",
+  "bank": [
+   29
+  ],
+  "offset": 1442,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   208
+  ],
+  "jp": "（何が起きるかは、引いてのお楽しみ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0005c8",
+  "bank": [
+   29
+  ],
+  "offset": 1480,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   212
+  ],
+  "jp": "今回のゴールの場所は、ここではありません！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0005f4",
+  "bank": [
+   29
+  ],
+  "offset": 1524,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   216
+  ],
+  "jp": "不思議ポイントがマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000612",
+  "bank": [
+   29
+  ],
+  "offset": 1554,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   220
+  ],
+  "jp": "不思議な出来事を目撃！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00062c",
+  "bank": [
+   29
+  ],
+  "offset": 1580,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   224
+  ],
+  "jp": "常識的な出来事を目撃！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000646",
+  "bank": [
+   29
+  ],
+  "offset": 1606,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   228
+  ],
+  "jp": "不思議ポイントがちょっとマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00066c",
+  "bank": [
+   29
+  ],
+  "offset": 1644,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   232
+  ],
+  "jp": "不思議ポイントが少しマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00068e",
+  "bank": [
+   29
+  ],
+  "offset": 1678,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   236
+  ],
+  "jp": "不思議ポイントが大きくマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0006b2",
+  "bank": [
+   29
+  ],
+  "offset": 1714,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   240
+  ],
+  "jp": "不思議ポイントがかなりマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0006d6",
+  "bank": [
+   29
+  ],
+  "offset": 1750,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   244
+  ],
+  "jp": "不思議ポイントがちょっとプラス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0006fa",
+  "bank": [
+   29
+  ],
+  "offset": 1786,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   248
+  ],
+  "jp": "不思議ポイントが少しプラス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00071a",
+  "bank": [
+   29
+  ],
+  "offset": 1818,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   252
+  ],
+  "jp": "不思議ポイントが大きくプラス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00073c",
+  "bank": [
+   29
+  ],
+  "offset": 1852,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   256
+  ],
+  "jp": "不思議ポイントがかなりプラス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00075e",
+  "bank": [
+   29
+  ],
+  "offset": 1886,
+  "max": 22,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   260
+  ],
+  "jp": "どこかにワープします",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000774",
+  "bank": [
+   29
+  ],
+  "offset": 1908,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   264
+  ],
+  "jp": "もう１回ルーレットを回します",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000792",
+  "bank": [
+   29
+  ],
+  "offset": 1938,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   268
+  ],
+  "jp": "相手の位置と入れ替わります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0007ae",
+  "bank": [
+   29
+  ],
+  "offset": 1966,
+  "max": 14,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   272
+  ],
+  "jp": "１回休みです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0007bc",
+  "bank": [
+   29
+  ],
+  "offset": 1980,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   276
+  ],
+  "jp": "１　　　２　　　３　　　４　　　５　　　６",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0007e8",
+  "bank": [
+   29
+  ],
+  "offset": 2024,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   280
+  ],
+  "jp": "不思議ポイントがマイナス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000806",
+  "bank": [
+   29
+  ],
+  "offset": 2054,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   284
+  ],
+  "jp": "不思議ポイントがプラス！！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000822",
+  "bank": [
+   29
+  ],
+  "offset": 2082,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   288
+  ],
+  "jp": "ルーレットの数値を選んでください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000844",
+  "bank": [
+   29
+  ],
+  "offset": 2116,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   292
+  ],
+  "jp": "　　　　　たまには本気を出すかっ！　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000872",
+  "bank": [
+   29
+  ],
+  "offset": 2162,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   296
+  ],
+  "jp": "全員集合！　あたしのところに今すぐ来なさい！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0008a0",
+  "bank": [
+   29
+  ],
+  "offset": 2208,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   300
+  ],
+  "jp": "　　　　　　み、みくるわーぷっ！　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0008ce",
+  "bank": [
+   29
+  ],
+  "offset": 2254,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   304
+  ],
+  "jp": "　　　　　　情報操作開始……完了　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@0008fc",
+  "bank": [
+   29
+  ],
+  "offset": 2300,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   308
+  ],
+  "jp": "　　　　　　次の僕はすごいですよ　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@00092a",
+  "bank": [
+   29
+  ],
+  "offset": 2346,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   312
+  ],
+  "jp": "　　　　にょろんっとカードを引くよ！　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:29@000958",
+  "bank": [
+   29
+  ],
+  "offset": 2392,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   28,
+   316
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000000",
+  "bank": [
+   31
+  ],
+  "offset": 0,
+  "max": 4,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   0
+  ],
+  "jp": "家",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000004",
+  "bank": [
+   31
+  ],
+  "offset": 4,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   4
+  ],
+  "jp": "北高校",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00000c",
+  "bank": [
+   31
+  ],
+  "offset": 12,
+  "max": 12,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   8
+  ],
+  "jp": "マンション",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000018",
+  "bank": [
+   31
+  ],
+  "offset": 24,
+  "max": 4,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   12
+  ],
+  "jp": "店",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00001c",
+  "bank": [
+   31
+  ],
+  "offset": 28,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   16
+  ],
+  "jp": "図書館",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000024",
+  "bank": [
+   31
+  ],
+  "offset": 36,
+  "max": 16,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   20
+  ],
+  "jp": "ルーレット回転",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000034",
+  "bank": [
+   31
+  ],
+  "offset": 52,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   24
+  ],
+  "jp": "特技使用（ゲージが満たされている場合のみ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000060",
+  "bank": [
+   31
+  ],
+  "offset": 96,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   28
+  ],
+  "jp": "キョン：ルーレットが複数になる",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000080",
+  "bank": [
+   31
+  ],
+  "offset": 128,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   32
+  ],
+  "jp": "ハルヒ：他対象者の自身座標位置に転移",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0000a6",
+  "bank": [
+   31
+  ],
+  "offset": 166,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   36
+  ],
+  "jp": "みくるちゃん：不特定位置への転移",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0000c8",
+  "bank": [
+   31
+  ],
+  "offset": 200,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   40
+  ],
+  "jp": "有希：ルーレット盤面数値の選択",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0000e8",
+  "bank": [
+   31
+  ],
+  "offset": 232,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   44
+  ],
+  "jp": "古泉君：１ターンの間ポイント収支が倍",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00010e",
+  "bank": [
+   31
+  ],
+  "offset": 270,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   48
+  ],
+  "jp": "鶴屋さん：カード１枚取得",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000128",
+  "bank": [
+   31
+  ],
+  "offset": 296,
+  "max": 52,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   52
+  ],
+  "jp": "谷口：ルーレット盤面が変更、対象数値は１もしくは６",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00015c",
+  "bank": [
+   31
+  ],
+  "offset": 348,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   56
+  ],
+  "jp": "国木田：１ターンの間ポイント収支が１．５倍",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000188",
+  "bank": [
+   31
+  ],
+  "offset": 392,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   60
+  ],
+  "jp": "妹さん：対象座標位置へ転移",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0001a4",
+  "bank": [
+   31
+  ],
+  "offset": 420,
+  "max": 40,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   64
+  ],
+  "jp": "朝倉涼子：敵対ルーレット盤面を１へ変更",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0001cc",
+  "bank": [
+   31
+  ],
+  "offset": 460,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   68
+  ],
+  "jp": "　　　いい？　　　　はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0001f2",
+  "bank": [
+   31
+  ],
+  "offset": 498,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   72
+  ],
+  "jp": "自分操作キャラクターの選択　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00021e",
+  "bank": [
+   31
+  ],
+  "offset": 542,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   76
+  ],
+  "jp": "敵対キャラクター選択　　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000248",
+  "bank": [
+   31
+  ],
+  "offset": 584,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   80
+  ],
+  "jp": "いい？　　　　　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00026a",
+  "bank": [
+   31
+  ],
+  "offset": 618,
+  "max": 18,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   84
+  ],
+  "jp": "　目標地点【家】",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00027c",
+  "bank": [
+   31
+  ],
+  "offset": 636,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   88
+  ],
+  "jp": "　目標地点【北高校】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000294",
+  "bank": [
+   31
+  ],
+  "offset": 660,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   92
+  ],
+  "jp": "　目標地点【マンション】",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0002ae",
+  "bank": [
+   31
+  ],
+  "offset": 686,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   96
+  ],
+  "jp": "　目標地点【喫茶店】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0002c6",
+  "bank": [
+   31
+  ],
+  "offset": 710,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   100
+  ],
+  "jp": "　目標地点【図書館】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0002de",
+  "bank": [
+   31
+  ],
+  "offset": 734,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   104
+  ],
+  "jp": "　　　　　　　　　目標座標　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00030c",
+  "bank": [
+   31
+  ],
+  "offset": 780,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   108
+  ],
+  "jp": "　　　　　　　　　　ここ　　　　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00033a",
+  "bank": [
+   31
+  ],
+  "offset": 826,
+  "max": 20,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   112
+  ],
+  "jp": "　　プレイヤー　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00034e",
+  "bank": [
+   31
+  ],
+  "offset": 846,
+  "max": 18,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   116
+  ],
+  "jp": "　　ライバル　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000360",
+  "bank": [
+   31
+  ],
+  "offset": 864,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   120
+  ],
+  "jp": "キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000368",
+  "bank": [
+   31
+  ],
+  "offset": 872,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   124
+  ],
+  "jp": "ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000370",
+  "bank": [
+   31
+  ],
+  "offset": 880,
+  "max": 14,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   128
+  ],
+  "jp": "みくるちゃん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00037e",
+  "bank": [
+   31
+  ],
+  "offset": 894,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   132
+  ],
+  "jp": "有希",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000384",
+  "bank": [
+   31
+  ],
+  "offset": 900,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   136
+  ],
+  "jp": "古泉君",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00038c",
+  "bank": [
+   31
+  ],
+  "offset": 908,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   140
+  ],
+  "jp": "鶴屋さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000396",
+  "bank": [
+   31
+  ],
+  "offset": 918,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   144
+  ],
+  "jp": "谷口",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00039c",
+  "bank": [
+   31
+  ],
+  "offset": 924,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   148
+  ],
+  "jp": "国木田",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0003a4",
+  "bank": [
+   31
+  ],
+  "offset": 932,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   152
+  ],
+  "jp": "妹さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0003ac",
+  "bank": [
+   31
+  ],
+  "offset": 940,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   156
+  ],
+  "jp": "朝倉涼子",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0003b6",
+  "bank": [
+   31
+  ],
+  "offset": 950,
+  "max": 22,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   160
+  ],
+  "jp": "　　　集合時間　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0003cc",
+  "bank": [
+   31
+  ],
+  "offset": 972,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   164
+  ],
+  "jp": "　　　　　終了　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0003e8",
+  "bank": [
+   31
+  ],
+  "offset": 1000,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   168
+  ],
+  "jp": "　　　　不可思議現象体験者は誰？　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000412",
+  "bank": [
+   31
+  ],
+  "offset": 1042,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   172
+  ],
+  "jp": "　　　　発表　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00042a",
+  "bank": [
+   31
+  ],
+  "offset": 1066,
+  "max": 20,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   176
+  ],
+  "jp": "目的地点到達を確認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00043e",
+  "bank": [
+   31
+  ],
+  "offset": 1086,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   180
+  ],
+  "jp": "　　　　　体感　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000458",
+  "bank": [
+   31
+  ],
+  "offset": 1112,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   184
+  ],
+  "jp": "　　　　　ポイント取得　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00047a",
+  "bank": [
+   31
+  ],
+  "offset": 1146,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   188
+  ],
+  "jp": "　不可思議現象を確認　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000492",
+  "bank": [
+   31
+  ],
+  "offset": 1170,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   192
+  ],
+  "jp": "　　　ポイントプラス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0004ae",
+  "bank": [
+   31
+  ],
+  "offset": 1198,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   196
+  ],
+  "jp": "　不可思議現象を目撃　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0004c6",
+  "bank": [
+   31
+  ],
+  "offset": 1222,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   200
+  ],
+  "jp": "　　　ポイントマイナス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0004e4",
+  "bank": [
+   31
+  ],
+  "offset": 1252,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   204
+  ],
+  "jp": "　　　カード取得可能　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000500",
+  "bank": [
+   31
+  ],
+  "offset": 1280,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   208
+  ],
+  "jp": "　　　（発生内容は現在不確定）　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000526",
+  "bank": [
+   31
+  ],
+  "offset": 1318,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   212
+  ],
+  "jp": "　　　　　　　目標座標と相違　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000552",
+  "bank": [
+   31
+  ],
+  "offset": 1362,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   216
+  ],
+  "jp": "　　　ポイントマイナス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000570",
+  "bank": [
+   31
+  ],
+  "offset": 1392,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   220
+  ],
+  "jp": "不可思議現象の目撃を確認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00058a",
+  "bank": [
+   31
+  ],
+  "offset": 1418,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   224
+  ],
+  "jp": "　認識可能な現象を目撃　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0005a4",
+  "bank": [
+   31
+  ],
+  "offset": 1444,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   228
+  ],
+  "jp": "　　　　ポイント微量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0005ca",
+  "bank": [
+   31
+  ],
+  "offset": 1482,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   232
+  ],
+  "jp": "　　　　ポイント少量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0005f0",
+  "bank": [
+   31
+  ],
+  "offset": 1520,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   236
+  ],
+  "jp": "　　　　ポイント大量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000616",
+  "bank": [
+   31
+  ],
+  "offset": 1558,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   240
+  ],
+  "jp": "　　　ポイント膨大量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00063c",
+  "bank": [
+   31
+  ],
+  "offset": 1596,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   244
+  ],
+  "jp": "　　　　ポイント微量プラス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000660",
+  "bank": [
+   31
+  ],
+  "offset": 1632,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   248
+  ],
+  "jp": "　　　　ポイント少量プラス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000684",
+  "bank": [
+   31
+  ],
+  "offset": 1668,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   252
+  ],
+  "jp": "　　　　ポイント大量プラス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0006a8",
+  "bank": [
+   31
+  ],
+  "offset": 1704,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   256
+  ],
+  "jp": "　　　ポイントの膨大量プラス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0006cc",
+  "bank": [
+   31
+  ],
+  "offset": 1740,
+  "max": 22,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   260
+  ],
+  "jp": "　不確定座標へ転移　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0006e2",
+  "bank": [
+   31
+  ],
+  "offset": 1762,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   264
+  ],
+  "jp": "もう１回ルーレットを回します",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000700",
+  "bank": [
+   31
+  ],
+  "offset": 1792,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   268
+  ],
+  "jp": "相手の位置と入れ替わります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00071c",
+  "bank": [
+   31
+  ],
+  "offset": 1820,
+  "max": 14,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   272
+  ],
+  "jp": "　行動停止　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@00072a",
+  "bank": [
+   31
+  ],
+  "offset": 1834,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   276
+  ],
+  "jp": "１　　　２　　　３　　　４　　　５　　　６",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000756",
+  "bank": [
+   31
+  ],
+  "offset": 1878,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   280
+  ],
+  "jp": "　　　ポイントマイナス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000774",
+  "bank": [
+   31
+  ],
+  "offset": 1908,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   284
+  ],
+  "jp": "　　　ポイントプラス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@000790",
+  "bank": [
+   31
+  ],
+  "offset": 1936,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   288
+  ],
+  "jp": "　　　ルーレット盤面値選択　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007b2",
+  "bank": [
+   31
+  ],
+  "offset": 1970,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   292
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007b8",
+  "bank": [
+   31
+  ],
+  "offset": 1976,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   296
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007be",
+  "bank": [
+   31
+  ],
+  "offset": 1982,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   300
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007c4",
+  "bank": [
+   31
+  ],
+  "offset": 1988,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   304
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007ca",
+  "bank": [
+   31
+  ],
+  "offset": 1994,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   308
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007d0",
+  "bank": [
+   31
+  ],
+  "offset": 2000,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   312
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:31@0007d6",
+  "bank": [
+   31
+  ],
+  "offset": 2006,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   30,
+   316
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000000",
+  "bank": [
+   33
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   0
+  ],
+  "jp": "誰かの家",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00000a",
+  "bank": [
+   33
+  ],
+  "offset": 10,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   4
+  ],
+  "jp": "北高校",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000012",
+  "bank": [
+   33
+  ],
+  "offset": 18,
+  "max": 12,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   8
+  ],
+  "jp": "マンション",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00001e",
+  "bank": [
+   33
+  ],
+  "offset": 30,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   12
+  ],
+  "jp": "喫茶店",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000026",
+  "bank": [
+   33
+  ],
+  "offset": 38,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   16
+  ],
+  "jp": "図書館",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00002e",
+  "bank": [
+   33
+  ],
+  "offset": 46,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   20
+  ],
+  "jp": "ルーレットを回しちゃって移動しちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000058",
+  "bank": [
+   33
+  ],
+  "offset": 88,
+  "max": 72,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   24
+  ],
+  "jp": "とくぎを使用します（ゲージがいっぱいいっぱいじゃないと選べないんです）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0000a0",
+  "bank": [
+   33
+  ],
+  "offset": 160,
+  "max": 48,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   28
+  ],
+  "jp": "キョン：なんとルーレットが２つになってお得です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0000d0",
+  "bank": [
+   33
+  ],
+  "offset": 208,
+  "max": 56,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   32
+  ],
+  "jp": "ハルヒ：他の人さんを自分のところに集合させちゃいますよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000108",
+  "bank": [
+   33
+  ],
+  "offset": 264,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   36
+  ],
+  "jp": "みくるちゃん：どこかにワープしちゃうんですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000136",
+  "bank": [
+   33
+  ],
+  "offset": 310,
+  "max": 66,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   40
+  ],
+  "jp": "有希：ルーレットの数値を１から６のあいだで選ぶ事ができちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000178",
+  "bank": [
+   33
+  ],
+  "offset": 376,
+  "max": 68,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   44
+  ],
+  "jp": "古泉君：１分だけ自分の「ふしぎ」を受け取る数が２倍になっちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0001bc",
+  "bank": [
+   33
+  ],
+  "offset": 444,
+  "max": 40,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   48
+  ],
+  "jp": "鶴屋さん：カードを引く事ができるんです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0001e4",
+  "bank": [
+   33
+  ],
+  "offset": 484,
+  "max": 48,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   52
+  ],
+  "jp": "谷口：ルーレットの数値が１か６になっちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000214",
+  "bank": [
+   33
+  ],
+  "offset": 532,
+  "max": 68,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   56
+  ],
+  "jp": "国木田：１分自分の「ふしぎ」を受け取る数が１．５倍になっちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000258",
+  "bank": [
+   33
+  ],
+  "offset": 600,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   60
+  ],
+  "jp": "妹さん：相手の場所にワープするそうですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000282",
+  "bank": [
+   33
+  ],
+  "offset": 642,
+  "max": 52,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   64
+  ],
+  "jp": "朝倉涼子：相手のルーレットの数値を１にしちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0002b6",
+  "bank": [
+   33
+  ],
+  "offset": 694,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   68
+  ],
+  "jp": "　　いいですか？　　はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0002dc",
+  "bank": [
+   33
+  ],
+  "offset": 732,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   72
+  ],
+  "jp": "プレイヤーのキャラクターを選択してくださいね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00030a",
+  "bank": [
+   33
+  ],
+  "offset": 778,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   76
+  ],
+  "jp": "ライバルのキャラクターを選択してくださいね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000336",
+  "bank": [
+   33
+  ],
+  "offset": 822,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   80
+  ],
+  "jp": "このお二人さんでいいですか？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000354",
+  "bank": [
+   33
+  ],
+  "offset": 852,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   84
+  ],
+  "jp": "　今回の行く先は【誰かの家】ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000378",
+  "bank": [
+   33
+  ],
+  "offset": 888,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   88
+  ],
+  "jp": "　今回の行く先は【北高校】ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00039a",
+  "bank": [
+   33
+  ],
+  "offset": 922,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   92
+  ],
+  "jp": "今回の行く先は【マンション】ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0003be",
+  "bank": [
+   33
+  ],
+  "offset": 958,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   96
+  ],
+  "jp": "　今回の行く先は【喫茶店】ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0003e0",
+  "bank": [
+   33
+  ],
+  "offset": 992,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   100
+  ],
+  "jp": "　今回の行く先は【図書館】ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000402",
+  "bank": [
+   33
+  ],
+  "offset": 1026,
+  "max": 48,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   104
+  ],
+  "jp": "不思議なことが起きていると言うお話らしいですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000432",
+  "bank": [
+   33
+  ],
+  "offset": 1074,
+  "max": 48,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   108
+  ],
+  "jp": "早くたどり着いてたくさん不思議を集めましょうね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000462",
+  "bank": [
+   33
+  ],
+  "offset": 1122,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   112
+  ],
+  "jp": "プレイヤーさんの番ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00047c",
+  "bank": [
+   33
+  ],
+  "offset": 1148,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   116
+  ],
+  "jp": "ライバルさんの番ですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000494",
+  "bank": [
+   33
+  ],
+  "offset": 1172,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   120
+  ],
+  "jp": "キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00049c",
+  "bank": [
+   33
+  ],
+  "offset": 1180,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   124
+  ],
+  "jp": "ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004a4",
+  "bank": [
+   33
+  ],
+  "offset": 1188,
+  "max": 14,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   128
+  ],
+  "jp": "みくるちゃん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004b2",
+  "bank": [
+   33
+  ],
+  "offset": 1202,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   132
+  ],
+  "jp": "有希",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004b8",
+  "bank": [
+   33
+  ],
+  "offset": 1208,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   136
+  ],
+  "jp": "古泉君",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004c0",
+  "bank": [
+   33
+  ],
+  "offset": 1216,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   140
+  ],
+  "jp": "鶴屋さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004ca",
+  "bank": [
+   33
+  ],
+  "offset": 1226,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   144
+  ],
+  "jp": "谷口",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004d0",
+  "bank": [
+   33
+  ],
+  "offset": 1232,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   148
+  ],
+  "jp": "国木田",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004d8",
+  "bank": [
+   33
+  ],
+  "offset": 1240,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   152
+  ],
+  "jp": "妹さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004e0",
+  "bank": [
+   33
+  ],
+  "offset": 1248,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   156
+  ],
+  "jp": "朝倉涼子",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0004ea",
+  "bank": [
+   33
+  ],
+  "offset": 1258,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   160
+  ],
+  "jp": "集合時間になっちゃいました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000506",
+  "bank": [
+   33
+  ],
+  "offset": 1286,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   164
+  ],
+  "jp": "これで不思議探しは終了なんです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000526",
+  "bank": [
+   33
+  ],
+  "offset": 1318,
+  "max": 46,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   168
+  ],
+  "jp": "一番、不思議な体験をしたのは誰なんでしょう？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000554",
+  "bank": [
+   33
+  ],
+  "offset": 1364,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   172
+  ],
+  "jp": "それでは、発表しちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000570",
+  "bank": [
+   33
+  ],
+  "offset": 1392,
+  "max": 22,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   176
+  ],
+  "jp": "目的地に着きましたよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000586",
+  "bank": [
+   33
+  ],
+  "offset": 1414,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   180
+  ],
+  "jp": "不思議な出来事をとっても体感です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0005a8",
+  "bank": [
+   33
+  ],
+  "offset": 1448,
+  "max": 42,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   184
+  ],
+  "jp": "不思議ポイントをたくさんゲットしましたよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0005d2",
+  "bank": [
+   33
+  ],
+  "offset": 1490,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   188
+  ],
+  "jp": "不思議な事が発生しましたよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0005ee",
+  "bank": [
+   33
+  ],
+  "offset": 1518,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   192
+  ],
+  "jp": "不思議ポイントがプラスになりました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000612",
+  "bank": [
+   33
+  ],
+  "offset": 1554,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   196
+  ],
+  "jp": "常識的な事が発生しましたよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00062e",
+  "bank": [
+   33
+  ],
+  "offset": 1582,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   200
+  ],
+  "jp": "不思議ポイントがマイナスになりました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000654",
+  "bank": [
+   33
+  ],
+  "offset": 1620,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   204
+  ],
+  "jp": "カードを引く事ができちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000674",
+  "bank": [
+   33
+  ],
+  "offset": 1652,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   208
+  ],
+  "jp": "（何が起きるかは、引いてのお楽しみですよ）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0006a0",
+  "bank": [
+   33
+  ],
+  "offset": 1696,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   212
+  ],
+  "jp": "今回のゴールの場所は、ここじゃありません！",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0006cc",
+  "bank": [
+   33
+  ],
+  "offset": 1740,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   216
+  ],
+  "jp": "不思議ポイントがマイナスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0006ec",
+  "bank": [
+   33
+  ],
+  "offset": 1772,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   220
+  ],
+  "jp": "不思議な出来事を目撃しちゃいました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000710",
+  "bank": [
+   33
+  ],
+  "offset": 1808,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   224
+  ],
+  "jp": "常識的な出来事を目撃しちゃいました",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000734",
+  "bank": [
+   33
+  ],
+  "offset": 1844,
+  "max": 40,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   228
+  ],
+  "jp": "不思議ポイントがちょっとマイナスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00075c",
+  "bank": [
+   33
+  ],
+  "offset": 1884,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   232
+  ],
+  "jp": "　不思議ポイントが少しマイナスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000782",
+  "bank": [
+   33
+  ],
+  "offset": 1922,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   236
+  ],
+  "jp": "不思議ポイントが大きくマイナスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0007a8",
+  "bank": [
+   33
+  ],
+  "offset": 1960,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   240
+  ],
+  "jp": "不思議ポイントがかなりマイナスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0007ce",
+  "bank": [
+   33
+  ],
+  "offset": 1998,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   244
+  ],
+  "jp": "不思議ポイントがちょっとプラスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0007f4",
+  "bank": [
+   33
+  ],
+  "offset": 2036,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   248
+  ],
+  "jp": "　　不思議ポイントが少しプラスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00081a",
+  "bank": [
+   33
+  ],
+  "offset": 2074,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   252
+  ],
+  "jp": "　不思議ポイントが大きくプラスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000840",
+  "bank": [
+   33
+  ],
+  "offset": 2112,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   256
+  ],
+  "jp": "　不思議ポイントがかなりプラスですよ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000866",
+  "bank": [
+   33
+  ],
+  "offset": 2150,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   260
+  ],
+  "jp": "どこかにワープしちゃいます",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000882",
+  "bank": [
+   33
+  ],
+  "offset": 2178,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   264
+  ],
+  "jp": "もう１回ルーレットを回します",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0008a0",
+  "bank": [
+   33
+  ],
+  "offset": 2208,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   268
+  ],
+  "jp": "相手の位置と入れ替わります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0008bc",
+  "bank": [
+   33
+  ],
+  "offset": 2236,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   272
+  ],
+  "jp": "ごめんなさい。１回休みなんです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@0008dc",
+  "bank": [
+   33
+  ],
+  "offset": 2268,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   276
+  ],
+  "jp": "１　　　２　　　３　　　４　　　５　　　６",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000908",
+  "bank": [
+   33
+  ],
+  "offset": 2312,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   280
+  ],
+  "jp": "不思議ポイントがマイナスです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000926",
+  "bank": [
+   33
+  ],
+  "offset": 2342,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   284
+  ],
+  "jp": "不思議ポイントがプラスです",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000942",
+  "bank": [
+   33
+  ],
+  "offset": 2370,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   288
+  ],
+  "jp": "ルーレットの数値を選んでくださいね",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000966",
+  "bank": [
+   33
+  ],
+  "offset": 2406,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   292
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00096c",
+  "bank": [
+   33
+  ],
+  "offset": 2412,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   296
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000972",
+  "bank": [
+   33
+  ],
+  "offset": 2418,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   300
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000978",
+  "bank": [
+   33
+  ],
+  "offset": 2424,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   304
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00097e",
+  "bank": [
+   33
+  ],
+  "offset": 2430,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   308
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@000984",
+  "bank": [
+   33
+  ],
+  "offset": 2436,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   312
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:33@00098a",
+  "bank": [
+   33
+  ],
+  "offset": 2442,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   32,
+   316
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000000",
+  "bank": [
+   35
+  ],
+  "offset": 0,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   0
+  ],
+  "jp": "誰かの家",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00000a",
+  "bank": [
+   35
+  ],
+  "offset": 10,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   4
+  ],
+  "jp": "北高校",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000012",
+  "bank": [
+   35
+  ],
+  "offset": 18,
+  "max": 12,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   8
+  ],
+  "jp": "マンション",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00001e",
+  "bank": [
+   35
+  ],
+  "offset": 30,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   12
+  ],
+  "jp": "喫茶店",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000026",
+  "bank": [
+   35
+  ],
+  "offset": 38,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   16
+  ],
+  "jp": "図書館",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00002e",
+  "bank": [
+   35
+  ],
+  "offset": 46,
+  "max": 162,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   20
+  ],
+  "jp": "ルーレットを表示、ボタンを押下することにより回転し再度ボタンを押下することにより回転が停止、その盤面での矢印が指し示す数値の数決められたルートを移動する事が可能",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0000d0",
+  "bank": [
+   35
+  ],
+  "offset": 208,
+  "max": 60,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   24
+  ],
+  "jp": "とくぎ使用（ゲージが最大となっていない場合は選択は不可能）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00010c",
+  "bank": [
+   35
+  ],
+  "offset": 268,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   28
+  ],
+  "jp": "キョン：ルーレットが複数個体を維持",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000130",
+  "bank": [
+   35
+  ],
+  "offset": 304,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   32
+  ],
+  "jp": "ハルヒ：他対象者の自身座標位置に転移",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000156",
+  "bank": [
+   35
+  ],
+  "offset": 342,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   36
+  ],
+  "jp": "みくるちゃん：不特定位置への転移",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000178",
+  "bank": [
+   35
+  ],
+  "offset": 376,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   40
+  ],
+  "jp": "有希：ルーレット盤面数値の選択",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000198",
+  "bank": [
+   35
+  ],
+  "offset": 408,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   44
+  ],
+  "jp": "古泉君：１ターンの間ポイント収支が倍",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0001be",
+  "bank": [
+   35
+  ],
+  "offset": 446,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   48
+  ],
+  "jp": "鶴屋さん：カード１枚取得",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0001d8",
+  "bank": [
+   35
+  ],
+  "offset": 472,
+  "max": 52,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   52
+  ],
+  "jp": "谷口：ルーレット盤面が変更、対象数値は１もしくは６",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00020c",
+  "bank": [
+   35
+  ],
+  "offset": 524,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   56
+  ],
+  "jp": "国木田：１ターンの間ポイント収支が１．５倍",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000238",
+  "bank": [
+   35
+  ],
+  "offset": 568,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   60
+  ],
+  "jp": "妹さん：対象座標位置へ転移",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000254",
+  "bank": [
+   35
+  ],
+  "offset": 596,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   64
+  ],
+  "jp": "朝倉涼子：敵対ルーレット盤面全てを１へ変更",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000280",
+  "bank": [
+   35
+  ],
+  "offset": 640,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   68
+  ],
+  "jp": "　　　いい？　　　　はい　／　いいえ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0002a6",
+  "bank": [
+   35
+  ],
+  "offset": 678,
+  "max": 108,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   72
+  ],
+  "jp": "プレイヤー（この遊戯における実際の参加者）キャラクター（この遊戯に登場するフィクションの人物）の選択を希望",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000312",
+  "bank": [
+   35
+  ],
+  "offset": 786,
+  "max": 114,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   76
+  ],
+  "jp": "ライバル（同等もしくはそれ以上の能力を持つ存在）キャラクター（この遊戯に登場するフィクションの人物）の選択を希望",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000384",
+  "bank": [
+   35
+  ],
+  "offset": 900,
+  "max": 116,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   80
+  ],
+  "jp": "この組み合わせでの最終確認（このキャラクターでの組み合わせ勝敗確率は６２％でプレイヤーの勝利になるものと予想される",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0003f8",
+  "bank": [
+   35
+  ],
+  "offset": 1016,
+  "max": 18,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   84
+  ],
+  "jp": "　目標地点【家】",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00040a",
+  "bank": [
+   35
+  ],
+  "offset": 1034,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   88
+  ],
+  "jp": "　目標地点【北高校】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000422",
+  "bank": [
+   35
+  ],
+  "offset": 1058,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   92
+  ],
+  "jp": "　目標地点【マンション】",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00043c",
+  "bank": [
+   35
+  ],
+  "offset": 1084,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   96
+  ],
+  "jp": "　目標地点【喫茶店】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000454",
+  "bank": [
+   35
+  ],
+  "offset": 1108,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   100
+  ],
+  "jp": "　目標地点【図書館】　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00046c",
+  "bank": [
+   35
+  ],
+  "offset": 1132,
+  "max": 100,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   104
+  ],
+  "jp": "不可思議現象の発生（ここで言う不可思議現象とは世間一般的に言われている現象とは違い視認する事が前提",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0004d0",
+  "bank": [
+   35
+  ],
+  "offset": 1232,
+  "max": 78,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   108
+  ],
+  "jp": "で作成されている）が確認されている。早急かつ迅速に目標地点への移動を要求する",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00051e",
+  "bank": [
+   35
+  ],
+  "offset": 1310,
+  "max": 54,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   112
+  ],
+  "jp": "プレイヤー（この遊戯における実際の参加者）の作業手番",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000554",
+  "bank": [
+   35
+  ],
+  "offset": 1364,
+  "max": 82,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   116
+  ],
+  "jp": "ライバル（互いに相手の力量が同程度の認め合った競争相手。好敵手とも書く）の番です",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005a6",
+  "bank": [
+   35
+  ],
+  "offset": 1446,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   120
+  ],
+  "jp": "キョン",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005ae",
+  "bank": [
+   35
+  ],
+  "offset": 1454,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   124
+  ],
+  "jp": "ハルヒ",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005b6",
+  "bank": [
+   35
+  ],
+  "offset": 1462,
+  "max": 14,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   128
+  ],
+  "jp": "みくるちゃん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005c4",
+  "bank": [
+   35
+  ],
+  "offset": 1476,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   132
+  ],
+  "jp": "有希",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005ca",
+  "bank": [
+   35
+  ],
+  "offset": 1482,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   136
+  ],
+  "jp": "古泉君",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005d2",
+  "bank": [
+   35
+  ],
+  "offset": 1490,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   140
+  ],
+  "jp": "鶴屋さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005dc",
+  "bank": [
+   35
+  ],
+  "offset": 1500,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   144
+  ],
+  "jp": "谷口",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005e2",
+  "bank": [
+   35
+  ],
+  "offset": 1506,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   148
+  ],
+  "jp": "国木田",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005ea",
+  "bank": [
+   35
+  ],
+  "offset": 1514,
+  "max": 8,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   152
+  ],
+  "jp": "妹さん",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005f2",
+  "bank": [
+   35
+  ],
+  "offset": 1522,
+  "max": 10,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   156
+  ],
+  "jp": "朝倉涼子",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0005fc",
+  "bank": [
+   35
+  ],
+  "offset": 1532,
+  "max": 62,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   160
+  ],
+  "jp": "あらかじめ決められていた集合に設定されていた時間の経過を確認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00063a",
+  "bank": [
+   35
+  ],
+  "offset": 1594,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   164
+  ],
+  "jp": "不可思議現象を探す行動の終了宣言",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00065c",
+  "bank": [
+   35
+  ],
+  "offset": 1628,
+  "max": 56,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   168
+  ],
+  "jp": "不可思議の多い存在を勝者とするように設定されているので",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000694",
+  "bank": [
+   35
+  ],
+  "offset": 1684,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   172
+  ],
+  "jp": "その発表　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0006ac",
+  "bank": [
+   35
+  ],
+  "offset": 1708,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   176
+  ],
+  "jp": "目標地点への到達したことを確認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0006cc",
+  "bank": [
+   35
+  ],
+  "offset": 1740,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   180
+  ],
+  "jp": "不可思議な現象と消滅を視認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0006e8",
+  "bank": [
+   35
+  ],
+  "offset": 1768,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   184
+  ],
+  "jp": "　　　ポイントの大量取得成功　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00070c",
+  "bank": [
+   35
+  ],
+  "offset": 1804,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   188
+  ],
+  "jp": "不可思議現象発生を確認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000724",
+  "bank": [
+   35
+  ],
+  "offset": 1828,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   192
+  ],
+  "jp": "　　　ポイントプラス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000740",
+  "bank": [
+   35
+  ],
+  "offset": 1856,
+  "max": 24,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   196
+  ],
+  "jp": "　　常識現象を目撃　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000758",
+  "bank": [
+   35
+  ],
+  "offset": 1880,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   200
+  ],
+  "jp": "　　　ポイントマイナス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000776",
+  "bank": [
+   35
+  ],
+  "offset": 1910,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   204
+  ],
+  "jp": "　　　カード取得可能　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000792",
+  "bank": [
+   35
+  ],
+  "offset": 1938,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   208
+  ],
+  "jp": "　　　（発生内容は現在不確定）　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0007b8",
+  "bank": [
+   35
+  ],
+  "offset": 1976,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   212
+  ],
+  "jp": "　　　　　　　目標座標と相違　　　　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0007e4",
+  "bank": [
+   35
+  ],
+  "offset": 2020,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   216
+  ],
+  "jp": "　　　ポイントマイナス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000802",
+  "bank": [
+   35
+  ],
+  "offset": 2050,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   220
+  ],
+  "jp": "不可思議現象の目撃を確認",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00081c",
+  "bank": [
+   35
+  ],
+  "offset": 2076,
+  "max": 26,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   224
+  ],
+  "jp": "　認識可能な現象を目撃　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000836",
+  "bank": [
+   35
+  ],
+  "offset": 2102,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   228
+  ],
+  "jp": "　　　　ポイント微量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00085c",
+  "bank": [
+   35
+  ],
+  "offset": 2140,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   232
+  ],
+  "jp": "　　　　ポイント少量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000882",
+  "bank": [
+   35
+  ],
+  "offset": 2178,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   236
+  ],
+  "jp": "　　　　ポイント大量マイナス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0008a8",
+  "bank": [
+   35
+  ],
+  "offset": 2216,
+  "max": 38,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   240
+  ],
+  "jp": "　　　　ポイント膨大量マイナス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0008ce",
+  "bank": [
+   35
+  ],
+  "offset": 2254,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   244
+  ],
+  "jp": "　　　　ポイント微量プラス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0008f2",
+  "bank": [
+   35
+  ],
+  "offset": 2290,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   248
+  ],
+  "jp": "　　　　ポイント少量プラス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000916",
+  "bank": [
+   35
+  ],
+  "offset": 2326,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   252
+  ],
+  "jp": "　　　　ポイント大量プラス　　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00093a",
+  "bank": [
+   35
+  ],
+  "offset": 2362,
+  "max": 36,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   256
+  ],
+  "jp": "　　　ポイントの膨大量プラス　　　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@00095e",
+  "bank": [
+   35
+  ],
+  "offset": 2398,
+  "max": 22,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   260
+  ],
+  "jp": "　不確定座標へ転移　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000974",
+  "bank": [
+   35
+  ],
+  "offset": 2420,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   264
+  ],
+  "jp": "もう１回ルーレットを回します",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000992",
+  "bank": [
+   35
+  ],
+  "offset": 2450,
+  "max": 28,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   268
+  ],
+  "jp": "相手の位置と入れ替わります",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@0009ae",
+  "bank": [
+   35
+  ],
+  "offset": 2478,
+  "max": 86,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   272
+  ],
+  "jp": "１分（この遊戯での１ターンと定義されている時間設定）の行動停止宣言（次ターンに反映）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a04",
+  "bank": [
+   35
+  ],
+  "offset": 2564,
+  "max": 44,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   276
+  ],
+  "jp": "１　　　２　　　３　　　４　　　５　　　６",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a30",
+  "bank": [
+   35
+  ],
+  "offset": 2608,
+  "max": 32,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   280
+  ],
+  "jp": "　不可思議ポイントがマイナス　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a50",
+  "bank": [
+   35
+  ],
+  "offset": 2640,
+  "max": 30,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   284
+  ],
+  "jp": "　不可思議ポイントがプラス　",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a6e",
+  "bank": [
+   35
+  ],
+  "offset": 2670,
+  "max": 34,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   288
+  ],
+  "jp": "ルーレットの数値を選んでください",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a90",
+  "bank": [
+   35
+  ],
+  "offset": 2704,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   292
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a96",
+  "bank": [
+   35
+  ],
+  "offset": 2710,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   296
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000a9c",
+  "bank": [
+   35
+  ],
+  "offset": 2716,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   300
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000aa2",
+  "bank": [
+   35
+  ],
+  "offset": 2722,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   304
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000aa8",
+  "bank": [
+   35
+  ],
+  "offset": 2728,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   308
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000aae",
+  "bank": [
+   35
+  ],
+  "offset": 2734,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   312
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "minigame/board/board_cs.dat:35@000ab4",
+  "bank": [
+   35
+  ],
+  "offset": 2740,
+  "max": 6,
+  "charset": "cs2",
+  "box": "board",
+  "ptr": [
+   34,
+   316
+  ],
+  "jp": "予備",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

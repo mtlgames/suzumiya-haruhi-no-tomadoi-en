@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev015021.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 46,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 56,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（今度の日曜はどこかへ{br}遊びに行こうかな。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev015021.bin:1.0@00002e",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 46,
+  "max": 44,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 64,
+  "speaker": "Kyon",
+  "flags": 0,
+  "jp": "（そうだ。{br}どうせなら誰か誘ってみよう。）",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

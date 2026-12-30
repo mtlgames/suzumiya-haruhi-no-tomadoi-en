@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev018114.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 12,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "あらあら、ちょっと{br}難しかったかしら？",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018114.bin:1.0@000028",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 40,
+  "max": 28,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 44,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "……認める。{br}割と難しい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

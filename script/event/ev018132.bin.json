@@ -1,0 +1,46 @@
+[
+ {
+  "id": "event/ev018132.bin:1.0@000000",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 0,
+  "max": 50,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   0
+  ],
+  "pc": 28,
+  "speaker": "Asakura",
+  "flags": 11,
+  "jp": "あなたの仕事は完璧よ！{br}うちの専属にしたいわね。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "event/ev018132.bin:1.0@000032",
+  "bank": [
+   1,
+   0
+  ],
+  "offset": 50,
+  "max": 40,
+  "charset": "cs2",
+  "box": "dialogue",
+  "ptr": [
+   1,
+   4
+  ],
+  "pc": 60,
+  "speaker": "Nagato",
+  "flags": 3,
+  "jp": "それは困る。{br}バイトだけにしてほしい。",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]
