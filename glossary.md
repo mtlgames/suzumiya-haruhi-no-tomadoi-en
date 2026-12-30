@@ -1,19 +1,19 @@
-# Glossary - <Game title>
+# Glossary - Suzumiya Haruhi no Tomadoi
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
-## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+## Rulings (options and reasons in docs/decisions.md)
+- Honorifics: kept, hyphenated (Asahina-san). Name order: Western (Haruhi Suzumiya).
+- Romanisation source: official English names (novels, manga, anime), else an earlier fan patch, else Hepburn without macrons.
+- Credits: English.
+- Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and … -> ..., ！？ -> !?
 
 ## Characters
+Filled in phase 1 from the official English releases, before any text is translated.
+
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 
@@ -21,9 +21,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 
-## Items / skills / terms
+## Terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+None yet.
