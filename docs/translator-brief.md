@@ -62,6 +62,8 @@ would be wrong English, keep the wrong check out of your way by reporting `CHECK
 - Stacked negatives for 〜なくはない: write a grudging "I suppose". Say who does what to whom (断られる, 人の技量 meaning "my").
 - Haruhi's 仕方ない / やっぱり / なさい is imperious: no "I guess", "okay?", "a little".
 - ロリ萌え is "childish charm", ロリキャラ "little kid character". Taniguchi's わわわ忘れ物 song: "Wah-wah-wah, what'd I leave behiiind...".
+- 純粋に is "merely" or "honestly", never "purely". 突っ込み is a comic retort. 事情 is "reasons". いえ after "Are you okay?" is "It's nothing".
+  １０倍以上 is "at least 10 times". フラグが立つ is "the flag is set". 当たり in a draw is "a winner". 目が離せない, exasperated, is "needs watching".
 - Mikuru's 魔王さん is always "Mr. Demon Lord".
 
 ## Report (reply with only this)
