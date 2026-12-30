@@ -1,0 +1,64 @@
+# Suzumiya Haruhi no Tomadoi (PS2, SLPS-25822) debug scene list for scene_states.py regen.
+# Format: scene<TAB>flag_addr=hex_val<TAB>frames
+# Special flag addresses handled by tools/debug/warp.lua:
+#   0x002E5064=0xXXXX  active ProcManager mode descriptor low 16 bits (0x002E<XXXX>)
+#   0x002E5098=0x01    Worktable (wtmain) object pointer non-zero
+#   0x002E51D8=0x01    Weekly Result (rsltmain) object pointer non-zero
+#   0x002E5080=0xXX    GameState->week byte equals XX (used for --sav-flag)
+
+# Boot, Title, Options, Gallery, Memory Card
+bumper	0x002E5064=0x4BC0	750
+title	0x002E5064=0x4C60	850
+title_cleared	0x002E5064=0x4C60	850
+options	0x002E5064=0x4BD8	850
+gallery	0x002E5064=0x4C38	1100
+gallery_album	0x002E5064=0x4C38	1250
+gallery_movies	0x002E5064=0x4C38	1250
+gallery_games	0x002E5064=0x4C38	1300
+save	0x002E5064=0x4B18	850
+ending_save	0x002E5064=0x4B20	850
+load	0x002E5064=0x4B28	850
+
+# Eyecatch / Interval menus, Status, Progress, Panel preview
+eyecatch	0x002E5064=0x4B40	850
+progress	0x002E5064=0x4CB8	850
+panel	0x002E5064=0x4CD8	850
+status	0x002E5064=0x4CC8	850
+
+# Worktable (chalkboard + task sidebar) & Weekly Result
+worktable	0x002E5098=0x01	900
+worktable_board	0x002E5098=0x01	1100
+worktable_task	0x002E5098=0x01	1250
+weekly_result	0x002E51D8=0x01	900
+
+# All 6 Minigames (Good & Bad variants)
+mg_rpg_good	0x002E5064=0x4A48	1250
+mg_rpg_bad	0x002E5064=0x4A48	900
+mg_srpg_good	0x002E5064=0x4AA0	900
+mg_srpg_bad	0x002E5064=0x4AA0	900
+mg_pslg_good_haruhi	0x002E5064=0x4AF0	1250
+mg_pslg_good_mikuru	0x002E5064=0x4AF0	1250
+mg_pslg_good_yuki	0x002E5064=0x4AF0	1250
+mg_pslg_bad_haruhi	0x002E5064=0x4AF0	900
+mg_board_good	0x002E5064=0x4A20	1250
+mg_board_bad	0x002E5064=0x4A20	1250
+mg_card_good	0x002E5064=0x4A28	900
+mg_card_bad	0x002E5064=0x4A30	900
+mg_lslg_good	0x002E5064=0x4B68	1250
+mg_lslg_bad	0x002E5064=0x4B68	1350
+
+# Representative Story / Event / Ending / Credits / Movies
+ev_prologue	0x002E5064=0x4C78	1400
+ev_rpg_intro	0x002E5064=0x4C78	1100
+ev_weekend	0x002E5064=0x4C78	1100
+ev_haruhi_work	0x002E5064=0x4C78	1200
+ev_mikuru_work	0x002E5064=0x4C78	1200
+ev_nagato_work	0x002E5064=0x4C78	1200
+ev_koizumi_work	0x002E5064=0x4C78	1200
+ev_midgame	0x002E5064=0x4C78	1200
+ev_night_check	0x002E5064=0x4C78	1100
+ev_climax	0x002E5064=0x4C78	1200
+staffroll	0x002E5064=0x4C50	1100
+allclear	0x002E5064=0x4CE0	850
+movie_op	0x002E5064=0x4C80	900
+movie_ed	0x002E5064=0x4C80	900

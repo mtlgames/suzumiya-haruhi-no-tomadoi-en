@@ -13,3 +13,4 @@ Addresses are for `SLPS_258.22` from the dump in `rom.sha1` (`Suzumiya Haruhi no
 | [memory-and-elf.md](memory-and-elf.md) | `SLPS_258.22` ELF layout, `$gp`, heap/stack, free space plan, mode table, `eventDebugMode` | verified |
 | [text-and-fonts.md](text-and-fonts.md) | Charsets (`cs1`/`cs2` + 40 extra glyphs), fonts, control codes, renderers, all text sources & pointers | verified |
 | [graphics.md](graphics.md) | TIM2 formats (incl. multi-CLUT sprites), full Phase 1 graphics-text survey, PSS movies | verified |
+| [debug.md](debug.md) | Mode dispatcher, event/worktable/result warps, string viewer, PS2 save format & editor | verified |
