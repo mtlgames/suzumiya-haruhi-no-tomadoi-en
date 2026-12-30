@@ -1,35 +1,15 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven:
+- **verified** — how (decoded known string, byte-exact roundtrip, disassembly, live emulator shot).
+- **guess** — why it seems likely; promote to verified before code depends on it.
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
-
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for `SLPS_258.22` from the dump in `rom.sha1` (`Suzumiya Haruhi no Tomadoi (Japan).iso`, 2,991,357,952 bytes) unless noted.
 
 | File | Covers | State |
 |---|---|---|
-| - | none yet: phase 1 writes the first ones | - |
-
-## First look at the discs (phase 0)
-
-Main disc (`iso9660.py list`; LBA, bytes; verified):
-
-| File | LBA | Size |
-|---|---|---|
-| `SYSTEM.CNF` | 272 | 57 |
-| `SLPS_258.22` | 273 | 1,986,352 |
-| `IOPRP310.IMG` | 1243 | 278,353 |
-| `MELAN.MRX` | 1379 | 237,008 |
-| `MELAN.IDX` | 1495 | 685,216 |
-| `MELAN.IMG` | 1830 | 2,966,616,064 |
-
-- `MELAN.IDX` starts with `DFI\0` (verified). Guess: the file index of `MELAN.IMG`, 16-byte records; the names seem to
-  sit near 0x59C5B-0x59C80 from some base, since the third word of the first records points there.
-- `MELAN.IMG` starts with a small offset table, then an uncompressed `TIM2` picture at 0x30 (verified).
-- `MELAN.MRX` starts with a count (13) and offset/size/name-offset triples (verified as bytes). Guess: the IRX modules.
-- The bonus CD (SLPM-68020) has the same four kinds of file with its own `SLPM_680.20` (verified with `dumpsxiso`):
-  a small second sample of the same formats (its `MELAN.IDX` is 512 bytes).
+| [prior-work.md](prior-work.md) | Earlier patches & community RE tools | verified |
+| [disc-and-archives.md](disc-and-archives.md) | Main DVD, bonus CD (D7), DFI (`MELAN.IDX`/`IMG`), `MELAN.MRX`, `Packed` zlib, `BIN` containers | verified |
+| [memory-and-elf.md](memory-and-elf.md) | `SLPS_258.22` ELF layout, `$gp`, heap/stack, free space plan, mode table, `eventDebugMode` | verified |
+| [text-and-fonts.md](text-and-fonts.md) | Charsets (`cs1`/`cs2` + 40 extra glyphs), fonts, control codes, renderers, all text sources & pointers | verified |
+| [graphics.md](graphics.md) | TIM2 formats (incl. multi-CLUT sprites), full Phase 1 graphics-text survey, PSS movies | verified |
