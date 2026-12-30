@@ -88,13 +88,23 @@ def render(data, page=0):
     return bytes(out)
 
 
-def patch(elf):
+def patch(elf, title=("The Perplexity of", "Haruhi Suzumiya"), places=(b"\0\x80",)*4):
+    """title: the two lines of the memory card's save title, 33 letters together at most (icon.sys holds 68 bytes).
+    places: the four encoded meeting places of the love sim."""
+    if elf[0x1C03A0:0x1C03E0] != bytes(64) or len(places) != 4 or max(map(len, places)) > 16:
+        raise ValueError("no room for the meeting places")
+    sjis = " ".join(title).translate({c: c + 0xfee0 for c in range(0x21, 0x7f)} | {32: 0x3000}).encode("cp932") + b"\0"
+    if len(sjis) > 68:
+        raise ValueError(f"save title too long: {title}")
     with TemporaryDirectory() as tmp:
         work = Path(tmp)
+        (work/"title.bin").write_bytes(sjis)
+        (work/"places.bin").write_bytes(b"".join(p.ljust(16, b"\0") for p in places))
         (work/"elf.bin").write_bytes(elf)
         (work/"widths.bin").write_bytes(widths())
         r = subprocess.run([ARMIPS, ROOT/"tools/asm/vwf.asm", "-strequ", "ELF", "elf.bin", "-strequ", "WIDTHS",
-                            "widths.bin", "-equ", "VWF_BASE", str(BASE), "-root", work],
+                            "widths.bin", "-strequ", "TITLE", "title.bin", "-equ", "TITLE_BREAK", str(2*len(title[0]) + 2),
+                            "-strequ", "PLACES", "places.bin", "-equ", "VWF_BASE", str(BASE), "-root", work],
                            capture_output=True, text=True)
         if r.returncode:
             raise ValueError("armips: " + r.stdout + r.stderr)

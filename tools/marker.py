@@ -61,7 +61,7 @@ def group(r):
 # Whole native sprites. Narrower placements are in sprite_budget.
 SIZES = dict(dialogue=31, narration=31, bubble=12, choice=22,
              rpg_text=23, retro_text=22, srpg_dialogue=18, tutorial_prompt=15,
-             lslg_text=23, pslg_text=16, credits=10, mg_credits=24,
+             lslg_text=23, pslg_text=16, credits=17,mg_credits=24,
              work_menu=9, work_hint=29, work_detail=29,
              work_short=19, work_long=29, work_notice=25, tutorial=30,
              result_name=9, option=26, panel=29, place=3, eyecatch=24,

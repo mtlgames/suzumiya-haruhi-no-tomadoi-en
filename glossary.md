@@ -37,7 +37,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 魔法使いみくる | Mage Mikuru | - | RPG minigame role | Wizard Mikuru |
 | 盗賊長門 | Thief Nagato | - | RPG minigame role | Rogue Nagato |
 | 吟遊詩人古泉 | Bard Koizumi | - | RPG minigame role | Minstrel Koizumi |
-| キング鶴屋さん / 超魔王鶴屋さん | King Tsuruya-san / Super Demon Lord Tsuruya-san | - | RPG minigame roles | - |
+| キング鶴屋さん / 超魔王鶴屋さん | King Tsuruya-san / Super Demon Lord Tsuruya-san / Archdemon Tsuruya-san | - | RPG minigame roles; Archdemon only in the name box | - |
 | 魔王コンピ研部長 | Demon Lord CRS President | - | RPG minigame role (full if fits: "Demon Lord Computer Research Society President") | - |
 | キョンの妹姫 | Princess Kyon's Sister | - | RPG minigame role | - |
 
@@ -115,7 +115,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 暴走 | Out of Control | - | Room mood state | Runaway |
 | ラブラブ | Lovey-Dovey | - | Room mood state | - |
 | 動揺 | Flustered | - | Room mood state | - |
-| タスク / 作業 | Task / Work / Job | - | Worktable assignments; their names are fixed in docs/names.tsv | - |
+| タスク / 作業 | Task / Work / Job / Unlocks | - | Worktable assignments; their names are fixed in docs/names.tsv | - |
 | 進捗 | Progress | - | Development progress | - |
 
 ## Decisions from earlier batches
@@ -127,7 +127,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - 逆転イベント = comeback event (the menu name stays "Plot Twist"), みるくちゃん = Milky-chan, 昇降口 = entrance hall, 住民Ａ = Villager A,
   お菓子の家 = gingerbread house, 破邪火炎爆 = Evil-Smiting Flame Burst, 隠し要素 = hidden feature, 設定書 = profile sheet,
   魔王さん (Mikuru) = Mr. Demon Lord, 異世界 as a game setting = another world (異世界人 stays slider), 別世界 = a different world.
-- 立ち絵 = character sprite, お茶汲み = tea server, 雑用係 = errand boy, 特殊攻撃 = special attack, マップチップ = tiles, 電波ソング = wacko song,
+- 立ち絵 = character sprite, お茶汲み = tea server, 雑用係 = errand boy, 特殊攻撃 = special move (as on the job plates), マップチップ = tiles, 電波ソング = wacko song,
   勇者さま (Mikuru acting) = Sir Hero, ミラクルミクルアイＲ = Miracle Mikuru Eye R, ミクル・ラブミー・エスカレーション = Mikuru Love Me Escalation,
   a sighed ハァ written out = "Sigh...", （コクリ） = (Nods.), ぽかぽか (hitting / sunshine pun) = beat-beat-beeeat / beating down.
 - 神人 = Celestials, 異次元人 = someone from another dimension, カマドウマ = cave cricket, 赤玉 = red ball, 千刃疾風破 = Thousand-Blade Gale Burst,

@@ -71,6 +71,8 @@ object_width:
 
 advances:
     .incbin WIDTHS
+save_title:
+    .incbin TITLE
 .if org() > 0x00171A50
     .error "VWF code runs into live code"
 .endif
@@ -120,5 +122,26 @@ advances:
 ; A line opening with a parenthesis is Kyon's thought: nobody's lips move.
 .org 0x00173708
     addiu   v1, zero, VWF_BASE + 0x28 - 0x20
+
+; Love sim, meeting places: four 16-byte names in the padding behind the code instead of a stack copy of four 8-byte ones.
+.org 0x002C0320
+place_names:
+    .incbin PLACES
+.org 0x0025E608
+    lui     s1, hi(place_names)
+    b       0x0025E628
+    addiu   s1, s1, lo(place_names)
+.org 0x0025E688
+    nop
+.org 0x0025E6BC
+    addiu   s1, s1, 16
+
+; icon.sys: the memory card title is copied from save_title (the native one holds 8 characters); its second
+; line starts TITLE_BREAK bytes in.
+.org 0x0024AFF0
+    lui     a1, hi(save_title)
+.org 0x0024B018
+    addiu   a1, a1, lo(save_title)
+    addiu   v1, zero, TITLE_BREAK
 
 .close

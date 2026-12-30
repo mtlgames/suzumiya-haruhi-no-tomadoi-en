@@ -5,6 +5,7 @@ batches.py both come through here, so what the check accepts is what the disc ge
 """
 import re
 
+import latin
 import marker
 import vwf
 
@@ -31,19 +32,38 @@ def limits(row):
         return *VWF[key], "px"
     count = row["jp"].count("{br}") + 1
     if key == "save_title":
-        return 8, 1, "chars"
+        return 17, 2, "chars"  # vwf.patch gives this one and the places new homes
+    if key == "place":
+        return 14, 1, "chars"
     return 2*marker.sprite_budget(row, key), LINES.get(key, count), "chars"
+
+
+def cell(row):
+    return 16 if row["charset"] == "cs1" else 18
+
+
+def strip(row, en):
+    """Too long for two-letter tiles, but it fits as strips of the condensed font (latin.Atlas.encode_strip)."""
+    return (not is_vwf(row) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
+            and bool(misfits(row, en, limits(row))) and not misfits(row, en, strip_limits(row)))
+
+
+def strip_limits(row):
+    most, count, _ = limits(row)
+    return most//2*cell(row), count, "strip px"
 
 
 def size(text, unit):
     if unit == "px":
         return vwf.measure(text)
+    if unit == "strip px":
+        return latin.strip_width(text)
     return len(text.replace("{target}", ""))
 
 
-def wrap(row, en):
+def wrap(row, en, box=None):
     """Break the English to the box. Returns lines; the caller compares them with limits()."""
-    most, _, unit = limits(row)
+    most, _, unit = box or limits(row)
     if "{target}" in row["jp"]:
         most -= 2*marker.SIZES["rpg_retro_name" if group(row).startswith("rpg_retro") else "rpg_name"]
     out = []
@@ -64,9 +84,13 @@ def wrap(row, en):
 
 def problems(row, en):
     """Why the English doesn't fit, [] when it does."""
-    most, count, unit = limits(row)
+    return [] if strip(row, en) else misfits(row, en, limits(row))
+
+
+def misfits(row, en, box):
+    most, count, unit = box
     target = 2*marker.SIZES["rpg_retro_name" if group(row).startswith("rpg_retro") else "rpg_name"]
-    lines = wrap(row, en)
+    lines = wrap(row, en, box)
     bad = []
     for line in lines:
         room = most - (target if "{target}" in line else 0)
@@ -80,4 +104,4 @@ def problems(row, en):
 
 
 def text(row, en):
-    return "{br}".join(wrap(row, en))
+    return "{br}".join(wrap(row, en, strip_limits(row) if strip(row, en) else None))

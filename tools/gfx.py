@@ -8,7 +8,8 @@
 
 gfx/rows.tsv: number, files (every copy on the disc, `path[part][part]`), width, height, group, keep (the reason, empty = redraw).
 gfx/GROUP.json: {"styles": {name: {text options}}, "pictures": {"NNNN": [steps]}}; the same picture number may be in one group
-only. Steps, in order; a box is [x, y, w, h]:
+only. "palettes": {"NNNN": n} beside them draws a picture without known sprite rectangles in its palette n, not 0.
+Steps, in order; a box is [x, y, w, h]:
     {"clear": box}                                transparent
     {"fill": box, "color": [r, g, b, a]}          one colour; "round": true: only the ellipse in the box
     {"patch": box, "from": [x, y]}                copy the same-sized box at from over it (tiles it if "tile": [w, h])
@@ -74,7 +75,11 @@ def original(number):
     rects = folder / f"{number}.json"
     if not rects.exists():
         sys.exit("run `gfx.py export` first")
-    return tim2.Picture((folder / f"{number}.tm2").read_bytes(), json.loads(rects.read_text()))
+    picture = tim2.Picture((folder / f"{number}.tm2").read_bytes(), json.loads(rects.read_text()))
+    for p in GFX.glob("*.json"):
+        if (palette := json.loads(p.read_text(encoding="utf-8")).get("palettes", {}).get(number)) is not None:
+            picture.which[:] = palette
+    return picture
 
 
 def recipes(group=None):

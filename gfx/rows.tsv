@@ -21,7 +21,7 @@ number	files	width	height	group	keep
 0020	title/gallery.dat[2]	768	448	gallery	
 0021	event/evsys.dat[2][0]	512	320	plates	
 0022	minigame/common/str_sprite.tm2	128	192	plates	
-0023	minigame/rpg/bad.bin[2][0][0]	512	128	plates	
+0023	minigame/rpg/bad.bin[2][0][0]	512	128	plates	blank window, no Japanese
 0024	minigame/rpg/bad.bin[3][1][0]	640	320	plates	
 0025	minigame/rpg/good.bin[2][0][0]	512	192	plates	
 0026	minigame/rpg/good.bin[3][1][0]	768	384	plates	
@@ -130,22 +130,22 @@ number	files	width	height	group	keep
 0129	minigame/lslg/lslg.bin[5][0]	256	832	lovesim	
 0130	minigame/lslg/lslg.bin[7][0]	640	64	lovesim	
 0131	minigame/lslg/title.bin[1]	640	448	lovesim	
-0132	2dbg/bg331.ebg[0] 2dbg/bg331.ebg[2] minigame/pslg/good/pslg_data0.bin[14][0] minigame/pslg/good/pslg_data1.bin[14][0] minigame/pslg/good/pslg_data2.bin[14][0]	640	448	raising	
+0132	2dbg/bg331.ebg[0] 2dbg/bg331.ebg[2] minigame/pslg/good/pslg_data0.bin[14][0] minigame/pslg/good/pslg_data1.bin[14][0] minigame/pslg/good/pslg_data2.bin[14][0]	640	448	raising	no text (room background)
 0133	minigame/pslg/bad/pslg_data.bin[0]	256	128	raising	
-0134	minigame/pslg/bad/pslg_data.bin[10]	512	128	raising	
-0135	minigame/pslg/bad/pslg_data.bin[11]	128	64	raising	
-0136	minigame/pslg/bad/pslg_data.bin[12]	128	64	raising	
+0134	minigame/pslg/bad/pslg_data.bin[10]	512	128	raising	no Japanese: window frame and arrows
+0135	minigame/pslg/bad/pslg_data.bin[11]	128	64	raising	blank picture
+0136	minigame/pslg/bad/pslg_data.bin[12]	128	64	raising	blank picture
 0137	minigame/pslg/bad/pslg_data.bin[13]	512	192	raising	
-0138	minigame/pslg/bad/pslg_data.bin[14][0]	640	448	raising	
-0139	minigame/pslg/bad/pslg_data.bin[14][1]	640	448	raising	
-0140	minigame/pslg/bad/pslg_data.bin[14][2]	640	448	raising	
-0141	minigame/pslg/bad/pslg_data.bin[15][0] minigame/pslg/bad/pslg_data.bin[15][1] minigame/pslg/bad/pslg_data.bin[15][2] minigame/pslg/bad/pslg_data.bin[15][3] minigame/pslg/bad/pslg_data.bin[15][4] minigame/pslg/bad/pslg_data.bin[15][19] minigame/pslg/bad/pslg_data.bin[15][20] minigame/pslg/bad/pslg_data.bin[15][21] minigame/pslg/bad/pslg_data.bin[15][22] minigame/pslg/bad/pslg_data.bin[15][23]	384	448	raising	
-0142	minigame/pslg/bad/pslg_data.bin[15][10] minigame/pslg/bad/pslg_data.bin[15][11] minigame/pslg/bad/pslg_data.bin[15][12] minigame/pslg/bad/pslg_data.bin[15][13] minigame/pslg/bad/pslg_data.bin[15][14] minigame/pslg/bad/pslg_data.bin[15][29] minigame/pslg/bad/pslg_data.bin[15][30] minigame/pslg/bad/pslg_data.bin[15][31] minigame/pslg/bad/pslg_data.bin[15][32] minigame/pslg/bad/pslg_data.bin[15][33]	256	448	raising	
-0143	minigame/pslg/bad/pslg_data.bin[15][15]	256	448	raising	
-0144	minigame/pslg/bad/pslg_data.bin[15][16]	384	448	raising	
-0145	minigame/pslg/bad/pslg_data.bin[15][17]	384	448	raising	
-0146	minigame/pslg/bad/pslg_data.bin[15][18]	384	448	raising	
-0147	minigame/pslg/bad/pslg_data.bin[15][5] minigame/pslg/bad/pslg_data.bin[15][6] minigame/pslg/bad/pslg_data.bin[15][7] minigame/pslg/bad/pslg_data.bin[15][8] minigame/pslg/bad/pslg_data.bin[15][9] minigame/pslg/bad/pslg_data.bin[15][24] minigame/pslg/bad/pslg_data.bin[15][25] minigame/pslg/bad/pslg_data.bin[15][26] minigame/pslg/bad/pslg_data.bin[15][27] minigame/pslg/bad/pslg_data.bin[15][28]	384	448	raising	
+0138	minigame/pslg/bad/pslg_data.bin[14][0]	640	448	raising	no Japanese: background art
+0139	minigame/pslg/bad/pslg_data.bin[14][1]	640	448	raising	no Japanese: background art
+0140	minigame/pslg/bad/pslg_data.bin[14][2]	640	448	raising	no Japanese: background art
+0141	minigame/pslg/bad/pslg_data.bin[15][0] minigame/pslg/bad/pslg_data.bin[15][1] minigame/pslg/bad/pslg_data.bin[15][2] minigame/pslg/bad/pslg_data.bin[15][3] minigame/pslg/bad/pslg_data.bin[15][4] minigame/pslg/bad/pslg_data.bin[15][19] minigame/pslg/bad/pslg_data.bin[15][20] minigame/pslg/bad/pslg_data.bin[15][21] minigame/pslg/bad/pslg_data.bin[15][22] minigame/pslg/bad/pslg_data.bin[15][23]	384	448	raising	no Japanese: character sprites
+0142	minigame/pslg/bad/pslg_data.bin[15][10] minigame/pslg/bad/pslg_data.bin[15][11] minigame/pslg/bad/pslg_data.bin[15][12] minigame/pslg/bad/pslg_data.bin[15][13] minigame/pslg/bad/pslg_data.bin[15][14] minigame/pslg/bad/pslg_data.bin[15][29] minigame/pslg/bad/pslg_data.bin[15][30] minigame/pslg/bad/pslg_data.bin[15][31] minigame/pslg/bad/pslg_data.bin[15][32] minigame/pslg/bad/pslg_data.bin[15][33]	256	448	raising	no Japanese: character sprites
+0143	minigame/pslg/bad/pslg_data.bin[15][15]	256	448	raising	no Japanese: character sprites
+0144	minigame/pslg/bad/pslg_data.bin[15][16]	384	448	raising	no Japanese: character sprites
+0145	minigame/pslg/bad/pslg_data.bin[15][17]	384	448	raising	no Japanese: character sprites
+0146	minigame/pslg/bad/pslg_data.bin[15][18]	384	448	raising	no Japanese: character sprites
+0147	minigame/pslg/bad/pslg_data.bin[15][5] minigame/pslg/bad/pslg_data.bin[15][6] minigame/pslg/bad/pslg_data.bin[15][7] minigame/pslg/bad/pslg_data.bin[15][8] minigame/pslg/bad/pslg_data.bin[15][9] minigame/pslg/bad/pslg_data.bin[15][24] minigame/pslg/bad/pslg_data.bin[15][25] minigame/pslg/bad/pslg_data.bin[15][26] minigame/pslg/bad/pslg_data.bin[15][27] minigame/pslg/bad/pslg_data.bin[15][28]	384	448	raising	no Japanese: character sprites
 0148	minigame/pslg/bad/pslg_data.bin[16][0][1]	128	128	raising	
 0149	minigame/pslg/bad/pslg_data.bin[16][1][1]	128	128	raising	
 0150	minigame/pslg/bad/pslg_data.bin[16][2][1]	128	128	raising	
@@ -160,7 +160,7 @@ number	files	width	height	group	keep
 0159	minigame/pslg/bad/pslg_data.bin[18]	384	192	raising	
 0160	minigame/pslg/bad/pslg_data.bin[19]	256	192	raising	
 0161	minigame/pslg/bad/pslg_data.bin[1]	256	128	raising	
-0162	minigame/pslg/bad/pslg_data.bin[2]	128	64	raising	
+0162	minigame/pslg/bad/pslg_data.bin[2]	128	64	raising	blank picture
 0163	minigame/pslg/bad/pslg_data.bin[3]	256	192	raising	
 0164	minigame/pslg/bad/pslg_data.bin[4]	256	256	raising	
 0165	minigame/pslg/bad/pslg_data.bin[5]	256	384	raising	
@@ -172,45 +172,45 @@ number	files	width	height	group	keep
 0171	minigame/pslg/bad/pslg_title01.bin[1]	640	448	raising	
 0172	minigame/pslg/bad/pslg_title02.bin[1]	640	448	raising	
 0173	minigame/pslg/good/pslg_data0.bin[0] minigame/pslg/good/pslg_data1.bin[0] minigame/pslg/good/pslg_data2.bin[0]	256	256	raising	
-0174	minigame/pslg/good/pslg_data0.bin[10] minigame/pslg/good/pslg_data1.bin[10] minigame/pslg/good/pslg_data2.bin[10]	512	448	raising	
-0175	minigame/pslg/good/pslg_data0.bin[11] minigame/pslg/good/pslg_data1.bin[11] minigame/pslg/good/pslg_data2.bin[11]	256	256	raising	
-0176	minigame/pslg/good/pslg_data0.bin[12] minigame/pslg/good/pslg_data1.bin[12] minigame/pslg/good/pslg_data2.bin[12]	384	192	raising	
+0174	minigame/pslg/good/pslg_data0.bin[10] minigame/pslg/good/pslg_data1.bin[10] minigame/pslg/good/pslg_data2.bin[10]	512	448	raising	no text (flower decorations)
+0175	minigame/pslg/good/pslg_data0.bin[11] minigame/pslg/good/pslg_data1.bin[11] minigame/pslg/good/pslg_data2.bin[11]	256	256	raising	no text (frame art)
+0176	minigame/pslg/good/pslg_data0.bin[12] minigame/pslg/good/pslg_data1.bin[12] minigame/pslg/good/pslg_data2.bin[12]	384	192	raising	no text (flower decoration)
 0177	minigame/pslg/good/pslg_data0.bin[13] minigame/pslg/good/pslg_data1.bin[13] minigame/pslg/good/pslg_data2.bin[13]	256	320	raising	
-0178	minigame/pslg/good/pslg_data0.bin[14][1] minigame/pslg/good/pslg_data1.bin[14][1] minigame/pslg/good/pslg_data2.bin[14][1]	640	448	raising	
+0178	minigame/pslg/good/pslg_data0.bin[14][1] minigame/pslg/good/pslg_data1.bin[14][1] minigame/pslg/good/pslg_data2.bin[14][1]	640	448	raising	map labels already English
 0179	minigame/pslg/good/pslg_data0.bin[14][2]	640	448	raising	
-0180	minigame/pslg/good/pslg_data0.bin[15][0] minigame/pslg/good/pslg_data1.bin[15][0] minigame/pslg/good/pslg_data2.bin[15][0]	384	448	raising	
-0181	minigame/pslg/good/pslg_data0.bin[15][10] minigame/pslg/good/pslg_data1.bin[15][10] minigame/pslg/good/pslg_data2.bin[15][10]	256	448	raising	
-0182	minigame/pslg/good/pslg_data0.bin[15][11] minigame/pslg/good/pslg_data0.bin[15][30] minigame/pslg/good/pslg_data1.bin[15][11] minigame/pslg/good/pslg_data1.bin[15][30] minigame/pslg/good/pslg_data2.bin[15][11] minigame/pslg/good/pslg_data2.bin[15][30]	256	448	raising	
-0183	minigame/pslg/good/pslg_data0.bin[15][12] minigame/pslg/good/pslg_data0.bin[15][31] minigame/pslg/good/pslg_data1.bin[15][12] minigame/pslg/good/pslg_data1.bin[15][31] minigame/pslg/good/pslg_data2.bin[15][12] minigame/pslg/good/pslg_data2.bin[15][31]	256	448	raising	
-0184	minigame/pslg/good/pslg_data0.bin[15][13] minigame/pslg/good/pslg_data0.bin[15][32] minigame/pslg/good/pslg_data1.bin[15][13] minigame/pslg/good/pslg_data1.bin[15][32] minigame/pslg/good/pslg_data2.bin[15][13] minigame/pslg/good/pslg_data2.bin[15][32]	256	448	raising	
-0185	minigame/pslg/good/pslg_data0.bin[15][14] minigame/pslg/good/pslg_data0.bin[15][33] minigame/pslg/good/pslg_data1.bin[15][14] minigame/pslg/good/pslg_data1.bin[15][33] minigame/pslg/good/pslg_data2.bin[15][14] minigame/pslg/good/pslg_data2.bin[15][33]	256	448	raising	
-0186	minigame/pslg/good/pslg_data0.bin[15][15] minigame/pslg/good/pslg_data1.bin[15][15] minigame/pslg/good/pslg_data2.bin[15][15]	256	448	raising	
-0187	minigame/pslg/good/pslg_data0.bin[15][16] minigame/pslg/good/pslg_data1.bin[15][16] minigame/pslg/good/pslg_data2.bin[15][16]	384	448	raising	
-0188	minigame/pslg/good/pslg_data0.bin[15][17] minigame/pslg/good/pslg_data1.bin[15][17] minigame/pslg/good/pslg_data2.bin[15][17]	384	448	raising	
-0189	minigame/pslg/good/pslg_data0.bin[15][18] minigame/pslg/good/pslg_data1.bin[15][18] minigame/pslg/good/pslg_data2.bin[15][18]	384	448	raising	
-0190	minigame/pslg/good/pslg_data0.bin[15][19] minigame/pslg/good/pslg_data1.bin[15][19] minigame/pslg/good/pslg_data2.bin[15][19]	384	448	raising	
-0191	minigame/pslg/good/pslg_data0.bin[15][1] minigame/pslg/good/pslg_data0.bin[15][20] minigame/pslg/good/pslg_data1.bin[15][1] minigame/pslg/good/pslg_data1.bin[15][20] minigame/pslg/good/pslg_data2.bin[15][1] minigame/pslg/good/pslg_data2.bin[15][20]	384	448	raising	
-0192	minigame/pslg/good/pslg_data0.bin[15][24] minigame/pslg/good/pslg_data1.bin[15][24] minigame/pslg/good/pslg_data2.bin[15][24]	384	448	raising	
-0193	minigame/pslg/good/pslg_data0.bin[15][29] minigame/pslg/good/pslg_data1.bin[15][29] minigame/pslg/good/pslg_data2.bin[15][29]	256	448	raising	
-0194	minigame/pslg/good/pslg_data0.bin[15][2] minigame/pslg/good/pslg_data0.bin[15][21] minigame/pslg/good/pslg_data1.bin[15][2] minigame/pslg/good/pslg_data1.bin[15][21] minigame/pslg/good/pslg_data2.bin[15][2] minigame/pslg/good/pslg_data2.bin[15][21]	384	448	raising	
-0195	minigame/pslg/good/pslg_data0.bin[15][3] minigame/pslg/good/pslg_data0.bin[15][22] minigame/pslg/good/pslg_data1.bin[15][3] minigame/pslg/good/pslg_data1.bin[15][22] minigame/pslg/good/pslg_data2.bin[15][3] minigame/pslg/good/pslg_data2.bin[15][22]	384	448	raising	
-0196	minigame/pslg/good/pslg_data0.bin[15][4] minigame/pslg/good/pslg_data0.bin[15][23] minigame/pslg/good/pslg_data1.bin[15][4] minigame/pslg/good/pslg_data1.bin[15][23] minigame/pslg/good/pslg_data2.bin[15][4] minigame/pslg/good/pslg_data2.bin[15][23]	384	448	raising	
-0197	minigame/pslg/good/pslg_data0.bin[15][5] minigame/pslg/good/pslg_data1.bin[15][5] minigame/pslg/good/pslg_data2.bin[15][5]	384	448	raising	
-0198	minigame/pslg/good/pslg_data0.bin[15][6] minigame/pslg/good/pslg_data0.bin[15][25] minigame/pslg/good/pslg_data1.bin[15][6] minigame/pslg/good/pslg_data1.bin[15][25] minigame/pslg/good/pslg_data2.bin[15][6] minigame/pslg/good/pslg_data2.bin[15][25]	384	448	raising	
-0199	minigame/pslg/good/pslg_data0.bin[15][7] minigame/pslg/good/pslg_data0.bin[15][26] minigame/pslg/good/pslg_data1.bin[15][7] minigame/pslg/good/pslg_data1.bin[15][26] minigame/pslg/good/pslg_data2.bin[15][7] minigame/pslg/good/pslg_data2.bin[15][26]	384	448	raising	
-0200	minigame/pslg/good/pslg_data0.bin[15][8] minigame/pslg/good/pslg_data0.bin[15][27] minigame/pslg/good/pslg_data1.bin[15][8] minigame/pslg/good/pslg_data1.bin[15][27] minigame/pslg/good/pslg_data2.bin[15][8] minigame/pslg/good/pslg_data2.bin[15][27]	384	448	raising	
-0201	minigame/pslg/good/pslg_data0.bin[15][9] minigame/pslg/good/pslg_data0.bin[15][28] minigame/pslg/good/pslg_data1.bin[15][9] minigame/pslg/good/pslg_data1.bin[15][28] minigame/pslg/good/pslg_data2.bin[15][9] minigame/pslg/good/pslg_data2.bin[15][28]	384	448	raising	
-0202	minigame/pslg/good/pslg_data0.bin[16][0][1] minigame/pslg/good/pslg_data1.bin[16][0][1] minigame/pslg/good/pslg_data2.bin[16][0][1]	256	704	raising	
-0203	minigame/pslg/good/pslg_data0.bin[16][1][1] minigame/pslg/good/pslg_data1.bin[16][1][1] minigame/pslg/good/pslg_data2.bin[16][1][1]	256	704	raising	
-0204	minigame/pslg/good/pslg_data0.bin[16][2][1] minigame/pslg/good/pslg_data1.bin[16][2][1] minigame/pslg/good/pslg_data2.bin[16][2][1]	256	704	raising	
-0205	minigame/pslg/good/pslg_data0.bin[16][3][1] minigame/pslg/good/pslg_data1.bin[16][3][1] minigame/pslg/good/pslg_data2.bin[16][3][1]	256	576	raising	
-0206	minigame/pslg/good/pslg_data0.bin[16][4][1] minigame/pslg/good/pslg_data1.bin[16][4][1] minigame/pslg/good/pslg_data2.bin[16][4][1]	256	512	raising	
-0207	minigame/pslg/good/pslg_data0.bin[16][5][1] minigame/pslg/good/pslg_data1.bin[16][5][1] minigame/pslg/good/pslg_data2.bin[16][5][1]	256	768	raising	
-0208	minigame/pslg/good/pslg_data0.bin[16][6][1] minigame/pslg/good/pslg_data1.bin[16][6][1] minigame/pslg/good/pslg_data2.bin[16][6][1]	256	704	raising	
-0209	minigame/pslg/good/pslg_data0.bin[16][7][1] minigame/pslg/good/pslg_data1.bin[16][7][1] minigame/pslg/good/pslg_data2.bin[16][7][1]	256	576	raising	
-0210	minigame/pslg/good/pslg_data0.bin[16][8][1] minigame/pslg/good/pslg_data1.bin[16][8][1] minigame/pslg/good/pslg_data2.bin[16][8][1]	256	768	raising	
-0211	minigame/pslg/good/pslg_data0.bin[16][9][1] minigame/pslg/good/pslg_data1.bin[16][9][1] minigame/pslg/good/pslg_data2.bin[16][9][1]	256	704	raising	
-0212	minigame/pslg/good/pslg_data0.bin[17] minigame/pslg/good/pslg_data1.bin[17] minigame/pslg/good/pslg_data2.bin[17]	384	128	raising	
+0180	minigame/pslg/good/pslg_data0.bin[15][0] minigame/pslg/good/pslg_data1.bin[15][0] minigame/pslg/good/pslg_data2.bin[15][0]	384	448	raising	no text (character art)
+0181	minigame/pslg/good/pslg_data0.bin[15][10] minigame/pslg/good/pslg_data1.bin[15][10] minigame/pslg/good/pslg_data2.bin[15][10]	256	448	raising	no text (character art)
+0182	minigame/pslg/good/pslg_data0.bin[15][11] minigame/pslg/good/pslg_data0.bin[15][30] minigame/pslg/good/pslg_data1.bin[15][11] minigame/pslg/good/pslg_data1.bin[15][30] minigame/pslg/good/pslg_data2.bin[15][11] minigame/pslg/good/pslg_data2.bin[15][30]	256	448	raising	no text (character art)
+0183	minigame/pslg/good/pslg_data0.bin[15][12] minigame/pslg/good/pslg_data0.bin[15][31] minigame/pslg/good/pslg_data1.bin[15][12] minigame/pslg/good/pslg_data1.bin[15][31] minigame/pslg/good/pslg_data2.bin[15][12] minigame/pslg/good/pslg_data2.bin[15][31]	256	448	raising	no text (character art)
+0184	minigame/pslg/good/pslg_data0.bin[15][13] minigame/pslg/good/pslg_data0.bin[15][32] minigame/pslg/good/pslg_data1.bin[15][13] minigame/pslg/good/pslg_data1.bin[15][32] minigame/pslg/good/pslg_data2.bin[15][13] minigame/pslg/good/pslg_data2.bin[15][32]	256	448	raising	no text (character art)
+0185	minigame/pslg/good/pslg_data0.bin[15][14] minigame/pslg/good/pslg_data0.bin[15][33] minigame/pslg/good/pslg_data1.bin[15][14] minigame/pslg/good/pslg_data1.bin[15][33] minigame/pslg/good/pslg_data2.bin[15][14] minigame/pslg/good/pslg_data2.bin[15][33]	256	448	raising	no text (character art)
+0186	minigame/pslg/good/pslg_data0.bin[15][15] minigame/pslg/good/pslg_data1.bin[15][15] minigame/pslg/good/pslg_data2.bin[15][15]	256	448	raising	no text (character art)
+0187	minigame/pslg/good/pslg_data0.bin[15][16] minigame/pslg/good/pslg_data1.bin[15][16] minigame/pslg/good/pslg_data2.bin[15][16]	384	448	raising	no text (character art)
+0188	minigame/pslg/good/pslg_data0.bin[15][17] minigame/pslg/good/pslg_data1.bin[15][17] minigame/pslg/good/pslg_data2.bin[15][17]	384	448	raising	no text (character art)
+0189	minigame/pslg/good/pslg_data0.bin[15][18] minigame/pslg/good/pslg_data1.bin[15][18] minigame/pslg/good/pslg_data2.bin[15][18]	384	448	raising	no text (character art)
+0190	minigame/pslg/good/pslg_data0.bin[15][19] minigame/pslg/good/pslg_data1.bin[15][19] minigame/pslg/good/pslg_data2.bin[15][19]	384	448	raising	no text (character art)
+0191	minigame/pslg/good/pslg_data0.bin[15][1] minigame/pslg/good/pslg_data0.bin[15][20] minigame/pslg/good/pslg_data1.bin[15][1] minigame/pslg/good/pslg_data1.bin[15][20] minigame/pslg/good/pslg_data2.bin[15][1] minigame/pslg/good/pslg_data2.bin[15][20]	384	448	raising	no text (character art)
+0192	minigame/pslg/good/pslg_data0.bin[15][24] minigame/pslg/good/pslg_data1.bin[15][24] minigame/pslg/good/pslg_data2.bin[15][24]	384	448	raising	no text (character art)
+0193	minigame/pslg/good/pslg_data0.bin[15][29] minigame/pslg/good/pslg_data1.bin[15][29] minigame/pslg/good/pslg_data2.bin[15][29]	256	448	raising	no text (character art)
+0194	minigame/pslg/good/pslg_data0.bin[15][2] minigame/pslg/good/pslg_data0.bin[15][21] minigame/pslg/good/pslg_data1.bin[15][2] minigame/pslg/good/pslg_data1.bin[15][21] minigame/pslg/good/pslg_data2.bin[15][2] minigame/pslg/good/pslg_data2.bin[15][21]	384	448	raising	no text (character art)
+0195	minigame/pslg/good/pslg_data0.bin[15][3] minigame/pslg/good/pslg_data0.bin[15][22] minigame/pslg/good/pslg_data1.bin[15][3] minigame/pslg/good/pslg_data1.bin[15][22] minigame/pslg/good/pslg_data2.bin[15][3] minigame/pslg/good/pslg_data2.bin[15][22]	384	448	raising	no text (character art)
+0196	minigame/pslg/good/pslg_data0.bin[15][4] minigame/pslg/good/pslg_data0.bin[15][23] minigame/pslg/good/pslg_data1.bin[15][4] minigame/pslg/good/pslg_data1.bin[15][23] minigame/pslg/good/pslg_data2.bin[15][4] minigame/pslg/good/pslg_data2.bin[15][23]	384	448	raising	no text (character art)
+0197	minigame/pslg/good/pslg_data0.bin[15][5] minigame/pslg/good/pslg_data1.bin[15][5] minigame/pslg/good/pslg_data2.bin[15][5]	384	448	raising	no text (character art)
+0198	minigame/pslg/good/pslg_data0.bin[15][6] minigame/pslg/good/pslg_data0.bin[15][25] minigame/pslg/good/pslg_data1.bin[15][6] minigame/pslg/good/pslg_data1.bin[15][25] minigame/pslg/good/pslg_data2.bin[15][6] minigame/pslg/good/pslg_data2.bin[15][25]	384	448	raising	no text (character art)
+0199	minigame/pslg/good/pslg_data0.bin[15][7] minigame/pslg/good/pslg_data0.bin[15][26] minigame/pslg/good/pslg_data1.bin[15][7] minigame/pslg/good/pslg_data1.bin[15][26] minigame/pslg/good/pslg_data2.bin[15][7] minigame/pslg/good/pslg_data2.bin[15][26]	384	448	raising	no text (character art)
+0200	minigame/pslg/good/pslg_data0.bin[15][8] minigame/pslg/good/pslg_data0.bin[15][27] minigame/pslg/good/pslg_data1.bin[15][8] minigame/pslg/good/pslg_data1.bin[15][27] minigame/pslg/good/pslg_data2.bin[15][8] minigame/pslg/good/pslg_data2.bin[15][27]	384	448	raising	no text (character art)
+0201	minigame/pslg/good/pslg_data0.bin[15][9] minigame/pslg/good/pslg_data0.bin[15][28] minigame/pslg/good/pslg_data1.bin[15][9] minigame/pslg/good/pslg_data1.bin[15][28] minigame/pslg/good/pslg_data2.bin[15][9] minigame/pslg/good/pslg_data2.bin[15][28]	384	448	raising	no text (character art)
+0202	minigame/pslg/good/pslg_data0.bin[16][0][1] minigame/pslg/good/pslg_data1.bin[16][0][1] minigame/pslg/good/pslg_data2.bin[16][0][1]	256	704	raising	no text (character art)
+0203	minigame/pslg/good/pslg_data0.bin[16][1][1] minigame/pslg/good/pslg_data1.bin[16][1][1] minigame/pslg/good/pslg_data2.bin[16][1][1]	256	704	raising	no text (character art)
+0204	minigame/pslg/good/pslg_data0.bin[16][2][1] minigame/pslg/good/pslg_data1.bin[16][2][1] minigame/pslg/good/pslg_data2.bin[16][2][1]	256	704	raising	no text (character art)
+0205	minigame/pslg/good/pslg_data0.bin[16][3][1] minigame/pslg/good/pslg_data1.bin[16][3][1] minigame/pslg/good/pslg_data2.bin[16][3][1]	256	576	raising	no text (character art)
+0206	minigame/pslg/good/pslg_data0.bin[16][4][1] minigame/pslg/good/pslg_data1.bin[16][4][1] minigame/pslg/good/pslg_data2.bin[16][4][1]	256	512	raising	no text (character art)
+0207	minigame/pslg/good/pslg_data0.bin[16][5][1] minigame/pslg/good/pslg_data1.bin[16][5][1] minigame/pslg/good/pslg_data2.bin[16][5][1]	256	768	raising	no text (character art)
+0208	minigame/pslg/good/pslg_data0.bin[16][6][1] minigame/pslg/good/pslg_data1.bin[16][6][1] minigame/pslg/good/pslg_data2.bin[16][6][1]	256	704	raising	no text (character art)
+0209	minigame/pslg/good/pslg_data0.bin[16][7][1] minigame/pslg/good/pslg_data1.bin[16][7][1] minigame/pslg/good/pslg_data2.bin[16][7][1]	256	576	raising	no text (character art)
+0210	minigame/pslg/good/pslg_data0.bin[16][8][1] minigame/pslg/good/pslg_data1.bin[16][8][1] minigame/pslg/good/pslg_data2.bin[16][8][1]	256	768	raising	no text (character art)
+0211	minigame/pslg/good/pslg_data0.bin[16][9][1] minigame/pslg/good/pslg_data1.bin[16][9][1] minigame/pslg/good/pslg_data2.bin[16][9][1]	256	704	raising	no text (character art)
+0212	minigame/pslg/good/pslg_data0.bin[17] minigame/pslg/good/pslg_data1.bin[17] minigame/pslg/good/pslg_data2.bin[17]	384	128	raising	already English (Good / miss)
 0213	minigame/pslg/good/pslg_data0.bin[18] minigame/pslg/good/pslg_data1.bin[18] minigame/pslg/good/pslg_data2.bin[18]	384	192	raising	
 0214	minigame/pslg/good/pslg_data0.bin[19] minigame/pslg/good/pslg_data1.bin[19] minigame/pslg/good/pslg_data2.bin[19]	256	256	raising	
 0215	minigame/pslg/good/pslg_data0.bin[1] minigame/pslg/good/pslg_data1.bin[1] minigame/pslg/good/pslg_data2.bin[1]	256	256	raising	

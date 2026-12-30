@@ -3,7 +3,7 @@ from functools import lru_cache
 from pathlib import Path
 import struct
 
-from PIL import ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 FONT = Path(__file__).resolve().parents[1] / "fonts/LiberationMono-Bold.ttf"
 CONTROL = {"{br}": 0x8001, "{target}": 0x8008}
@@ -25,10 +25,53 @@ def tokens(text):
             i += len(pair)
 
 
+def narrow(size):
+    return ImageFont.truetype(str(FONT.with_name("BarlowCondensed-Bold.ttf")), size)
+
+
+@lru_cache(None)
+def strip_width(text):
+    """Pixels a line needs in the condensed font, squeezed as far as it stays readable."""
+    return .8 * narrow(17).getlength(text) + 1
+
+
+@lru_cache(None)
+def strip(text, cells, w, h, binary):
+    """A whole line in the condensed font, cut later into cells: rows of 4-bit coverage."""
+    natural, room = narrow(17).getlength(text), cells*w - 1
+    big = Image.new("L", (round(natural*4), h*4))
+    base = ImageFont.truetype(str(FONT), 16).getmetrics()[0] + (h-18)//2  # the baseline of the two-letter tiles
+    ImageDraw.Draw(big).text((0, base*4), text, 255, narrow(68), anchor="ls")
+    line = big.resize((min(room, round(natural)), h), Image.BOX)
+    full = Image.new("L", (cells*w, h))
+    full.paste(line)
+    level = (lambda v: 15*(v >= 110)) if binary else (lambda v: min(15, round(v/16)))
+    data = [level(v) for v in full.tobytes()]
+    return [data[y*cells*w:(y+1)*cells*w] for y in range(h)]
+
+
 class Atlas:
     def __init__(self):
         self.codes = {"  ": 0, **CONTROL}
         self.next = 88  # Do not overwrite code-built punctuation or numbers.
+
+    def encode_strip(self, text, w, most, limit=2576):
+        """Lines too long for two-letter tiles: one tile per slice of the line drawn in the condensed font,
+        squeezed only when its natural width needs more than `most` cells."""
+        out = bytearray()
+        for n, line in enumerate(text.split("{br}")):
+            if n:
+                out.extend(struct.pack("<H", CONTROL["{br}"]))
+            cells = min(most, -int(-(narrow(17).getlength(line) + 1)//w))
+            for i in range(cells):
+                key = line, cells, i
+                if key not in self.codes:
+                    self.codes[key] = self.next
+                    self.next += 1
+                if self.codes[key] >= limit:
+                    raise ValueError(f"{line!r} at {self.codes[key]} outside {limit}-glyph atlas")
+                out.extend(struct.pack("<H", self.codes[key]))
+        return bytes(out) + b"\x00\x80"
 
     def encode(self, text, limit=2576):
         out = bytearray()
@@ -57,9 +100,13 @@ class Atlas:
             if code == 0 or not 0 <= cell < cols*(height//h):
                 continue
             x, y = cell % cols*w, cell // cols*h
-            halves = [raster(c, w//2, h, binary) for c in pair]
+            if isinstance(pair, tuple):
+                line, cells, i = pair
+                art = [r[i*w:(i+1)*w] for r in strip(line, cells, w, h, binary)]
+            else:
+                art = [a + b for a, b in zip(*(raster(c, w//2, h, binary) for c in pair))]
             for row in range(h):
-                pixels = halves[0][row] + halves[1][row]
+                pixels = art[row]
                 pos = 64 + 256*(row+y) + x//2
                 out[pos:pos+w//2] = bytes(a | b << 4 for a,b in zip(pixels[::2], pixels[1::2]))
         return bytes(out)

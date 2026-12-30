@@ -1,0 +1,86 @@
+{
+ "styles": {
+  "mood-white": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [227, 227, 227]},
+  "mood-usual-yellow": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [255, 228, 0]},
+  "mood-relaxed-green": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [145, 243, 180]},
+  "mood-melancholy-purple": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [203, 184, 255]},
+  "mood-indignant-red": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [230, 85, 100]},
+  "mood-heart-green": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [175, 228, 70]},
+  "mood-control-orange": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [255, 135, 0]},
+  "mood-lovey-pink": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [255, 170, 160]},
+  "mood-flustered-blue": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [155, 172, 250]},
+  "mood-edge": {"font": "BarlowCondensed-Bold.ttf", "align": "left", "valign": "top", "narrow": 0.5, "color": [59, 61, 73], "outline": [59, 61, 73, 4]},
+  "mood-arc": {"font": "BarlowCondensed-Bold.ttf", "align": "center", "valign": "middle", "narrow": 0.7, "color": [227, 227, 227], "outline": [59, 61, 73, 7]}
+ },
+ "pictures": {
+  "0030": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [152, 7, 60, 27], "text": "Usual", "size": 27, "style": "mood-edge"},
+   {"box": [153, 33, 86, 29], "text": "Routine", "size": 29, "style": "mood-edge"},
+   {"box": [156, 11, 52, 19], "text": "Usual", "size": 27, "style": "mood-white"},
+   {"box": [157, 37, 78, 21], "text": "Routine", "size": 29, "style": "mood-usual-yellow"}
+  ],
+  "0032": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [142, 10, 26, 36], "text": "R", "size": 40, "style": "mood-edge"},
+   {"box": [162, 18, 50, 28], "text": "elax", "size": 28, "style": "mood-edge"},
+   {"box": [204, 17, 34, 29], "text": "ed", "size": 30, "style": "mood-edge"},
+   {"box": [146, 14, 18, 28], "text": "R", "size": 40, "style": "mood-relaxed-green"},
+   {"box": [166, 22, 42, 20], "text": "elax", "size": 28, "style": "mood-white"},
+   {"box": [208, 21, 26, 21], "text": "ed", "size": 30, "style": "mood-relaxed-green"}
+  ],
+  "0033": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [141, 17, 54, 29], "text": "Melan", "size": 31, "style": "mood-edge"},
+   {"box": [188, 17, 52, 36], "text": "choly", "size": 31, "style": "mood-edge"},
+   {"box": [145, 21, 46, 21], "text": "Melan", "size": 31, "style": "mood-white"},
+   {"box": [192, 21, 44, 28], "text": "choly", "size": 31, "style": "mood-melancholy-purple"}
+  ],
+  "0034": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [141, 11, 60, 43], "text": "Indig", "size": 37, "style": "mood-edge"},
+   {"box": [193, 18, 46, 28], "text": "nant", "size": 30, "style": "mood-edge"},
+   {"box": [145, 15, 52, 35], "text": "Indig", "size": 37, "style": "mood-indignant-red"},
+   {"box": [197, 22, 38, 20], "text": "nant", "size": 30, "style": "mood-white"}
+  ],
+  "0035": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [146, 6, 64, 28], "text": "Heart", "size": 29, "style": "mood-edge"},
+   {"box": [141, 39, 66, 23], "text": "warm", "size": 29, "style": "mood-edge"},
+   {"box": [200, 33, 39, 35], "text": "ing", "size": 29, "style": "mood-edge"},
+   {"box": [150, 10, 56, 20], "text": "Heart", "size": 29, "style": "mood-white"},
+   {"box": [145, 43, 58, 15], "text": "warm", "size": 29, "style": "mood-heart-green"},
+   {"box": [204, 37, 31, 27], "text": "ing", "size": 29, "style": "mood-white"}
+  ],
+  "0036": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [144, 4, 74, 31], "text": "Out of", "size": 32, "style": "mood-edge"},
+   {"box": [156, 35, 80, 28], "text": "Control", "size": 28, "style": "mood-edge"},
+   {"box": [148, 8, 66, 23], "text": "Out of", "size": 32, "style": "mood-control-orange"},
+   {"box": [160, 39, 72, 20], "text": "Control", "size": 28, "style": "mood-white"}
+  ],
+  "0037": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [140, 6, 76, 34], "text": "Lovey-", "size": 28, "style": "mood-edge"},
+   {"box": [162, 33, 21, 29], "text": "D", "size": 31, "style": "mood-edge"},
+   {"box": [178, 39, 56, 29], "text": "ovey", "size": 28, "style": "mood-edge"},
+   {"box": [144, 10, 68, 26], "text": "Lovey-", "size": 28, "style": "mood-white"},
+   {"box": [166, 37, 13, 21], "text": "D", "size": 31, "style": "mood-lovey-pink"},
+   {"box": [182, 43, 48, 21], "text": "ovey", "size": 28, "style": "mood-white"}
+  ],
+  "0038": [
+   {"clear": [140, 2, 100, 66]},
+   {"box": [141, 12, 51, 34], "text": "Flus", "size": 37, "style": "mood-edge"},
+   {"box": [184, 17, 55, 29], "text": "tered", "size": 31, "style": "mood-edge"},
+   {"box": [145, 16, 43, 26], "text": "Flus", "size": 37, "style": "mood-flustered-blue"},
+   {"box": [188, 21, 47, 21], "text": "tered", "size": 31, "style": "mood-white"}
+  ],
+  "0031": [
+   {"inpaint": [10, 18, 58, 44], "ink": [[227, 227, 227], [160, 160, 168]], "near": 60, "grow": 1},
+   {"box": [9, 10, 60, 60], "text": "Working", "size": 19, "style": "mood-arc", "rotate": 28},
+   {"inpaint": [12, 84, 56, 40], "ink": [[227, 227, 227], [160, 160, 168]], "near": 60, "grow": 1},
+   {"box": [10, 68, 62, 60], "text": "Distracted", "size": 19, "style": "mood-arc", "rotate": 22},
+   {"fill": [30, 108, 24, 10], "color": [59, 61, 73], "round": true}
+  ]
+ }
+}

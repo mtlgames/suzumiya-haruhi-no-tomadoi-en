@@ -10,6 +10,7 @@ import json
 import sys
 
 import build
+import gfx
 import insert
 import latin
 import layout
@@ -50,9 +51,12 @@ def plan(probe=False, partial=False):
             if not marker.in_scope(r):
                 continue
             key = layout.group(r)
+            if key == "save_title":
+                title = layout.wrap(r, r["en"])  # the ELF patch holds it
+                continue
             if probe:
                 counts[key] += 1
-                if key in ("save_title", "clock", "slot") or not layout.is_vwf(r):
+                if key in ("clock", "slot") or not layout.is_vwf(r):
                     en = marker.marker(r, key, counts[key])
                     jobs.append((capacity(r, key), r, key, en))
                     continue
@@ -64,7 +68,7 @@ def plan(probe=False, partial=False):
                     continue
             if bad := layout.problems(r, en):
                 raise ValueError(f"{r['id']}: {bad}")
-            jobs.append((capacity(r, key), r, key, layout.text(r, en)))
+            jobs.append((capacity(r, key), r, key + "/strip" if layout.strip(r, en) else key, layout.text(r, en)))
     if missing and not partial:
         sys.exit(f"{missing} entries have no English (--partial builds anyway)")
     insert.SRPG_CAPACITY = 0x20000  # one tile per letter: the scripts outgrow the marker build's 0xc000
@@ -72,12 +76,13 @@ def plan(probe=False, partial=False):
     atlas.next = vwf.BASE + vwf.COUNT
     encoded = {}
     for room, r, key, value in sorted(jobs, key=lambda j: j[0]):
-        if key == "save_title":
-            encoded[r["id"]] = "".join(chr(ord(c)+0xfee0) if c != " " else "\u3000" for c in value).encode("cp932")+b"\0"
-        elif key in layout.VWF:
+        if key in layout.VWF:
             encoded[r["id"]] = vwf.encode(value)
+        elif key.endswith("/strip"):
+            encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room)
         else:
             encoded[r["id"]] = atlas.encode(value, room)
+    places = [encoded.pop(k) for k in sorted(r["id"] for _, r, key, _ in jobs if key.startswith("place"))]
     print(f"{len(encoded)} entries, {atlas.next - vwf.BASE - vwf.COUNT} pair tiles", flush=True)
 
     def edit(path, data):
@@ -89,8 +94,8 @@ def plan(probe=False, partial=False):
         elif path == "minigame/rpg/bad.bin":
             data = insert.rewrite(data, {(4, 0): vwf.render(insert.leaf(data, (4, 0)))})
         elif path == insert.extract.ELF:
-            data = vwf.patch(data)
-        return data
+            data = vwf.patch(data, title, places)
+        return data if probe else gfx.patch(path, data)
     return edit
 
 

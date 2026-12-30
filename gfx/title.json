@@ -1,0 +1,117 @@
+{
+  "styles": {
+    "logo_vertical": {"size": 80, "color": [230, 0, 19], "outline": [243, 243, 243, 2], "rotate": -90, "narrow": 0.6},
+    "title_button_lit": {"size": 23, "color": [26, 11, 13], "outline": [227, 227, 227, 2]},
+    "title_button_idle": {"size": 23, "color": [126, 126, 126]},
+    "title_copyright": {"size": 21, "color": [0, 0, 8], "outline": [243, 243, 243, 2], "align": "left", "narrow": 0.6},
+    "bumper_heading": {"font": "PT_Serif-Web-Bold.ttf", "size": 15, "color": [38, 32, 30], "align": "left"},
+    "bumper_body": {"font": "PT_Serif-Web-Bold.ttf", "size": 19, "color": [38, 32, 30], "align": "left", "valign": "top", "leading": 27}
+  },
+  "pictures": {
+    "0001": [
+      {"fill": [40, 12, 130, 28], "color": [237, 230, 189]},
+      {"fill": [220, 20, 230, 420], "color": [237, 230, 189]},
+      {"text": "The Perplexity of Haruhi Suzumiya", "box": [46, 14, 320, 24], "style": "bumper_heading"},
+      {"text": "The time settings and character profiles that\nappear in this work are all fiction.", "box": [178, 74, 432, 56], "style": "bumper_body"},
+      {"text": "It's all made up. If any numbers catch your eye,\nthat's pure coincidence. You're imagining it.", "box": [178, 137, 432, 56], "style": "bumper_body"},
+      {"text": "Huh? I have to write it again?", "box": [178, 200, 432, 28], "style": "bumper_body"},
+      {"text": "The time settings and character profiles that\nappear in this work are.......", "box": [178, 236, 432, 56], "style": "bumper_body"},
+      {"text": "Hey, Kyon. Why do I have to write stuff\nlike this? Isn't it obvious?", "box": [178, 299, 432, 56], "style": "bumper_body"}
+    ],
+    "0002": [
+      {"clear": [2, 2, 458, 26]},
+      {"text": "© 2006 Nagaru Tanigawa, Noizi Ito / SOS Brigade   © BANPRESTO 2008", "box": [4, 2, 455, 26], "style": "title_copyright"},
+
+      {"stretch": [370, 272, 228, 32], "column": 364},
+      {"text": "New Game", "box": [334, 273, 300, 30], "style": "title_button_lit"},
+      {"stretch": [342, 380, 228, 32], "column": 336},
+      {"text": "New Game", "box": [306, 381, 300, 30], "style": "title_button_idle"},
+      {"stretch": [674, 272, 228, 32], "column": 668},
+      {"text": "Continue", "box": [638, 273, 300, 30], "style": "title_button_idle"},
+      {"stretch": [38, 302, 228, 32], "column": 32},
+      {"text": "Continue", "box": [2, 303, 300, 30], "style": "title_button_lit"},
+      {"stretch": [342, 308, 228, 32], "column": 336},
+      {"text": "Load", "box": [306, 309, 300, 30], "style": "title_button_idle"},
+      {"stretch": [646, 308, 228, 32], "column": 640},
+      {"text": "Load", "box": [610, 309, 300, 30], "style": "title_button_lit"},
+      {"stretch": [38, 338, 228, 32], "column": 32},
+      {"text": "Gallery", "box": [2, 339, 300, 30], "style": "title_button_idle"},
+      {"stretch": [342, 344, 228, 32], "column": 336},
+      {"text": "Gallery", "box": [306, 345, 300, 30], "style": "title_button_lit"},
+      {"stretch": [646, 344, 228, 32], "column": 640},
+      {"text": "Options", "box": [610, 345, 300, 30], "style": "title_button_idle"},
+      {"stretch": [38, 374, 228, 32], "column": 32},
+      {"text": "Options", "box": [2, 375, 300, 30], "style": "title_button_lit"}
+    ],
+    "0003": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ],
+    "0004": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ],
+    "0005": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ],
+    "0006": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ],
+    "0007": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ],
+    "0008": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ],
+    "0009": [
+      {"fill": [478, 36, 112, 380], "color": [35, 12, 15]},
+      {"fill": [494, 20, 80, 412], "color": [35, 12, 15]},
+      {"fill": [478, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [478, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 20, 32, 32], "color": [35, 12, 15], "round": true},
+      {"fill": [558, 400, 32, 32], "color": [35, 12, 15], "round": true},
+      {"text": "The Perplexity of", "box": [534, 29, 55, 394], "style": "logo_vertical", "spacing": 3},
+      {"text": "Haruhi Suzumiya", "box": [479, 29, 55, 394], "style": "logo_vertical", "spacing": 4.5}
+    ]
+  }
+}

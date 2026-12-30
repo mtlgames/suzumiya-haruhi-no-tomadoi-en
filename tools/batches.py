@@ -139,6 +139,8 @@ def problems(entry, en, terms):
         out.append("stray spaces")
     flat = " ".join(en.replace("\\n", " ").split())
     low = flat.lower()
+    if layout.group(entry) == "work_long":      # composed by worklong.py from checked parts
+        return out + layout.problems(entry, en)
     for jps, ens, avoid, everywhere in terms:
         if event and not everywhere:
             continue
@@ -333,7 +335,7 @@ def story():
         if line.startswith("## "):
             heading = line[3:].strip()
         elif heading and line.startswith("scripts:"):
-            out.append((heading, [p for g in line.split(":", 1)[1].split() for p in sorted(SCRIPT.glob(g))]))
+            out.append((heading, [p for g in line.split(":", 1)[1].split() for p in sorted(SCRIPT.glob(g)) if p.is_file()]))
     return out
 
 

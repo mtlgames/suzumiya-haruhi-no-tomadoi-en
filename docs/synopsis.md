@@ -77,6 +77,11 @@ scripts: event/ev140* event/ev141* event/ev142* event/ev143* event/ev144*
 scripts: event/ev200* event/ev201* event/ev202* event/ev203* event/ev204* event/ev205* event/ev206* event/ev207* event/ev208* event/ev209*
 Kyon is woken by his sister, climbs the hill to school, meets one of the others, arrives in the clubroom.
 
+## Sundays
+scripts: event/ev02*
+The one free day of the week: the brigade's mystery hunt in town (Kyon draws a toothpick and is paired with someone for the avenue, the shopping
+district, the library or the park), a meeting at Kyon's house, or a quiet day alone. Which one, and with whom, depends on the week.
+
 ## Side events
 scripts: event/ev30* event/ev31* event/ev32* event/ev33* event/ev36* event/ev37* event/ev38* event/ev39*
 Conversations that open when certain jobs meet. Files with the same first five digits are parts or variants of one event.
