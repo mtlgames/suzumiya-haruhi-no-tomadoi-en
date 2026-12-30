@@ -25,7 +25,7 @@ Scanned across all 2,579 `event/ev*.bin` files and all non-event text containers
 - `0x8000`: **String terminator** (0 args).
 - `0x8001`: **Newline** (0 args).
 - `0x8004`: **4-digit / variable insertion** (verified in `EventMsg_Draw` at `0x001718E0`; draws 4 glyph codes from `$a0` parameter buffer).
-- `0x8008`: **RPG placeholder** in six attack strings, preserved as `{target}`. The target-name interpretation is provisional based on the following Japanese particles.
+- `0x8008`: **RPG target name** in six attack strings. Both the name and separate u16 length array are used by `0x1f06b0`. Verified [in battle](marker.md).
 - No other `>= 0x8000` codes exist in any of the 2,579 `event/ev*.bin` files (`0x8000`: 28,840; `0x8001`: 26,316).
 
 ## Font assets (all TIM2, verified)
@@ -36,7 +36,7 @@ Scanned across all 2,579 `event/ev*.bin` files and all non-event text containers
 | `font/mgfont01b.fnt` | `BIN(2)` × `512×1024` 4bpp | `18×22` | `28×46 = 1288`/page (2 pages) | 16-col RGBA32 | Minigames ("bad"/retro style variant; same `cs2` grid) |
 | `font/mgfont01g.fnt` | `BIN(2)` × `512×1024` 4bpp | `18×22` | `28×46 = 1288`/page (2 pages) | 16-col RGBA32 | Minigames ("good" style variant; same `cs2` grid) |
 | `worktbl/wtfont.bin[0]` | `512×1024` 4bpp (inside `Packed`) | `16×20` | `32×51` (1 page, 42 rows used) | 16-col RGBA32 | Worktable task list (`workwin2`, `worklist[10]`, `result_workname2`) |
-| `minigame/rpg/bad.bin[4][0]` | `512×256` 4bpp | `16×16` (guess) | 1 page (`0..276` kana/ASCII) | 16-col RGBA32 | Retro ("bad") RPG minigame |
+| `minigame/rpg/bad.bin[4][0]` | `512×256` 4bpp | `18×22` | 28×11 = 308 | 16-col RGBA32 | Retro RPG minigame |
 | `system/debugfonts16.tm2` | `256×128` 4bpp | `16×16` | ASCII debug font | 16-col RGBA32 | `DebugPrint` (`0x0013C750`) |
 
 ## Text renderers in `SLPS_258.22` — verified

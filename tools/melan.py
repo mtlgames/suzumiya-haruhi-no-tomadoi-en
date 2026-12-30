@@ -135,7 +135,7 @@ def rebuild_member(data: bytes, counts: Counts, level: int = 9) -> bytes:
     return pack_bin([rebuild_member(part, counts) for part in parts])
 
 
-def repack(index: bytes, source: BinaryIO, dest: BinaryIO) -> tuple[bytes, Counts]:
+def repack(index: bytes, source: BinaryIO, dest: BinaryIO, edit=None) -> tuple[bytes, Counts]:
     """Stream the IMG in index order, generating fresh padding and a new IDX."""
     counts = Counts()
     entries = []
@@ -148,10 +148,13 @@ def repack(index: bytes, source: BinaryIO, dest: BinaryIO) -> tuple[bytes, Count
         if len(data) != entry.size:
             raise ValueError(f"{entry.path}: short IMG read")
         # 78 DA covers levels 7-9. Only this outer stream needs level 8.
-        level = 8 if entry.path == "worktbl/wtmain.bin" else 9
-        rebuilt = rebuild_member(data, counts, level)
-        if rebuilt != data:
-            raise ValueError(f"{entry.path}: member did not roundtrip")
+        if edit:
+            rebuilt = edit(entry.path, data)
+        else:
+            level = 8 if entry.path == "worktbl/wtmain.bin" else 9
+            rebuilt = rebuild_member(data, counts, level)
+            if rebuilt != data:
+                raise ValueError(f"{entry.path}: member did not roundtrip")
         entries.append(Entry(entry.path, dest.tell() // SECTOR, len(rebuilt)))
         dest.write(rebuilt)
         dest.write(bytes(-len(rebuilt) % SECTOR))

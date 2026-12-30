@@ -9,6 +9,7 @@ Addresses are for `SLPS_258.22` from the dump in `rom.sha1` (`Suzumiya Haruhi no
 | File | Covers | State |
 |---|---|---|
 | [prior-work.md](prior-work.md) | Earlier patches & community RE tools | verified |
+| [marker.md](marker.md) | Marker rebuild, Latin font, SRPG heap allocation, RPG substitutions, cold routes | verified changes, measurements in progress |
 | [disc-and-archives.md](disc-and-archives.md) | Main DVD, bonus CD (D7), DFI (`MELAN.IDX`/`IMG`), `MELAN.MRX`, `Packed` zlib, `BIN` containers | verified |
 | [memory-and-elf.md](memory-and-elf.md) | `SLPS_258.22` ELF layout, `$gp`, heap/stack, free space plan, mode table, `eventDebugMode` | verified |
 | [text-and-fonts.md](text-and-fonts.md) | Charsets (`cs1`/`cs2` + 40 extra glyphs), fonts, control codes, renderers, all text sources & pointers | verified |

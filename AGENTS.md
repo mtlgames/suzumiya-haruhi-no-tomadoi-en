@@ -4,6 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py --identity`  -> build/haruhi_identity.iso (checks input and output against `rom.sha1`)
+- Marker:   `python -X utf8 tools/marker.py` -> build/haruhi_marker.iso (Pillow). Tour and width check in `docs/re/marker.md`.
 - Check:    `python -X utf8 tools/check.py`  (pre-commit suite except slow DVD rebuild; fresh clone: `git config core.hooksPath tools/hooks`). Full identity test: `python -X utf8 -m pytest -q tests/test_build.py`
 - Smoke:    `python -X utf8 tools/smoke.py build/haruhi_identity.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py [ISO] [--jobs 4] [--resume]`  (warps/states in `work/states/`, save editor `tools/debug/save.py`, string viewer `tools/debug/viewer.lua`; notes `docs/re/debug.md`; never ask the user for a save or to play somewhere)
