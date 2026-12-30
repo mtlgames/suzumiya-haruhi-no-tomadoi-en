@@ -49,5 +49,20 @@ would be wrong English, keep the wrong check out of your way by reporting `CHECK
 - `{target}` is filled with a character's name by the game. Copy it once, with no suffix glued on and no a/an before it.
 - 作業 is "work", "job" or "task", as natural. The day's jobs have fixed names in `docs/names.tsv`: use them when a line quotes one.
 
+## Mistakes reviewers found (avoid them)
+- Japanese noun phrases carried over ("that's how the setting goes", "put spirit into it", "movement restricted"): write what an English speaker would say.
+- A line that sets up the next one (echo, pun, odd grammar): translate the two together and check that the reply still fits.
+- そんなこと知らない / 知らないわよ is a brush-off ("Not my problem!", "Don't ask me."), not ignorance.
+- Keep "kanji" and "hiragana" when the characters discuss writing. ☆ in speech becomes ♪ or a cute tone, never the word "star".
+- Idioms taken literally (腐っても, 蛇をつつく, 完全燃焼, 百年早い, 肩身が狭い): give the sense, with an English idiom if one fits.
+- A word the next speaker throws back (偉そう, よろしく) is the same English word in both lines.
+- No comma splices in choices: two sentences, no final period. 告白 is "confess your love" unless the line already makes it clear.
+- The normal English term: playtest, controls, optimization, enemy AI, superhero, super robot. キャラ設定 is "character profile", not "character settings".
+- Drawls stretch the verb or interjection ("sooo", "baaack"), not whichever noun ends the line ("daughterrr").
+- Stacked negatives for 〜なくはない: write a grudging "I suppose". Say who does what to whom (断られる, 人の技量 meaning "my").
+- Haruhi's 仕方ない / やっぱり / なさい is imperious: no "I guess", "okay?", "a little".
+- ロリ萌え is "childish charm", ロリキャラ "little kid character". Taniguchi's わわわ忘れ物 song: "Wah-wah-wah, what'd I leave behiiind...".
+- Mikuru's 魔王さん is always "Mr. Demon Lord".
+
 ## Report (reply with only this)
 Batches done with row counts; then any `NEW TERM: jp -> en`, `UNSURE: batch:number - note`, `LONG: ...`, `CHECK: ...`. Under 200 words.
