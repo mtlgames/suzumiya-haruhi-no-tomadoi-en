@@ -1,9 +1,12 @@
 """Pair two Latin letters per native sprite. Preserve the game's digit slots."""
 from functools import lru_cache
 from pathlib import Path
+import re
 import struct
 
 from PIL import Image, ImageDraw, ImageFont
+
+import vwf
 
 FONT = Path(__file__).resolve().parents[1] / "fonts/LiberationMono-Bold.ttf"
 CONTROL = {"{br}": 0x8001, "{target}": 0x8008}
@@ -50,9 +53,13 @@ def strip(text, cells, w, h, binary):
     return [data[y*cells*w:(y+1)*cells*w] for y in range(h)]
 
 
+class TooLong(ValueError):
+    pass
+
+
 class Atlas:
     def __init__(self):
-        self.codes = {"  ": 0, **CONTROL}
+        self.codes, self.slices = {"  ": 0, **CONTROL}, {}
         self.next = 88  # Do not overwrite code-built punctuation or numbers.
 
     def encode_strip(self, text, w, most, limit=2576):
@@ -64,13 +71,42 @@ class Atlas:
                 out.extend(struct.pack("<H", CONTROL["{br}"]))
             cells = min(most, -int(-(narrow(17).getlength(line) + 1)//w))
             for i in range(cells):
-                key = line, cells, i
-                if key not in self.codes:
-                    self.codes[key] = self.next
-                    self.next += 1
+                key = line, cells, i, w
+                if key not in self.codes:   # slices that look the same ("Support Defense 1", "2" ..) share a tile
+                    art = w, *(tuple(tuple(r[i*w:(i+1)*w]) for r in strip(line, cells, w, w+4, b)) for b in (False, True))
+                    if art not in self.slices:
+                        self.slices[art] = self.next if any(map(any, art[1])) else 0
+                        self.next += any(map(any, art[1]))
+                    self.codes[key] = self.slices[art]
                 if self.codes[key] >= limit:
                     raise ValueError(f"{line!r} at {self.codes[key]} outside {limit}-glyph atlas")
                 out.extend(struct.pack("<H", self.codes[key]))
+        return bytes(out) + b"\x00\x80"
+
+    def encode_letters(self, text, most, common, limit):
+        """Proportional letters, with just enough pairs joined into one tile to get down to `most` codes. Only pairs
+        about as wide as a tile's fixed 18px are joined, or ones ending a word, where the gap only widens the space. The
+        ones `common` counts most often go first."""
+        parts = re.findall(r"\{\w+\}|.", text)
+        fits = {i for i, (a, b) in enumerate(zip(parts, parts[1:]))
+                if len(a+b) == 2 and 11 <= vwf.measure(a+b) <= 18}
+        good = {i for i in fits if parts[i+1] == " " or vwf.measure(parts[i] + parts[i+1]) >= 15}
+        while len(parts) - parts.count("") > most:
+            if not fits:
+                raise TooLong(f"{text!r} doesn't fit {most} codes")
+            i = max(fits, key=lambda i: (i in good, common and (parts[i], parts[i+1]) in self.codes,
+                                         common and common[parts[i]+parts[i+1]], -i))
+            parts[i:i+2] = [(parts[i], parts[i+1]), ""]
+            fits -= {i-1, i, i+1}
+        out = bytearray()
+        for part in filter(None, parts):
+            if isinstance(part, tuple) and part not in self.codes:
+                self.codes[part] = self.next
+                self.next += 1
+            code = self.codes[part] if part in self.codes else struct.unpack("<H", vwf.CODES[part])[0]
+            if limit <= code < 0x8000:
+                raise ValueError(f"{part!r} at {code} outside {limit}-glyph atlas")
+            out.extend(struct.pack("<H", code))
         return bytes(out) + b"\x00\x80"
 
     def encode(self, text, limit=2576):
@@ -100,8 +136,16 @@ class Atlas:
             if code == 0 or not 0 <= cell < cols*(height//h):
                 continue
             x, y = cell % cols*w, cell // cols*h
-            if isinstance(pair, tuple):
-                line, cells, i = pair
+            if isinstance(pair, tuple) and len(pair) == 2:
+                if small:
+                    continue        # joined letters are only used on the 18px retro sheet
+                a, b = (vwf.glyph(c, binary) for c in pair)
+                at = vwf.width(pair[0])
+                art = [bytes(map(max, r, bytes(at) + bytes(s[:w-at]))) for r, s in zip(a, b)]
+            elif isinstance(pair, tuple):
+                line, cells, i, made_for = pair
+                if made_for != w:
+                    continue
                 art = [r[i*w:(i+1)*w] for r in strip(line, cells, w, h, binary)]
             else:
                 art = [a + b for a, b in zip(*(raster(c, w//2, h, binary) for c in pair))]

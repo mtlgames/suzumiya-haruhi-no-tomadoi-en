@@ -786,9 +786,9 @@
    {
     "stretch": [
      10,
-     450,
+     446,
      278,
-     10
+     14
     ],
     "column": 10
    },
@@ -829,9 +829,9 @@
    {
     "stretch": [
      324,
-     450,
+     446,
      278,
-     10
+     14
     ],
     "column": 324
    },
@@ -897,7 +897,7 @@
     "style": "game"
    },
    {
-    "text": "~Daughter's Dance Diary~",
+    "text": "~A Daughter's Dance Diary~",
     "box": [
      182,
      303,
@@ -971,7 +971,7 @@
     "style": "game"
    },
    {
-    "text": "The Hero and the Guided Squire",
+    "text": "The Hero and the Chosen Squire",
     "box": [
      182,
      379,
@@ -1008,7 +1008,7 @@
     "style": "game"
    },
    {
-    "text": "~Daughter's Song Diary~",
+    "text": "~A Daughter's Song Diary~",
     "box": [
      182,
      417,
@@ -1099,7 +1099,7 @@
     "style": "game"
    },
    {
-    "text": "The Day Earth's Data Was Altered",
+    "text": "The Day Earth's Data Was Manipulated",
     "box": [
      466,
      379,
@@ -1136,7 +1136,7 @@
     "style": "game"
    },
    {
-    "text": "~Daughter's Big Eater Diary~",
+    "text": "~A Daughter's Feasting Diary~",
     "box": [
      504,
      417,
@@ -1275,7 +1275,16 @@
      62
     ],
     "style": "name"
-   }
+   },
+   {"paste": [662, 90, 100, 74], "picture": "0096", "from": [0, 0, 640, 448]},
+   {"paste": [662, 169, 100, 75], "picture": "0125", "from": [0, 0, 640, 448]},
+   {"paste": [631, 456, 98, 69], "picture": "0131", "from": [0, 0, 640, 448]},
+   {"paste": [2, 732, 100, 70], "picture": "0226", "from": [0, 0, 640, 448]},
+   {"paste": [210, 712, 100, 70], "picture": "0227", "from": [0, 0, 640, 448]},
+   {"paste": [314, 712, 100, 70], "picture": "0228", "from": [0, 0, 640, 448]},
+   {"paste": [638, 708, 100, 70], "picture": "0236", "from": [0, 0, 640, 448]},
+   {"clear": [544, 719, 80, 40]},
+   {"text": "SOS BRIGADE\nQUEST", "box": [536, 720, 96, 40], "style": "game", "size": 18, "leading": 18, "align": "center"}
   ],
   "0017": [
    {

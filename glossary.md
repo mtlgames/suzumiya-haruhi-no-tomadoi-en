@@ -93,7 +93,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 禁則事項 | Classified Information | - | Mikuru's catchphrase ("That's classified information!") | Prohibited matter |
 | 完成予想パネル | Preview Panel | - | Game-dev completion preview panels (完成予想パネル一覧) | - |
 | 北高のふしぎ発見！ | North High Mystery Hunt! | - | Board minigame title | - |
-| ＳＯＳ団カードバトル ぶらりパニック | SOS Brigade Card Battle: Stroll Panic | - | Card minigame title | - |
+| ＳＯＳ団カードバトル / お色直しパニック | SOS Brigade Card Battle / Costume Change Panic | - | Card minigame title | - |
 | ＳＯＳ団がおくる最高にして至高のラブストーリー | The Ultimate, Supreme Love Story by the SOS Brigade | - | LSLG (dating sim) minigame title | - |
 | ハルヒといっしょ / ミクルといっしょ / ユキといっしょ | Together with Haruhi / Together with Mikuru / Together with Yuki | - | PSLG (raising sim) minigame titles | - |
 | スーパーＳＯＳ大戦 / スーパーＳＯＳ無双 | Super SOS Wars / Super SOS Warriors | - | SRPG minigame titles (Super Robot Wars / Musou parody) | - |

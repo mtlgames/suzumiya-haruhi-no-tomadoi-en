@@ -19,6 +19,9 @@ Steps, in order; a box is [x, y, w, h]:
     {"copy": box, "picture": "NNNN"}             the same box of another Japanese picture with the same ground
     {"erase_alpha": box, "below": 255}            pixels as opaque as the lettering become transparent
     {"stretch": box, "column": x}                 fill the box with the picture column x (for bars with a vertical shading)
+    {"paste": box, "picture": "NNNN", "from": box}  that box of another picture as redrawn, resized into this box
+    clear, fill, patch, copy, stretch and paste take "within": [[x, y], ..] too: only inside these corners
+    any step takes "at": [[dx, dy], ..]: drawn once at each offset (stretch: its column does not move)
     {"text": "..", "box": box, "style": name, ..}  one line, shrunk to fit; options: font, size, color [r, g, b(, a)], color2 (gradient
         downwards), outline [r, g, b, width], shadow [r, g, b, dx, dy], glow [r, g, b, radius], align left/center/right,
         valign top/middle/bottom, narrow (smallest horizontal scale, default .75), spacing (extra pixels), rotate (degrees),
@@ -199,15 +202,29 @@ def inpaint(a, box, step):
     around[mask > 0] = np.dstack([colour, alpha])[mask > 0]
 
 
+def repeated(steps):
+    """A step with "at": [[dx, dy], ..] is drawn once at each offset."""
+    for step in steps:
+        for dx, dy in step.get("at", [(0, 0)]):
+            moved = dict(step)
+            for k in ("box", "clear", "fill", "patch", "copy", "paste", "inpaint", "erase_alpha", "stretch"):
+                if isinstance(step.get(k), list):
+                    moved[k] = [step[k][0] + dx, step[k][1] + dy, *step[k][2:]]
+            if "within" in step:
+                moved["within"] = [[x + dx, y + dy] for x, y in step["within"]]
+            yield moved
+
+
 def draw(a, steps, styles):
     a = a.copy()
     whole = [0, 0, a.shape[1], a.shape[0]]
-    for step in (s for one in steps for s in ([{"clear": whole}, {"box": whole} | one | {"text": one["replace"]}] if "replace" in one else [one])):
-        kind = next(k for k in ("clear", "fill", "patch", "copy", "inpaint", "erase_alpha", "stretch", "text") if k in step)
+    for step in (s for one in repeated(steps) for s in ([{"clear": whole}, {"box": whole} | one | {"text": one["replace"]}] if "replace" in one else [one])):
+        kind = next(k for k in ("clear", "fill", "patch", "copy", "paste", "inpaint", "erase_alpha", "stretch", "text") if k in step)
         box = x, y, w, h = step["box"] if kind == "text" else step[kind]
         if x < 0 or y < 0 or x + w > a.shape[1] or y + h > a.shape[0]:
             raise ValueError(f"box {[x, y, w, h]} leaves the picture {a.shape[1]}x{a.shape[0]}")
         area = a[y:y + h, x:x + w]
+        before = area.copy() if "within" in step and kind not in ("inpaint", "text") else None
         if kind == "clear":
             area[:] = 0
         elif kind == "fill":
@@ -221,6 +238,10 @@ def draw(a, steps, styles):
             area[:] = np.tile(source, (h // th + 1, w // tw + 1, 1))[:h, :w]
         elif kind == "copy":
             area[:] = original(step["picture"]).rgba()[y:y + h, x:x + w]
+        elif kind == "paste":
+            u, v, tw, th = step["from"]
+            source = Image.fromarray(draw(original(step["picture"]).rgba(), *recipes()[step["picture"]])[v:v + th, u:u + tw])
+            area[:] = np.asarray(source.resize((w, h), Image.LANCZOS))
         elif kind == "stretch":
             area[:] = a[y:y + h, step["column"]][:, None].copy()
         elif kind == "erase_alpha":
@@ -231,6 +252,10 @@ def draw(a, steps, styles):
             base = Image.fromarray(a)
             base.alpha_composite(lettering(DEFAULT | styles.get(step.get("style", ""), {}) | step).crop((0, 0, w, h)), (x, y))
             a = np.array(base)
+        if before is not None:
+            inside = Image.new("1", (w, h))
+            ImageDraw.Draw(inside).polygon([(u - x, v - y) for u, v in step["within"]], 1)
+            area[~np.array(inside)] = before[~np.array(inside)]
     return a
 
 

@@ -56,13 +56,13 @@ number	files	width	height	group	keep
 0055	worktbl/wtmain.bin[14]	512	512	worktable	
 0056	worktbl/wtmain.bin[16]	512	512	worktable	
 0057	worktbl/wtmain.bin[18]	256	256	worktable	
-0058	worktbl/wtmain.bin[20]	256	192	worktable	
+0058	worktbl/wtmain.bin[20]	256	192	worktable	no text (chalk cloud outline)
 0059	worktbl/wtmain.bin[22]	1024	512	worktable	
 0060	worktbl/wtmain.bin[24]	1024	512	worktable	
 0061	worktbl/wtmain.bin[26]	1024	512	worktable	
 0062	worktbl/wtmain.bin[28]	256	128	worktable	
-0063	worktbl/wtmain.bin[2]	128	64	worktable	
-0064	worktbl/wtmain.bin[30]	256	128	worktable	
+0063	worktbl/wtmain.bin[2]	128	64	worktable	no text (chalk dust specks)
+0064	worktbl/wtmain.bin[30]	256	128	worktable	no text (eraser and chalk)
 0065	worktbl/wtmain.bin[32]	512	256	worktable	
 0066	worktbl/wtmain.bin[34]	384	256	worktable	
 0067	worktbl/wtmain.bin[36]	256	256	worktable	
@@ -72,7 +72,7 @@ number	files	width	height	group	keep
 0071	worktbl/wtmain.bin[8]	1024	512	worktable	
 0072	worktbl/ynwin.bin[0]	512	128	worktable	
 0073	worktbl/wttsklst.bin[0]	512	512	tasklist	
-0074	worktbl/wttsklst.bin[12]	384	128	tasklist	
+0074	worktbl/wttsklst.bin[12]	384	128	tasklist	no text (plain bars)
 0075	worktbl/wttsklst.bin[14]	1024	128	tasklist	
 0076	worktbl/wttsklst.bin[16]	512	512	tasklist	
 0077	worktbl/wttsklst.bin[2]	256	128	tasklist	
@@ -111,14 +111,14 @@ number	files	width	height	group	keep
 0110	minigame/card/battle_reg_bad.zlb[17][0]	768	384	card	
 0111	minigame/card/battle_reg_bad.zlb[3][0]	896	896	card	
 0112	minigame/card/battle_reg_bad.zlb[4][0]	1024	512	card	
-0113	minigame/card/battle_reg_bad.zlb[5][0]	1024	832	card	
+0113	minigame/card/battle_reg_bad.zlb[5][0]	1024	832	card	only English text and the decorative card-back logo
 0114	minigame/card/battle_reg_bad.zlb[6][0]	1024	1024	card	
 0115	minigame/card/battle_reg_bad.zlb[7][0]	1024	1024	card	
 0116	minigame/card/battle_reg_bad.zlb[8][0]	896	1024	card	
 0117	minigame/card/battle_reg_good.zlb[17][0]	768	384	card	
 0118	minigame/card/battle_reg_good.zlb[3][0]	896	896	card	
 0119	minigame/card/battle_reg_good.zlb[4][0]	1024	512	card	
-0120	minigame/card/battle_reg_good.zlb[5][0]	1024	832	card	
+0120	minigame/card/battle_reg_good.zlb[5][0]	1024	832	card	only English text and the decorative card-back logo
 0121	minigame/card/battle_reg_good.zlb[6][0]	1024	1024	card	
 0122	minigame/card/battle_reg_good.zlb[7][0]	1024	1024	card	
 0123	minigame/card/battle_reg_good.zlb[8][0]	896	1024	card	
@@ -227,7 +227,7 @@ number	files	width	height	group	keep
 0226	minigame/pslg/good/pslg_title00.bin[1]	640	448	raising	
 0227	minigame/pslg/good/pslg_title01.bin[1]	640	448	raising	
 0228	minigame/pslg/good/pslg_title02.bin[1]	640	448	raising	
-0229	minigame/board/board_bt.dat[0] minigame/board/board_bt_b.dat[0] minigame/card/bumper.bin minigame/lslg/title.bin[0] minigame/pslg/bad/pslg_title00.bin[0] minigame/pslg/bad/pslg_title01.bin[0] minigame/pslg/bad/pslg_title02.bin[0] minigame/pslg/good/pslg_title00.bin[0] minigame/pslg/good/pslg_title01.bin[0] minigame/pslg/good/pslg_title02.bin[0] minigame/rpg/bad.bin[0][0] minigame/rpg/good.bin[0][0] minigame/srpg/bad/srpg_title.bin[0] minigame/srpg/good/srpg_title.bin[0] minigame/srpg/good/srpg_title_b.bin[0]	640	448	strategy	
+0229	minigame/board/board_bt.dat[0] minigame/board/board_bt_b.dat[0] minigame/card/bumper.bin minigame/lslg/title.bin[0] minigame/pslg/bad/pslg_title00.bin[0] minigame/pslg/bad/pslg_title01.bin[0] minigame/pslg/bad/pslg_title02.bin[0] minigame/pslg/good/pslg_title00.bin[0] minigame/pslg/good/pslg_title01.bin[0] minigame/pslg/good/pslg_title02.bin[0] minigame/rpg/bad.bin[0][0] minigame/rpg/good.bin[0][0] minigame/srpg/bad/srpg_title.bin[0] minigame/srpg/good/srpg_title.bin[0] minigame/srpg/good/srpg_title_b.bin[0]	640	448	strategy	SOS Brigade emblem (decorative logo, its one kanji is part of the emblem)
 0230	minigame/srpg/bad/srpg_btl_sprt.tm2.gzx	640	256	strategy	
 0231	minigame/srpg/bad/srpg_maptitle.tm2.gzx	640	448	strategy	
 0232	minigame/srpg/bad/srpg_title.bin[1]	640	448	strategy	

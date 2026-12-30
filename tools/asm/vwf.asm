@@ -136,6 +136,12 @@ place_names:
 .org 0x0025E6BC
     addiu   s1, s1, 16
 
+; Love sim, birth date: the code draws these two kanji itself. "1 month 1 day" becomes "1/ 1".
+.org 0x002BCF60
+    addiu   a1, zero, VWF_BASE + 0x2F - 0x20
+.org 0x002BCF68
+    move    a0, zero
+
 ; icon.sys: the memory card title is copied from save_title (the native one holds 8 characters); its second
 ; line starts TITLE_BREAK bytes in.
 .org 0x0024AFF0

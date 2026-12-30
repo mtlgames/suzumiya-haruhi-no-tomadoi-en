@@ -303,7 +303,7 @@
   "jp": "朝倉涼子：相手のルーレットの数値を１にします",
   "status": "done",
   "notes": "",
-  "en": "Ryoko Asakura: Turns your opponent's roulette number to 1"
+  "en": "Ryoko Asakura: Sets your opponent's roulette number to 1"
  },
  {
   "id": "minigame/board/board_cs.dat:29@00023a",
@@ -1581,7 +1581,7 @@
   "jp": "キョン：ルーレットが複数になる",
   "status": "done",
   "notes": "",
-  "en": "Kyon: Roulette wheel becomes plural"
+  "en": "Kyon: Multiple roulette wheels"
  },
  {
   "id": "minigame/board/board_cs.dat:31@000080",
@@ -1743,7 +1743,7 @@
   "jp": "朝倉涼子：敵対ルーレット盤面を１へ変更",
   "status": "done",
   "notes": "",
-  "en": "Ryoko Asakura: Changes the hostile roulette wheel to 1"
+  "en": "Ryoko Asakura: Enemy roulette wheel changed to 1"
  },
  {
   "id": "minigame/board/board_cs.dat:31@0001cc",
@@ -3039,7 +3039,7 @@
   "jp": "ハルヒ：他の人さんを自分のところに集合させちゃいますよ",
   "status": "done",
   "notes": "",
-  "en": "Haruhi: Gathers all the other people to where you are"
+  "en": "Haruhi: Everyone else comes right over to you"
  },
  {
   "id": "minigame/board/board_cs.dat:33@000108",
@@ -3093,7 +3093,7 @@
   "jp": "古泉君：１分だけ自分の「ふしぎ」を受け取る数が２倍になっちゃいます",
   "status": "done",
   "notes": "",
-  "en": "Koizumi-kun: You receive x2 the mysteries for 1 minute"
+  "en": "Koizumi-kun: You get twice as many mysteries for 1 minute"
  },
  {
   "id": "minigame/board/board_cs.dat:33@0001bc",
@@ -3147,7 +3147,7 @@
   "jp": "国木田：１分自分の「ふしぎ」を受け取る数が１．５倍になっちゃいます",
   "status": "done",
   "notes": "",
-  "en": "Kunikida: You receive x1.5 the mysteries for 1 minute"
+  "en": "Kunikida: You get 1.5 times as many mysteries for 1 minute"
  },
  {
   "id": "minigame/board/board_cs.dat:33@000258",
@@ -4425,7 +4425,7 @@
   "jp": "ルーレットを表示、ボタンを押下することにより回転し再度ボタンを押下することにより回転が停止、その盤面での矢印が指し示す数値の数決められたルートを移動する事が可能",
   "status": "done",
   "notes": "",
-  "en": "Button spins the wheel, button stops it. Movement on the set route equals the value the arrow indicates"
+  "en": "Wheel displayed. Press button to spin, again to stop. Set-route movement equals value arrow indicates"
  },
  {
   "id": "minigame/board/board_cs.dat:35@0000d0",
@@ -4623,7 +4623,7 @@
   "jp": "朝倉涼子：敵対ルーレット盤面全てを１へ変更",
   "status": "done",
   "notes": "",
-  "en": "Ryoko Asakura: Changes all hostile roulette wheels to 1"
+  "en": "Ryoko Asakura: All enemy roulette wheel values changed to 1"
  },
  {
   "id": "minigame/board/board_cs.dat:35@000280",
@@ -4857,7 +4857,7 @@
   "jp": "ライバル（互いに相手の力量が同程度の認め合った競争相手。好敵手とも書く）の番です",
   "status": "done",
   "notes": "",
-  "en": "Turn of the rival (mutually acknowledged competitor of equal strength. Also written \"worthy foe\")"
+  "en": "Turn of the rival (mutually acknowledged competitor of equal strength. Also termed \"worthy foe\")"
  },
  {
   "id": "minigame/board/board_cs.dat:35@0005a6",
@@ -5109,7 +5109,7 @@
   "jp": "その発表　　　　　　　",
   "status": "done",
   "notes": "",
-  "en": "announcement of the same"
+  "en": "that entity will now be announced"
  },
  {
   "id": "minigame/board/board_cs.dat:35@0006ac",
@@ -5163,7 +5163,7 @@
   "jp": "　　　ポイントの大量取得成功　　　",
   "status": "done",
   "notes": "",
-  "en": "Acquisition of a large amount of points successful"
+  "en": "Acquisition of a large number of points successful"
  },
  {
   "id": "minigame/board/board_cs.dat:35@00070c",

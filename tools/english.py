@@ -68,16 +68,23 @@ def plan(probe=False, partial=False):
                     continue
             if bad := layout.problems(r, en):
                 raise ValueError(f"{r['id']}: {bad}")
-            jobs.append((capacity(r, key), r, key + "/strip" if layout.strip(r, en) else key, layout.text(r, en)))
+            how = "/letters" if layout.letters(r, en) else "/strip" if layout.strip(r, en) else ""
+            jobs.append((capacity(r, key), r, key + how, layout.text(r, en)))
     if missing and not partial:
         sys.exit(f"{missing} entries have no English (--partial builds anyway)")
     insert.SRPG_CAPACITY = 0x20000  # one tile per letter: the scripts outgrow the marker build's 0xc000
     atlas = latin.Atlas()
     atlas.next = vwf.BASE + vwf.COUNT
     encoded = {}
+    common = Counter(v[i:i+2] for _, _, key, v in jobs if key.endswith("/letters") for i in range(len(v)-1))
     for room, r, key, value in sorted(jobs, key=lambda j: j[0]):
         if key in layout.VWF:
             encoded[r["id"]] = vwf.encode(value)
+        elif key.endswith("/letters"):
+            try:
+                encoded[r["id"]] = atlas.encode_letters(value, layout.slot(r), common, room)
+            except latin.TooLong:       # choosing shared pairs first left too few; layout.letters proved this order
+                encoded[r["id"]] = atlas.encode_letters(value, layout.slot(r), None, room)
         elif key.endswith("/strip"):
             encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room)
         else:

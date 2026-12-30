@@ -1,0 +1,26 @@
+from collections import Counter
+from pathlib import Path
+import struct
+import sys
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"tools"))
+import latin
+import vwf
+
+
+def test_letters_join_only_when_needed():
+    atlas = latin.Atlas()
+    atlas.next = vwf.BASE + vwf.COUNT
+    text = "{target} hears the thunder"
+    codes = struct.unpack("<16H", atlas.encode_letters(text, 16, Counter({"he": 9}), 308)[:-2])
+    assert atlas.encode_letters("the", 3, Counter(), 308) == vwf.encode("the")
+    assert codes[0] == latin.CONTROL["{target}"]
+    joined = {code: pair for pair, code in atlas.codes.items() if isinstance(pair, tuple)}
+    assert ("h", "e") in joined.values()
+    letters = {struct.unpack("<H", v)[0]: k for k, v in vwf.CODES.items()}
+    assert "".join("".join(joined[c]) if c in joined else letters[c] for c in codes[1:]) == text[8:]
+    assert all(vwf.measure("".join(pair)) <= 18 for pair in joined.values())
+    with pytest.raises(ValueError):
+        atlas.encode_letters("iiii", 1, Counter(), 308)

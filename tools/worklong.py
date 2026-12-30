@@ -20,10 +20,24 @@ CONDITIONS = {"ハルヒ": "Haruhi", "みくる": "Mikuru", "長門": "Nagato", 
               "午前": "AM", "午後": "PM", "かなり": "far", "少し": "a bit", "４週間目": "week 4"}
 
 
+SMALL = set("a an and as at but by for from in into nor of off on or out over per the to up via vs with".split())
+
+
 def table(path):
     if not path.exists():
         return {}
     return dict(line.split("\t")[:2] for line in path.read_text(encoding="utf-8").splitlines() if "\t" in line)
+
+
+def headline(title):
+    """Title case, as the short captions have it (docs/style-reference.md)."""
+    words = title.split(" ")
+    for i, word in enumerate(words):
+        inside = 0 < i < len(words)-1 and words[i-1][-1:] not in tuple(":.!?-")
+        if not (inside and word in SMALL):
+            words[i] = re.sub(r"(^[\"'(]*|[-/])(?!(?:san|kun|chan|sama|sensei|nyan)\b)([a-z])",
+                              lambda m: m[1] + m[2].upper(), word)
+    return " ".join(words)
 
 
 def cut(text):
@@ -54,7 +68,7 @@ def main(argv):
     long = [e for e in rows if batches.layout.group(e) == "work_long"]
     short = {e["jp"].strip("\u3000 "): e["en"] for e in rows if batches.layout.group(e) == "work_short"}
     extra, names = table(TITLES), table(NAMES)
-    titles = {**extra, **short}
+    titles = {**{t: headline(en) for t, en in extra.items()}, **short}
     wanted = {}
     for e in long:
         first, kind, second = parts(e["jp"])

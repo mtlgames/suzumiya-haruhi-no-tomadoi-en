@@ -14,7 +14,11 @@ VWF = dict(dialogue=(558, 2), narration=(558, 2), bubble=(216, 3), choice=(450, 
            retro_text=(396, 2), lslg_text=(414, 2), pslg_text=(288, 3), srpg_dialogue=(324, 3))
 # Lines a tile box takes when it isn't the Japanese row's own count.
 LINES = dict(work_long=2, srpg_battle=3, srpg_help=2)
-ONE = {"srpg_menu"}  # line count fixed by the Japanese row
+# Other boxes whose renderer also takes proportional letters: used when the text fits its slot, else two-letter tiles.
+# Not memory card messages and credits: the code centers those by counting 18px per glyph.
+LETTERS = {"board", "destination", "tutorial", "tutorial_prompt", "eyecatch", "panel",
+           "srpg_menu", "srpg_name", "srpg_help", "srpg_battle", "srpg_opening",
+           "lslg_task", "lslg_name", "lslg_full", "lslg_profile", "lslg_confirm", "rpg_battle", "rpg_attack", "rpg_name", "rpg_retro", "rpg_retro_attack", "rpg_retro_name"}
 
 
 def group(row):
@@ -35,16 +39,38 @@ def limits(row):
         return 17, 2, "chars"  # vwf.patch gives this one and the places new homes
     if key == "place":
         return 14, 1, "chars"
-    return 2*marker.sprite_budget(row, key), LINES.get(key, count), "chars"
+    native = max(map(len, row["jp"].split("{br}"))) if "{" not in row["jp"].replace("{br}", "") else 0
+    return 2*max(marker.sprite_budget(row, key), native), LINES.get(key, count), "chars"
 
 
 def cell(row):
     return 16 if row["charset"] == "cs1" else 18
 
 
+def slot(row):
+    """Glyph codes the entry can hold: strings behind a pointer table can grow."""
+    return 10**6 if "ptr" in row else row["max"]//2 - 1
+
+
+def letter_limits(row):
+    most, count, _ = limits(row)
+    return most//2*18, count, "px"
+
+
+def letters(row, en):
+    """Drawn in proportional letters outside the boxes of VWF (latin.Atlas.encode_letters)."""
+    if group(row) not in LETTERS or misfits(row, en, letter_limits(row)):
+        return False
+    try:
+        latin.Atlas().encode_letters("{br}".join(wrap(row, en, letter_limits(row))), slot(row), None, 10**6)
+    except latin.TooLong:
+        return False
+    return True
+
+
 def strip(row, en):
     """Too long for two-letter tiles, but it fits as strips of the condensed font (latin.Atlas.encode_strip)."""
-    return (not is_vwf(row) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
+    return (not is_vwf(row) and not letters(row, en) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
             and bool(misfits(row, en, limits(row))) and not misfits(row, en, strip_limits(row)))
 
 
@@ -54,18 +80,24 @@ def strip_limits(row):
 
 
 def size(text, unit):
+    text = text.replace("{target}", "")
     if unit == "px":
         return vwf.measure(text)
     if unit == "strip px":
         return latin.strip_width(text)
-    return len(text.replace("{target}", ""))
+    return len(text)
+
+
+def target_size(row, unit):
+    """Room for the longest name the RPG puts in for {target}."""
+    return marker.SIZES["rpg_retro_name" if group(row).startswith("rpg_retro") else "rpg_name"]*(2 if unit == "chars" else 18)
 
 
 def wrap(row, en, box=None):
     """Break the English to the box. Returns lines; the caller compares them with limits()."""
     most, _, unit = box or limits(row)
     if "{target}" in row["jp"]:
-        most -= 2*marker.SIZES["rpg_retro_name" if group(row).startswith("rpg_retro") else "rpg_name"]
+        most -= target_size(row, unit)
     out = []
     for part in en.split("\\n"):
         line, used = "", 0
@@ -84,12 +116,12 @@ def wrap(row, en, box=None):
 
 def problems(row, en):
     """Why the English doesn't fit, [] when it does."""
-    return [] if strip(row, en) else misfits(row, en, limits(row))
+    return [] if letters(row, en) or strip(row, en) else misfits(row, en, limits(row))
 
 
 def misfits(row, en, box):
     most, count, unit = box
-    target = 2*marker.SIZES["rpg_retro_name" if group(row).startswith("rpg_retro") else "rpg_name"]
+    target = target_size(row, unit)
     lines = wrap(row, en, box)
     bad = []
     for line in lines:
@@ -104,4 +136,5 @@ def misfits(row, en, box):
 
 
 def text(row, en):
-    return "{br}".join(wrap(row, en, strip_limits(row) if strip(row, en) else None))
+    box = letter_limits(row) if letters(row, en) else strip_limits(row) if strip(row, en) else None
+    return "{br}".join(wrap(row, en, box))
