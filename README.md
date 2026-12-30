@@ -35,8 +35,8 @@ Progress: [docs/status.md](docs/status.md).
 | Path | What it is |
 |---|---|
 | `glossary.md` | Binding names, terms and style rules. |
-| `tools/` | Python tools: checks and emulator tests now, the build chain later. |
-| `tests/` | pytest suite (disc-dependent tests skip when the dump is absent). |
+| `tools/` | Python tools for rebuilding the DVD, checks and emulator tests. |
+| `tests/` | pytest suite including a full DVD rebuild that requires the original dump. |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
 | `docs/fonts.md` | Fonts used and their licences. |
@@ -52,8 +52,21 @@ git clone https://github.com/mtlgames/suzumiya-haruhi-no-tomadoi-en
 cd suzumiya-haruhi-no-tomadoi-en
 # copy your dump to: rom/Suzumiya Haruhi no Tomadoi (Japan).iso
 python -X utf8 tools/check_rom.py                      # "rom ok" when it matches rom.sha1
-python -X utf8 tools/check.py                          # tests
+python -X utf8 tools/check.py                          # quick tests (requires pytest)
 ```
+
+## Rebuild the original DVD
+
+On Windows, install mkps2iso v1.1.1 under `tools/mkps2iso/mkps2iso-1.1.1-win64/` as described in [AGENTS.md](AGENTS.md).
+Allow 6 GB of temporary space in addition to the original and any existing build.
+
+```sh
+python -X utf8 tools/build.py --identity
+```
+
+This checks the dump, extracts the DVD, rebuilds the MELAN archives and verifies the new DVD against `rom.sha1`
+before saving it as `build/haruhi_identity.iso`. It contains the original Japanese game.
+Run `python -X utf8 -m pytest -q tests/test_build.py` for the same rebuild with archive tests and coverage counts.
 
 ## Support
 

@@ -16,7 +16,8 @@ All formats below are **verified** directly against our dump (`rom.sha1`) and bo
 | `MELAN.IMG` | 1,830 | 2,966,616,064 | Sector-aligned data archive (20,589 files) |
 
 - **No hardcoded disc LBAs in `SLPS_258.22` (verified):** 0 occurrences of any file's LBA as u32 in the ELF. `SLPS_258.22` opens `cdrom0:\MELAN.MRX;1` and `MELAN.IDX`/`MELAN.IMG` by filename (`0x00144170`).
-- **Rebuild tool:** `tools/mkps2iso/` (v1.1.1) for DVD-5 with ISO9660 + UDF 1.02 (identity test in Phase 3).
+- **Rebuild tool:** `tools/mkps2iso/` (v1.1.1) for DVD-5 with ISO9660 + UDF 1.02. `dumps2iso -o disc -x dvd.xml` reads the UDF names (lowercase `melan.idx` and `melan.img`). The generated XML preserves mastering dates, file order and 10,240 trailing dummy sectors. A direct rebuild with `mkps2iso` reproduces the original SHA-1 without any sector fixes.
+- **Phase 3 test** — `python -X utf8 -m pytest -q tests/test_build.py` extracts a fresh disc, rebuilds DFI and its nested BIN/Packed members, remasters the DVD with the loose files (including `SLPS_258.22`) untouched, then checks the size and SHA-1. Only a verified image replaces `build/haruhi_identity.iso`.
 
 ## `MELAN.IDX` / `MELAN.IMG` (DFI v0x100) — verified
 
@@ -32,6 +33,7 @@ All formats below are **verified** directly against our dump (`rom.sha1`) and bo
   - `+0x0C`: `uint32 size` (exact byte length of file; `0` for directories)
 - **Verification:**
   - Main disc: 22,984 entries (2,395 directories, 20,589 files). All 22,984 entries walked cleanly; max sector end = `2,966,616,064` bytes == exact size of `MELAN.IMG`.
+  - The first entry is `/`. Names follow the table in record order with no gaps. Zero-fill the end of the IDX to 16 bytes. IMG payloads follow the same order, zero-filled to 2048 bytes each. A directory points to the current sector and consumes none. The lone zero-byte file `sound/vc/012000` also consumes none (sector 530341).
   - Top-level directories in main `MELAN.IMG`: `2dbg/` (75), `bst/` (209), `effect/` (63), `ev_data/` (5), `event/` (2,580), `evg/` (312), `eyecatch/` (1), `font/` (3), `memorycard/` (3), `minigame/` (336), `panel/` (8), `qualify/` (2), `result/` (15), `sound/` (16,682: `.vag`, `.ads`, `.shb`, `.ses`), `sprite/` (96), `staffroll/` (15), `system/` (1), `title/` (14), `tutorial/` (140), `worktbl/` (25), `zz_movie/` (4 `.pss`).
 
 ## `MELAN.MRX` — verified
@@ -40,21 +42,21 @@ All formats below are **verified** directly against our dump (`rom.sha1`) and bo
 - `+0x04`: `count` records of `(uint32 data_off, uint32 size, uint32 name_off)` (12 bytes each).
 - Contains the 13 Sony/game IOP IRX modules (`adpcm_ads.irx`, `dbcman.irx`, `ds2u_s1.irx`, `libsd.irx`, `modhsyn.irx`, `modsesq.irx`, `sdrdrv.irx`, `sio2d.irx`, `sio2man.irx`, `skhsynth.irx`, `sksesq.irx`, `sksound.irx`, `mc2_s1.irx`). Unchanged by translation.
 
-## Compression: `Packed\0\0` — verified (50/50 byte-exact roundtrip)
+## Compression: `Packed\0\0`
 
 - **Header (16 bytes):**
   - `+0x00`: `b"Packed\x00\x00"`
   - `+0x08`: `uint32 compressed_size` (exact length of zlib payload starting at `+0x10`)
   - `+0x0C`: `uint32 uncompressed_size`
-  - `+0x10`: Standard zlib stream (all 614 top-level `Packed` files outside `sound/`/`zz_movie/` begin with `0x78 0xDA`, zlib level 9).
-- **Roundtrip verification:** `zlib.compress(raw, 9)` matched the original compressed bytes **50/50 byte-for-byte** on a sample across `MELAN.IMG`. Note: `Packed` blocks can also appear nested *inside* `BIN` subfiles (e.g., `ev_data/mood.bin`, `staffroll/staffroll_bg.bin`, `minigame/lslg/lslg.bin`, `odisk/lib.bin`).
+  - `+0x10`: Standard zlib stream. All 614 top-level streams start with `78 DA`.
+- The main DVD contains another 821 streams nested inside BINs. Use `zlib.compress(raw, 9)` except for the outer stream of `worktbl/wtmain.bin`, which requires **level 8** (1,043,998 compressed bytes). Level 9 produces 1,038,420 bytes with the same leading `78 DA`.
 
 ## `BIN` sub-archive container — verified
 
 Used universally across `.bin`, `.dat`, `.ebg`, `.sgs`, `.msg`, `.btl`, `.fnt`, `.zlb` (after optional `Packed` decompression):
 - `+0x00`: `uint32 num_entries`
 - `+0x04`: `num_entries` pairs of `(uint32 offset, uint32 length)` (8 bytes each)
-- Header table is padded to 16-byte alignment (`align16(4 + 8 * num_entries)`), and each subfile payload is typically 16-byte aligned.
+- The 7,384 recognized containers use a zero-padded header (`align16(4 + 8 * num_entries)`) and zero padding to 16-byte alignment after each subfile, including the last.
 - Can be nested up to 3–4 levels deep (e.g., `event/ev*.bin` is `BIN(2)` where `[1]` is `BIN(2)` holding `(text_blob, u32_offset_table)`).
 
 ## Bonus CD (`SLPM-68020`, D7 assessment) — verified

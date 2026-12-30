@@ -1,4 +1,4 @@
-"""The one-command check (the pre-commit hook runs it): every test file in tests/, several at a time.
+"""The pre-commit check runs every test file except the slow DVD rebuild case.
 Only what failed is printed in full. Later phases add the text lint and the width gate to `steps`."""
 import subprocess
 import sys
@@ -20,6 +20,6 @@ def run(step):
 tests = sorted(f.relative_to(ROOT).as_posix() for f in (ROOT / "tests").glob("test_*.py"))
 if not tests:
     sys.exit("no tests found in tests/")
-steps = [(t, ["-m", "pytest", "-q", t]) for t in tests]
+steps = [(t, ["-m", "pytest", "-q", "-m", "not dvd", t]) for t in tests]
 with ThreadPoolExecutor(4) as pool:
     sys.exit(int(any(list(pool.map(run, steps)))))

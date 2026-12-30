@@ -3,9 +3,9 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md and `references/platform-ps2.md` before ROM, text or QA work. `python -X utf8 tools/skill.py <script> ARGS` runs one of its scripts from any shell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/haruhi_en.iso (planned, phase 3; checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
-- Smoke:    `python -X utf8 tools/smoke.py build/haruhi_en.iso`  (no argument: the original disc)
+- Build:    `python -X utf8 tools/build.py --identity`  -> build/haruhi_identity.iso (checks input and output against `rom.sha1`)
+- Check:    `python -X utf8 tools/check.py`  (pre-commit suite except slow DVD rebuild; fresh clone: `git config core.hooksPath tools/hooks`). Full identity test: `python -X utf8 -m pytest -q tests/test_build.py`
+- Smoke:    `python -X utf8 tools/smoke.py build/haruhi_identity.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py [ISO] [--jobs 4] [--resume]`  (warps/states in `work/states/`, save editor `tools/debug/save.py`, string viewer `tools/debug/viewer.lua`; notes `docs/re/debug.md`; never ask the user for a save or to play somewhere)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (planned, phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (published projects: lists rebuildable/downloadable files; `--yes` deletes)
