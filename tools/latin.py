@@ -63,6 +63,14 @@ class Atlas:
     def __init__(self):
         self.codes, self.slices = {"  ": 0, **CONTROL}, {}
         self.next = 88  # Do not overwrite code-built punctuation or numbers.
+        self.reserved = ()
+
+    def take(self):
+        """The next free cell."""
+        while self.next in self.reserved:
+            self.next += 1
+        self.next += 1
+        return self.next - 1
 
     def encode_strip(self, text, w, most, limit=2576):
         """Lines too long for two-letter tiles: one tile per slice of the line drawn in the condensed font,
@@ -77,8 +85,7 @@ class Atlas:
                 if key not in self.codes:   # slices that look the same ("Support Defense 1", "2" ..) share a tile
                     art = w, *(tuple(tuple(r[i*w:(i+1)*w]) for r in strip(line, cells, w, w+4, b)) for b in (False, True))
                     if art not in self.slices:
-                        self.slices[art] = self.next if any(map(any, art[1])) else 0
-                        self.next += any(map(any, art[1]))
+                        self.slices[art] = self.take() if any(map(any, art[1])) else 0
                     self.codes[key] = self.slices[art]
                 if self.codes[key] >= limit:
                     raise ValueError(f"{line!r} at {self.codes[key]} outside {limit}-glyph atlas")
@@ -103,8 +110,7 @@ class Atlas:
         out = bytearray()
         for part in filter(None, parts):
             if isinstance(part, tuple) and part not in self.codes:
-                self.codes[part] = self.next
-                self.next += 1
+                self.codes[part] = self.take()
             code = self.codes[part] if part in self.codes else struct.unpack("<H", vwf.CODES[part])[0]
             if limit <= code < 0x8000:
                 raise ValueError(f"{part!r} at {code} outside {limit}-glyph atlas")
@@ -120,8 +126,7 @@ class Atlas:
             if pair not in self.codes:
                 if not all(" " <= c <= "~" for c in pair):
                     raise ValueError(f"unmapped {pair!r}")
-                self.codes[pair] = self.next
-                self.next += 1
+                self.codes[pair] = self.take()
             index = self.codes[pair]
             if limit <= index < 0x8000:
                 raise ValueError(f"{pair!r} at {index} outside {limit}-glyph atlas")

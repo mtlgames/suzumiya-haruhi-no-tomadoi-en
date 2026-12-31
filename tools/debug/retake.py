@@ -28,7 +28,7 @@ def read(run):
     head = dict(re.findall(r"^(\w+) = (.*)$", text.split("\nL = {")[0], re.M))
     chunks = re.findall(r"^L\.safe\(function\(\) local f, e = \(loadstring or load\)\(\[(=+)\[\n(.*?)\]\1\], \"([^\"]*)\"", text, re.M | re.S)
     parent = re.search(r"work/qa/en/([^/]+)/", head.get("STATE_IN", ""))
-    return {"head": head, "vars": [(name[8:], body.removeprefix("return ")) for _, body, name in chunks if name.startswith("=--var")],
+    return {"head": head, "vars": [(name.removeprefix("=--var").strip(), body.removeprefix("return ")) for _, body, name in chunks if name.startswith("=--var")],
             "scripts": [(name[1:], body) for _, body, name in chunks if name.startswith("@")], "parent": parent and parent[1]}
 
 

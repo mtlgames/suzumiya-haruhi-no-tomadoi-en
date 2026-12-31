@@ -20,7 +20,11 @@
   2. Two-letter tiles, 2 characters per 16 or 18 px cell: worktable and results (sprites with prebaked positions), and text the code
      centers by counting 18 px per glyph (memory card messages, credits, the strategy RPG's scrolling prologue).
   3. A line too long for tiles is drawn in a condensed font across its cells, one tile per different slice.
+- Love sim lists, prompts and the profile are centred by counting glyphs at 0x2839B0 and 0x2BD3D0. `width_in_glyphs` gives those places the
+  real width instead, so single letters center too.
 - Tile budget: 308 glyphs in the retro RPG's sheet, 1288 for `cs1` and prebaked rows, 2576 elsewhere. `english.py --count` stops when one is full.
+- The strategy RPG's number strings (0x1CCD20..0x1CCDDC) draw ― ＋ ／ from native cells 278, 282, 1781: `vwf.CODE_DRAWN` keeps tiles off them.
+  A scan of the ELF for glyph constants found no others above 87, apart from the love sim's date.
 - The code writes digits at fixed glyph positions: card game lines (`layout.numbered` keeps those cells), the strategy RPG's end-turn count at
   position 14 ("Still to act: 0"). The love sim's birth date had 月 and 日 as constants (0x2BCF60, 0x2BCF68), now "/" and a blank.
 - Patched data: love sim meeting places moved to 0x2C0320 with 16-byte slots, memory card title copied from `save_title`.

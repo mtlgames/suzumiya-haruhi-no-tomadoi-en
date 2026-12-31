@@ -78,6 +78,7 @@ def plan(probe=False, partial=False):
     insert.SRPG_CAPACITY = 0x20000  # one tile per letter: the scripts outgrow the marker build's 0xc000
     atlas = latin.Atlas()
     atlas.next = vwf.BASE + vwf.COUNT
+    atlas.reserved = vwf.CODE_DRAWN
     encoded = {}
     common = Counter(v[i:i+2] for _, _, key, v in jobs if key.endswith("/letters") for i in range(len(v)-1))
     for room, r, key, value in sorted(jobs, key=lambda j: j[0]):

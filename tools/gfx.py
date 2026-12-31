@@ -13,7 +13,10 @@ only.
 indices the Japanese lettering used there. Look at the result in all its palettes: it suits only same-coloured states.
 Steps, in order; a box is [x, y, w, h]:
     {"clear": box}                                transparent
-    {"fill": box, "color": [r, g, b, a]}          one colour; "round": true: only the ellipse in the box
+    {"fill": box, "color": [r, g, b, a]}          one colour; "round": true: only the ellipse in the box; "radius": n: round corners
+    {"doodle": box, "shape": "oval"|"cloud"|"burst", "color": [r, g, b, a]}   a closed chalk outline; "width" 2, "points" 10
+                                                  (bumps or spikes), "depth" .2 (how deep they cut in)
+    {"darkest": box, "picture": "NNNN"}           the darker pixel of this and another Japanese picture (white text on one ground)
     {"patch": box, "from": [x, y]}                copy the same-sized box at from over it (tiles it if "tile": [w, h])
     {"inpaint": box, "ink": [r, g, b], "near": 60, "grow": 2}   rub out pixels within `near` of a colour of ink (or a list of
                                                   colours), widened by grow; without ink: the whole box; "within": [[x, y], ..]:
@@ -48,6 +51,7 @@ import tim2
 ROOT = Path(__file__).resolve().parents[1]
 GFX, WORK, FONTS = ROOT / "gfx", ROOT / "work/gfx", ROOT / "fonts"
 DEFAULT = {"font": "BarlowCondensed-Bold.ttf", "size": 24, "color": [255, 255, 255], "align": "center", "valign": "middle", "narrow": .75}
+BOXED = ("clear", "fill", "patch", "copy", "paste", "inpaint", "erase_alpha", "stretch", "doodle", "darkest")
 
 
 def rows():
@@ -208,7 +212,7 @@ def repeated(steps):
     for step in steps:
         for dx, dy in step.get("at", [(0, 0)]):
             moved = dict(step)
-            for k in ("box", "clear", "fill", "patch", "copy", "paste", "inpaint", "erase_alpha", "stretch"):
+            for k in ("box", *BOXED):
                 if isinstance(step.get(k), list):
                     moved[k] = [step[k][0] + dx, step[k][1] + dy, *step[k][2:]]
             if "within" in step:
@@ -230,11 +234,31 @@ def drawn(number):
     return draw(original(number).rgba(), *recipes()[number])
 
 
+def tinted(area, mask, color):
+    """The area with a colour laid over it through an opacity mask."""
+    base, alpha = Image.fromarray(area.copy()), (color + [255])[3]
+    base.alpha_composite(Image.merge("RGBA", [Image.new("L", mask.size, c) for c in color[:3]] + [mask.point(lambda v: v * alpha // 255)]))
+    return np.asarray(base)
+
+
+def doodle(w, h, step):
+    """A closed chalk outline that fills the box, as an opacity mask."""
+    t = np.linspace(0, 2 * np.pi, 361)
+    points, depth, width = step.get("points", 10), step.get("depth", .2), step.get("width", 2)
+    wave = {"oval": np.ones_like(t), "cloud": np.abs(np.sin(points * t / 2)),
+            "burst": np.abs((points * t / np.pi) % 2 - 1)}[step["shape"]]
+    r = 1 - depth + depth * wave if step["shape"] != "oval" else wave
+    big = Image.new("L", (w * 4, h * 4))
+    line = list(zip(w * 2 + (w - width - 1) * 2 * r * np.cos(t), h * 2 + (h - width - 1) * 2 * r * np.sin(t)))
+    ImageDraw.Draw(big).line(line, 255, width * 4, joint="curve")
+    return big.resize((w, h), Image.BOX)
+
+
 def draw(a, steps, styles):
     a = a.copy()
     whole = [0, 0, a.shape[1], a.shape[0]]
     for step in (s for one in repeated(steps) for s in ([{"clear": whole}, {"box": whole} | one | {"text": one["replace"]}] if "replace" in one else [one])):
-        kind = next(k for k in ("clear", "fill", "patch", "copy", "paste", "inpaint", "erase_alpha", "stretch", "text") if k in step)
+        kind = next(k for k in (*BOXED, "text") if k in step)
         box = x, y, w, h = step["box"] if kind == "text" else step[kind]
         if x < 0 or y < 0 or x + w > a.shape[1] or y + h > a.shape[0]:
             raise ValueError(f"box {[x, y, w, h]} leaves the picture {a.shape[1]}x{a.shape[0]}")
@@ -245,7 +269,18 @@ def draw(a, steps, styles):
         elif kind == "fill":
             v, u = np.ogrid[:h, :w]
             inside = ((2 * u + 1) / w - 1) ** 2 + ((2 * v + 1) / h - 1) ** 2 <= 1
-            area[inside if step.get("round") else ...] = (step["color"] + [255])[:4]
+            if "radius" in step:
+                big = Image.new("L", (w * 4, h * 4))
+                ImageDraw.Draw(big).rounded_rectangle([0, 0, w * 4 - 1, h * 4 - 1], step["radius"] * 4, 255)
+                area[:] = tinted(area, big.resize((w, h), Image.BOX), step["color"])
+            else:
+                area[inside if step.get("round") else ...] = (step["color"] + [255])[:4]
+        elif kind == "doodle":
+            area[:] = tinted(area, doodle(w, h, step), step["color"])
+        elif kind == "darkest":
+            other = original(step["picture"]).rgba()[y:y + h, x:x + w]
+            darker = other[:, :, :3].sum(2, int) < area[:, :, :3].sum(2, int)
+            area[darker] = other[darker]
         elif kind == "patch":
             u, v = step["from"]
             tw, th = step.get("tile", (w, h))
@@ -280,8 +315,7 @@ def shared(number, picture, steps):
     if not any(number in json.loads(p.read_text(encoding="utf-8")).get("hold", []) for p in GFX.glob("*.json")):
         return [], []
     done = [s for s in repeated(steps) if "replace" not in s]
-    boxes = [s["box"] if "text" in s else next(s[k] for k in ("fill", "patch", "copy", "paste", "inpaint", "stretch",
-                                                               "clear", "erase_alpha") if k in s) for s in done]
+    boxes = [s["box"] if "text" in s else next(s[k] for k in BOXED if k in s) for s in done]
     return boxes, [s["stretch"] + [s["column"]] for s in done if "stretch" in s]
 
 

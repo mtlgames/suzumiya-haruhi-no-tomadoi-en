@@ -21,6 +21,14 @@ def test_card_numbers_keep_their_cells(monkeypatch):
     assert layout.numbered(row, "Hit points remaining: 0 C: 0") is None
 
 
+def test_tiles_leave_the_cells_the_code_draws():
+    atlas = latin.Atlas()
+    atlas.next, atlas.reserved = 277, vwf.CODE_DRAWN
+    assert struct.unpack("<5H", atlas.encode("abcdefgh")) == (277, 279, 280, 281, 0x8000)
+    atlas.encode("ij")
+    assert atlas.codes["ij"] == 283
+
+
 def test_letters_join_only_when_needed():
     atlas = latin.Atlas()
     atlas.next = vwf.BASE + vwf.COUNT

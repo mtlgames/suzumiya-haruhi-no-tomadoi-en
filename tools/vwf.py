@@ -22,6 +22,7 @@ CELL_W, CELL_H, COLS, PAGE = 18, 22, 28, 1288
 WRITES = [(0x17178C, 0x17179C), (0x1718E0, 0x171A50), (0x171B64, 0x171B74), (0x171E30, 0x171E40), (0x172160, 0x172170),
           (0x173708, 0x17370C), (0x1A6358, 0x1A6370), (0x24AFF0, 0x24B020), (0x25E608, 0x25E614), (0x25E688, 0x25E6C0),
           (0x260F0C, 0x260F2C), (0x2839B0, 0x2839E0), (0x2BCF60, 0x2BCF6C), (0x2BD3D0, 0x2BD400), (0x2C0320, 0x2C0360)]
+CODE_DRAWN = (278, 282, 1781)  # ― ＋ ／: the strategy RPG's number strings (0x1CCD20..0x1CCDDC) use these native cells
 NATIVE = {"♪": 22}  # symbols drawn from the untouched native cells, 18px wide
 CODES = {c: struct.pack("<H", n) for c, n in
          [*NATIVE.items(), ("\n", 0x8001), *((chr(0x20+i), BASE+i) for i in range(COUNT))]}
