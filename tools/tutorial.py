@@ -5,7 +5,8 @@
 
 gfx/tutorial/*.tsv, one line per picture: number, shot, callouts, note.
     shot      an emulator shot under work/ (whole screen, any size), or two joined by "|" (left|right) or " / " (top / bottom) for a split picture;
-              "jp" keeps the Japanese picture (no text in it); each may end in "@x,y", the shot's own point that lands in the top left corner of its half
+              "jp" keeps the Japanese picture (no text in it); "+NNNN:u,v,w,h,x,y" after a shot lays that cell of the
+              English picture NNNN at x, y of the 640x448 screen, for a badge no reachable scene shows; each may end in "@x,y", the shot's own point that lands in the top left corner of its half
     callouts  red boxes "x y w h", joined by ";", in pixels of the Japanese picture (work/gfx/jp/NNNN.png)
 The game's screenshots are its screen at 9/16 size inside a blue frame; 0261 and 0262 have no frame and fill a 448x304 picture.
 tools/gfx.py puts gfx/tutorial/NNNN.png on the disc with a palette of its own."""
@@ -17,6 +18,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 import gfx
+import tim2
 
 OUT = gfx.GFX / "tutorial"
 FIRST, LAST = 238, 376
@@ -34,8 +36,17 @@ def specs():
 
 def screen(text):
     path, _, at = text.partition("@")
+    path, _, badge = path.partition("+")
     shot = Image.open(gfx.ROOT / "work" / path.strip()).convert("RGB")
-    at = [int(n)*to//size for n, to, size in zip(at.split(","), INNER[2:], shot.size)] if at else [0, 0]
+    if badge:
+        number, box = badge.split(":")
+        u, v, w, h, x, y = map(int, box.split(","))
+        old, new = gfx.original(number), tim2.Picture(gfx.encoded(number, *gfx.recipes()[number]))
+        new.which = old.which
+        art = Image.fromarray(new.rgba()[v:v+h, u:u+w])
+        shot = shot.resize((640, 448), Image.LANCZOS)
+        shot.paste(art, (x, y), art)
+    at= [int(n)*to//size for n, to, size in zip(at.split(","), INNER[2:], shot.size)] if at else [0, 0]
     return shot.resize(INNER[2:], Image.LANCZOS), at
 
 
