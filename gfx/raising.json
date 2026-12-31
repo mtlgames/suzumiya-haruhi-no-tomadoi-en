@@ -63,7 +63,7 @@
       {"clear": [2, 226, 70, 29]},
       {"text": "Maid", "box": [2, 227, 70, 27], "style": "place"},
       {"clear": [115, 233, 52, 29]},
-      {"text": "Day Off", "box": [115, 234, 52, 27], "style": "place"},
+      {"text": "Rest", "box": [115, 234, 52, 27], "style": "place"},
       {"clear": [1, 258, 52, 29]},
       {"text": "Recovery", "box": [1, 259, 52, 27], "style": "place"}
     ],
@@ -203,9 +203,9 @@
       {"clear": [263, 146, 153, 31]},
       {"text": "Raise Strictly", "box": [264, 147, 149, 29], "style": "shade"},
       {"clear": [263, 182, 153, 31]},
-      {"text": "Raise Lively", "box": [264, 183, 149, 29], "style": "shade"},
+      {"text": "Raise Her to Be Lively", "box": [264, 183, 151, 29], "style": "shade"},
       {"clear": [263, 218, 153, 31]},
-      {"text": "Raise Ladylike", "box": [264, 219, 149, 29], "style": "shade"},
+      {"text": "Raise Her to Be Ladylike", "box": [264, 219, 151, 29], "style": "shade"},
       {"clear": [0, 238, 140, 32]},
       {"text": "Thrifty Living", "box": [3, 239, 136, 30], "style": "shade"}
     ],
@@ -219,9 +219,9 @@
       {"clear": [204, 39, 152, 32]},
       {"text": "Raise Strictly", "box": [208, 41, 146, 28], "style": "policy"},
       {"clear": [358, 39, 154, 32]},
-      {"text": "Raise Lively", "box": [362, 41, 148, 28], "style": "policy"},
+      {"text": "Raise Her to Be Lively", "box": [362, 41, 148, 28], "style": "policy"},
       {"clear": [204, 75, 152, 32]},
-      {"text": "Raise Ladylike", "box": [208, 77, 146, 28], "style": "policy"},
+      {"text": "Raise Her to Be Ladylike", "box": [208, 77, 150, 28], "style": "policy"},
       {"clear": [358, 75, 138, 32]},
       {"text": "Thrifty Living", "box": [362, 77, 132, 28], "style": "policy"}
     ],
@@ -241,7 +241,7 @@
       {"clear": [219, 218, 112, 30]},
       {"text": "Rest", "box": [221, 219, 108, 28], "style": "shade"},
       {"clear": [198, 253, 90, 30]},
-      {"text": "Recuperate", "box": [200, 254, 88, 28], "style": "shade"}
+      {"text": "Recovery", "box": [200, 254, 88, 28], "style": "shade"}
     ],
     "0223": [
       {"clear": [0, 271, 236, 30]},
@@ -255,7 +255,7 @@
       {"text": "Shady Pub", "box": [120, 343, 114, 30], "style": "shade"},
       {"clear": [0, 377, 236, 31]},
       {"text": "Rest", "box": [2, 378, 114, 29], "style": "shade"},
-      {"text": "Recuperate", "box": [120, 378, 114, 29], "style": "shade"}
+      {"text": "Recovery", "box": [120, 378, 114, 29], "style": "shade"}
     ],
     "0226": [
       {"copy": [60, 112, 520, 80], "picture": "0228"},
