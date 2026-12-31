@@ -1,11 +1,13 @@
-"""Build the English DVD: python -X utf8 tools/english.py [--probe] [--count]
+"""Build the English DVD: python -X utf8 tools/english.py [--probe] [--count] [--check]
 
+--check builds nothing: it rereads build/haruhi_en.iso and compares it with the original DVD and the current sources.
 Entries without English keep their Japanese only when --probe or --partial allows it; Latin tiles overwrite kanji
 cells, so untranslated lines come out as garbage. --probe fills every box with sample text up to its limits instead
 (build/haruhi_probe.iso). --count reports the tile budget and stops.
 """
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import json
 import sys
 
@@ -18,6 +20,7 @@ import marker
 import vwf
 
 ROOT = build.ROOT
+ISO = ROOT / "build/haruhi_en.iso"
 SAMPLE = ("Um... this is just a suggestion, but shouldn't we tell Suzumiya-san? The SOS Brigade can't make a game "
           "in 4 weeks! Well, fine. Whatever you say, Kyon-kun. Wait, WHAT!? You did what with Mikuru's teapot? ")
 _samples = {}
@@ -106,12 +109,41 @@ def plan(probe=False, partial=False):
     return edit
 
 
+def verify(edit):
+    """Reread the finished DVD: the files the build edits hold what it writes now, every other one is the original's."""
+    (base,) = build.check_rom.check()
+    touched, stale, stray, same = [], [], [], []
+    ours = {f.relative_to(ROOT/"script").as_posix()[:-5] for f in (ROOT/"script").rglob("*.json")}
+    ours |= {*SHEETS, "worktbl/wtfont.bin", "minigame/rpg/bad.bin", insert.extract.ELF, *gfx.redrawn()}
+
+    def share(k, of):
+        with base.open("rb") as src, ISO.open("rb") as dst:
+            old, new = insert.extract.Disc(src), insert.extract.Disc(dst)
+            if old.files.keys() != new.files.keys():
+                raise ValueError("the DVD lists other files than the original")
+            for path in sorted({*old.files, insert.extract.ELF})[k::of]:
+                a, b = old.read(path), new.read(path)
+                if path not in ours:
+                    (same if a == b else stray).append(path)
+                elif b != edit(path, a):
+                    stale.append(path)
+                elif a != b:
+                    touched.append(path)
+    with ThreadPoolExecutor(6) as pool:
+        list(pool.map(lambda k: share(k, 6), range(6)))
+    print(f"{ISO.name}: {len(touched)} files changed as built now, {len(same)} others identical")
+    return (f"rebuild, stale: {len(stale)} {stale[:5]}" if stale else "") + (f" changed by accident: {stray[:5]}" if stray else "")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--probe", action="store_true")
     p.add_argument("--partial", action="store_true")
     p.add_argument("--count", action="store_true")
+    p.add_argument("--check", action="store_true")
     a = p.parse_args()
     edit = plan(a.probe, a.partial or a.count)
+    if a.check:
+        sys.exit(verify(edit) or 0)
     if not a.count:
-        build.rebuild(ROOT/("build/haruhi_probe.iso" if a.probe else "build/haruhi_en.iso"), edit)
+        build.rebuild(ROOT/"build/haruhi_probe.iso" if a.probe else ISO, edit)

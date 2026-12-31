@@ -18,6 +18,10 @@ SIZE = 15
 BASE = 88  # after the native punctuation, digits and Latin that code still builds strings from
 COUNT = 95
 CELL_W, CELL_H, COLS, PAGE = 18, 22, 28, 1288
+# where tools/asm/vwf.asm may change the ELF, in memory addresses
+WRITES = [(0x17178C, 0x17179C), (0x1718E0, 0x171A50), (0x171B64, 0x171B74), (0x171E30, 0x171E40), (0x172160, 0x172170),
+          (0x173708, 0x17370C), (0x1A6358, 0x1A6370), (0x24AFF0, 0x24B020), (0x25E608, 0x25E614), (0x25E688, 0x25E6C0),
+          (0x2BCF60, 0x2BCF6C), (0x2C0320, 0x2C0360)]
 NATIVE = {"♪": 22}  # symbols drawn from the untouched native cells, 18px wide
 CODES = {c: struct.pack("<H", n) for c, n in
          [*NATIVE.items(), ("\n", 0x8001), *((chr(0x20+i), BASE+i) for i in range(COUNT))]}
@@ -111,6 +115,10 @@ def patch(elf, title=("The Perplexity of", "Haruhi Suzumiya"), places=(b"\0\x80"
         out = (work/"elf.bin").read_bytes()
     if len(out) != len(elf):
         raise ValueError("the patch changed the ELF size")
+    stray = [hex(i + 0xFFF80) for i in range(0, len(elf), 4) if elf[i:i+4] != out[i:i+4]
+             and not any(a <= i + 0xFFF80 < b for a, b in WRITES)]
+    if stray:
+        raise ValueError(f"tools/asm/vwf.asm writes outside WRITES: {stray[:9]}")
     return out
 
 

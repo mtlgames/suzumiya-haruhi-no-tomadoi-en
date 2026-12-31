@@ -5,7 +5,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py --identity`  -> build/haruhi_identity.iso (checks input and output against `rom.sha1`)
 - Marker:   `python -X utf8 tools/marker.py` -> build/haruhi_marker.iso (Pillow). Tour and width check in `docs/re/marker.md`.
-- Check:    `python -X utf8 tools/check.py`  (pre-commit suite except slow DVD rebuild; fresh clone: `git config core.hooksPath tools/hooks`). Full identity test: `python -X utf8 -m pytest -q tests/test_build.py`
+- English:  `python -X utf8 tools/english.py` -> build/haruhi_en.iso (`--count`: tile budget only; `--check`: is the DVD current, and nothing else changed). Text, boxes and fallbacks: `docs/re/vwf.md`.
+- Text:     `python -X utf8 tools/batches.py` (its head lists the commands: `find`, `fix`, `lint`, `fit`, `chapters`). Long work captions: `tools/worklong.py --write` after editing `docs/titles.tsv` or `docs/names.tsv`.
+- Pictures: `python -X utf8 tools/gfx.py` (recipes `gfx/*.json`), tutorial screenshots `tools/tutorial.py`.
+- Check:    `python -X utf8 tools/check.py`  (`--translated`: pictures and story pass too; `--dvd`: the built English DVD too; pre-commit suite except slow DVD rebuild; fresh clone: `git config core.hooksPath tools/hooks`). Full identity test: `python -X utf8 -m pytest -q tests/test_build.py`
 - Smoke:    `python -X utf8 tools/smoke.py build/haruhi_identity.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py [ISO] [--jobs 4] [--resume]`  (warps/states in `work/states/`, save editor `tools/debug/save.py`, string viewer `tools/debug/viewer.lua`; notes `docs/re/debug.md`; never ask the user for a save or to play somewhere)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (planned, phase 9; never publish without the user)
