@@ -22,6 +22,10 @@
   3. A line too long for tiles is drawn in a condensed font across its cells, one tile per different slice.
 - Love sim lists, prompts and the profile are centred by counting glyphs at 0x2839B0 and 0x2BD3D0. `width_in_glyphs` gives those places the
   real width instead, so single letters center too.
+- Text tables (loader 0x1D5680, entries of 12 bytes: text, length, ?) take the length from 0x1D5640, whose one caller is the loader. The
+  strategy RPG centers names, moves, accuracy and commands of the battle forecast with it (centre - length * 9: 0x1C1204, 0x1C13D4,
+  0x1C1658, command windows), Good and Bad. It returns `width_in_glyphs` now, so x is within 5 px of centered. The scrolling prologues
+  and the credits read it too, but hold 18 px tiles only: same number as before.
 - Tile budget: 308 glyphs in the retro RPG's sheet, 1288 for `cs1` and prebaked rows, 2576 elsewhere. `english.py --count` stops when one is full.
   The big sheet has 4 tiles left: a new line in strips (`layout.strip`) costs about 25, a line in two-letter tiles few or none.
 - Strategy RPG, single kanji that are words now (`layout.squeezed`): the six emotion marks of the unit card (0x1E5794, 0x1E57CC) and the

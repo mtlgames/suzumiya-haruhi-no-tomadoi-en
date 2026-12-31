@@ -20,11 +20,11 @@
    {"clear": [208, 192, 140, 36]}, {"text": "Itsuki", "box": [214, 192, 54, 36], "style": "n", "color": [240, 210, 240]}, {"text": "Koizumi", "box": [268, 192, 72, 36], "style": "n"}
   ],
   "0047": [
-   {"stretch": [12, 4, 80, 26], "column": 110},
+   {"stretch": [12, 2, 80, 28], "column": 110},
    {"text": "Work Effects", "box": [14, 6, 90, 22], "style": "w", "size": 18},
-   {"stretch": [10, 124, 44, 26], "column": 70},
+   {"stretch": [10, 122, 44, 28], "column": 70},
    {"text": "Growth", "box": [10, 126, 52, 22], "style": "w", "size": 18},
-   {"stretch": [10, 244, 70, 26], "column": 120},
+   {"stretch": [10, 242, 70, 28], "column": 120},
    {"text": "Production Progress", "box": [12, 246, 110, 22], "style": "w", "size": 18},
    {"stretch": [624, 2, 122, 37], "column": 770},
    {"text": "Yuki", "box": [624, 2, 50, 37], "style": "m", "color": [200, 240, 210]}, {"text": "Nagato", "box": [673, 2, 72, 37], "style": "m"},
@@ -89,7 +89,7 @@
    {"clear": [318, 210, 76, 24]}, {"text": "Items", "box": [318, 210, 76, 24], "style": "w"},
    {"clear": [262, 222, 52, 26]}, {"text": "Action", "box": [262, 222, 52, 26], "style": "w"},
    {"clear": [318, 238, 74, 24]}, {"text": "Story", "box": [318, 238, 74, 24], "style": "w"},
-   {"clear": [396, 238, 42, 24]}, {"cell": [396, 238, 42, 24], "to": [436, 322, 74, 24]}, {"text": "Sound Effects", "box": [436, 322, 74, 24], "style": "w"},
+   {"clear": [396, 238, 42, 24]}, {"cell": [396, 238, 42, 24], "to": [446, 30, 66, 24]}, {"text": "Sound Effects", "box": [446, 30, 66, 24], "style": "w"},
    {"clear": [2, 244, 66, 28]}, {"text": "Script Chain", "box": [2, 244, 66, 28], "style": "y"},
    {"clear": [72, 244, 66, 28]}, {"text": "Story Focus", "box": [72, 244, 66, 28], "style": "y"},
    {"clear": [142, 244, 66, 28]}, {"text": "Bad Effect", "box": [142, 244, 66, 28], "style": "y"},

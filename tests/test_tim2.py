@@ -33,6 +33,14 @@ def test_a_moved_cell_changes_only_its_own_record():
     assert len(out) == len(blob) and out[:16] == blob[:16] and out[24:] == blob[24:]
 
 
+def test_a_cell_moved_onto_another_is_reported(monkeypatch):
+    import gfx
+    cells = [(0, 0, 4, 8, 1), (8, 0, 4, 8, 0)]
+    monkeypatch.setattr(gfx, "original", lambda number: tim2.Picture(blank(16, 8), cells))
+    assert gfx.spills("0000", [{"cell": [0, 0, 4, 8], "to": [4, 0, 5, 8]}], {}) == ["0000: moved cell [4, 0, 5, 8] covers cell [8, 0, 4, 8]"]
+    assert not gfx.spills("0000", [{"cell": [0, 0, 4, 8], "to": [2, 0, 6, 8]}], {})
+
+
 def test_encode_all_keeps_colours_and_soft_edges():
     new = np.zeros((8, 16, 4), np.uint8)
     new[:, 4:] = 129, 187, 245, 255

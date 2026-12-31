@@ -7,3 +7,4 @@
 - `references/pipeline.md` §Marker — Check for lengths stored after a fixed array as well as in each record. RPG target substitutions copy the count from a separate u16 table after the ten names.
 - `references/platform-ps2.md` — For a BIOS save-title check, boot a standalone EE ELF that calls LoadExecPS2 on rom0:OSDSYS with Browser. A blank ISO goes to the disc error screen. Pass native absolute paths for the headless output and card.
 - `references/pipeline.md` §Marker — A SetString hit can be voice-only text placed offscreen. Check the scripted position as well as the speaker and keep the timed waits when bringing it onscreen.
+- `references/platform-ps2.md` — Text centered too far left after a VWF: the letter count may be taken once, when the text table is loaded, and read by many screens later. Log the text-creation call with its return address, then patch the one counter to return the real width in native glyphs.

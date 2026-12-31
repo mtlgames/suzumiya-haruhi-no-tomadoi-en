@@ -177,6 +177,11 @@ add_widths:
     b       0x00260F30
     move    ra, t8
 
+; Text tables: the loader notes each string's length (a1 = text), and the strategy RPG centers names, moves and commands with it.
+.org 0x001D5640
+    j       width_in_glyphs
+    move    a0, a1
+
 ; Strategy RPG, battle captions: copied into a ring of three slots of 60 codes inside an object of 0x170 bytes; a longer line
 ; in the last slot overwrote the vtable at 0x16C, and the game crashed when the battle ended. Three slots of 128 codes
 ; behind the object instead.

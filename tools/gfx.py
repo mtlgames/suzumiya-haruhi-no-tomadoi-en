@@ -455,8 +455,12 @@ def ink(number, x, y, w, h):
 
 
 def spills(number, steps, styles):
-    """Lettering that crosses the edge of the cell the game cuts out: its end is lost, or shows beside another word."""
+    """Lettering that crosses the edge of the cell the game cuts out: its end is lost, or shows beside another word.
+    A cell moved onto another one: the game draws pieces of the word there."""
     cells, bad = [c[:4] for c in moved(number, steps).cells], []
+    for x, y, w, h in moves(steps).values():
+        bad += [f"{number}: moved cell {[x, y, w, h]} covers cell {list(c)}" for c in sorted(set(cells))
+                if c != (x, y, w, h) and x < c[0] + c[2] and c[0] < x + w and y < c[1] + c[3] and c[1] < y + h]
     for step in repeated([s for s in steps if "text" in s]):
         box = lettering(DEFAULT | styles.get(step.get("style", ""), {}) | step).getbbox()
         if not cells or not box:
