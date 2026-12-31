@@ -15,9 +15,9 @@ VWF = dict(dialogue=(558, 2), narration=(558, 2), bubble=(216, 3), choice=(450, 
 # Lines a tile box takes when it isn't the Japanese row's own count.
 LINES = dict(work_long=2, srpg_battle=3, srpg_help=2)
 # Other boxes whose renderer also takes proportional letters: used when the text fits its slot, else two-letter tiles.
-# Not memory card messages and credits: the code centers those by counting 18px per glyph.
+# Not memory card messages, credits and the strategy RPG's scrolling prologue: the code centers those by counting 18px per glyph.
 LETTERS = {"board", "destination", "tutorial", "tutorial_prompt", "eyecatch", "panel",
-           "srpg_menu", "srpg_name", "srpg_help", "srpg_battle", "srpg_opening",
+           "srpg_menu", "srpg_name", "srpg_help", "srpg_battle",
            "lslg_task", "lslg_name", "lslg_full", "lslg_profile", "lslg_confirm", "rpg_battle", "rpg_attack", "rpg_name", "rpg_retro", "rpg_retro_attack", "rpg_retro_name"}
 
 
@@ -62,7 +62,8 @@ def letters(row, en):
     if group(row) not in LETTERS or misfits(row, en, letter_limits(row)):
         return False
     try:
-        latin.Atlas().encode_letters("{br}".join(wrap(row, en, letter_limits(row))), slot(row), None, 10**6)
+        latin.Atlas().encode_letters("{br}".join(wrap(row, en, letter_limits(row))), slot(row), None,
+                                     marker.limit(row, group(row)))
     except latin.TooLong:
         return False
     return True
@@ -70,7 +71,7 @@ def letters(row, en):
 
 def strip(row, en):
     """Too long for two-letter tiles, but it fits as strips of the condensed font (latin.Atlas.encode_strip)."""
-    return (not is_vwf(row) and not letters(row, en) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
+    return (not is_vwf(row) and not letters(row, en) and not is_numbered(row) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
             and bool(misfits(row, en, limits(row))) and not misfits(row, en, strip_limits(row)))
 
 
@@ -114,8 +115,37 @@ def wrap(row, en, box=None):
     return out
 
 
+def numbered(row, en):
+    """Card game lines: the code writes each number's digits into fixed cells (the ０ of the Japanese and the blanks
+    before it), so every label goes right in front of its number's cells. None when a label has no room."""
+    jp, cells, end = row["jp"], ["  "]*len(row["jp"]), 0
+    labels, places = en.split("0"), [i for i, c in enumerate(jp) if c == "０"]
+    if len(labels) != len(places) + 1:
+        return None
+    for label, place in zip(labels, places):
+        field = place
+        while field > end and jp[field-1] == "\u3000":
+            field -= 1
+        tiles = list(latin.tokens(label.strip()))
+        if field - len(tiles) < end:
+            return None
+        cells[field-len(tiles):field] = tiles
+        cells[place], end = "０", place + 1
+    tiles = list(latin.tokens(labels[-1].rstrip()))
+    if end + len(tiles) > len(jp):
+        return None
+    cells[end:end+len(tiles)] = tiles
+    return "".join(cells)
+
+
+def is_numbered(row):
+    return group(row) == "card" and "０" in row["jp"]
+
+
 def problems(row, en):
     """Why the English doesn't fit, [] when it does."""
+    if is_numbered(row):
+        return [] if numbered(row, en) else ["a label runs into the cells of a number (layout.numbered)"]
     return [] if letters(row, en) or strip(row, en) else misfits(row, en, limits(row))
 
 
@@ -136,5 +166,7 @@ def misfits(row, en, box):
 
 
 def text(row, en):
+    if is_numbered(row):
+        return numbered(row, en)
     box = letter_limits(row) if letters(row, en) else strip_limits(row) if strip(row, en) else None
     return "{br}".join(wrap(row, en, box))

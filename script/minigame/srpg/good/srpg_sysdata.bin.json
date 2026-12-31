@@ -537,7 +537,7 @@
   "jp": "行動終了していないユニットが０体あります",
   "status": "done",
   "notes": "",
-  "en": "Unmoved: 0"
+  "en": "Still to act: 0"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@000108",
@@ -573,7 +573,7 @@
   "jp": "最終話　朝倉涼子の野望",
   "status": "done",
   "notes": "",
-  "en": "Asakura's Dream"
+  "en": "Finale: Ryoko Asakura's Ambition"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@000138",
@@ -591,7 +591,7 @@
   "jp": "ＳＯＳ団勝利条件",
   "status": "done",
   "notes": "",
-  "en": "Brigade Wins If:"
+  "en": "SOS Brigade Wins If:"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@00014a",
@@ -627,7 +627,7 @@
   "jp": "ＳＯＳ団敗北条件",
   "status": "done",
   "notes": "",
-  "en": "Brigade Loses If:"
+  "en": "SOS Brigade Loses If:"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@00016c",
@@ -699,7 +699,7 @@
   "jp": "必",
   "status": "done",
   "notes": "",
-  "en": "Su"
+  "en": "St"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@0001ac",
@@ -1077,7 +1077,7 @@
   "jp": "必中（２０）",
   "status": "done",
   "notes": "",
-  "en": "Sure Hit (20)"
+  "en": "Strike (20)"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@00026a",
@@ -1185,7 +1185,7 @@
   "jp": "友情（４０）",
   "status": "done",
   "notes": "",
-  "en": "Friendship (40)"
+  "en": "Bonds (40)"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@0002be",
@@ -1437,7 +1437,7 @@
   "jp": "地形適応",
   "status": "done",
   "notes": "",
-  "en": "Terrain"
+  "en": "Terrain Ratings"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@000332",
@@ -1761,7 +1761,7 @@
   "jp": "援護攻撃なし",
   "status": "done",
   "notes": "",
-  "en": "No Support Atk"
+  "en": "No Support Attack"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@0003a6",
@@ -1905,7 +1905,7 @@
   "jp": "援護防御なし",
   "status": "done",
   "notes": "",
-  "en": "No Support Def"
+  "en": "No Support Defense"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:1@0003f0",
@@ -2031,7 +2031,7 @@
   "jp": "１度だけ敵ユニットの{br}攻撃を１００％回避する",
   "status": "done",
   "notes": "",
-  "en": "Evades 1 enemy unit's attack with 100% certainty"
+  "en": "Evades one enemy attack with 100% certainty"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:3@000082",
@@ -2085,7 +2085,7 @@
   "jp": "１ターンの間敵ユニットの{br}命中率を半減させる",
   "status": "done",
   "notes": "",
-  "en": "Halves an enemy unit's accuracy for 1 turn"
+  "en": "Halves enemy accuracy for 1 turn"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:3@0000f8",
@@ -2139,7 +2139,7 @@
   "jp": "行動終了後に{br}もう１度行動できるようになる",
   "status": "done",
   "notes": "",
-  "en": "Allows 1 more action after the turn's action ends"
+  "en": "Allows one more action after acting"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:3@000156",
@@ -2823,7 +2823,7 @@
   "jp": "必中",
   "status": "done",
   "notes": "",
-  "en": "Sure"
+  "en": "Strike"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:5@000162",
@@ -2931,7 +2931,7 @@
   "jp": "友情",
   "status": "done",
   "notes": "",
-  "en": "Friend"
+  "en": "Bonds"
  },
  {
   "id": "minigame/srpg/good/srpg_sysdata.bin:5@000186",

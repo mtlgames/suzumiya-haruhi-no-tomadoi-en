@@ -104,6 +104,8 @@ local SCENES = {
   mg_pslg_good_mikuru = { mode = M.minigame, args = { 3, 1, 2 }, after = "260 start 120 start 120" },
   mg_pslg_good_yuki   = { mode = M.minigame, args = { 3, 1, 3 }, after = "260 start 120 start 120" },
   mg_pslg_bad_haruhi  = { mode = M.minigame, args = { 3, 0, 1 } },
+  mg_pslg_bad_mikuru  = { mode = M.minigame, args = { 3, 0, 2 } },
+  mg_pslg_bad_yuki    = { mode = M.minigame, args = { 3, 0, 3 } },
   mg_board_good       = { mode = M.minigame, args = { 4, 1, 0 }, after = "260 start 120 start 120" },
   mg_board_bad        = { mode = M.minigame, args = { 4, 0, 0 }, after = "260 start 120 start 120" },
   mg_card_good        = { mode = M.minigame, args = { 5, 1, 0 } },

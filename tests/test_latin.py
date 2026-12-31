@@ -7,7 +7,18 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"tools"))
 import latin
+import layout
 import vwf
+
+
+def test_card_numbers_keep_their_cells(monkeypatch):
+    monkeypatch.setattr(layout, "group", lambda row: "card")
+    row = {"jp": "　　ＨＰ：　　　０　Ｃ：　　０"}
+    text = layout.numbered(row, "HP: 0 C: 0")
+    codes = struct.unpack("<15H", latin.Atlas().encode(text)[:-2])
+    assert [i for i, c in enumerate(codes) if c == 0x1A] == [8, 14]
+    assert text == " "*6 + "HP: " + " "*6 + "０" + " "*4 + "C:" + " "*4 + "０"
+    assert layout.numbered(row, "Hit points remaining: 0 C: 0") is None
 
 
 def test_letters_join_only_when_needed():

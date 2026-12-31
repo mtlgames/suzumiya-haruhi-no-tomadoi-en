@@ -17,7 +17,7 @@ TITLES = batches.ROOT / "docs/titles.tsv"
 NAMES = batches.ROOT / "docs/names.tsv"
 CONDITIONS = {"ハルヒ": "Haruhi", "みくる": "Mikuru", "長門": "Nagato", "古泉": "Koizumi", "連続": "again",
               "別作業": "new task", "作業時間外": "off hours", "平日": "weekday", "土曜": "Sat.", "日曜": "Sun.",
-              "午前": "AM", "午後": "PM", "かなり": "far", "少し": "a bit", "４週間目": "week 4"}
+              "午前": "AM", "午後": "PM", "かなり": "a lot", "少し": "a bit", "４週間目": "week 4"}
 
 
 SMALL = set("a an and as at but by for from in into nor of off on or out over per the to up via vs with".split())
@@ -68,7 +68,9 @@ def main(argv):
     long = [e for e in rows if batches.layout.group(e) == "work_long"]
     short = {e["jp"].strip("\u3000 "): e["en"] for e in rows if batches.layout.group(e) == "work_short"}
     extra, names = table(TITLES), table(NAMES)
-    titles = {**{t: headline(en) for t, en in extra.items()}, **short}
+    # a title that starts with conditions cut() doesn't know keeps them as they are: "Haruhi, weekday, Tired: Title"
+    split = {t: en.partition(": ") if "・" in t.partition("／")[0] and "／" in t else ("", "", en) for t, en in extra.items()}
+    titles = {**{t: tags + colon + headline(en) for t, (tags, colon, en) in split.items()}, **short}
     wanted = {}
     for e in long:
         first, kind, second = parts(e["jp"])

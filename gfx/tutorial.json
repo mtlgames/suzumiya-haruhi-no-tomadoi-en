@@ -1,0 +1,28 @@
+{
+ "styles": {
+  "title": {"size": 44, "color": [255, 196, 0], "narrow": 0.6},
+  "button": {"size": 28, "color": [255, 196, 0], "outline": [44, 45, 55, 3], "narrow": 0.6}
+ },
+ "palettes": {"0377": 1},
+ "pictures": {
+  "0377": [
+   {"clear": [2, 44, 156, 48]},
+   {"text": "T", "box": [7, 47, 22, 38], "style": "title", "outline": [255, 196, 0, 1]},
+   {"text": "u", "box": [28, 51, 22, 38], "style": "title", "color": [255, 255, 165], "outline": [255, 255, 165, 1]},
+   {"text": "t", "box": [49, 49, 16, 38], "style": "title", "outline": [255, 196, 0, 1]},
+   {"text": "o", "box": [65, 52, 22, 38], "style": "title", "color": [255, 255, 165], "outline": [255, 255, 165, 1]},
+   {"text": "r", "box": [87, 50, 17, 38], "style": "title", "outline": [255, 196, 0, 1]},
+   {"text": "i", "box": [104, 48, 12, 38], "style": "title", "color": [255, 255, 165], "outline": [255, 255, 165, 1]},
+   {"text": "a", "box": [116, 51, 21, 38], "style": "title", "outline": [255, 196, 0, 1]},
+   {"text": "l", "box": [137, 47, 13, 38], "style": "title", "color": [255, 255, 165], "outline": [255, 255, 165, 1]},
+   {"stretch": [146, 94, 52, 35], "column": 199},
+   {"patch": [141, 139, 30, 35], "from": [150, 94]},
+   {"stretch": [168, 139, 36, 35], "column": 204},
+   {"clear": [150, 173, 64, 7]},
+   {"text": "Y", "box": [150, 96, 20, 32], "style": "button"},
+   {"text": "es", "box": [166, 97, 32, 32], "style": "button", "color": [255, 255, 165]},
+   {"text": "N", "box": [152, 142, 22, 32], "style": "button"},
+   {"text": "o", "box": [166, 143, 22, 32], "style": "button", "color": [255, 255, 165]}
+  ]
+ }
+}

@@ -13,6 +13,15 @@
 - Patched places: `EventMsg_Draw` 0x171B64, choice renderer 0x171E30, string renderer 0x172160, `FontObj` 0x1A6358, typewriter step
   0x17178C (two letters a tick), lip-sync check 0x173708 (a line that opens with `(` moves no lips, as `（` did).
 - Font: Liberation Sans Bold, 15 px. Space is 5 px (the font's 4 px ran words together).
-- Groups outside `layout.VWF` (work menus, board, card, credits, memory card, ...) use two-letter tiles from `latin.Atlas`, 2 characters
-  per 16 or 18 px cell.
+- Everything else is encoded by `latin.Atlas`, in the first way that fits (`layout.letters`, `layout.strip`, `layout.text`):
+  1. `layout.LETTERS` groups (board, tutorial, strategy RPG menus, love sim lists, RPG battle lines, ...) go through `FontObj` too, so
+     single letters work there (verified with a DVD that used them everywhere). Entries in fixed slots join just enough letter pairs into
+     one 18 px tile to stay inside the slot.
+  2. Two-letter tiles, 2 characters per 16 or 18 px cell: worktable and results (sprites with prebaked positions), and text the code
+     centers by counting 18 px per glyph (memory card messages, credits, the strategy RPG's scrolling prologue).
+  3. A line too long for tiles is drawn in a condensed font across its cells, one tile per different slice.
+- Tile budget: 308 glyphs in the retro RPG's sheet, 1288 for `cs1` and prebaked rows, 2576 elsewhere. `english.py --count` stops when one is full.
+- The code writes digits at fixed glyph positions: card game lines (`layout.numbered` keeps those cells), the strategy RPG's end-turn count at
+  position 14 ("Still to act: 0"). The love sim's birth date had 月 and 日 as constants (0x2BCF60, 0x2BCF68), now "/" and a blank.
+- Patched data: love sim meeting places moved to 0x2C0320 with 16-byte slots, memory card title copied from `save_title`.
 - One tile per letter makes strategy scripts longer than 0xC000, so `insert.SRPG_CAPACITY` is 0x20000 in the English build (`lui` instead of `ori`).

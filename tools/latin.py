@@ -10,6 +10,8 @@ import vwf
 
 FONT = Path(__file__).resolve().parents[1] / "fonts/LiberationMono-Bold.ttf"
 CONTROL = {"{br}": 0x8001, "{target}": 0x8008}
+RETRO = 308  # glyphs in the retro RPG's sheet: too few for tile pairs, so its lines may join narrower letters, gaps and all
+ZERO = "０"  # the native digit, where the game puts a number in
 
 
 def tokens(text):
@@ -17,9 +19,9 @@ def tokens(text):
     i = 0
     while i < len(text):
         tag = next((s for s in CONTROL if text.startswith(s, i)), None)
-        if tag:
-            yield tag
-            i += len(tag)
+        if tag or text[i] == ZERO:
+            yield tag or ZERO
+            i += len(tag or ZERO)
         else:
             pair = text[i:i+2]
             if any(text.startswith(s, i+1) for s in CONTROL):
@@ -89,7 +91,7 @@ class Atlas:
         ones `common` counts most often go first."""
         parts = re.findall(r"\{\w+\}|.", text)
         fits = {i for i, (a, b) in enumerate(zip(parts, parts[1:]))
-                if len(a+b) == 2 and 11 <= vwf.measure(a+b) <= 18}
+                if len(a+b) == 2 and (11 if b == " " or limit == RETRO else 14) <= vwf.measure(a+b) <= 18}
         good = {i for i in fits if parts[i+1] == " " or vwf.measure(parts[i] + parts[i+1]) >= 15}
         while len(parts) - parts.count("") > most:
             if not fits:
@@ -112,6 +114,9 @@ class Atlas:
     def encode(self, text, limit=2576):
         out = bytearray()
         for pair in tokens(text):
+            if pair == ZERO:
+                out.extend(struct.pack("<H", 0x1A))
+                continue
             if pair not in self.codes:
                 if not all(" " <= c <= "~" for c in pair):
                     raise ValueError(f"unmapped {pair!r}")

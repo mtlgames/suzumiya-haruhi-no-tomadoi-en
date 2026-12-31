@@ -9,6 +9,8 @@
 gfx/rows.tsv: number, files (every copy on the disc, `path[part][part]`), width, height, group, keep (the reason, empty = redraw).
 gfx/GROUP.json: {"styles": {name: {text options}}, "pictures": {"NNNN": [steps]}}; the same picture number may be in one group
 only. "palettes": {"NNNN": n} beside them draws a picture without known sprite rectangles in its palette n, not 0.
+"hold": ["NNNN"]: the game swaps other palettes under this picture (greyed buttons), so inside each step's box keep to the
+indices the Japanese lettering used there. Look at the result in all its palettes: it suits only same-coloured states.
 Steps, in order; a box is [x, y, w, h]:
     {"clear": box}                                transparent
     {"fill": box, "color": [r, g, b, a]}          one colour; "round": true: only the ellipse in the box
@@ -27,6 +29,7 @@ Steps, in order; a box is [x, y, w, h]:
         valign top/middle/bottom, narrow (smallest horizontal scale, default .75), spacing (extra pixels), rotate (degrees),
         lines: "\\n" breaks, leading (line height)
     {"replace": "..", "style": name, ..}          clear the whole picture, then text (in the whole picture without a box)
+gfx/tutorial/NNNN.png (tools/tutorial.py): the whole picture, with a palette of its own.
 Colours the picture's palette lacks: nearest one. Adapted from ../tenshou-gakuen-gekkouroku-en/tools/gfx.py."""
 from collections import defaultdict
 from functools import lru_cache
@@ -95,6 +98,8 @@ def recipes(group=None):
                 if number in out:
                     raise ValueError(f"picture {number} is in two groups")
                 out[number] = steps, doc.get("styles", {})
+    if group in (None, "tutorial"):
+        out.update({p.stem: ([{"shot": p.name}], {}) for p in sorted((GFX / "tutorial").glob("*.png"))})
     return out
 
 
@@ -215,6 +220,14 @@ def repeated(steps):
             yield moved
 
 
+def encoded(number, steps, styles):
+    """The picture's new TIM2."""
+    picture = original(number)
+    if "shot" in steps[0]:
+        return picture.encode_all(np.asarray(Image.open(GFX / "tutorial" / steps[0]["shot"]).convert("RGBA")))
+    return picture.encode(draw(picture.rgba(), steps, styles), *shared(number, picture, steps))
+
+
 def draw(a, steps, styles):
     a = a.copy()
     whole = [0, 0, a.shape[1], a.shape[0]]
@@ -259,14 +272,24 @@ def draw(a, steps, styles):
     return a
 
 
+def shared(number, picture, steps):
+    """What encode holds to the old palette indices (pictures listed in a recipe file's "hold"): the boxes of the steps,
+    and the stretches."""
+    if not any(number in json.loads(p.read_text(encoding="utf-8")).get("hold", []) for p in GFX.glob("*.json")):
+        return [], []
+    done = [s for s in repeated(steps) if "replace" not in s]
+    boxes = [s["box"] if "text" in s else next(s[k] for k in ("fill", "patch", "copy", "paste", "inpaint", "stretch",
+                                                               "clear", "erase_alpha") if k in s) for s in done]
+    return boxes, [s["stretch"] + [s["column"]] for s in done if "stretch" in s]
+
+
 # ---- back onto the disc ----
 @lru_cache(None)
 def redrawn():
     """{path: {bank: TIM2 bytes}} for every copy of every picture that has a recipe."""
     out, table = defaultdict(dict), rows()
     for number, (steps, styles) in recipes().items():
-        picture = original(number)
-        new = picture.encode(draw(picture.rgba(), steps, styles))
+        new = encoded(number, steps, styles)
         for text in table[number]["files"].split():
             path, bank = label(text)
             out[path][bank] = new
@@ -322,7 +345,7 @@ def make(names):
             continue
         picture = original(number)
         try:
-            new = tim2.Picture(picture.encode(draw(picture.rgba(), steps, styles)))
+            new = tim2.Picture(encoded(number, steps, styles))
         except Exception as e:
             raise SystemExit(f"{number}: {type(e).__name__}: {e}")
         new.which = picture.which

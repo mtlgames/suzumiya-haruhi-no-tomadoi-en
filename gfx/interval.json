@@ -15,6 +15,7 @@
     "day_sprite": {"size": 16, "color": [227, 227, 227], "outline": [227, 227, 227, 2], "narrow": 0.6}
   },
   "palettes": {"0029": 1},
+  "hold": ["0029"],
   "pictures": {
     "0027": [
       {"stretch": [18, 4, 382, 36], "column": 14},
@@ -138,9 +139,9 @@
       {"stretch": [278, 201, 73, 38], "column": 276},
       {"stretch": [404, 201, 73, 38], "column": 402},
 
-      {"text": "SOS Brigade Member Interest Status", "box": [28, 3, 349, 35], "style": "interval_button", "color": [223, 93, 93], "size": 27, "spacing": 1.5, "outline": [227, 227, 227, 3]},
+      {"text": "SOS Brigade Member Interest Status", "box": [28, 9, 349, 27], "style": "interval_button", "color": [223, 93, 93], "size": 23, "spacing": 1.5, "outline": [223, 93, 93, 0]},
       {"text": "SOS Brigade Member Interest Status", "box": [8, 46, 388, 29], "style": "interval_button", "color": [99, 66, 71]},
-      {"text": "Preview Panel List", "box": [28, 83, 197, 35], "style": "interval_button", "color": [170, 160, 162], "size": 27, "spacing": 2, "outline": [227, 227, 227, 3]},
+      {"text": "Preview Panel List", "box": [28, 89, 197, 27], "style": "interval_button", "color": [170, 160, 162], "size": 23, "spacing": 2, "outline": [170, 160, 162, 0]},
       {"text": "Preview Panel List", "box": [262, 86, 237, 29], "style": "interval_button", "color": [127, 111, 113]},
       {"text": "Options", "box": [8, 125, 151, 30], "style": "interval_button", "color": [66, 31, 37]},
       {"text": "Options", "box": [176, 125, 151, 30], "style": "interval_button", "color": [49, 14, 19]},
