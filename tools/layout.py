@@ -48,7 +48,7 @@ def limits(row):
         return 4, 1, "chars"
     count = row["jp"].count("{br}") + 1
     if key == "save_title":
-        return 17, 2, "chars"  # vwf.patch gives this one and the places new homes
+        return 16, 2, "chars"  # PS2 BIOS OSDSYS wraps icon.sys title at 16 fullwidth chars per line
     if key == "place":
         return 14, 1, "chars"
     native = max(map(len, row["jp"].split("{br}"))) if "{" not in row["jp"].replace("{br}", "") else 0
@@ -85,8 +85,9 @@ def letters(row, en):
 
 def strip(row, en):
     """Too long for two-letter tiles, but it fits as strips of the condensed font (latin.Atlas.encode_strip)."""
+    uniform_day = group(row) == "mc_screen" and en.startswith("Week ")
     return (not is_vwf(row) and not letters(row, en) and not is_numbered(row) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
-            and (squeezed(row) or bool(misfits(row, en, limits(row)))) and not misfits(row, en, strip_limits(row)))
+            and (squeezed(row) or uniform_day or bool(misfits(row, en, limits(row)))) and not misfits(row, en, strip_limits(row)))
 
 
 def strip_limits(row):
@@ -184,5 +185,15 @@ def misfits(row, en, box):
 def text(row, en):
     if is_numbered(row):
         return numbered(row, en)
+    key = group(row)
+    if key == "srpg_menu" and row["ptr"][1] == 45 * 4:
+        return "  [        ]"
+    if key == "srpg_menu" and row["ptr"][1] == 0:
+        return "  " + en
+    if key == "lslg_confirm":
+        return "      " + en
+    if key == "card" and row["jp"].startswith("\u3000"):
+        pad = max(0, (34 - (len(en) + 1) // 2) // 2)
+        return "  " * pad + en
     box = letter_limits(row) if letters(row, en) else strip_limits(row) if strip(row, en) else None
     return "{br}".join(wrap(row, en, box))

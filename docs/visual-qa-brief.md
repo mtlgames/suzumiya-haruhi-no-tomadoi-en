@@ -42,7 +42,9 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - a map or scene still loading after a warp;
 - anything identical in the original's sheet.
 - "Nakato" for Nagato and the odd capitals in the retro RPG: the original misspells them on purpose;
-- a circled "SE" tag on the blackboard, and "(K)" after Koizumi's chalk notes.
+- a circled "SE" tag on the blackboard, and "(K)" after Koizumi's chalk notes;
+- Haruhi's orange character-art armband (`団長` / `超勇者`) and the circular `SOS団` emblem logo (character art / decorative emblem kept per D5);
+- Japanese PS2 BIOS OSDSYS UI labels (`コピー`, `削除`, `戻る`, `決定`) in the memory card browser shot (only the yellow game save title belongs to the game).
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

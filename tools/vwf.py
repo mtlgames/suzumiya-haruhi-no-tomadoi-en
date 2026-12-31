@@ -21,7 +21,9 @@ CELL_W, CELL_H, COLS, PAGE = 18, 22, 28, 1288
 # where tools/asm/vwf.asm may change the ELF, in memory addresses
 WRITES = [(0x17178C, 0x17179C), (0x1718E0, 0x171A50), (0x171B64, 0x171B74), (0x171E30, 0x171E40), (0x172160, 0x172170),
           (0x173708, 0x17370C), (0x1A6358, 0x1A6370), (0x1D5640, 0x1D5648), (0x1E5794, 0x1E5798), (0x1E57CC, 0x1E57D0),
-          *((at, at + 4) for at in range(0x1F2390, 0x1F2445, 0x24)), *((at, at + 4) for at in range(0x1F4EB0, 0x1F4EC9, 8)), (0x24AFF0, 0x24B020), (0x251670, 0x251674), (0x25E608, 0x25E614),
+          *((at, at + 4) for at in range(0x1F2390, 0x1F2445, 0x24)), *((at, at + 4) for at in range(0x1F4EB0, 0x1F4EC9, 8)),
+          *((span) for at in (0x23F750, 0x240EE0, 0x243B90, 0x2462B0, 0x247940) for span in ((at, at + 4), (at + 8, at + 16))),
+          (0x24AFF0, 0x24B020), (0x251670, 0x251674), (0x25E608, 0x25E614),
           (0x25E688, 0x25E6C0), (0x260F0C, 0x260F2C), (0x2839B0, 0x2839E0), (0x28C464, 0x28C478), (0x28C4A4, 0x28C4BC),
           (0x2BCF60, 0x2BCF6C), (0x2BD3D0, 0x2BD400), (0x2C0320, 0x2C0360)]
 CODE_DRAWN = (278, 282, 1781)  # ― ＋ ／: the strategy RPG's number strings (0x1CCD20..0x1CCDDC) use these native cells
@@ -95,12 +97,12 @@ def render(data, page=0):
     return bytes(out)
 
 
-def patch(elf, title=("The Perplexity of", "Haruhi Suzumiya"), places=(b"\0\x80",)*4):
-    """title: the two lines of the memory card's save title, 33 letters together at most (icon.sys holds 68 bytes).
+def patch(elf, title=("Perplexity of", "Haruhi Suzumiya"), places=(b"\0\x80",)*4):
+    """title: the two lines of the memory card's save title, 16 fullwidth characters per line at most (PS2 BIOS wraps at 16).
     places: the four encoded meeting places of the love sim."""
     if elf[0x1C03A0:0x1C03E0] != bytes(64) or len(places) != 4 or max(map(len, places)) > 16:
         raise ValueError("no room for the meeting places")
-    sjis = " ".join(title).translate({c: c + 0xfee0 for c in range(0x21, 0x7f)} | {32: 0x3000}).encode("cp932") + b"\0"
+    sjis = "".join(title).translate({c: c + 0xfee0 for c in range(0x21, 0x7f)} | {32: 0x3000}).encode("cp932") + b"\0"
     if len(sjis) > 68:
         raise ValueError(f"save title too long: {title}")
     with TemporaryDirectory() as tmp:
@@ -110,7 +112,7 @@ def patch(elf, title=("The Perplexity of", "Haruhi Suzumiya"), places=(b"\0\x80"
         (work/"elf.bin").write_bytes(elf)
         (work/"widths.bin").write_bytes(widths())
         r = subprocess.run([ARMIPS, ROOT/"tools/asm/vwf.asm", "-strequ", "ELF", "elf.bin", "-strequ", "WIDTHS",
-                            "widths.bin", "-strequ", "TITLE", "title.bin", "-equ", "TITLE_BREAK", str(2*len(title[0]) + 2),
+                            "widths.bin", "-strequ", "TITLE", "title.bin", "-equ", "TITLE_BREAK", str(2*len(title[0])),
                             "-strequ", "PLACES", "places.bin", "-equ", "VWF_BASE", str(BASE), "-root", work],
                            capture_output=True, text=True)
         if r.returncode:

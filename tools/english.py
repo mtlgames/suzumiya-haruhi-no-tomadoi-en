@@ -82,7 +82,12 @@ def plan(probe=False, partial=False):
     encoded = {}
     common = Counter(v[i:i+2] for _, _, key, v in jobs if key.endswith("/letters") for i in range(len(v)-1))
     for room, r, key, value in sorted(jobs, key=lambda j: j[0]):
-        if key in layout.VWF:
+        if key == "clock" and not probe:
+            # Native fullwidth digits (0x1A..0x23) and dash (0x0A): 2 glyphs = 28px between date/time separators.
+            encoded[r["id"]] = b"".join(
+                (0x1A + int(c) if c.isdigit() else 0x0A).to_bytes(2, "little") for c in value
+            ) + b"\x00\x80"
+        elif key in layout.VWF:
             encoded[r["id"]] = vwf.encode(value)
         elif key.endswith("/letters"):
             try:
@@ -90,7 +95,9 @@ def plan(probe=False, partial=False):
             except latin.TooLong:       # choosing shared pairs first left too few; layout.letters proved this order
                 encoded[r["id"]] = atlas.encode_letters(value, layout.slot(r), None, room)
         elif key.endswith("/strip"):
-            encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room, layout.SQUEEZE if layout.squeezed(r) else 1)
+            encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room,
+                                                  layout.SQUEEZE if layout.squeezed(r) else 1,
+                                                  center=key.startswith("mc_screen"))
         else:
             encoded[r["id"]] = atlas.encode(value, room)
     places = [encoded.pop(k) for k in sorted(r["id"] for _, r, key, _ in jobs if key.startswith("place"))]

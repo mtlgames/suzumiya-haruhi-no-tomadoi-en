@@ -230,9 +230,9 @@ CAPTION_SLOTS equ 0x170
 .org 0x001F4EC8
     addiu   v1, zero, 556
 
-; Love sim, birth date: the code draws these two kanji itself. "1 month 1 day" becomes "1/ 1".
+; Love sim, birth date: the code draws these two kanji itself. "1 month 1 day" becomes "1／ 1".
 .org 0x002BCF60
-    addiu   a1, zero, VWF_BASE + 0x2F - 0x20
+    addiu   a1, zero, 1781
 .org 0x002BCF68
     move    a0, zero
 
@@ -243,5 +243,34 @@ CAPTION_SLOTS equ 0x170
 .org 0x0024B018
     addiu   a1, a1, lo(save_title)
     addiu   v1, zero, TITLE_BREAK
+
+; Memory card boot/save/ending-save/load icon.sys checks compare all 0x3C4 bytes against the template built
+; at 0x0024AFD0. Start at 0x104 (skipping TITLE_BREAK at +0x06 and the 68-byte title at +0xC0..+0x103) so
+; both original Japanese saves and English saves load without a false "corrupted data" prompt.
+.org 0x0023F750
+    addiu   a2, zero, 0x104
+.org 0x0023F758
+    lb      a0, 0x104(s0)
+    lb      v1, 0x104(s1)
+.org 0x00240EE0
+    addiu   a2, zero, 0x104
+.org 0x00240EE8
+    lb      a0, 0x104(s0)
+    lb      v1, 0x104(s1)
+.org 0x00243B90
+    addiu   a2, zero, 0x104
+.org 0x00243B98
+    lb      a0, 0x104(s0)
+    lb      v1, 0x104(s1)
+.org 0x002462B0
+    addiu   a2, zero, 0x104
+.org 0x002462B8
+    lb      a0, 0x104(s0)
+    lb      v1, 0x104(s1)
+.org 0x00247940
+    addiu   a2, zero, 0x104
+.org 0x00247948
+    lb      a0, 0x104(s0)
+    lb      v1, 0x104(s1)
 
 .close

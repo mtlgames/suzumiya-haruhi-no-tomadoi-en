@@ -38,6 +38,8 @@
   patch moves the ring behind the object, 128 codes a slot. `layout.CAPTION` guards the length. Replay: run `b_long` (`tools/debug/retake.py`).
 - The other copy loop, RPG battle messages (0x1F0740), has room for 66 codes; the longest English line is 31 plus a name.
 - The code writes digits at fixed glyph positions: card game lines (`layout.numbered` keeps those cells), the strategy RPG's end-turn count at
-  position 14 ("Still to act: 0"). The love sim's birth date had 月 and 日 as constants (0x2BCF60, 0x2BCF68), now "/" and a blank.
-- Patched data: love sim meeting places moved to 0x2C0320 with 16-byte slots, memory card title copied from `save_title`.
+  position 14 ("Still to act: 0"). The love sim's birth date had 月 and 日 as constants (0x2BCF60, 0x2BCF68), now native full-height `／` (1781) and a blank.
+- Save/load date and time components (`clock`) use native fullwidth digits (`0x1A..0x23`) and `ー` (`0x0A`) so two glyphs fill the exact 28 px slot between `/` and `:`; `mc_screen` day labels (`Week N <day>`) render as centered condensed strips (`latin.Atlas.encode_strip(..., center=True)`).
+- Patched data: love sim meeting places moved to 0x2C0320 with 16-byte slots, memory card title copied from `save_title` (two lines of at most 16 fullwidth Shift-JIS chars, concatenated with `TITLE_BREAK = 2 * len(line1)` for PS2 OSDSYS).
+- Memory card `icon.sys` checks (0x23F750, 0x240EE0, 0x243B90, 0x2462B0, 0x247940) compare from offset 0x104 onward (skipping `TITLE_BREAK` and the 68-byte title field) so both original Japanese saves and English saves load cleanly without a false corruption warning.
 - One tile per letter makes strategy scripts longer than 0xC000, so `insert.SRPG_CAPACITY` is 0x20000 in the English build (`lui` instead of `ori`).

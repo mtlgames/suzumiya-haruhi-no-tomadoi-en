@@ -59,7 +59,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 涼宮ハルヒの戸惑 | The Perplexity of Haruhi Suzumiya | - | Official English title for the PS2 game | Confusion of Haruhi Suzumiya |
+| 涼宮ハルヒの戸惑 | The Perplexity of Haruhi Suzumiya / Perplexity of Haruhi Suzumiya | - | Official English title for the PS2 game; omit "The" only in PS2 BIOS `save_title` (OSDSYS wraps at 16 fullwidth chars/line) | Confusion of Haruhi Suzumiya |
 | 涼宮ハルヒの憂鬱 | The Melancholy of Haruhi Suzumiya | - | Franchise / anime title | - |
 | ＳＯＳ団 | SOS Brigade | - | "Spreading Excitement all Over the World with Haruhi Suzumiya Brigade" | SOS Dan |
 | 団長 / 副団長 | Brigade Chief / Vice Chief | - | Haruhi / Koizumi | Leader / Sub-leader |
