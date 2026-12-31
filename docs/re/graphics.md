@@ -6,6 +6,7 @@ All TIM2 textures across `MELAN.IMG` (excluding audio/video/fonts/plain backgrou
 - Standard Sony **TIM2** (`TIM2`, v4, `fmt=0` header at `0x10` or `fmt=1` header at `0x80`).
 - Pixel formats observed: `4bpp` (`img_type=4`), `8bpp` (`img_type=5`, CSM1 swizzled CLUTs when `clut_type & 0x80 == 0`), `32bpp` (`img_type=3`, PS2 alpha `0..128`).
 - **Multi-CLUT sprite atlases (critical finding):** `sprite/*.sgs` and many UI `.bin` files store `N` 256-color CLUTs back-to-back (`clut_sz = N * 1024`), paired with a companion layout blob (`part[1]`): `uint32 count` followed by `count × 12-byte` records `(u16 u, u16 v, u16 w, u16 h, u16 clut_idx, u16 pad)`. CLUT 0 is often a black silhouette/shadow mask, so rendering with CLUT 0 alone hides the art; compositing per-rect with `clut_idx` renders every sprite accurately.
+- **Cell table inside the picture (63 of 155 pictures with cells):** the extended header, 48 bytes into the picture header, starts `BUV\0`, `uint32 count`, then `count × 12-byte` records `u, v, w, h, palette`. It wins over any companion blob. 16-colour pictures count palettes in steps of 4 (`tools/tim2.py own_rects`). Mostly the raising sim, board game, gallery and options.
 
 ## Graphics-text inventory (main disc `SLPS-25822`)
 
@@ -33,8 +34,7 @@ Redrawn by recipes, `gfx/*.json` (format: head of `tools/gfx.py`); every picture
 | **Minigame: PSLG** | `minigame/pslg/good\|bad/pslg_title00..02.bin[1]`, `pslg_data.bin` / `pslg_data0..2.bin` UI/nameplate TIM2s | ~36 | Good & Bad `ハルヒ/ミクル/ユキといっしょ` titles, stats, commands, education policy, schedule/allowance prompts, speaker nameplates | done |
 | **Minigame: RPG** | `minigame/rpg/good\|bad.bin[2][0][0]`, `[3][1][0]` | 4 | Good & Bad RPG nameplates and battle command menus (`たたかう / 魔法 / 必殺 / ぼうぎょ / 逃げる`) | done |
 | **Minigame: SRPG** | `minigame/srpg/good\|bad/srpg_title*`, `srpg_maptitle*`, `srpg_btl_sprt.tm2.gzx`, `srpg_sys.bin[0]` | 10 | Good & Bad `スーパーSOS大戦 / スーパーSOS無双` titles, stage title cards (`最終話 朝倉涼子の野望`, `第二話 ...`), battle HUD & menus | done |
-
-*(Exact per-file row breakdown for parallel Phase 6 redraws will be expanded from `work/re/gfx_survey_index.tsv` when Phase 6 begins.)*
+| **Missed by the first survey** | `gfx/rows.tsv` 0378-0421: `effect/efvtex00.bnk[1..3]`, `effect/adv_eff.bnk[0]` (event banners, pop-ups), `srpg_systex.bin`, `srpg_gameover`, `board_cs*.dat`, `board_result.tm2`, `sprite11000 / 20400 / 20500 / 21000`, `evg/9xxxxx.bin[1]` (title cards, epilogues) | 44 | Found by viewing all 1,723 TIM2s not listed above; 16 of them are drafts or never loaded and stay Japanese | done |
 
 ## Full-motion videos (`zz_movie/`) — verified
 - Main disc: `op_640_448.pss` (86.61 MiB), `op_640_448_mono.pss` (86.61 MiB), `ed_640_448.pss` (50.78 MiB), `ed_640_448_mono.pss` (50.78 MiB). Standard PS2 MPEG-2 Program Stream (`00 00 01 BA`). Stereo + mono variants exist for both OP and ED; check in Phase 6/7 for voiced lines or Japanese title/sign overlays (in-place GOP editing keeps audio/timing/size exact).
