@@ -177,6 +177,26 @@ add_widths:
     b       0x00260F30
     move    ra, t8
 
+; Strategy RPG, battle captions: copied into a ring of three slots of 60 codes inside an object of 0x170 bytes; a longer line
+; in the last slot overwrote the vtable at 0x16C, and the game crashed when the battle ended. Three slots of 128 codes
+; behind the object instead.
+CAPTION_SLOTS equ 0x170
+.org 0x00251670
+    addiu   a0, zero, CAPTION_SLOTS + 3 * 0x100
+.org 0x0028C464
+    sll     v0, v1, 8
+    nop
+    nop
+    addu    v0, a0, v0
+    addiu   a2, v0, CAPTION_SLOTS
+.org 0x0028C4A4
+    sll     v0, v1, 8
+    nop
+    nop
+    addu    v0, a0, v0
+    jr      ra
+    addiu   v0, v0, CAPTION_SLOTS
+
 ; Love sim, birth date: the code draws these two kanji itself. "1 month 1 day" becomes "1/ 1".
 .org 0x002BCF60
     addiu   a1, zero, VWF_BASE + 0x2F - 0x20

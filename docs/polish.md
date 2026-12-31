@@ -1,0 +1,240 @@
+# Polish
+
+Minor findings of the text and story reviews that were still open at the end of phase 6. The other 1,888 are not listed: their
+lines have changed since the report (fixed with the batch). Line, finding, and what became of it.
+
+- [x] event/ev000010.bin:1.0@0000c6 - "For now ... and as for this Haruhi Suzumiya" leaves two competing introductions hanging - fixed
+- [x] event/ev000010.bin:1.0@000128 - revise alongside row 22 so the two boxes form one natural sentence - fixed
+- [x] event/ev000020.bin:1.0@000364 - "Do spare a thought for me, who" is stiff even for Kyon - fixed
+- [x] event/ev110104.bin:1.0@000086 - The tense shift makes his incredulous question awkward - fixed
+- [x] event/ev110302.bin:1.0@0002a0 - The musical symbols violate the ASCII ruling, and the second replaces a star - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev111313.bin:1.0@0001c6 - Generic "sea slugs" weakens the purple association - fixed
+- [x] event/ev112103.bin:1.0@0001b2 - Repeating the whole command would sustain the childish exchange - fixed
+- [x] event/ev112103.bin:1.0@0001d4 - The detached final pronoun weakens the matching rhythm - fixed
+- [x] event/ev123203.bin:1.0@000000 - "Staff roll" is less idiomatic than "credits" in English dialogue - fixed
+- [x] event/ev123203.bin:1.0@0002ea - Keep the terminology consistent with row 16 and smooth out the opening - fixed
+- [x] event/ev123203.bin:1.0@00039c - Keep the terminology consistent and sharpen Kyon's realization - fixed
+- [x] event/ev131401.bin:1.0@0002c6 - Keep the explanation consistent with the preceding line - fixed
+- [x] event/ev133203.bin:1.0@000000 - "Staff roll" is less natural in English dialogue - fixed
+- [x] event/ev143208.bin:1.0@00002e - Preserve the terminology joke alongside the revised row 94 - waived: the line before was changed since, and this one now answers it
+- [x] event/ev203204.bin:1.0@0000e6 - "a librarian at the library" is redundant - fixed
+- [x] event/ev320000.bin:1.0@000048 - "Something you'd 'come to think of'" strains the English idiom - fixed
+- [x] event/ev402900.bin:1.0@000196 - "Sing many times harder" is awkward - fixed
+- [x] event/ev403603.bin:1.0@000618 - Reorder the question to join the preceding setup naturally - fixed
+- [x] event/ev408301.bin:1.0@000000 - "Staff roll" is less idiomatic than "credits" in English dialogue - fixed
+- [x] event/ev410001.bin:1.0@000284 - The shortened pause weakens the comic timing - fixed
+- [x] event/ev620000.bin:1.0@00122a - "Instrument Lessons" implies instruction from a teacher - fixed
+- [x] event/ev620000.bin:1.0@001300 - The missing "Writing" breaks the parallel with the adjacent story-writing assignments - waived: matches the job's name on the board and in the menus
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@00034e - "Ai" is an unclear abbreviation - waived: the slot holds two tiles, and the help text spells the element out
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@000352 - "La" is an unclear abbreviation - waived: as Ai
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@000356 - "Se" is an unclear abbreviation - waived: as Ai
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@00035a - "Sp" is an unclear abbreviation - waived: as Ai
+- [x] result/paneltxt2.dat:-@0007c0 - "Staff roll" is less idiomatic than the standard English game term - fixed
+- [x] result/paneltxt2.dat:-@0011c0 - "Sudden staff roll" is awkward and should match b211:32 - fixed
+- [x] event/ev000120.bin:1.0@00002c - "I want a little explanation" sounds stiff for Haruhi directing the team - fixed
+- [x] event/ev000310.bin:1.0@0000b4 - "Isn't it more that" blunts his retort - fixed
+- [x] event/ev000310.bin:1.0@00014e - "By all means" sounds unnatural as a pledge - fixed
+- [x] event/ev001010.bin:1.0@0001c6 - The roundabout wording makes Kyon almost as formal as the man he's cutting off - fixed
+- [x] event/ev001030.bin:1.0@0002e8 - "In some vague way" makes the understated objection sound mechanical - waived: already changed
+- [x] event/ev001030.bin:1.0@00052a - The explanatory phrasing dulls his straight-man comeback - fixed
+- [x] event/ev002030.bin:1.0@000090 - The inverted sentence stalls the punchline - fixed
+- [x] event/ev002060.bin:1.0@000214 - The dangling "Provided" sounds like a qualification of the game's quality instead - fixed
+- [x] event/ev002060.bin:1.0@00031a - "Gaining the prestige of a" sounds stiff even for Koizumi - fixed
+- [x] event/ev010060.bin:1.0@000344 - The matter-of-fact explanation flattens her relief - fixed
+- [x] event/ev010370.bin:1.0@000370 - The neutral acknowledgment undersells the abrupt end to his touching little moment - fixed
+- [x] event/ev019370.bin:1.0@00027e - The wording is unusually roundabout for Nagato - fixed
+- [x] event/ev019470.bin:1.0@0001c8 - The added masculine pronoun is distracting with Tsuruya-san playing the king - fixed
+- [x] event/ev011010.bin:1.0@000960 - Repeating "That is why" makes Nagato unnecessarily wordy - waived: the repetition is in the Japanese and in the scene of the novel it quotes
+- [x] event/ev011399.bin:1.0@000418 - "Follow after me" is redundant for Nagato's clipped commands - fixed
+- [x] event/ev011399.bin:1.0@00042a - "Continuing the attack" loses the handoff between the two Nagatos - fixed
+- [x] event/ev011494.bin:1.0@000046 - "I won't let you do any more" sounds generic and awkward - fixed
+- [x] event/ev011791.bin:1.0@00002a - The direct question loses her teasing, almost solicitous tone - fixed
+- [x] event/ev012144.bin:1.0@000042 - Same misplaced aristocratic laugh - waived: already changed
+- [x] event/ev012160.bin:1.0@000146 - The missing contest name and awkward final phrase interrupt the escalating list - fixed
+- [x] event/ev012250.bin:1.0@000098 - "I am happy" names the emotion outright despite her English voice rule - fixed
+- [x] event/ev016006.bin:1.0@000000 - The straightforward offer loses her little princess act - fixed
+- [x] event/ev017144.bin:1.0@000000 - The cumbersome double qualification buries the maid-cafe joke - fixed
+- [x] event/ev110105.bin:1.0@0000a4 - "A tank isn't equipment" invites a literal objection that weakens the joke - fixed
+- [x] event/ev110105.bin:1.0@00022a - The stat name should follow the glossary capitalization - fixed
+- [x] event/ev110202.bin:1.0@00034a - "A pinch like this" sounds translated and weakens the setup for Kyon's knowing concession - fixed
+- [x] event/ev110203.bin:1.0@00002e - The musical note violates the ASCII ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev110311.bin:1.0@000392 - "You can't put unpleasantness first" sounds unusually abstract for Kyon aloud - fixed
+- [x] event/ev111108.bin:1.0@00035c - "I wonder" loses the weary emphasis of 全く at the end of the romantic beat - fixed
+- [x] event/ev111109.bin:1.0@0001ec - The awkward comparison blunts Kyon's retort to Haruhi's insistence on impact - fixed
+- [x] event/ev112003.bin:1.0@0002a2 - The trailing "is her, more than anyone" still muddles Kyon's punchline - fixed
+- [x] event/ev112201.bin:1.0@00005a - The redundant phrasing dulls his immediate reaction - fixed
+- [x] event/ev112205.bin:1.0@0002ac - Kyon sounds unnecessarily textbook-like when rebuffing Haruhi's ambitions - fixed
+- [x] event/ev112207.bin:1.0@000212 - Double quotes depart from the established punctuation for quoted sounds - fixed
+- [x] event/ev112305.bin:1.0@0001d6 - The nested negatives blunt his mock-superior delivery - fixed
+- [x] event/ev112311.bin:1.0@0002d0 - The awkward sentence construction weakens the payoff to his missing good idea - fixed
+- [x] event/ev113110.bin:1.0@00013e - Lowercase "charm" obscures the established stat name - fixed
+- [x] event/ev113212.bin:1.0@000122 - The missing closing parenthesis leaves the boundary between thought and speech unclear - fixed
+- [x] event/ev114002.bin:1.0@0000ee - The musical note violates the ASCII-only rule - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev114204.bin:1.0@0000aa - Awkward exposition weakens his casual reassurance - fixed
+- [x] event/ev120111.bin:1.0@0002d4 - The cumbersome explanation buries the affectionate punchline - fixed
+- [x] event/ev120112.bin:1.0@00025e - The affectionate カバさん disappears, slightly weakening the contrast with the menacing monster Kyon expects - fixed
+- [x] event/ev120203.bin:1.0@000242 - The musical note violates the ASCII-only ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev120206.bin:1.0@000000 - The musical note violates the ASCII-only ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev120304.bin:1.0@0001a6 - "For the movie you see together" distances her from her own daydream - fixed
+- [x] event/ev121101.bin:1.0@000000 - The musical note violates the ASCII-only ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev121101.bin:1.0@000042 - Splitting the thought into two sentences loses the accumulating detail leading into his verdict - fixed
+- [x] event/ev121112.bin:1.0@000000 - "I hear" suggests prior knowledge where he's speculating - fixed
+- [x] event/ev121115.bin:1.0@00026e - "I'm glad you brought it up" sounds as though she proposed the break when Kyon did - fixed
+- [x] event/ev121208.bin:1.0@0002ac - "It's also an option" sounds bureaucratic and weakens his encouragement - fixed
+- [x] event/ev121209.bin:1.0@000284 - The clipped "ov..." reads like a typo and distracts from the double take - fixed
+- [x] event/ev121306.bin:1.0@0002dc - "Having so many doubts" and "consider it too deeply" sound unnecessarily formal - fixed
+- [x] event/ev122003.bin:1.0@000000 - The musical note violates the ASCII-only ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev122314.bin:1.0@000000 - The musical note violates the ASCII-only ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev124002.bin:1.0@000222 - The tense shift in "I thought she's" sounds awkward - fixed
+- [x] event/ev124103.bin:1.0@00026a - "I can feel sure that it's fine like this" flattens her relief - fixed
+- [x] event/ev124301.bin:1.0@0002de - The awkward tense shift obscures her affectionate reasoning - fixed
+- [x] event/ev130101.bin:1.0@000130 - "However, it is, after all" sounds unusually roundabout for her - fixed
+- [x] event/ev130105.bin:1.0@0002be - His cumbersome explanation weakens the contrast with Nagato's technical restatement - fixed
+- [x] event/ev131107.bin:1.0@0002aa - "Wh-What a shock" risks sounding sarcastic and weakens the punchline - fixed
+- [x] event/ev131112.bin:1.0@000144 - The repeated impersonal "one" makes Nagato unnecessarily wordy - fixed
+- [x] event/ev131113.bin:1.0@000414 - A single ordinary pause undersells the reaction she is studying - fixed
+- [x] event/ev131203.bin:1.0@0002fc - The English asks twice about personal dislike, weakening the setup for her distinction between preference and permission - fixed
+- [x] event/ev132204.bin:1.0@000182 - Rendering both successive silences identically loses the escalating comic pause - fixed
+- [x] event/ev132302.bin:1.0@000166 - The conditional construction makes the recitation cumbersome and leaves little tongue-twisting rhythm for Nagato to demonstrate - fixed
+- [x] event/ev132302.bin:1.0@0001a6 - Give the recital a little alliteration to support Haruhi's boast and complete the preceding revision - waived: the next line names the owner without a question
+- [x] event/ev132305.bin:1.0@0000d0 - The added exclamation mark loses the contrast between the cutesy script and her flat delivery - fixed
+- [x] event/ev133203.bin:1.0@0001fa - The earlier hands-and-paws joke loses its callback, and the phrasing sounds stiff - fixed
+- [x] event/ev133304.bin:1.0@0001fa - The shortened pause weakens the second iteration of the timing gag - fixed
+- [x] event/ev134303.bin:1.0@0000f8 - The extended rhetorical questions dilute his sheepish realization - fixed
+- [x] event/ev140202.bin:1.0@000102 - The switch from "comeback" to "reversal" obscures his semantic sleight of hand - fixed
+- [x] event/ev140204.bin:1.0@000436 - "Be influenced into changing" and "the real esper and company" sound stiff for Kyon aloud - fixed
+- [x] event/ev140208.bin:1.0@000210 - "Overcoming those mountains" makes the metaphor sound like literal geography - fixed
+- [x] event/ev140301.bin:1.0@000488 - "The pace is bad, you see" weakens the blunt payoff - fixed
+- [x] event/ev140306.bin:1.0@00026a - The nested clauses bury the jab - fixed
+- [x] event/ev140402.bin:1.0@000016 - The musical note violates the ASCII-only rule - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev140405.bin:1.0@0002ac - The tangled sentence weakens the reluctant compliment - fixed
+- [x] event/ev141001.bin:1.0@0001a8 - The foreign-word joke reads awkwardly when the titles themselves are in English - fixed
+- [x] event/ev141103.bin:1.0@00013a - The literal phrasing sounds stiff for Kyon aloud - fixed
+- [x] event/ev141107.bin:1.0@00009a - Matching the earlier wording would sharpen the recurring joke - fixed
+- [x] event/ev141111.bin:1.0@0001e8 - "seems to mean something" weakens the insinuation and Kyon's defensive comeback - fixed
+- [x] event/ev141112.bin:1.0@000398 - The two short sentences lose his smoothly persuasive delivery - fixed
+- [x] event/ev141115.bin:1.0@0001ba - The categorical opening loses his characteristic invitation to agree - fixed
+- [x] event/ev141311.bin:1.0@0001b0 - The stacked negatives bury the pointed echo of "peace" - fixed
+- [x] event/ev141401.bin:1.0@0003aa - The winding sentence weakens the callback to the opening exchange - fixed
+- [x] event/ev142202.bin:1.0@00024c - The added enthusiastic declaration anticipates the audible punchline - fixed
+- [x] event/ev142206.bin:1.0@000092 - "It'll become fun" sounds mechanical for his cheerful reassurance - fixed
+- [x] event/ev142303.bin:1.0@000078 - "Relaxation exercises" makes his later observation about their relaxing effect sound redundant - fixed
+- [x] event/ev142307.bin:1.0@000074 - The cumbersome comparison dulls Kyon's surprise - fixed
+- [x] event/ev142311.bin:1.0@000236 - The wordy phrasing blunts the demonstration of Koizumi's peculiar talent - fixed
+- [x] event/ev143002.bin:1.0@0002f2 - "That's a surprise, in its way" weakens the dry closing observation - fixed
+- [x] event/ev143107.bin:1.0@000282 - The awkward comparison interrupts Kyon's resigned delivery. - fixed
+- [x] event/ev144002.bin:1.0@0002fe - "No, it is" muddies his comic reversal - fixed
+- [x] event/ev144103.bin:1.0@000158 - "I apologize" makes Kyon sound like Koizumi instead of unusually contrite - fixed
+- [x] event/ev144304.bin:1.0@000198 - "By all means" borrows Koizumi's courteous register - fixed
+- [x] event/ev200307.bin:1.0@000164 - The lengthy phrasing sounds more like his narration than his spoken retort - fixed
+- [x] event/ev200508.bin:1.0@000000 - The asterisks are inconsistent with his other written yawns - fixed
+- [x] event/ev200509.bin:1.0@00003c - "Shake off the fatigue" makes Kyon sound almost as formal as Koizumi - fixed
+- [x] event/ev201502.bin:1.0@000000 - The repetition survives, but the rhyming crescendo loses some of her triumphant energy - fixed
+- [x] event/ev202502.bin:1.0@000088 - Saying the hill doesn't matter to him clashes with his recurring complaints about climbing it - fixed
+- [x] event/ev203101.bin:1.0@0000da - Three stretched words make him sound more like his little sister than his usual weary self - fixed
+- [x] event/ev203502.bin:1.0@000196 - "Like I said" refers to advice he hasn't given yet - fixed
+- [x] event/ev204503.bin:1.0@00029a - The English obscures the distinction between her interest and her power - fixed
+- [x] event/ev206401.bin:1.0@00003a - "You should learn" softens her characteristic command - fixed
+- [x] event/ev206405.bin:1.0@000136 - The exclamation mark makes her sound more openly angry than the Japanese suggests - fixed
+- [x] event/ev020244.bin:1.0@000298 - His refusal sounds like polite reluctance to accept a gift, making Mikuru's reassurance about his outfit less responsive - fixed
+- [x] event/ev305001.bin:1.0@00013a - Misses the echo of his grand declaration about the recording at 302001@4d0 - fixed
+- [x] event/ev307001.bin:1.0@00034a - The awkward opening fragment interrupts the physical comedy - fixed
+- [x] event/ev309001.bin:1.0@000388 - Referring to him in the third person while addressing him sounds unnatural - fixed
+- [x] event/ev315102.bin:1.0@0004b8 - The lengthy setup weakens the snap of the punchline - fixed
+- [x] event/ev321000.bin:1.0@000104 - The impersonal wording flattens her impatience - fixed
+- [x] event/ev329001.bin:1.0@000346 - "People will see!" shifts his embarrassment onto hypothetical bystanders and weakens his closing thought - fixed
+- [x] event/ev332001.bin:1.0@0002b6 - Same terminology drift as the setup - fixed
+- [x] event/ev363000.bin:1.0@00009c - The literal construction sounds stiff even with "man" tacked on - fixed
+- [x] event/ev370000.bin:1.0@000076 - "With this stuff, it's important" sounds unusually detached for Haruhi - fixed
+- [x] event/ev375000.bin:1.0@000058 - The double negative makes her unusually roundabout - fixed
+- [x] event/ev376002.bin:1.0@000014 - The cumbersome request loses her characteristic economy - fixed
+- [x] event/ev379002.bin:1.0@0002fa - The cumbersome phrasing weakens the callback to the nickname incident - fixed
+- [x] event/ev382001.bin:1.0@0000b0 - "Are you into this sort of thing?" loses his conspicuously courteous teasing - fixed
+- [x] event/ev391001.bin:1.0@00063c - The single dash shortens the comic pause after his elaborate romantic fantasy - fixed
+- [x] event/ev393002.bin:1.0@0004e0 - "You should be" sounds unusually punitive toward someone he has just caught collapsing - fixed
+- [x] event/ev394001.bin:1.0@0000c8 - "More or less" introduces unnecessary uncertainty about whose photos they are - fixed
+- [x] event/ev397001.bin:1.0@00005c - The literal first-person narration sounds stiff and loses her singsong counting - fixed
+- [x] event/ev397001.bin:1.0@0001ec - The dangling "This charm" makes his gentle question awkward - fixed
+- [x] event/ev399000.bin:1.0@0001ba - "Who ever bragged like that, and when!?" sounds translated and blunts her retort - fixed
+- [x] event/ev399001.bin:1.0@000000 - "When you say" implies Kyon brought up legends, although Haruhi opens the scene - fixed
+- [x] event/ev400002.bin:1.0@0001ee - The dangling "Somehow, without letting Haruhi..." makes the breathless repetition in the next line awkward - fixed
+- [x] event/ev400302.bin:1.0@0004d8 - "Is it possible" sounds unusually formal for Kyon speaking to Haruhi - fixed
+- [x] event/ev400604.bin:1.0@000394 - "A man shouldn't fret" sounds more like a proverb than Haruhi snapping at him - fixed
+- [x] event/ev401503.bin:1.0@000396 - "full-on imitation" sounds too slangy for Kyon's narration - fixed
+- [x] event/ev401901.bin:1.0@00044a - "I really couldn't" briefly sounds like she's withdrawing her offer - fixed
+- [x] event/ev402002.bin:1.0@0004e2 - "I found you" reverses who found whom in Kyon's closing recollection - fixed
+- [x] event/ev402502.bin:1.0@00213a - The musical note violates the ASCII-only ruling, but the humming needs to remain for Kyon's next observation - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev402702.bin:1.0@000400 - Stretching "nowww" instead weakens the familiar Mikuru mannerism that makes the reversal funny - waived: the honorific stays whole, as everywhere
+- [x] event/ev403002.bin:1.0@0001d6 - "We were short on natural scenery" momentarily suggests the park itself lacks scenery - fixed
+- [x] event/ev403603.bin:1.0@0004c0 - The roundabout phrasing sounds unusually restrained for him - fixed
+- [x] event/ev403804.bin:1.0@000822 - The translation drops the retaliatory edge of してやろう - fixed
+- [x] event/ev404301.bin:1.0@0005e2 - "My, are you sure" sounds overly genteel for Haruhi - fixed
+- [x] event/ev404403.bin:1.0@000608 - The redundant phrasing makes this tender concession unnecessarily formal - fixed
+- [x] event/ev404503.bin:1.0@000488 - The roundabout question loses her characteristic economy - fixed
+- [x] event/ev404704.bin:1.0@001bc6 - The final glyph violates the ASCII ruling - waived: the event font has the game's own music note, and the brief allows it there
+- [x] event/ev404801.bin:1.0@0000ba - The stray opening question mark looks like a text error - fixed
+- [x] event/ev405001.bin:1.0@00025e - The quoted phrase has no visible setup in this excerpt, though a reused line may supply it - fixed
+- [x] event/ev405202.bin:1.0@000252 - The awkward "downright hateful" weakens the comic escalation - fixed
+- [x] event/ev405602.bin:1.0@00074a - Repeated "worried" and "see you well" make his gentle reassurance sound mechanical - fixed
+- [x] event/ev405803.bin:1.0@0000da - "It is only humble tea" obscures the formal etiquette she deliberately studied - fixed
+- [x] event/ev406000.bin:1.0@00028a - He sounds surprised by the twisted ankle she just told him about - fixed
+- [x] event/ev406301.bin:1.0@000102 - "Considering Nagato wrote it" can sound like a backhanded compliment - fixed
+- [x] event/ev406700.bin:1.0@000208 - The circular English phrasing blunts his closing observation - fixed
+- [x] event/ev407101.bin:1.0@00004c - Preserve the verbal echo with the preceding change - waived: the three lines echo each other with the glossary's word
+- [x] event/ev407102.bin:1.0@000064 - Keep the callback in his conversational register - waived: the three lines echo each other with the glossary's word
+- [x] event/ev407102.bin:1.0@000092 - Match the revised recurring expression - waived: the three lines echo each other with the glossary's word
+- [x] event/ev407301.bin:1.0@00008c - Keep the buzzword recognizable throughout the exchange - fixed
+- [x] event/ev407301.bin:1.0@0002ea - "That's very lovely" loses his dramatic pause and the buzzword - fixed
+- [x] event/ev407304.bin:1.0@000872 - Restore the recognizable buzzword at the payoff - fixed
+- [x] event/ev407601.bin:1.0@0004f4 - The sheepish surrender loses its change of register - fixed
+- [x] event/ev408002.bin:1.0@0005ac - "What a blunder" sounds unnaturally stiff for Kyon aloud - fixed
+- [x] event/ev408302.bin:1.0@0003b2 - "It can't be helped" sounds more like Koizumi than Haruhi sulking - fixed
+- [x] event/ev408600.bin:1.0@00010c - Misses the established wording for her signature command - fixed
+- [x] event/ev408702.bin:1.0@0005e0 - "Graduating will be sad" obscures whose departure prompted Koizumi's question - fixed
+- [x] event/ev408802.bin:1.0@000500 - "What am I going to do with this guy?" softens his indignation - fixed
+- [x] event/ev409101.bin:1.0@000724 - "How careless of me!" sounds too composed for his panic - fixed
+- [x] event/ev409101.bin:1.0@00076a - The plain statement loses some of his smiling insinuation - fixed
+- [x] event/ev409202.bin:1.0@000586 - "I told you" implies an earlier warning the scene hasn't established - fixed
+- [x] event/ev409403.bin:1.0@000438 - The literal phrasing dulls Kyon's sardonic dismissal - fixed
+- [x] event/ev410903.bin:1.0@00072e - "Fine, I'll apologize" sounds more dismissive than her sudden softening warrants - fixed
+- [x] event/ev503004.bin:1.0@0001ec - The wordy reply blunts her deadpan punchline - fixed
+- [x] event/ev600010.bin:1.0@000a1a - "I'm counting on you" makes it sound as though Nagato is the one helping him - fixed
+- [x] event/ev600011.bin:1.0@000122 - The missing pause weakens her mock-philosophical flourish - fixed
+- [x] event/ev600011.bin:1.0@000b58 - Having a computer in his hand makes the comeback sound unintentionally absurd - fixed
+- [x] event/ev600400.bin:1.0@000000 - "Understood." duplicates Nagato's terse response and loses their contrast - fixed
+- [x] event/ev610010.bin:1.0@00065a - "Hmmm..." sounds contemplative and softens her little sulk - fixed
+- [x] event/ev612000.bin:1.0@000022 - The generic second person weakens his personal infatuation - fixed
+- [x] event/ev613900.bin:1.0@00000e - The placement of "too" suggests Nagato is also going to nap - fixed
+- [x] event/ev701101.bin:1.0@000000 - Splitting two separate words dilutes the deliberate rhythm of her reprimand - fixed
+- [x] event/ev701300.bin:1.0@00006c - The formal comparative construction slows his blunt comeback - fixed
+- [x] event/ev704001.bin:1.0@000026 - The firm full stop loses the hesitation that prompts Kyon's next remark - fixed
+- [x] event/ev711131.bin:1.0@000000 - "Heh heh heh" sounds like a conspiratorial chuckle - fixed
+- [x] event/ev803202.bin:1.0@000000 - "Again sometime, together" sounds mechanically rearranged and obscures the tentative invitation - fixed
+- [x] event/ev803203.bin:1.0@000000 - The impersonal construction is unnecessarily wordy for her clipped delivery - fixed
+- [x] event/ev900000.bin:1.0@00304a - Keep the replay gender-neutral here as well - fixed
+- [x] event/ev900000.bin:1.0@0030c8 - The stiff inversion in the second sentence blunts the sudden, personal punchline - fixed
+- [x] event/ev904000.bin:1.0@000174 - "Not nice for me, it isn't" sounds awkward and dulls his blunt retort - fixed
+- [x] tutorial/tutorial.dat:15@00049c - The continuation needs to complete the preceding explanation naturally around the inline icons - waived: the icon after it completes the sentence
+- [x] worktbl/worklist.bin:10@006e60 - Sentence case breaks the work-title convention - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@006ea0 - Same capitalization inconsistency - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@009da0 - Sentence case and the vague predicate soften the cute-versus-scary joke - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@009de0 - Same issue in the unlock caption - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@013b20 - Sentence case breaks the work-title convention - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@013b60 - Same capitalization inconsistency - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@021e00 - Same missed terminology callback - waived: already in the script, escaped
+- [x] worktbl/worklist.bin:10@033360 - Abbreviating the signature phrase weakens the callback - waived: Info: the caption's line is full
+- [x] worktbl/worklist.bin:10@033440 - Same abbreviated catchphrase - waived: as the caption before
+- [x] worktbl/worklist.bin:10@039560 - "Adult Mikuru" departs from the established identity label - fixed: Elder Mikuru
+- [x] worktbl/workwin2.bin:2@001d44 - "Instrument Lessons" implies formal instruction, while the task description has the brigade trying instruments themselves - fixed
+- [x] worktbl/workwin2.bin:6@0004e4 - "Start with basics" loses Kyon's reassurance that the recipient can begin with familiar work - fixed
+- [x] worktbl/workwin2.bin:6@000d54 - "Let's cooperate" sounds unusually formal for Kyon's handwritten encouragement - fixed
+- [x] event/ev134204.bin:1.0@0000f2 - Matching "the work" to a person obscures how she calculates the error counts - fixed
+- [x] event/ev200755.bin:1.0@000038 - The abrupt switch from "It's been hectic" to "turn into a good memory" leaves the appeal without a clear addressee - fixed
+- [x] Work titles in sentence case (b219) - fixed: `worklong.headline` writes them in title case
+- [x] RPG encounter lines and the sound effect panel line without a line number (18_menus_and_minigame_screens_01, _03) - fixed
+- [x] Job names: スタッフロール is Staff Credits and 楽器練習 Instrument Practice, in text and pictures - fixed
+- [x] picture 0071 - "Scene Writing" touched the heart - fixed, with the last Japanese strokes in the heart's outline
+- [x] pictures 0048, 0051 - "SFX" for ＳＥ - waived: "Sound Effects" does not fit those buttons at a readable size
+- [x] picture 0059 - two notes lost their crossed-out words - waived: "Next time, together... never mind" says the same, and scribble over 10-pixel letters cannot be read
+- [x] picture 0071 - circled "SE" tags - waived: a tag beside the English job name, kept as drawn
+- [x] worktbl/workwin2.bin 6@0004e4, 7@0004e4, 7@0008a4 - slogans looser than the Japanese - waived: 18 letters is all the board holds, and the pictures carry the same words

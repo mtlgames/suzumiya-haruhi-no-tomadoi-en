@@ -14,6 +14,7 @@ VWF = dict(dialogue=(558, 2), narration=(558, 2), bubble=(216, 3), choice=(450, 
            retro_text=(396, 2), lslg_text=(414, 2), pslg_text=(288, 3), srpg_dialogue=(324, 3))
 # Lines a tile box takes when it isn't the Japanese row's own count.
 LINES = dict(work_long=2, srpg_battle=3, srpg_help=2)
+CAPTION = 127
 # Other boxes whose renderer also takes proportional letters: used when the text fits its slot, else two-letter tiles.
 # Not memory card messages, credits and the strategy RPG's scrolling prologue: the code centers those by counting 18px per glyph.
 # Nor the preview panel's help line, which puts every glyph 18px apart.
@@ -149,6 +150,8 @@ def problems(row, en):
     """Why the English doesn't fit, [] when it does."""
     if is_numbered(row):
         return [] if numbered(row, en) else ["a label runs into the cells of a number (layout.numbered)"]
+    if group(row) == "srpg_battle" and len(en) > CAPTION:
+        return [f"{len(en)} letters: the game copies a caption into {CAPTION} (tools/asm/vwf.asm, CAPTION_SLOTS)"]
     return [] if letters(row, en) or strip(row, en) else misfits(row, en, limits(row))
 
 

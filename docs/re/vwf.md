@@ -25,6 +25,10 @@
 - Tile budget: 308 glyphs in the retro RPG's sheet, 1288 for `cs1` and prebaked rows, 2576 elsewhere. `english.py --count` stops when one is full.
 - The strategy RPG's number strings (0x1CCD20..0x1CCDDC) draw ― ＋ ／ from native cells 278, 282, 1781: `vwf.CODE_DRAWN` keeps tiles off them.
   A scan of the ELF for glyph constants found no others above 87, apart from the love sim's date.
+- Strategy RPG battle captions are copied (0x28C460) into a ring of three slots inside an object whose vtable sits at +0x16C. The slots held
+  60 codes: a longer English line in the third one overwrote the vtable, and the game crashed on leaving a battle that was not skipped. The
+  patch moves the ring behind the object, 128 codes a slot. `layout.CAPTION` guards the length. Replay: run `b_long` (`tools/debug/retake.py`).
+- The other copy loop, RPG battle messages (0x1F0740), has room for 66 codes; the longest English line is 31 plus a name.
 - The code writes digits at fixed glyph positions: card game lines (`layout.numbered` keeps those cells), the strategy RPG's end-turn count at
   position 14 ("Still to act: 0"). The love sim's birth date had 月 and 日 as constants (0x2BCF60, 0x2BCF68), now "/" and a blank.
 - Patched data: love sim meeting places moved to 0x2C0320 with 16-byte slots, memory card title copied from `save_title`.

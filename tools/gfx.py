@@ -35,8 +35,10 @@ Steps, in order; a box is [x, y, w, h]:
 gfx/tutorial/NNNN.png (tools/tutorial.py): the whole picture, with a palette of its own.
 Colours the picture's palette lacks: nearest one. Adapted from ../tenshou-gakuen-gekkouroku-en/tools/gfx.py."""
 from collections import defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -229,6 +231,12 @@ def encoded(number, steps, styles):
 
 
 @lru_cache(None)
+def source_rgba(number):
+    """An untouched picture that steps copy from, hundreds of times in one recipe."""
+    return original(number).rgba()
+
+
+@lru_cache(None)
 def drawn(number):
     """A redrawn picture that others paste from."""
     return draw(original(number).rgba(), *recipes()[number])
@@ -278,7 +286,7 @@ def draw(a, steps, styles):
         elif kind == "doodle":
             area[:] = tinted(area, doodle(w, h, step), step["color"])
         elif kind == "darkest":
-            other = original(step["picture"]).rgba()[y:y + h, x:x + w]
+            other = source_rgba(step["picture"])[y:y + h, x:x + w]
             darker = other[:, :, :3].sum(2, int) < area[:, :, :3].sum(2, int)
             area[darker] = other[darker]
         elif kind == "patch":
@@ -287,7 +295,7 @@ def draw(a, steps, styles):
             source = a[v:v + th, u:u + tw].copy()
             area[:] = np.tile(source, (h // th + 1, w // tw + 1, 1))[:h, :w]
         elif kind == "copy":
-            area[:] = original(step["picture"]).rgba()[y:y + h, x:x + w]
+            area[:] = source_rgba(step["picture"])[y:y + h, x:x + w]
         elif kind == "paste":
             u, v, tw, th = step["from"]
             source = Image.fromarray(drawn(step["picture"])[v:v + th, u:u + tw])
@@ -323,12 +331,12 @@ def shared(number, picture, steps):
 @lru_cache(None)
 def redrawn():
     """{path: {bank: TIM2 bytes}} for every copy of every picture that has a recipe."""
-    out, table = defaultdict(dict), rows()
-    for number, (steps, styles) in recipes().items():
-        new = encoded(number, steps, styles)
-        for text in table[number]["files"].split():
-            path, bank = label(text)
-            out[path][bank] = new
+    out, table, found = defaultdict(dict), rows(), recipes()
+    with ProcessPoolExecutor(min(6, os.cpu_count() or 1)) as pool:  # over a minute in one process
+        for number, new in zip(found, pool.map(encoded, found, *zip(*found.values()), chunksize=4)):
+            for text in table[number]["files"].split():
+                path, bank = label(text)
+                out[path][bank] = new
     return dict(out)
 
 

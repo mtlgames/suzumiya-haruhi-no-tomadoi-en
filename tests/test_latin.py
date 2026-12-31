@@ -29,6 +29,12 @@ def test_tiles_leave_the_cells_the_code_draws():
     assert atlas.codes["ij"] == 283
 
 
+def test_battle_captions_fit_the_slot_the_game_copies_them_to(monkeypatch):
+    monkeypatch.setattr(layout, "group", lambda row: "srpg_battle")
+    row = {"jp": "「これで……」", "ptr": 0}
+    assert "128 letters" in layout.problems(row, "a " * 64)[0]
+
+
 def test_letters_join_only_when_needed():
     atlas = latin.Atlas()
     atlas.next = vwf.BASE + vwf.COUNT
