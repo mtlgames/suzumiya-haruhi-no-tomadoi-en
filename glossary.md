@@ -134,7 +134,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   レーウェの村 = village of Rewe, 絵文字 = emoji, お姫様だっこ = princess carry, しりとり = shiritori, 新川さん = Arakawa-san, 森さん = Mori-san,
   田丸さんたち = the Tamarus, シャミセン氏 (Koizumi) = Mr. Shamisen, 音源 = sound module, 鳥取砂丘 = Tottori Sand Dunes.
 - 不思議探し = mystery hunt, 団長命令 = Brigade Chief's orders, 購買 = school store, 掃除当番 = cleaning duty, 膝枕 = lap pillow,
-  時代劇 = samurai drama, 岡っ引 = thief-taker, 明朝体 = Mincho, 思考ルーチン = AI, 魅力 / 素早さ (stats) = Charm / Speed, 世界樹の剣 = World Tree Sword,
+  時代劇 = samurai drama, 岡っ引 = thief-taker, 明朝体 = Mincho, 思考ルーチン = AI (the task 思考ルーチンフロー = AI Flowchart), よそ見 (badge in events) = Distracted, 今何周目 = which loop is it, 魅力 / 素早さ (stats) = Charm / Speed, 世界樹の剣 = World Tree Sword,
   好感度 = affection level, あみだくじ = ladder lottery, 少女マンガ = shojo manga, 妹キャラ = little sister character, 学ラン = stand-up-collar uniform,
   お兄様 / おにーたん / おにーたま = Dear Brother / Big Bwudda / Bwuvver Dear, みく / いっちゃん / ゆきりん = Miku / Icchan / Yukirin.
 - Raising game: 舞踏大会 = dance contest, 歌姫大会 = songstress contest, 大食い大会 = eating contest, 演舞大会 = martial dance contest,
