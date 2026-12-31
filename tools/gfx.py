@@ -224,6 +224,12 @@ def encoded(number, steps, styles):
     return picture.encode(draw(picture.rgba(), steps, styles), *shared(number, picture, steps))
 
 
+@lru_cache(None)
+def drawn(number):
+    """A redrawn picture that others paste from."""
+    return draw(original(number).rgba(), *recipes()[number])
+
+
 def draw(a, steps, styles):
     a = a.copy()
     whole = [0, 0, a.shape[1], a.shape[0]]
@@ -249,7 +255,7 @@ def draw(a, steps, styles):
             area[:] = original(step["picture"]).rgba()[y:y + h, x:x + w]
         elif kind == "paste":
             u, v, tw, th = step["from"]
-            source = Image.fromarray(draw(original(step["picture"]).rgba(), *recipes()[step["picture"]])[v:v + th, u:u + tw])
+            source = Image.fromarray(drawn(step["picture"])[v:v + th, u:u + tw])
             area[:] = np.asarray(source.resize((w, h), Image.LANCZOS))
         elif kind == "stretch":
             area[:] = a[y:y + h, step["column"]][:, None].copy()
