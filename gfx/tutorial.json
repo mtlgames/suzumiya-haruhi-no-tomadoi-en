@@ -15,7 +15,7 @@
    {"text": "a", "box": [116, 51, 21, 38], "style": "title", "outline": [255, 196, 0, 1]},
    {"text": "l", "box": [137, 47, 13, 38], "style": "title", "color": [255, 255, 165], "outline": [255, 255, 165, 1]},
    {"stretch": [146, 94, 52, 35], "column": 199},
-   {"stretch": [141, 139, 63, 35], "column": 204},
+   {"patch": [122, 138, 100, 40], "from": [122, 94]},
    {"clear": [150, 173, 64, 7]},
    {"text": "Y", "box": [150, 96, 20, 32], "style": "button"},
    {"text": "es", "box": [166, 97, 32, 32], "style": "button", "color": [255, 255, 165]},

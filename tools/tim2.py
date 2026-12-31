@@ -49,6 +49,7 @@ class Picture:
         self.palettes[:, :, 3] = np.minimum(255, table[:, :, 3]*2)
         self.cells = rects or own_rects(data, self.start, header)
         for x, y, w, h, c in self.cells:
+            c *= 256//n//4 or 1  # palettes are numbered by GS blocks of 64 colours: a 16-colour one fills a quarter
             if c < len(self.palettes):
                 self.which[y:y+h, x:x+w] = c
 

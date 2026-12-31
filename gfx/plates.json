@@ -5,8 +5,9 @@
   "command-idle": {"font": "BarlowCondensed-Bold.ttf", "color": [146, 154, 184], "size": 21, "narrow": 0.65},
   "command-lit": {"font": "BarlowCondensed-Bold.ttf", "color": [240, 240, 242], "size": 21, "narrow": 0.65},
   "pixel-white": {"font": "BarlowCondensed-Bold.ttf", "color": [255, 255, 255], "size": 19, "align": "left", "spacing": 1, "narrow": 0.7},
-  "cutin-cream": {"font": "PT_Serif-Web-Bold.ttf", "color": [252, 236, 196], "outline": [208, 208, 208, 3], "size": 34, "narrow": 0.6, "rotate": 6},
-  "cutin-gold": {"font": "PT_Serif-Web-Bold.ttf", "color": [112, 84, 24], "color2": [255, 240, 200], "outline": [42, 28, 16, 3], "glow": [208, 208, 208, 1], "size": 32, "narrow": 0.6}
+  "cutin-red": {"font": "PT_Serif-Web-Bold.ttf", "color": [255, 0, 0], "color2": [199, 7, 4], "outline": [42, 28, 14, 3], "size": 34, "narrow": 0.6, "rotate": 6},
+  "cutin-rim": {"font": "PT_Serif-Web-Bold.ttf", "color": [207, 207, 207], "outline": [207, 207, 207, 6], "size": 40, "narrow": 0.5},
+  "cutin-gold": {"font": "PT_Serif-Web-Bold.ttf", "color": [112, 84, 24], "color2": [255, 240, 200], "outline": [42, 28, 14, 3], "size": 40, "narrow": 0.5}
  },
  "pictures": {
   "0021": [
@@ -122,8 +123,9 @@
   ],
   "0022": [
    {"clear": [0, 0, 128, 192]},
-   {"box": [2, 6, 96, 70], "text": "SUPER", "style": "cutin-cream"},
-   {"box": [1, 68, 72, 70], "text": "SUPER", "style": "cutin-gold"}
+   {"box": [4, 6, 88, 58], "text": "SUPER", "style": "cutin-red"},
+   {"box": [3, 70, 62, 64], "text": "SUPER", "style": "cutin-rim"},
+   {"box": [6, 73, 56, 58], "text": "SUPER", "style": "cutin-gold"}
   ]
  }
 }

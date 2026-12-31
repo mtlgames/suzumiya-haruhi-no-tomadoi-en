@@ -143,148 +143,27 @@
    ],
    "narrow": 0.6
   },
-  "hud": {
-   "size": 21,
-   "color": [
-    245,
-    228,
-    190
-   ],
-   "narrow": 0.6
-  },
   "hud_crit": {
-   "size": 34,
-   "color": [
-    245,
-    228,
-    170
-   ],
-   "color2": [
-    215,
-    160,
-    85
-   ],
-   "outline": [
-    172,
-    126,
-    66,
-    3
-   ]
-  },
-  "hud_blue": {
-   "size": 21,
-   "color": [
-    172,
-    200,
-    245
-   ],
-   "outline": [
-    30,
-    45,
-    80,
-    2
-   ],
+   "size": 40,
+   "color": [254, 254, 140],
+   "color2": [255, 255, 255],
+   "outline": [9, 6, 0, 3],
    "narrow": 0.6
-  }
+  },
+  "hud_attack": {"size": 24, "color": [255, 255, 255], "outline": [166, 106, 55, 3], "narrow": 0.6},
+  "hud_combined": {"size": 24, "color": [247, 240, 241], "outline": [184, 78, 134, 3], "narrow": 0.6},
+  "hud_defense": {"size": 24, "color": [242, 244, 247], "outline": [55, 123, 188, 3], "narrow": 0.6}
  },
  "pictures": {
   "0230": [
-   {
-    "fill": [
-     62,
-     141,
-     192,
-     46
-    ],
-    "color": [
-     153,
-     111,
-     63,
-     255
-    ]
-   },
-   {
-    "text": "Critical",
-    "box": [
-     62,
-     141,
-     192,
-     46
-    ],
-    "style": "hud_crit"
-   },
-   {
-    "fill": [
-     326,
-     148,
-     120,
-     32
-    ],
-    "color": [
-     0,
-     0,
-     0,
-     255
-    ]
-   },
-   {
-    "text": "Combined Attack",
-    "box": [
-     326,
-     148,
-     120,
-     32
-    ],
-    "style": "hud"
-   },
-   {
-    "fill": [
-     68,
-     196,
-     128,
-     32
-    ],
-    "color": [
-     0,
-     0,
-     0,
-     255
-    ]
-   },
-   {
-    "text": "Support Attack",
-    "box": [
-     68,
-     196,
-     128,
-     32
-    ],
-    "style": "hud"
-   },
-   {
-    "fill": [
-     278,
-     198,
-     122,
-     34
-    ],
-    "color": [
-     0,
-     0,
-     0,
-     255
-    ]
-   },
-   {
-    "text": "Support Defense",
-    "box": [
-     278,
-     198,
-     122,
-     34
-    ],
-    "style": "hud"
-   }
+   {"clear": [60, 140, 196, 48]},
+   {"text": "Critical", "box": [62, 141, 192, 46], "style": "hud_crit"},
+   {"patch": [326, 147, 120, 33], "from": [326, 147], "tile": [120, 1]},
+   {"text": "Combined Attack", "box": [326, 148, 120, 32], "style": "hud_combined"},
+   {"patch": [68, 196, 128, 32], "from": [68, 195], "tile": [128, 1]},
+   {"text": "Support Attack", "box": [68, 196, 128, 32], "style": "hud_attack"},
+   {"patch": [278, 198, 122, 32], "from": [278, 198], "tile": [122, 1]},
+   {"text": "Support Defense", "box": [278, 198, 122, 30], "style": "hud_defense"}
   ],
   "0231": [
    {
@@ -432,63 +311,12 @@
    }
   ],
   "0233": [
-   {
-    "stretch": [
-     322,
-     148,
-     122,
-     32
-    ],
-    "column": 321
-   },
-   {
-    "text": "Combined Attack",
-    "box": [
-     322,
-     148,
-     122,
-     32
-    ],
-    "style": "hud_blue"
-   },
-   {
-    "stretch": [
-     70,
-     196,
-     128,
-     32
-    ],
-    "column": 69
-   },
-   {
-    "text": "Support Attack",
-    "box": [
-     70,
-     196,
-     128,
-     32
-    ],
-    "style": "hud_blue"
-   },
-   {
-    "stretch": [
-     276,
-     200,
-     122,
-     32
-    ],
-    "column": 275
-   },
-   {
-    "text": "Support Defense",
-    "box": [
-     276,
-     200,
-     122,
-     32
-    ],
-    "style": "hud_blue"
-   }
+   {"patch": [322, 147, 122, 33], "from": [322, 147], "tile": [122, 1]},
+   {"text": "Combined Attack", "box": [322, 148, 122, 32], "style": "hud_combined"},
+   {"patch": [70, 196, 128, 32], "from": [70, 195], "tile": [128, 1]},
+   {"text": "Support Attack", "box": [70, 196, 128, 32], "style": "hud_attack"},
+   {"patch": [276, 199, 122, 32], "from": [276, 199], "tile": [122, 1]},
+   {"text": "Support Defense", "box": [276, 199, 122, 30], "style": "hud_defense"}
   ],
   "0234": [
    {
