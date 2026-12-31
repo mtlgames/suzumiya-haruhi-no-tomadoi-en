@@ -19,7 +19,7 @@ ORIGINAL = "rom/Suzumiya Haruhi no Tomadoi (Japan).iso"
 BUILT = "build/haruhi_en.iso"
 ZIP_README = "docs/release/README.md"
 XDELTA = "xdelta3"
-MAX_CARRY_MB = 16
+MAX_CARRY_MB = 32  # docs/decisions.md D10: 0 verbatim original bytes; 27.2 MB of 349 redrawn TIM2s (incl. 139 tutorial shots), 39,690 strings, and zlib minigame archives
 STEPS = {
     "build": PY + ["tools/english.py"],
     "tests": PY + ["tools/check.py", "--translated"],
