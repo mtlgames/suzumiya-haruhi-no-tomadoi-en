@@ -136,6 +136,47 @@ place_names:
 .org 0x0025E6BC
     addiu   s1, s1, 16
 
+; Love sim, centered texts: the code counts glyphs and centers with x - glyphs * 9. Now it gets the width in 18px glyphs,
+; rounded. The new code fills the two counting functions, 0x30 bytes each (own profile, character profile).
+; a0 = text -> v0. Clobbers at, v1, a0, a1, t4..t7.
+.org 0x002BD3D0
+width_in_glyphs:
+    move    t7, ra
+    move    t6, a0
+    ori     t4, zero, 0x8000
+    j       add_widths
+    addiu   t5, zero, 9
+widths_added:
+    addiu   v1, zero, 18
+    div     zero, t5, v1
+    jr      t7
+    mflo    v0
+.org 0x002839B0
+    j       width_in_glyphs
+    nop
+add_widths:
+    lhu     v0, 0(t6)
+    beq     v0, t4, @@end
+    move    a1, t6
+    jal     glyph_width
+    addiu   a0, zero, 18
+    addu    t5, t5, v1
+    b       add_widths
+    addiu   t6, t6, 2
+@@end:
+    j       widths_added
+    nop
+; The third count is inside the function that adds a choice (a0 list, a2 text, a3 record with the count at 8).
+.org 0x00260F0C
+    move    t8, ra
+    move    t9, a0
+    jal     width_in_glyphs
+    move    a0, a2
+    sw      v0, 8(a3)
+    move    a0, t9
+    b       0x00260F30
+    move    ra, t8
+
 ; Love sim, birth date: the code draws these two kanji itself. "1 month 1 day" becomes "1/ 1".
 .org 0x002BCF60
     addiu   a1, zero, VWF_BASE + 0x2F - 0x20

@@ -16,7 +16,8 @@ VWF = dict(dialogue=(558, 2), narration=(558, 2), bubble=(216, 3), choice=(450, 
 LINES = dict(work_long=2, srpg_battle=3, srpg_help=2)
 # Other boxes whose renderer also takes proportional letters: used when the text fits its slot, else two-letter tiles.
 # Not memory card messages, credits and the strategy RPG's scrolling prologue: the code centers those by counting 18px per glyph.
-LETTERS = {"board", "destination", "tutorial", "tutorial_prompt", "eyecatch", "panel",
+# Nor the preview panel's help line, which puts every glyph 18px apart.
+LETTERS = {"board", "destination", "tutorial", "tutorial_prompt", "eyecatch",
            "srpg_menu", "srpg_name", "srpg_help", "srpg_battle",
            "lslg_task", "lslg_name", "lslg_full", "lslg_profile", "lslg_confirm", "rpg_battle", "rpg_attack", "rpg_name", "rpg_retro", "rpg_retro_attack", "rpg_retro_name"}
 
@@ -61,12 +62,14 @@ def letters(row, en):
     """Drawn in proportional letters outside the boxes of VWF (latin.Atlas.encode_letters)."""
     if group(row) not in LETTERS or misfits(row, en, letter_limits(row)):
         return False
+    atlas = latin.Atlas()
     try:
-        latin.Atlas().encode_letters("{br}".join(wrap(row, en, letter_limits(row))), slot(row), None,
-                                     marker.limit(row, group(row)))
+        atlas.encode_letters("{br}".join(wrap(row, en, letter_limits(row))), slot(row), None, marker.limit(row, group(row)))
     except latin.TooLong:
         return False
-    return True
+    # A narrow pair joined to save a code leaves a gap: "th is". The tile budget lets these few be drawn another way.
+    return not (group(row) in ("lslg_name", "lslg_confirm", "lslg_profile")
+                and any(isinstance(k, tuple) and k[1] != " " and vwf.measure("".join(k)) < 16 for k in atlas.codes))
 
 
 def strip(row, en):
