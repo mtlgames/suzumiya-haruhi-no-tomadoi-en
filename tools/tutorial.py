@@ -70,7 +70,7 @@ def compose(number, shot, callouts):
                 ImageDraw.Draw(picture).rectangle([*at, at[0]+size[0]-1, at[1]+size[1]-1], outline=RED, width=2)
         # the frame, from a Japanese picture: everything outside the screen
         frame = gfx.original("0238").rgba().copy()
-        frame[y+2:y+h-2, x+2:x+w-2] = 0
+        frame[y:y+h, x+1:x+w-1] = 0
         picture = Image.fromarray(np.where(frame[:, :, 3:] > 0, frame, np.asarray(picture)))
         outside = np.asarray(picture).copy()
         outside[:y-6], outside[y+h+6:], outside[:, :x-6], outside[:, x+w+6:] = 0, 0, 0, 0

@@ -3,7 +3,7 @@
     "dialog_pill": {"size": 21, "outline": [227, 227, 227, 2]},
     "help_bar": {"size": 18, "color": [227, 227, 227], "outline": [58, 60, 71, 2], "align": "left", "narrow": 0.6},
     "page_tag": {"size": 18, "color": [227, 227, 227], "outline": [26, 38, 51, 2]},
-    "screen_heading": {"size": 62, "color": [227, 227, 227], "outline": [201, 201, 203, 6], "narrow": 0.6},
+    "screen_heading": {"size": 62, "color": [255, 227, 74], "outline": [41, 45, 56, 8], "narrow": 0.6},
     "popup_text": {"size": 20, "color": [227, 227, 227], "align": "left", "valign": "top", "narrow": 0.6},
     "menu_title": {"size": 56, "color": [255, 227, 75], "outline": [41, 45, 55, 6], "narrow": 0.6},
     "menu_label": {"size": 23, "color": [227, 227, 227], "outline": [41, 45, 55, 3], "align": "right", "narrow": 0.6},
@@ -13,7 +13,6 @@
     "menu_question": {"size": 22, "color": [227, 227, 227], "outline": [41, 45, 55, 3], "narrow": 0.6},
     "menu_question_lit": {"size": 22, "color": [255, 194, 44], "outline": [41, 45, 55, 3], "narrow": 0.6}
   },
-  "palettes": {"0010": 6},
   "pictures": {
     "0010": [
       {"stretch": [22, 123, 79, 32], "column": 19},
@@ -22,12 +21,12 @@
       {"stretch": [146, 164, 79, 31], "column": 143},
       {"stretch": [22, 204, 79, 31], "column": 19},
       {"stretch": [146, 204, 79, 31], "column": 143},
-      {"text": "Confirm", "box": [11, 126, 101, 29], "style": "dialog_pill", "color": [109, 182, 208]},
-      {"text": "Confirm", "box": [135, 126, 101, 29], "style": "dialog_pill", "color": [6, 83, 110]},
-      {"text": "Yes", "box": [11, 167, 101, 28], "style": "dialog_pill", "color": [73, 168, 202]},
-      {"text": "Yes", "box": [135, 167, 101, 28], "style": "dialog_pill", "color": [6, 83, 110]},
-      {"text": "No", "box": [11, 207, 101, 28], "style": "dialog_pill", "color": [73, 168, 202]},
-      {"text": "No", "box": [135, 207, 101, 28], "style": "dialog_pill", "color": [6, 83, 110]}
+      {"text": "Confirm", "box": [11, 126, 101, 29], "style": "dialog_pill", "color": [126, 126, 126]},
+      {"text": "Confirm", "box": [135, 126, 101, 29], "style": "dialog_pill", "color": [0, 58, 80]},
+      {"text": "Yes", "box": [11, 167, 101, 28], "style": "dialog_pill", "color": [126, 126, 126]},
+      {"text": "Yes", "box": [135, 167, 101, 28], "style": "dialog_pill", "color": [0, 58, 80]},
+      {"text": "No", "box": [11, 207, 101, 28], "style": "dialog_pill", "color": [126, 126, 126]},
+      {"text": "No", "box": [135, 207, 101, 28], "style": "dialog_pill", "color": [0, 58, 80]}
     ],
     "0011": [
       {"stretch": [216, 27, 53, 22], "column": 264},

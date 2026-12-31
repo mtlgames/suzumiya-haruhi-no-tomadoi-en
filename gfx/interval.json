@@ -11,11 +11,10 @@
     "mood_stamp": {"size": 27, "color": [227, 227, 227], "outline": [46, 48, 59, 4], "rotate": -55, "narrow": 0.6},
     "week_header": {"size": 21, "color": [255, 240, 120], "outline": [58, 60, 71, 2], "align": "right", "narrow": 0.6},
     "logo_vertical_small": {"size": 42, "color": [230, 0, 19], "outline": [243, 243, 243, 2], "rotate": -90, "leading": 35, "narrow": 0.6},
-    "interval_button": {"size": 21, "outline": [227, 227, 227, 2], "narrow": 0.6},
-    "day_sprite": {"size": 16, "color": [227, 227, 227], "outline": [227, 227, 227, 2], "narrow": 0.6}
+    "pill_off": {"size": 21, "color": [126, 126, 126], "outline": [227, 227, 227, 3], "narrow": 0.6},
+    "pill_on": {"size": 21, "color": [49, 14, 19], "outline": [227, 227, 227, 3], "narrow": 0.6},
+    "day_sprite": {"size": 16, "color": [227, 227, 227], "outline": [57, 60, 72, 2], "narrow": 0.6}
   },
-  "palettes": {"0029": 1},
-  "hold": ["0029"],
   "pictures": {
     "0027": [
       {"stretch": [18, 4, 382, 36], "column": 14},
@@ -139,31 +138,31 @@
       {"stretch": [278, 201, 73, 38], "column": 276},
       {"stretch": [404, 201, 73, 38], "column": 402},
 
-      {"text": "SOS Brigade Member Interest Status", "box": [28, 9, 349, 27], "style": "interval_button", "color": [223, 93, 93], "size": 23, "spacing": 1.5, "outline": [223, 93, 93, 0]},
-      {"text": "SOS Brigade Member Interest Status", "box": [8, 46, 388, 29], "style": "interval_button", "color": [99, 66, 71]},
-      {"text": "Preview Panel List", "box": [28, 89, 197, 27], "style": "interval_button", "color": [170, 160, 162], "size": 23, "spacing": 2, "outline": [170, 160, 162, 0]},
-      {"text": "Preview Panel List", "box": [262, 86, 237, 29], "style": "interval_button", "color": [127, 111, 113]},
-      {"text": "Options", "box": [8, 125, 151, 30], "style": "interval_button", "color": [66, 31, 37]},
-      {"text": "Options", "box": [176, 125, 151, 30], "style": "interval_button", "color": [49, 14, 19]},
-      {"text": "Proceed", "box": [344, 126, 132, 29], "style": "interval_button", "color": [65, 30, 35]},
-      {"text": "Proceed", "box": [8, 166, 132, 29], "style": "interval_button", "color": [49, 14, 19]},
-      {"text": "Check Progress", "box": [156, 165, 132, 30], "style": "interval_button", "color": [89, 56, 61]},
-      {"text": "Check Progress", "box": [304, 165, 132, 30], "style": "interval_button", "color": [49, 14, 19]},
-      {"text": "Load", "box": [8, 206, 109, 29], "style": "interval_button", "color": [122, 97, 100]},
-      {"text": "Load", "box": [134, 206, 109, 29], "style": "interval_button", "color": [84, 49, 54]},
-      {"text": "Save", "box": [260, 205, 109, 30], "style": "interval_button", "color": [96, 71, 74]},
-      {"text": "Save", "box": [386, 205, 109, 30], "style": "interval_button", "color": [61, 28, 33]},
+      {"text": "SOS Brigade Member Interest Status", "box": [8, 6, 388, 29], "style": "pill_off"},
+      {"text": "SOS Brigade Member Interest Status", "box": [8, 46, 388, 29], "style": "pill_on"},
+      {"text": "Preview Panel List", "box": [8, 86, 237, 29], "style": "pill_off"},
+      {"text": "Preview Panel List", "box": [262, 86, 237, 29], "style": "pill_on"},
+      {"text": "Options", "box": [8, 126, 132, 29], "style": "pill_off"},
+      {"text": "Options", "box": [176, 126, 132, 29], "style": "pill_on"},
+      {"text": "Proceed", "box": [344, 126, 132, 29], "style": "pill_off"},
+      {"text": "Proceed", "box": [8, 166, 132, 29], "style": "pill_on"},
+      {"text": "Check Progress", "box": [156, 166, 132, 29], "style": "pill_off"},
+      {"text": "Check Progress", "box": [304, 166, 132, 29], "style": "pill_on"},
+      {"text": "Load", "box": [8, 206, 109, 29], "style": "pill_off"},
+      {"text": "Load", "box": [134, 206, 109, 29], "style": "pill_on"},
+      {"text": "Save", "box": [260, 206, 109, 29], "style": "pill_off"},
+      {"text": "Save", "box": [386, 206, 109, 29], "style": "pill_on"},
 
       {"clear": [406, 2, 98, 66]},
       {"clear": [446, 163, 63, 31]},
-      {"text": "Night", "box": [406, 3, 30, 28], "style": "day_sprite", "outline": [151, 147, 147, 2]},
-      {"text": "Thu", "box": [439, 3, 30, 28], "style": "day_sprite", "outline": [191, 187, 187, 2]},
-      {"text": "Fri", "box": [472, 3, 30, 28], "style": "day_sprite", "outline": [170, 170, 170, 2]},
-      {"text": "Sat", "box": [406, 38, 30, 28], "style": "day_sprite", "outline": [192, 192, 192, 2]},
-      {"text": "Sun", "box": [439, 38, 30, 28], "style": "day_sprite", "outline": [192, 192, 192, 2]},
-      {"text": "Mon", "box": [472, 38, 30, 28], "style": "day_sprite", "outline": [192, 192, 192, 2]},
-      {"text": "Tue", "box": [446, 164, 30, 28], "style": "day_sprite", "outline": [171, 165, 166, 2]},
-      {"text": "Wed", "box": [478, 164, 30, 28], "style": "day_sprite", "outline": [182, 172, 173, 2]}
+      {"text": "Night", "box": [406, 3, 30, 28], "style": "day_sprite"},
+      {"text": "Thu", "box": [440, 3, 28, 28], "style": "day_sprite"},
+      {"text": "Fri", "box": [472, 3, 28, 28], "style": "day_sprite"},
+      {"text": "Sat", "box": [406, 37, 28, 28], "style": "day_sprite"},
+      {"text": "Sun", "box": [438, 37, 28, 28], "style": "day_sprite"},
+      {"text": "Mon", "box": [470, 37, 28, 28], "style": "day_sprite"},
+      {"text": "Tue", "box": [446, 164, 28, 28], "style": "day_sprite"},
+      {"text": "Wed", "box": [478, 164, 28, 28], "style": "day_sprite"}
     ]
   }
 }

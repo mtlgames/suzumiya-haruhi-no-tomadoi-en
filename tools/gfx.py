@@ -8,7 +8,7 @@
 
 gfx/rows.tsv: number, files (every copy on the disc, `path[part][part]`), width, height, group, keep (the reason, empty = redraw).
 gfx/GROUP.json: {"styles": {name: {text options}}, "pictures": {"NNNN": [steps]}}; the same picture number may be in one group
-only. "palettes": {"NNNN": n} beside them draws a picture without known sprite rectangles in its palette n, not 0.
+only.
 "hold": ["NNNN"]: the game swaps other palettes under this picture (greyed buttons), so inside each step's box keep to the
 indices the Japanese lettering used there. Look at the result in all its palettes: it suits only same-coloured states.
 Steps, in order; a box is [x, y, w, h]:
@@ -81,11 +81,7 @@ def original(number):
     rects = folder / f"{number}.json"
     if not rects.exists():
         sys.exit("run `gfx.py export` first")
-    picture = tim2.Picture((folder / f"{number}.tm2").read_bytes(), json.loads(rects.read_text()))
-    for p in GFX.glob("*.json"):
-        if (palette := json.loads(p.read_text(encoding="utf-8")).get("palettes", {}).get(number)) is not None:
-            picture.which[:] = palette
-    return picture
+    return tim2.Picture((folder / f"{number}.tm2").read_bytes(), json.loads(rects.read_text()))
 
 
 def recipes(group=None):
@@ -360,7 +356,7 @@ def make(names):
 
 
 def cells(number):
-    found = json.loads((WORK / f"tim/{number}.json").read_text())
+    found = original(number).cells
     print("\n".join(" ".join(map(str, r)) for r in found) if found else "no rectangles known: they are in the code")
 
 

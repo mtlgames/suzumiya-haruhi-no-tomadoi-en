@@ -1,1281 +1,143 @@
 {
  "styles": {
-  "bar": {
-   "size": 18,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    58,
-    60,
-    71,
-    2
-   ],
-   "narrow": 0.6
-  },
-  "logo": {
-   "size": 66,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    53,
-    57,
-    68,
-    8
-   ],
-   "narrow": 0.6
-  },
-  "button": {
-   "size": 32,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    41,
-    45,
-    56,
-    5
-   ],
-   "narrow": 0.6
-  },
-  "button_movie": {
-   "size": 32,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    77,
-    81,
-    91,
-    5
-   ],
-   "narrow": 0.6
-  },
-  "heading": {
-   "size": 56,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    119,
-    120,
-    127,
-    8
-   ],
-   "narrow": 0.6
-  },
-  "ask": {
-   "size": 26,
-   "color": [
-    201,
-    201,
-    201
-   ],
-   "outline": [
-    70,
-    73,
-    81,
-    4
-   ],
-   "align": "left"
-  },
-  "ask_lit": {
-   "size": 26,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    74,
-    76,
-    87,
-    4
-   ],
-   "align": "left"
-  },
-  "game": {
-   "size": 22,
-   "color": [
-    208,
-    208,
-    208
-   ],
-   "outline": [
-    88,
-    90,
-    101,
-    3
-   ],
-   "narrow": 0.6
-  },
-  "game_sub": {
-   "size": 17,
-   "color": [
-    208,
-    208,
-    208
-   ],
-   "outline": [
-    68,
-    70,
-    81,
-    2
-   ],
-   "narrow": 0.6
-  },
-  "name_rim": {
-   "size": 36,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    227,
-    227,
-    227,
-    6
-   ],
-   "narrow": 0.6
-  },
-  "name": {
-   "size": 36,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "color2": [
-    155,
-    155,
-    170
-   ],
-   "outline": [
-    58,
-    60,
-    71,
-    4
-   ],
-   "narrow": 0.6
-  },
-  "help": {
-   "size": 18,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    117,
-    117,
-    120,
-    2
-   ],
-   "align": "left",
-   "narrow": 0.6
-  },
-  "rate": {
-   "size": 21,
-   "color": [
-    254,
-    254,
-    137
-   ],
-   "outline": [
-    41,
-    45,
-    55,
-    4
-   ],
-   "narrow": 0.6
-  },
-  "page": {
-   "size": 19,
-   "color": [
-    227,
-    227,
-    227
-   ],
-   "outline": [
-    58,
-    60,
-    71,
-    2
-   ]
-  }
- },
- "palettes": {
-  "0017": 1
+  "bar": {"size": 18, "color": [227, 227, 227], "outline": [58, 60, 71, 2], "narrow": 0.6},
+  "logo": {"size": 66, "color": [255, 227, 74], "outline": [41, 45, 56, 8], "narrow": 0.6},
+  "button": {"size": 32, "color": [227, 227, 227], "outline": [41, 45, 56, 5], "narrow": 0.6},
+  "button_lit": {"size": 32, "color": [255, 194, 43], "outline": [41, 45, 56, 5], "narrow": 0.6},
+  "heading": {"size": 56, "color": [255, 227, 75], "outline": [41, 45, 55, 8], "narrow": 0.6},
+  "ask": {"size": 26, "color": [255, 194, 44], "outline": [41, 45, 55, 4], "align": "left"},
+  "ask_lit": {"size": 26, "color": [227, 227, 227], "outline": [41, 45, 55, 4], "align": "left"},
+  "game": {"size": 22, "color": [242, 225, 173], "color2": [204, 177, 83], "outline": [49, 38, 33, 3], "narrow": 0.6},
+  "game_sub": {"size": 17, "color": [186, 181, 112], "outline": [41, 31, 27, 2], "narrow": 0.6},
+  "name_rim": {"size": 36, "color": [227, 227, 227], "outline": [227, 227, 227, 6], "narrow": 0.6},
+  "name_mikuru": {"size": 36, "color": [255, 155, 130], "outline": [41, 45, 55, 4], "narrow": 0.6},
+  "name_haruhi": {"size": 36, "color": [255, 160, 40], "outline": [41, 45, 55, 4], "narrow": 0.6},
+  "name_yuki": {"size": 36, "color": [109, 205, 162], "outline": [41, 45, 55, 4], "narrow": 0.6},
+  "name_itsuki": {"size": 36, "color": [190, 147, 226], "outline": [41, 45, 55, 4], "narrow": 0.6},
+  "initial_mikuru": {"color": [255, 226, 219], "align": "left", "valign": "top", "narrow": 0.6},
+  "initial_haruhi": {"color": [255, 253, 191], "align": "left", "valign": "top", "narrow": 0.6},
+  "initial_yuki": {"color": [172, 232, 204], "align": "left", "valign": "top", "narrow": 0.6},
+  "initial_itsuki": {"color": [221, 200, 233], "align": "left", "valign": "top", "narrow": 0.6},
+  "help": {"size": 17, "color": [227, 227, 227], "outline": [57, 60, 72, 2], "align": "left", "narrow": 0.6},
+  "rate": {"size": 21, "color": [254, 254, 137], "outline": [41, 45, 55, 4], "narrow": 0.6},
+  "page": {"size": 19, "color": [137, 204, 254], "outline": [41, 45, 55, 2]}
  },
  "pictures": {
   "0015": [
-   {
-    "stretch": [
-     17,
-     7,
-     84,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     149,
-     7,
-     143,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     343,
-     7,
-     37,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     431,
-     7,
-     39,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     512,
-     7,
-     81,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "text": "Details",
-    "box": [
-     20,
-     10,
-     79,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Preview Panels",
-    "box": [
-     152,
-     10,
-     138,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Exit",
-    "box": [
-     346,
-     10,
-     32,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Log",
-    "box": [
-     434,
-     10,
-     34,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Scroll",
-    "box": [
-     515,
-     10,
-     76,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "clear": [
-     648,
-     14,
-     108,
-     42
-    ]
-   },
-   {
-    "text": "Back",
-    "box": [
-     648,
-     14,
-     108,
-     42
-    ],
-    "style": "button"
-   },
-   {
-    "clear": [
-     648,
-     72,
-     108,
-     42
-    ]
-   },
-   {
-    "text": "Back",
-    "box": [
-     648,
-     72,
-     108,
-     42
-    ],
-    "style": "button"
-   },
-   {
-    "clear": [
-     480,
-     492,
-     288,
-     92
-    ]
-   },
-   {
-    "text": "Gallery",
-    "box": [
-     480,
-     492,
-     288,
-     92
-    ],
-    "style": "logo"
-   },
-   {
-    "clear": [
-     470,
-     684,
-     158,
-     76
-    ]
-   },
-   {
-    "text": "Cleared",
-    "box": [
-     472,
-     684,
-     112,
-     38
-    ],
-    "style": "button"
-   },
-   {
-    "text": "Games",
-    "box": [
-     510,
-     721,
-     112,
-     38
-    ],
-    "style": "button"
-   },
-   {
-    "clear": [
-     470,
-     762,
-     158,
-     76
-    ]
-   },
-   {
-    "text": "Cleared",
-    "box": [
-     472,
-     762,
-     112,
-     38
-    ],
-    "style": "button"
-   },
-   {
-    "text": "Games",
-    "box": [
-     510,
-     799,
-     112,
-     38
-    ],
-    "style": "button"
-   },
-   {
-    "clear": [
-     629,
-     693,
-     138,
-     43
-    ]
-   },
-   {
-    "text": "Movies",
-    "box": [
-     630,
-     693,
-     136,
-     42
-    ],
-    "style": "button_movie"
-   },
-   {
-    "clear": [
-     629,
-     750,
-     138,
-     43
-    ]
-   },
-   {
-    "text": "Movies",
-    "box": [
-     630,
-     750,
-     136,
-     42
-    ],
-    "style": "button_movie"
-   },
-   {
-    "clear": [
-     472,
-     853,
-     141,
-     41
-    ]
-   },
-   {
-    "text": "Album",
-    "box": [
-     472,
-     853,
-     140,
-     41
-    ],
-    "style": "button"
-   },
-   {
-    "clear": [
-     615,
-     853,
-     141,
-     41
-    ]
-   },
-   {
-    "text": "Album",
-    "box": [
-     615,
-     853,
-     140,
-     41
-    ],
-    "style": "button"
-   }
+   {"stretch": [17, 7, 84, 25], "column": 145},
+   {"stretch": [149, 7, 143, 25], "column": 145},
+   {"stretch": [343, 7, 37, 25], "column": 145},
+   {"stretch": [431, 7, 39, 25], "column": 145},
+   {"stretch": [512, 7, 81, 25], "column": 145},
+   {"text": "Details", "box": [20, 10, 79, 21], "style": "bar", "valign": "top"},
+   {"text": "Preview Panels", "box": [152, 10, 138, 21], "style": "bar", "valign": "top"},
+   {"text": "Exit", "box": [346, 10, 32, 21], "style": "bar", "valign": "top"},
+   {"text": "Log", "box": [434, 10, 34, 21], "style": "bar", "valign": "top"},
+   {"text": "Scroll", "box": [515, 10, 76, 21], "style": "bar", "valign": "top"},
+   {"clear": [648, 14, 108, 42]},
+   {"text": "Back", "box": [648, 14, 108, 42], "style": "button"},
+   {"clear": [648, 72, 108, 42]},
+   {"text": "Back", "box": [648, 72, 108, 42], "style": "button_lit"},
+   {"clear": [480, 492, 288, 92]},
+   {"text": "Gallery", "box": [480, 492, 288, 92], "style": "logo"},
+   {"clear": [470, 684, 158, 76]},
+   {"text": "Cleared", "box": [472, 684, 112, 38], "style": "button"},
+   {"text": "Games", "box": [510, 721, 112, 38], "style": "button"},
+   {"clear": [470, 762, 158, 76]},
+   {"text": "Cleared", "box": [472, 762, 112, 38], "style": "button_lit"},
+   {"text": "Games", "box": [510, 799, 112, 38], "style": "button_lit"},
+   {"clear": [629, 693, 138, 43]},
+   {"text": "Movies", "box": [630, 693, 136, 42], "style": "button"},
+   {"clear": [629, 750, 138, 43]},
+   {"text": "Movies", "box": [630, 750, 136, 42], "style": "button_lit"},
+   {"clear": [472, 853, 141, 41]},
+   {"text": "Album", "box": [472, 853, 140, 41], "style": "button"},
+   {"clear": [615, 853, 141, 41]},
+   {"text": "Album", "box": [615, 853, 140, 41], "style": "button_lit"}
   ],
   "0016": [
-   {
-    "stretch": [
-     17,
-     7,
-     84,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     149,
-     7,
-     143,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     343,
-     7,
-     37,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     431,
-     7,
-     39,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     512,
-     7,
-     81,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "text": "Details",
-    "box": [
-     20,
-     10,
-     79,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Preview Panels",
-    "box": [
-     152,
-     10,
-     138,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Exit",
-    "box": [
-     346,
-     10,
-     32,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Log",
-    "box": [
-     434,
-     10,
-     34,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Scroll",
-    "box": [
-     515,
-     10,
-     76,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "patch": [
-     12,
-     40,
-     132,
-     50
-    ],
-    "from": [
-     372,
-     40
-    ]
-   },
-   {
-    "patch": [
-     144,
-     40,
-     132,
-     50
-    ],
-    "from": [
-     504,
-     40
-    ]
-   },
-   {
-    "patch": [
-     276,
-     40,
-     84,
-     50
-    ],
-    "from": [
-     396,
-     40
-    ]
-   },
-   {
-    "patch": [
-     12,
-     90,
-     132,
-     50
-    ],
-    "from": [
-     372,
-     90
-    ]
-   },
-   {
-    "patch": [
-     144,
-     90,
-     132,
-     50
-    ],
-    "from": [
-     504,
-     90
-    ]
-   },
-   {
-    "patch": [
-     276,
-     90,
-     84,
-     50
-    ],
-    "from": [
-     396,
-     90
-    ]
-   },
-   {
-    "text": "Select a character",
-    "box": [
-     18,
-     40,
-     340,
-     34
-    ],
-    "style": "ask"
-   },
-   {
-    "text": "Select a character",
-    "box": [
-     18,
-     92,
-     340,
-     34
-    ],
-    "style": "ask_lit"
-   },
-   {
-    "stretch": [
-     12,
-     143,
-     300,
-     11
-    ],
-    "column": 10
-   },
-   {
-    "patch": [
-     12,
-     154,
-     150,
-     26
-    ],
-    "from": [
-     89,
-     194
-    ]
-   },
-   {
-    "patch": [
-     162,
-     154,
-     150,
-     26
-    ],
-    "from": [
-     119,
-     194
-    ]
-   },
-   {
-    "text": "Select a genre",
-    "box": [
-     18,
-     141,
-     292,
-     34
-    ],
-    "style": "ask"
-   },
-   {
-    "stretch": [
-     342,
-     143,
-     300,
-     11
-    ],
-    "column": 340
-   },
-   {
-    "patch": [
-     342,
-     154,
-     150,
-     26
-    ],
-    "from": [
-     419,
-     194
-    ]
-   },
-   {
-    "patch": [
-     492,
-     154,
-     150,
-     26
-    ],
-    "from": [
-     449,
-     194
-    ]
-   },
-   {
-    "text": "Select a genre",
-    "box": [
-     348,
-     141,
-     292,
-     34
-    ],
-    "style": "ask_lit"
-   },
-   {
-    "stretch": [
-     10,
-     446,
-     278,
-     14
-    ],
-    "column": 10
-   },
-   {
-    "patch": [
-     10,
-     460,
-     140,
-     24
-    ],
-    "from": [
-     86,
-     500
-    ]
-   },
-   {
-    "patch": [
-     150,
-     460,
-     138,
-     24
-    ],
-    "from": [
-     106,
-     500
-    ]
-   },
-   {
-    "text": "Select a mode",
-    "box": [
-     18,
-     450,
-     270,
-     33
-    ],
-    "style": "ask"
-   },
-   {
-    "stretch": [
-     324,
-     446,
-     278,
-     14
-    ],
-    "column": 324
-   },
-   {
-    "patch": [
-     324,
-     460,
-     140,
-     24
-    ],
-    "from": [
-     400,
-     500
-    ]
-   },
-   {
-    "patch": [
-     464,
-     460,
-     138,
-     24
-    ],
-    "from": [
-     420,
-     500
-    ]
-   },
-   {
-    "text": "Select a mode",
-    "box": [
-     332,
-     450,
-     270,
-     33
-    ],
-    "style": "ask_lit"
-   },
-   {
-    "stretch": [
-     25,
-     297,
-     280,
-     15
-    ],
-    "column": 22
-   },
-   {
-    "clear": [
-     18,
-     312,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "Together with Haruhi",
-    "box": [
-     24,
-     299,
-     156,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "text": "~A Daughter's Dance Diary~",
-    "box": [
-     182,
-     303,
-     126,
-     25
-    ],
-    "style": "game_sub"
-   },
-   {
-    "stretch": [
-     25,
-     335,
-     280,
-     15
-    ],
-    "column": 22
-   },
-   {
-    "clear": [
-     18,
-     350,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "SOS Brigade Card Battle",
-    "box": [
-     24,
-     337,
-     156,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "text": "Costume Change Panic",
-    "box": [
-     182,
-     341,
-     126,
-     25
-    ],
-    "style": "game_sub"
-   },
-   {
-    "stretch": [
-     25,
-     373,
-     280,
-     15
-    ],
-    "column": 22
-   },
-   {
-    "clear": [
-     18,
-     388,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "SOS Brigade Quest",
-    "box": [
-     24,
-     375,
-     156,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "text": "The Hero and the Chosen Squire",
-    "box": [
-     182,
-     379,
-     126,
-     25
-    ],
-    "style": "game_sub"
-   },
-   {
-    "stretch": [
-     25,
-     411,
-     280,
-     15
-    ],
-    "column": 22
-   },
-   {
-    "clear": [
-     18,
-     426,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "Together with Mikuru",
-    "box": [
-     24,
-     413,
-     156,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "text": "~A Daughter's Song Diary~",
-    "box": [
-     182,
-     417,
-     126,
-     25
-    ],
-    "style": "game_sub"
-   },
-   {
-    "stretch": [
-     347,
-     297,
-     280,
-     15
-    ],
-    "column": 345
-   },
-   {
-    "clear": [
-     340,
-     312,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "North High Mystery Hunt!",
-    "box": [
-     347,
-     299,
-     280,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "stretch": [
-     347,
-     335,
-     280,
-     15
-    ],
-    "column": 345
-   },
-   {
-    "clear": [
-     340,
-     350,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "The Ultimate, Supreme Love Story by the SOS Brigade",
-    "box": [
-     347,
-     337,
-     280,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "stretch": [
-     347,
-     373,
-     280,
-     15
-    ],
-    "column": 345
-   },
-   {
-    "clear": [
-     340,
-     388,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "Super SOS Wars",
-    "box": [
-     346,
-     375,
-     118,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "text": "The Day Earth's Data Was Manipulated",
-    "box": [
-     466,
-     379,
-     164,
-     25
-    ],
-    "style": "game_sub"
-   },
-   {
-    "stretch": [
-     347,
-     411,
-     280,
-     15
-    ],
-    "column": 345
-   },
-   {
-    "clear": [
-     340,
-     426,
-     294,
-     18
-    ]
-   },
-   {
-    "text": "Together with Yuki",
-    "box": [
-     346,
-     413,
-     156,
-     30
-    ],
-    "style": "game"
-   },
-   {
-    "text": "~A Daughter's Feasting Diary~",
-    "box": [
-     504,
-     417,
-     126,
-     25
-    ],
-    "style": "game_sub"
-   },
-   {
-    "clear": [
-     16,
-     576,
-     248,
-     82
-    ]
-   },
-   {
-    "text": "Cleared Games",
-    "box": [
-     20,
-     578,
-     240,
-     78
-    ],
-    "style": "heading",
-    "rotate": -6
-   },
-   {
-    "clear": [
-     270,
-     573,
-     206,
-     70
-    ]
-   },
-   {
-    "text": "Mikuru Asahina",
-    "box": [
-     270,
-     573,
-     206,
-     59
-    ],
-    "style": "name_rim"
-   },
-   {
-    "text": "Mikuru Asahina",
-    "box": [
-     270,
-     573,
-     206,
-     59
-    ],
-    "style": "name"
-   },
-   {
-    "clear": [
-     480,
-     573,
-     186,
-     70
-    ]
-   },
-   {
-    "text": "Haruhi Suzumiya",
-    "box": [
-     480,
-     573,
-     186,
-     59
-    ],
-    "style": "name_rim"
-   },
-   {
-    "text": "Haruhi Suzumiya",
-    "box": [
-     480,
-     573,
-     186,
-     59
-    ],
-    "style": "name"
-   },
-   {
-    "clear": [
-     268,
-     643,
-     160,
-     66
-    ]
-   },
-   {
-    "text": "Yuki Nagato",
-    "box": [
-     268,
-     643,
-     160,
-     66
-    ],
-    "style": "name_rim"
-   },
-   {
-    "text": "Yuki Nagato",
-    "box": [
-     268,
-     643,
-     160,
-     66
-    ],
-    "style": "name"
-   },
-   {
-    "clear": [
-     480,
-     640,
-     165,
-     62
-    ]
-   },
-   {
-    "text": "Itsuki Koizumi",
-    "box": [
-     480,
-     640,
-     165,
-     62
-    ],
-    "style": "name_rim"
-   },
-   {
-    "text": "Itsuki Koizumi",
-    "box": [
-     480,
-     640,
-     165,
-     62
-    ],
-    "style": "name"
-   },
+   {"stretch": [17, 7, 84, 25], "column": 145},
+   {"stretch": [149, 7, 143, 25], "column": 145},
+   {"stretch": [343, 7, 37, 25], "column": 145},
+   {"stretch": [431, 7, 39, 25], "column": 145},
+   {"stretch": [512, 7, 81, 25], "column": 145},
+   {"text": "Details", "box": [20, 10, 79, 21], "style": "bar", "valign": "top"},
+   {"text": "Preview Panels", "box": [152, 10, 138, 21], "style": "bar", "valign": "top"},
+   {"text": "Exit", "box": [346, 10, 32, 21], "style": "bar", "valign": "top"},
+   {"text": "Log", "box": [434, 10, 34, 21], "style": "bar", "valign": "top"},
+   {"text": "Scroll", "box": [515, 10, 76, 21], "style": "bar", "valign": "top"},
+   {"patch": [12, 40, 132, 50], "from": [372, 40]},
+   {"patch": [144, 40, 132, 50], "from": [504, 40]},
+   {"patch": [276, 40, 84, 50], "from": [396, 40]},
+   {"patch": [12, 90, 132, 50], "from": [372, 90]},
+   {"patch": [144, 90, 132, 50], "from": [504, 90]},
+   {"patch": [276, 90, 84, 50], "from": [396, 90]},
+   {"text": "Select a character", "box": [18, 40, 340, 34], "style": "ask"},
+   {"text": "Select a character", "box": [18, 92, 340, 34], "style": "ask_lit"},
+   {"stretch": [12, 143, 300, 11], "column": 10},
+   {"patch": [12, 154, 150, 26], "from": [89, 194]},
+   {"patch": [162, 154, 150, 26], "from": [119, 194]},
+   {"text": "Select a genre", "box": [18, 141, 292, 34], "style": "ask"},
+   {"stretch": [342, 143, 300, 11], "column": 340},
+   {"patch": [342, 154, 150, 26], "from": [419, 194]},
+   {"patch": [492, 154, 150, 26], "from": [449, 194]},
+   {"text": "Select a genre", "box": [348, 141, 292, 34], "style": "ask_lit"},
+   {"stretch": [10, 446, 278, 14], "column": 10},
+   {"patch": [10, 460, 140, 24], "from": [86, 500]},
+   {"patch": [150, 460, 138, 24], "from": [106, 500]},
+   {"text": "Select a mode", "box": [18, 450, 270, 33], "style": "ask"},
+   {"stretch": [324, 446, 278, 14], "column": 324},
+   {"patch": [324, 460, 140, 24], "from": [400, 500]},
+   {"patch": [464, 460, 138, 24], "from": [420, 500]},
+   {"text": "Select a mode", "box": [332, 450, 270, 33], "style": "ask_lit"},
+   {"stretch": [25, 297, 280, 15], "column": 22},
+   {"clear": [18, 312, 294, 18]},
+   {"text": "Together with Haruhi", "box": [24, 299, 156, 30], "style": "game"},
+   {"text": "~A Daughter's Dance Diary~", "box": [182, 303, 126, 25], "style": "game_sub"},
+   {"stretch": [25, 335, 280, 15], "column": 22},
+   {"clear": [18, 350, 294, 18]},
+   {"text": "SOS Brigade Card Battle", "box": [24, 337, 156, 30], "style": "game"},
+   {"text": "Costume Change Panic", "box": [182, 341, 126, 25], "style": "game_sub"},
+   {"stretch": [25, 373, 280, 15], "column": 22},
+   {"clear": [18, 388, 294, 18]},
+   {"text": "SOS Brigade Quest", "box": [24, 375, 156, 30], "style": "game"},
+   {"text": "The Hero and the Chosen Squire", "box": [182, 379, 126, 25], "style": "game_sub"},
+   {"stretch": [25, 411, 280, 15], "column": 22},
+   {"clear": [18, 426, 294, 18]},
+   {"text": "Together with Mikuru", "box": [24, 413, 156, 30], "style": "game"},
+   {"text": "~A Daughter's Song Diary~", "box": [182, 417, 126, 25], "style": "game_sub"},
+   {"stretch": [347, 297, 280, 15], "column": 345},
+   {"clear": [340, 312, 294, 18]},
+   {"text": "North High Mystery Hunt!", "box": [347, 299, 280, 30], "style": "game"},
+   {"stretch": [347, 335, 280, 15], "column": 345},
+   {"clear": [340, 350, 294, 18]},
+   {"text": "The Ultimate, Supreme Love Story by the SOS Brigade", "box": [347, 337, 280, 30], "style": "game"},
+   {"stretch": [347, 373, 280, 15], "column": 345},
+   {"clear": [340, 388, 294, 18]},
+   {"text": "Super SOS Wars", "box": [346, 375, 118, 30], "style": "game"},
+   {"text": "The Day Earth's Data Was Manipulated", "box": [466, 379, 164, 25], "style": "game_sub"},
+   {"stretch": [347, 411, 280, 15], "column": 345},
+   {"clear": [340, 426, 294, 18]},
+   {"text": "Together with Yuki", "box": [346, 413, 156, 30], "style": "game"},
+   {"text": "~A Daughter's Feasting Diary~", "box": [504, 417, 126, 25], "style": "game_sub"},
+   {"clear": [16, 576, 248, 82]},
+   {"text": "Cleared Games", "box": [20, 578, 240, 75], "style": "heading", "rotate": -6},
+   {"clear": [270, 573, 206, 70]},
+   {"text": "Mikuru Asahina", "box": [270, 573, 204, 59], "style": "name_rim"},
+   {"text": "Mikuru Asahina", "box": [272, 575, 200, 55], "style": "name_mikuru"},
+   {"text": "M", "box": [276, 591, 18, 25], "style": "initial_mikuru", "size": 36},
+   {"clear": [480, 573, 186, 65]},
+   {"text": "Haruhi Suzumiya", "box": [484, 573, 178, 59], "style": "name_rim"},
+   {"text": "Haruhi Suzumiya", "box": [486, 575, 174, 55], "style": "name_haruhi"},
+   {"text": "H", "box": [490, 587, 12, 25], "style": "initial_haruhi", "size": 36},
+   {"clear": [268, 643, 160, 66]},
+   {"text": "Yuki Nagato", "box": [267, 644, 158, 64], "style": "name_rim"},
+   {"text": "Yuki Nagato", "box": [269, 646, 154, 60], "style": "name_yuki"},
+   {"text": "Y", "box": [273, 660, 16, 25], "style": "initial_yuki", "size": 36},
+   {"clear": [480, 640, 165, 62]},
+   {"text": "Itsuki Koizumi", "box": [483, 640, 159, 62], "style": "name_rim"},
+   {"text": "Itsuki Koizumi", "box": [485, 642, 155, 58], "style": "name_itsuki"},
+   {"text": "I", "box": [489, 659, 5, 25], "style": "initial_itsuki", "size": 36},
    {"paste": [662, 90, 100, 74], "picture": "0096", "from": [0, 0, 640, 448]},
    {"paste": [662, 169, 100, 75], "picture": "0125", "from": [0, 0, 640, 448]},
    {"paste": [631, 456, 98, 69], "picture": "0131", "from": [0, 0, 640, 448]},
@@ -1287,395 +149,52 @@
    {"text": "SOS BRIGADE\nQUEST", "box": [536, 720, 96, 40], "style": "game", "size": 18, "leading": 18, "align": "center"}
   ],
   "0017": [
-   {
-    "stretch": [
-     17,
-     7,
-     84,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     149,
-     7,
-     143,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     343,
-     7,
-     37,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     431,
-     7,
-     39,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     512,
-     7,
-     81,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "text": "Details",
-    "box": [
-     20,
-     10,
-     79,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Preview Panels",
-    "box": [
-     152,
-     10,
-     138,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Exit",
-    "box": [
-     346,
-     10,
-     32,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Log",
-    "box": [
-     434,
-     10,
-     34,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Scroll",
-    "box": [
-     515,
-     10,
-     76,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "clear": [
-     8,
-     322,
-     254,
-     90
-    ]
-   },
-   {
-    "text": "Movies",
-    "box": [
-     10,
-     325,
-     250,
-     84
-    ],
-    "style": "heading"
-   }
+   {"stretch": [17, 7, 84, 25], "column": 145},
+   {"stretch": [149, 7, 143, 25], "column": 145},
+   {"stretch": [343, 7, 37, 25], "column": 145},
+   {"stretch": [431, 7, 39, 25], "column": 145},
+   {"stretch": [512, 7, 81, 25], "column": 145},
+   {"text": "Details", "box": [20, 10, 79, 21], "style": "bar", "valign": "top"},
+   {"text": "Preview Panels", "box": [152, 10, 138, 21], "style": "bar", "valign": "top"},
+   {"text": "Exit", "box": [346, 10, 32, 21], "style": "bar", "valign": "top"},
+   {"text": "Log", "box": [434, 10, 34, 21], "style": "bar", "valign": "top"},
+   {"text": "Scroll", "box": [515, 10, 76, 21], "style": "bar", "valign": "top"},
+   {"clear": [8, 322, 254, 90]},
+   {"text": "Movies", "box": [10, 325, 250, 84], "style": "heading"}
   ],
   "0018": [
-   {
-    "clear": [
-     0,
-     2,
-     102,
-     28
-    ]
-   },
-   {
-    "text": "Choose Option",
-    "box": [
-     4,
-     7,
-     96,
-     22
-    ],
-    "style": "help"
-   },
-   {
-    "clear": [
-     0,
-     31,
-     102,
-     22
-    ]
-   },
-   {
-    "text": "Previous Page",
-    "box": [
-     4,
-     31,
-     96,
-     22
-    ],
-    "style": "help"
-   },
-   {
-    "clear": [
-     0,
-     59,
-     102,
-     22
-    ]
-   },
-   {
-    "text": "Next Page",
-    "box": [
-     4,
-     59,
-     96,
-     22
-    ],
-    "style": "help"
-   },
-   {
-    "clear": [
-     0,
-     87,
-     90,
-     24
-    ]
-   },
-   {
-    "text": "Select Item",
-    "box": [
-     4,
-     88,
-     84,
-     22
-    ],
-    "style": "help"
-   },
-   {
-    "clear": [
-     2,
-     266,
-     42,
-     26
-    ]
-   },
-   {
-    "text": "Confirm",
-    "box": [
-     2,
-     268,
-     42,
-     22
-    ],
-    "style": "help",
-    "align": "center"
-   },
-   {
-    "clear": [
-     46,
-     266,
-     44,
-     26
-    ]
-   },
-   {
-    "text": "Back",
-    "box": [
-     47,
-     268,
-     42,
-     22
-    ],
-    "style": "help",
-    "align": "center"
-   }
+   {"clear": [0, 2, 102, 28]},
+   {"text": "Choose Option", "box": [4, 4, 96, 22], "style": "help"},
+   {"clear": [0, 31, 102, 22]},
+   {"text": "Previous Page", "box": [4, 31, 96, 22], "style": "help"},
+   {"clear": [0, 59, 102, 22]},
+   {"text": "Next Page", "box": [4, 59, 96, 22], "style": "help"},
+   {"clear": [0, 87, 90, 24]},
+   {"text": "Select Item", "box": [4, 88, 84, 22], "style": "help"},
+   {"clear": [2, 266, 42, 26]},
+   {"text": "Confirm", "box": [2, 268, 39, 22], "style": "help", "align": "center"},
+   {"clear": [46, 266, 44, 26]},
+   {"text": "Back", "box": [46, 268, 38, 22], "style": "help", "align": "center"}
   ],
   "0019": [
-   {
-    "clear": [
-     0,
-     0,
-     86,
-     34
-    ]
-   },
-   {
-    "text": "Collected",
-    "box": [
-     1,
-     1,
-     84,
-     32
-    ],
-    "style": "rate"
-   }
+   {"clear": [0, 0, 86, 34]},
+   {"text": "Collected", "box": [1, 1, 84, 32], "style": "rate"}
   ],
   "0020": [
-   {
-    "stretch": [
-     17,
-     7,
-     84,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     149,
-     7,
-     143,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     343,
-     7,
-     37,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     431,
-     7,
-     39,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "stretch": [
-     512,
-     7,
-     81,
-     25
-    ],
-    "column": 145
-   },
-   {
-    "text": "Details",
-    "box": [
-     20,
-     10,
-     79,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Preview Panels",
-    "box": [
-     152,
-     10,
-     138,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Exit",
-    "box": [
-     346,
-     10,
-     32,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Log",
-    "box": [
-     434,
-     10,
-     34,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "text": "Scroll",
-    "box": [
-     515,
-     10,
-     76,
-     21
-    ],
-    "style": "bar",
-    "valign": "top"
-   },
-   {
-    "clear": [
-     6,
-     332,
-     258,
-     90
-    ]
-   },
-   {
-    "text": "Album",
-    "box": [
-     10,
-     335,
-     250,
-     85
-    ],
-    "style": "heading"
-   },
-   {
-    "stretch": [
-     320,
-     328,
-     80,
-     25
-    ],
-    "column": 316
-   },
-   {
-    "text": "Page",
-    "box": [
-     322,
-     328,
-     74,
-     24
-    ],
-    "style": "page"
-   }
+   {"stretch": [17, 7, 84, 25], "column": 145},
+   {"stretch": [149, 7, 143, 25], "column": 145},
+   {"stretch": [343, 7, 37, 25], "column": 145},
+   {"stretch": [431, 7, 39, 25], "column": 145},
+   {"stretch": [512, 7, 81, 25], "column": 145},
+   {"text": "Details", "box": [20, 10, 79, 21], "style": "bar", "valign": "top"},
+   {"text": "Preview Panels", "box": [152, 10, 138, 21], "style": "bar", "valign": "top"},
+   {"text": "Exit", "box": [346, 10, 32, 21], "style": "bar", "valign": "top"},
+   {"text": "Log", "box": [434, 10, 34, 21], "style": "bar", "valign": "top"},
+   {"text": "Scroll", "box": [515, 10, 76, 21], "style": "bar", "valign": "top"},
+   {"clear": [6, 332, 258, 90]},
+   {"text": "Album", "box": [10, 335, 250, 85], "style": "heading"},
+   {"stretch": [320, 328, 80, 25], "column": 316},
+   {"text": "Page", "box": [322, 328, 74, 24], "style": "page"}
   ]
  }
 }

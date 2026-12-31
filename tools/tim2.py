@@ -16,6 +16,17 @@ def rects(blob):
     return [struct.unpack_from("<5H", blob, 4 + 12*i) for i in range(n)]
 
 
+def own_rects(data, start, header):
+    """The same records in the picture's own extended header ("BUV", 0, u32 count, records), [] if it has none.
+    Reversed: of two records on one place the first, normal state wins in Picture."""
+    if header < 56 or data[start+48:start+52] != b"BUV\0":
+        return []
+    n, = struct.unpack_from("<H", data, start + 52)
+    if start + 56 + 12*n > len(data) or 56 + 12*n > header:
+        raise ValueError(f"{n} rectangles do not fit a header of {header} bytes")
+    return [struct.unpack_from("<5H", data, start + 56 + 12*i) for i in range(n)][::-1]
+
+
 class Picture:
     def __init__(self, data, rects=None):
         if data[:4] != b"TIM2":
@@ -36,7 +47,8 @@ class Picture:
         table = np.frombuffer(data, np.uint8, self.clut_size, self.clut).reshape(-1, n, 4)[:, order].astype(int)
         self.palettes = table.copy()
         self.palettes[:, :, 3] = np.minimum(255, table[:, :, 3]*2)
-        for x, y, w, h, c in rects or []:
+        self.cells = rects or own_rects(data, self.start, header)
+        for x, y, w, h, c in self.cells:
             if c < len(self.palettes):
                 self.which[y:y+h, x:x+w] = c
 
