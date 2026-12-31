@@ -25,6 +25,14 @@ def test_cells_in_the_picture_header_choose_the_palette():
     assert picture.rgba()[0, 5].tolist() == [10, 20, 30, 255]
 
 
+def test_a_moved_cell_changes_only_its_own_record():
+    import gfx
+    blob = struct.pack("<I", 2) + struct.pack("<6H", 0, 0, 4, 8, 1, 7) + struct.pack("<6H", 4, 0, 4, 8, 0, 9) + bytes(4)
+    out = gfx.recut(blob, {(4, 0, 4, 8): (8, 0, 6, 8)})
+    assert tim2.rects(out) == [(0, 0, 4, 8, 1), (8, 0, 6, 8, 0)]
+    assert len(out) == len(blob) and out[:16] == blob[:16] and out[24:] == blob[24:]
+
+
 def test_encode_all_keeps_colours_and_soft_edges():
     new = np.zeros((8, 16, 4), np.uint8)
     new[:, 4:] = 129, 187, 245, 255

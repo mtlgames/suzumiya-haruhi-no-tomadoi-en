@@ -35,6 +35,18 @@ def test_battle_captions_fit_the_slot_the_game_copies_them_to(monkeypatch):
     assert "128 letters" in layout.problems(row, "a " * 64)[0]
 
 
+def test_squeezed_words_leave_room_for_the_next_one():
+    """vwf.asm puts the emotions 30px apart and the grade 32px behind the terrain."""
+    def ink(word):
+        rows = latin.strip(word, 2, 18, 22, False, layout.SQUEEZE)
+        return max(x for row in rows for x, v in enumerate(row) if v) + 1
+    assert max(map(ink, ("Focus", "Flash", "Strike", "Valor", "Jam"))) <= 28
+    assert max(map(ink, ("Air", "Land", "Sea", "Space"))) <= 30
+    for i, en in ((36, "Focus"), (82, "Air"), (41, "Awake")):
+        row = {"box": "srpg_menu", "ptr": [0, 4*i], "jp": "空", "charset": "cs2", "max": 4, "id": "x"}
+        assert layout.strip(row, en) and not layout.problems(row, en)
+
+
 def test_letters_join_only_when_needed():
     atlas = latin.Atlas()
     atlas.next = vwf.BASE + vwf.COUNT

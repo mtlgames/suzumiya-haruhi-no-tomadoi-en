@@ -25,10 +25,10 @@ lines have changed since the report (fixed with the batch). Line, finding, and w
 - [x] event/ev410001.bin:1.0@000284 - The shortened pause weakens the comic timing - fixed
 - [x] event/ev620000.bin:1.0@00122a - "Instrument Lessons" implies instruction from a teacher - fixed
 - [x] event/ev620000.bin:1.0@001300 - The missing "Writing" breaks the parallel with the adjacent story-writing assignments - waived: matches the job's name on the board and in the menus
-- [x] minigame/srpg/bad/srpg_sysdata.bin:1@00034e - "Ai" is an unclear abbreviation - waived: the slot holds two tiles, and the help text spells the element out
-- [x] minigame/srpg/bad/srpg_sysdata.bin:1@000352 - "La" is an unclear abbreviation - waived: as Ai
-- [x] minigame/srpg/bad/srpg_sysdata.bin:1@000356 - "Se" is an unclear abbreviation - waived: as Ai
-- [x] minigame/srpg/bad/srpg_sysdata.bin:1@00035a - "Sp" is an unclear abbreviation - waived: as Ai
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@00034e - "Ai" is an unclear abbreviation - fixed: Air, and the emotion marks (Fo, Fl, St, Va, Ja, Aw) are whole words too: `vwf.asm` spaces them out
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@000352 - "La" is an unclear abbreviation - fixed: Land
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@000356 - "Se" is an unclear abbreviation - fixed: Sea
+- [x] minigame/srpg/bad/srpg_sysdata.bin:1@00035a - "Sp" is an unclear abbreviation - fixed: Space
 - [x] result/paneltxt2.dat:-@0007c0 - "Staff roll" is less idiomatic than the standard English game term - fixed
 - [x] result/paneltxt2.dat:-@0011c0 - "Sudden staff roll" is awkward and should match b211:32 - fixed
 - [x] event/ev000120.bin:1.0@00002c - "I want a little explanation" sounds stiff for Haruhi directing the team - fixed
@@ -222,8 +222,8 @@ lines have changed since the report (fixed with the batch). Line, finding, and w
 - [x] worktbl/worklist.bin:10@013b20 - Sentence case breaks the work-title convention - waived: already in the script, escaped
 - [x] worktbl/worklist.bin:10@013b60 - Same capitalization inconsistency - waived: already in the script, escaped
 - [x] worktbl/worklist.bin:10@021e00 - Same missed terminology callback - waived: already in the script, escaped
-- [x] worktbl/worklist.bin:10@033360 - Abbreviating the signature phrase weakens the callback - waived: Info: the caption's line is full
-- [x] worktbl/worklist.bin:10@033440 - Same abbreviated catchphrase - waived: as the caption before
+- [x] worktbl/worklist.bin:10@033360 - Abbreviating the signature phrase weakens the callback - fixed: "Grave Talk, Classified Information"
+- [x] worktbl/worklist.bin:10@033440 - Same abbreviated catchphrase - fixed
 - [x] worktbl/worklist.bin:10@039560 - "Adult Mikuru" departs from the established identity label - fixed: Elder Mikuru
 - [x] worktbl/workwin2.bin:2@001d44 - "Instrument Lessons" implies formal instruction, while the task description has the brigade trying instruments themselves - fixed
 - [x] worktbl/workwin2.bin:6@0004e4 - "Start with basics" loses Kyon's reassurance that the recipient can begin with familiar work - fixed
@@ -234,7 +234,12 @@ lines have changed since the report (fixed with the batch). Line, finding, and w
 - [x] RPG encounter lines and the sound effect panel line without a line number (18_menus_and_minigame_screens_01, _03) - fixed
 - [x] Job names: スタッフロール is Staff Credits and 楽器練習 Instrument Practice, in text and pictures - fixed
 - [x] picture 0071 - "Scene Writing" touched the heart - fixed, with the last Japanese strokes in the heart's outline
-- [x] pictures 0048, 0051 - "SFX" for ＳＥ - waived: "Sound Effects" does not fit those buttons at a readable size
+- [x] pictures 0048, 0051 - "SFX" for ＳＥ - fixed: "Sound Effects", in a longer cell (`gfx.py`, step "cell")
 - [x] picture 0059 - two notes lost their crossed-out words - waived: "Next time, together... never mind" says the same, and scribble over 10-pixel letters cannot be read
-- [x] picture 0071 - circled "SE" tags - waived: a tag beside the English job name, kept as drawn
+- [x] pictures 0070, 0071 - circled "SE" tags - fixed: "Sound Effect"
+- [x] pictures 0099, 0108 - "Mystery" ran under the score's last digit, with specks of the kana's marks above it - fixed: starts where フシギ did
+- [x] picture 0065 - "Wk" on the day badges - fixed: "Week"
+- [x] picture 0061 - "Per!fect!" split the word - fixed
+- [x] picture 0394 - title lettering without its white highlight, lines touching - fixed
+- [x] picture 0378 - "Otherworld Sketch" leaves out 背景 - waived: the job has this name on the board, in the menus and in `docs/names.tsv`
 - [x] worktbl/workwin2.bin 6@0004e4, 7@0004e4, 7@0008a4 - slogans looser than the Japanese - waived: 18 letters is all the board holds, and the pictures carry the same words

@@ -31,11 +31,21 @@ def is_vwf(row):
     return group(row) in VWF
 
 
+SQUEEZE = .72  # of the condensed font's own width: six emotions then stand side by side in the unit card
+
+
+def squeezed(row):
+    """The strategy RPG's six emotion marks and four terrains: one kanji each, now a word of two cells that vwf.asm makes room for."""
+    return group(row) == "srpg_menu" and row["ptr"][1]//4 in (*range(36, 42), *range(82, 86))
+
+
 def limits(row):
     """(per line, lines, unit): pixels for proportional boxes, characters for two-letter tiles."""
     key = group(row)
     if key in VWF:
         return *VWF[key], "px"
+    if squeezed(row):
+        return 4, 1, "chars"
     count = row["jp"].count("{br}") + 1
     if key == "save_title":
         return 17, 2, "chars"  # vwf.patch gives this one and the places new homes
@@ -61,7 +71,7 @@ def letter_limits(row):
 
 def letters(row, en):
     """Drawn in proportional letters outside the boxes of VWF (latin.Atlas.encode_letters)."""
-    if group(row) not in LETTERS or misfits(row, en, letter_limits(row)):
+    if group(row) not in LETTERS or squeezed(row) or misfits(row, en, letter_limits(row)):
         return False
     atlas = latin.Atlas()
     try:
@@ -76,7 +86,7 @@ def letters(row, en):
 def strip(row, en):
     """Too long for two-letter tiles, but it fits as strips of the condensed font (latin.Atlas.encode_strip)."""
     return (not is_vwf(row) and not letters(row, en) and not is_numbered(row) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
-            and bool(misfits(row, en, limits(row))) and not misfits(row, en, strip_limits(row)))
+            and (squeezed(row) or bool(misfits(row, en, limits(row)))) and not misfits(row, en, strip_limits(row)))
 
 
 def strip_limits(row):

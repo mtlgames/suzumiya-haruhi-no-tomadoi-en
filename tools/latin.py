@@ -41,13 +41,13 @@ def strip_width(text):
 
 
 @lru_cache(None)
-def strip(text, cells, w, h, binary):
+def strip(text, cells, w, h, binary, squeeze=1):
     """A whole line in the condensed font, cut later into cells: rows of 4-bit coverage."""
     natural, room = narrow(17).getlength(text), cells*w - 1
     big = Image.new("L", (round(natural*4), h*4))
     base = ImageFont.truetype(str(FONT), 16).getmetrics()[0] + (h-18)//2  # the baseline of the two-letter tiles
     ImageDraw.Draw(big).text((0, base*4), text, 255, narrow(68), anchor="ls")
-    line = big.resize((min(room, round(natural)), h), Image.BOX)
+    line = big.resize((min(room, round(natural*squeeze)), h), Image.BOX)
     full = Image.new("L", (cells*w, h))
     full.paste(line)
     level = (lambda v: 15*(v >= 110)) if binary else (lambda v: min(15, round(v/16)))
@@ -72,18 +72,18 @@ class Atlas:
         self.next += 1
         return self.next - 1
 
-    def encode_strip(self, text, w, most, limit=2576):
+    def encode_strip(self, text, w, most, limit=2576, squeeze=1):
         """Lines too long for two-letter tiles: one tile per slice of the line drawn in the condensed font,
-        squeezed only when its natural width needs more than `most` cells."""
+        squeezed only by `squeeze`, or when its natural width needs more than `most` cells."""
         out = bytearray()
         for n, line in enumerate(text.split("{br}")):
             if n:
                 out.extend(struct.pack("<H", CONTROL["{br}"]))
-            cells = min(most, -int(-(narrow(17).getlength(line) + 1)//w))
+            cells = min(most, -int(-(narrow(17).getlength(line)*squeeze + 1)//w))
             for i in range(cells):
-                key = line, cells, i, w
+                key = line, cells, i, w, squeeze
                 if key not in self.codes:   # slices that look the same ("Support Defense 1", "2" ..) share a tile
-                    art = w, *(tuple(tuple(r[i*w:(i+1)*w]) for r in strip(line, cells, w, w+4, b)) for b in (False, True))
+                    art = w, *(tuple(tuple(r[i*w:(i+1)*w]) for r in strip(line, cells, w, w+4, b, squeeze)) for b in (False, True))
                     if art not in self.slices:
                         self.slices[art] = self.take() if any(map(any, art[1])) else 0
                     self.codes[key] = self.slices[art]
@@ -153,10 +153,10 @@ class Atlas:
                 at = vwf.width(pair[0])
                 art = [bytes(map(max, r, bytes(at) + bytes(s[:w-at]))) for r, s in zip(a, b)]
             elif isinstance(pair, tuple):
-                line, cells, i, made_for = pair
+                line, cells, i, made_for, squeeze = pair
                 if made_for != w:
                     continue
-                art = [r[i*w:(i+1)*w] for r in strip(line, cells, w, h, binary)]
+                art = [r[i*w:(i+1)*w] for r in strip(line, cells, w, h, binary, squeeze)]
             else:
                 art = [a + b for a, b in zip(*(raster(c, w//2, h, binary) for c in pair))]
             for row in range(h):

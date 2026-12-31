@@ -1,7 +1,7 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
     python -X utf8 tools/batches.py split [--size 4500]   work/tl/bNNN.tsv, .ids and build/terms_bNNN.txt
-    python -X utf8 tools/batches.py check [bNNN ...]      a batch's output; with no batch, all shipped English
+    python -X utf8 tools/batches.py check [bNNN ...]      a batch's output; with no batch, `check.py --translated`
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
     python -X utf8 tools/batches.py fix FILE [--dry] [--same]   id<TAB>English rows (b012:45 or a key): check, overwrite.
                                                           Copies of the line that had the same old English follow
@@ -20,6 +20,7 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -139,13 +140,12 @@ def problems(entry, en, terms):
         out.append("stray spaces")
     flat = " ".join(en.replace("\\n", " ").split())
     low = flat.lower()
-    if layout.group(entry) == "work_long":      # composed by worklong.py from checked parts
-        return out + layout.problems(entry, en)
     for jps, ens, avoid, everywhere in terms:
         if event and not everywhere:
             continue
         hit = any(has_term(jp.replace("{br}", ""), j) for j in jps)
-        if hit and not any(e.lower() in low for e in ens):
+        # work_long is composed by worklong.py: its titles are cut to one line and its lists of moods summed up
+        if hit and layout.group(entry) != "work_long" and not any(e.lower() in low for e in ens):
             out.append(f"glossary: {jps[0]} -> {' / '.join(ens)}")
         if hit:
             out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", flat)]
@@ -296,11 +296,11 @@ def resolve(name):
     return ids(m[1])[int(m[2])-1] if m else name
 
 
-def check_all(strict):
+def check_all():
     entries, terms = index(), glossary()
     bad = [f"{k}: {p}: {e['en']!r}" for k, e in entries.items() if e["en"] for p in problems(e, e["en"], terms)]
     todo = [k for k, e in entries.items() if not e["en"]]
-    if strict and todo:
+    if todo:
         bad.append(f"{len(todo)} entries have no English: {todo[:8]}")
     print(f"{len(entries)} entries, {len(todo)} without English, {len(bad)} problems")
     print("\n".join(bad[:120]))
@@ -433,8 +433,10 @@ def main(argv):
     cmd, args = argv[0], argv[1:]
     if cmd == "split":
         return split(int(args[1]) if args[:1] == ["--size"] else 4500)
-    if cmd == "lint" or cmd == "check" and not args:
-        return check_all(cmd == "lint")
+    if cmd == "check" and not args:  # phase 6's check in docs/status.json, which may not be edited: the whole gate
+        return subprocess.call([sys.executable, "-X", "utf8", "tools/check.py", "--translated"], cwd=ROOT)
+    if cmd == "lint":
+        return check_all()
     if cmd == "fit":
         return fit(args[0], " ".join(args[1:]))
     if cmd == "find":

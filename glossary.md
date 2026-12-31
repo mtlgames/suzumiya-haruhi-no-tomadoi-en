@@ -9,7 +9,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Abbreviations: full names and terms everywhere; prefer engine changes over shortening (D4).
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and … -> ..., ！？ -> !?, ―― -> --. ASCII only.
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and … -> ..., ！？ -> !?, ―― -> --. ASCII only, except ♪ in event boxes (the event font has the game's own).
 - Kyon narrates in dry, sardonic first-person ("I"); preserve his deadpan voice and parenthetical inner thoughts.
 - Haruhi speaks energetically and imperiously; Mikuru speaks timidly and politely (using "-kun" for Kyon, "-san" for Haruhi/Nagato); Yuki speaks tersely and formally; Koizumi speaks with overly polite, formal phrasing ("you" / "Ms. Suzumiya" -> "Suzumiya-san"); Tsuruya speaks cheerfully with exuberant slang ("nyoro~" / energetic exclamations).
 

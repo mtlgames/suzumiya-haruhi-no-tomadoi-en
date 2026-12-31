@@ -25,7 +25,8 @@ if not tests:
 steps = [(t, ["-m", "pytest", "-q", "-m", "not dvd", t]) for t in tests] + [("lint", ["tools/batches.py", "lint"])]
 if {"--translated", "--dvd"} & {*sys.argv}:
     steps += [("pictures", ["tools/gfx.py", "check"]),
-              ("story pass", ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"])]
+              ("story pass", ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts",
+                              "--polish", "docs/polish.md"])]
 if "--dvd" in sys.argv:
     steps += [("dvd", ["tools/english.py", "--check"]), ("boot", ["tools/smoke.py", "build/haruhi_en.iso"])]
 with ThreadPoolExecutor(4) as pool:

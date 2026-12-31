@@ -4,7 +4,8 @@
     python -X utf8 tools/gfx.py make [GROUP|NNNN ...]  recipes -> work/gfx/en/NNNN.png, and JP|EN pairs in work/gfx/pair/
     python -X utf8 tools/gfx.py cells NNNN            the sprite rectangles the game cuts out of a picture: x y w h palette
     python -X utf8 tools/gfx.py ink NNNN x y w h      rows and columns of a box that hold lettering, to find exact boxes
-    python -X utf8 tools/gfx.py check                 every row of gfx/rows.tsv has a recipe or a reason to stay
+    python -X utf8 tools/gfx.py check                 every row of gfx/rows.tsv has a recipe or a reason to stay, and no
+                                                      lettering crosses the edge of the cell it is cut from
 
 gfx/rows.tsv: number, files (every copy on the disc, `path[part][part]`), width, height, group, keep (the reason, empty = redraw).
 gfx/GROUP.json: {"styles": {name: {text options}}, "pictures": {"NNNN": [steps]}}; the same picture number may be in one group
@@ -26,6 +27,8 @@ Steps, in order; a box is [x, y, w, h]:
     {"stretch": box, "column": x}                 fill the box with the picture column x (for bars with a vertical shading)
     {"paste": box, "picture": "NNNN", "from": box}  that box of another picture as redrawn, resized into this box
     clear, fill, patch, copy, stretch and paste take "within": [[x, y], ..] too: only inside these corners
+    {"cell": box, "to": box}                      the game cuts this sprite out of another place from now on: the record in the part
+                                                  after the picture changes too. Longer English in a free corner; not in "at"
     any step takes "at": [[dx, dy], ..]: drawn once at each offset (stretch: its column does not move)
     {"text": "..", "box": box, "style": name, ..}  one line, shrunk to fit; options: font, size, color [r, g, b(, a)], color2 (gradient
         downwards), outline [r, g, b, width], shadow [r, g, b, dx, dy], glow [r, g, b, radius], align left/center/right,
@@ -41,6 +44,7 @@ import json
 import os
 from pathlib import Path
 import re
+import struct
 import sys
 
 import numpy as np
@@ -222,9 +226,32 @@ def repeated(steps):
             yield moved
 
 
+def moves(steps):
+    return {tuple(s["cell"]): tuple(s["to"]) for s in steps if "cell" in s}
+
+
+def moved(number, steps):
+    """The Japanese picture with the cells where the recipe puts them."""
+    picture = original(number)
+    if not (to := moves(steps)):
+        return picture
+    if gone := to.keys() - {c[:4] for c in map(tuple, picture.cells)}:
+        raise ValueError(f"{number} has no cell {sorted(gone)}")
+    return tim2.Picture(picture.data, [(*to.get(tuple(c[:4]), c[:4]), c[4]) for c in picture.cells])
+
+
+def recut(blob, to):
+    """The companion part with its rectangles moved."""
+    out = bytearray(blob)
+    for i, c in enumerate(tim2.rects(blob)):
+        if c[:4] in to:
+            struct.pack_into("<4H", out, 4 + 12 * i, *to[c[:4]])
+    return bytes(out)
+
+
 def encoded(number, steps, styles):
     """The picture's new TIM2."""
-    picture = original(number)
+    picture = moved(number, steps)
     if "shot" in steps[0]:
         return picture.encode_all(np.asarray(Image.open(GFX / "tutorial" / steps[0]["shot"]).convert("RGBA")))
     return picture.encode(draw(picture.rgba(), steps, styles), *shared(number, picture, steps))
@@ -265,6 +292,7 @@ def doodle(w, h, step):
 def draw(a, steps, styles):
     a = a.copy()
     whole = [0, 0, a.shape[1], a.shape[0]]
+    steps = [s for s in steps if "cell" not in s]
     for step in (s for one in repeated(steps) for s in ([{"clear": whole}, {"box": whole} | one | {"text": one["replace"]}] if "replace" in one else [one])):
         kind = next(k for k in (*BOXED, "text") if k in step)
         box = x, y, w, h = step["box"] if kind == "text" else step[kind]
@@ -322,7 +350,7 @@ def shared(number, picture, steps):
     and the stretches."""
     if not any(number in json.loads(p.read_text(encoding="utf-8")).get("hold", []) for p in GFX.glob("*.json")):
         return [], []
-    done = [s for s in repeated(steps) if "replace" not in s]
+    done = [s for s in repeated(steps) if "replace" not in s and "cell" not in s]
     boxes = [s["box"] if "text" in s else next(s[k] for k in BOXED if k in s) for s in done]
     return boxes, [s["stretch"] + [s["column"]] for s in done if "stretch" in s]
 
@@ -330,20 +358,23 @@ def shared(number, picture, steps):
 # ---- back onto the disc ----
 @lru_cache(None)
 def redrawn():
-    """{path: {bank: TIM2 bytes}} for every copy of every picture that has a recipe."""
+    """{path: {bank: (TIM2 bytes, moved cells)}} for every copy of every picture that has a recipe."""
     out, table, found = defaultdict(dict), rows(), recipes()
     with ProcessPoolExecutor(min(6, os.cpu_count() or 1)) as pool:  # over a minute in one process
         for number, new in zip(found, pool.map(encoded, found, *zip(*found.values()), chunksize=4)):
             for text in table[number]["files"].split():
                 path, bank = label(text)
-                out[path][bank] = new
+                out[path][bank] = new, moves(found[number][0])
     return dict(out)
 
 
 def patch(path, data):
     """The file with its redrawn pictures, for the build."""
-    for bank, new in redrawn().get(path, {}).items():
+    for bank, (new, to) in redrawn().get(path, {}).items():
         data = put(data, bank, new)
+        if to:
+            beside = *bank[:-1], bank[-1] + 1
+            data = put(data, beside, recut(leaf(data, beside), to))
     return data
 
 
@@ -387,7 +418,7 @@ def make(names):
     for number, (steps, styles) in recipes().items():
         if names and number not in names and table[number]["group"] not in names:
             continue
-        picture = original(number)
+        picture = moved(number, steps)
         try:
             new = tim2.Picture(encoded(number, steps, styles))
         except Exception as e:
@@ -423,10 +454,28 @@ def ink(number, x, y, w, h):
     print("columns", runs(marks.any(0), x))
 
 
+def spills(number, steps, styles):
+    """Lettering that crosses the edge of the cell the game cuts out: its end is lost, or shows beside another word."""
+    cells, bad = [c[:4] for c in moved(number, steps).cells], []
+    for step in repeated([s for s in steps if "text" in s]):
+        box = lettering(DEFAULT | styles.get(step.get("style", ""), {}) | step).getbbox()
+        if not cells or not box:
+            continue
+        a, b, c, d = box[0] + step["box"][0], box[1] + step["box"][1], box[2] + step["box"][0], box[3] + step["box"][1]
+        around = [(x, y, w, h) for x, y, w, h in cells if x <= (a + c) // 2 < x + w and y <= (b + d) // 2 < y + h]
+        past = [max(x - a, y - b, c - x - w, d - y - h) for x, y, w, h in around]
+        if past and min(past) > 0:
+            bad.append(f"{number}: {step['text']!r} runs {min(past)} px out of its cell {list(around[past.index(min(past))])}")
+    return bad
+
+
 def check():
     table, found = rows(), recipes()
     bad = [f"{n} {r['files'].split()[0]} ({r['group']}): neither recipe nor reason to keep" for n, r in table.items() if n not in found and not r["keep"]]
     bad += [f"{n}: recipe without a row" for n in found if n not in table]
+    drawn_here = {n: r for n, r in found.items() if "shot" not in r[0][0]}
+    with ProcessPoolExecutor(min(6, os.cpu_count() or 1)) as pool:
+        bad += [b for some in pool.map(spills, drawn_here, *zip(*drawn_here.values()), chunksize=4) for b in some]
     print("\n".join(bad) or f"graphics OK: {len(found)} redrawn, {sum(bool(r['keep']) for r in table.values())} kept")
     return int(bool(bad))
 

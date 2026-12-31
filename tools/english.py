@@ -90,7 +90,7 @@ def plan(probe=False, partial=False):
             except latin.TooLong:       # choosing shared pairs first left too few; layout.letters proved this order
                 encoded[r["id"]] = atlas.encode_letters(value, layout.slot(r), None, room)
         elif key.endswith("/strip"):
-            encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room)
+            encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room, layout.SQUEEZE if layout.squeezed(r) else 1)
         else:
             encoded[r["id"]] = atlas.encode(value, room)
     places = [encoded.pop(k) for k in sorted(r["id"] for _, r, key, _ in jobs if key.startswith("place"))]
