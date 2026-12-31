@@ -17,7 +17,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Paths
 - Original: `rom/Suzumiya Haruhi no Tomadoi (Japan).iso` (gitignored DVD image, 2,991,357,952 bytes; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`; all hashes: `tools/hash_rom.py FILE`).
 - Bonus disc: `rom/Suzumiya Haruhi no Tomadoi - Uchuu-hatsu! ... .bin/.cue` (gitignored PS2 CD, SLPM-68020, same engine). Scope: `docs/decisions.md` D7.
-- Emulators, this repo's own copies (gitignored; refetch with `tools/skill.py fetch_emu.py <name> --version <tag>`): `tools/pcsx2-headless/` qa-2 (all automated runs), `tools/pcsx2/` v2.8.2 (playing, Qt debugger; make it portable: empty `portable.ini` beside the exe, `tools/emu-config/PCSX2.ini` into `inis/`), BIOS `tools/bios/ps2-0230j-20080220.bin` (`ps2-bios`).
+- Emulators, this repo's own copies (gitignored; refetch with `tools/skill.py fetch_emu.py <name> --version <tag>`): `tools/pcsx2-headless/` qa-3 (agent-qa 485b7e68; all automated runs), `tools/pcsx2/` v2.8.2 (playing, Qt debugger; make it portable: empty `portable.ini` beside the exe, `tools/emu-config/PCSX2.ini` into `inis/`), BIOS `tools/bios/ps2-0230j-20080220.bin` (`ps2-bios`).
 - Tools, same way: `tools/mkps2iso/` v1.1.1 (DVD), `tools/mkpsxiso/` v2.30 (bonus CD), `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/` (restore missing JSON with `python -X utf8 tools/extract.py`, format in `docs/re/extraction.md`). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and licences: `docs/fonts.md`.
