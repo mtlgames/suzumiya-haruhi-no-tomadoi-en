@@ -220,7 +220,7 @@ CAPTION_SLOTS equ 0x170
     addiu   v1, v1, 0x10 + 120
 .org 0x001F2444
     addiu   v1, v1, 0x10 + 150
-; .. and the terrains of a move, 32px in front of their grades instead of 18.
+; .. and the terrains of a move, 32px in front of their grades instead of 18 (Move Stats + Select Move).
 .org 0x001F4EB0
     addiu   t1, zero, 394
 .org 0x001F4EB8
@@ -228,6 +228,14 @@ CAPTION_SLOTS equ 0x170
 .org 0x001F4EC0
     addiu   a3, zero, 502
 .org 0x001F4EC8
+    addiu   v1, zero, 556
+.org 0x00204F40
+    addiu   t1, zero, 394
+.org 0x00204F48
+    addiu   t0, zero, 448
+.org 0x00204F50
+    addiu   a3, zero, 502
+.org 0x00204F58
     addiu   v1, zero, 556
 
 ; Love sim, birth date: the code draws these two kanji itself. "1 month 1 day" becomes "1／ 1".

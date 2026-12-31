@@ -26,7 +26,9 @@
   "back_sub": {"size": 16, "color": [30, 95, 90], "narrow": 0.6},
   "back_sos_rim": {"size": 24, "color": [255, 255, 255], "outline": [255, 255, 255, 3], "narrow": 0.6},
   "back_card_rim": {"size": 36, "color": [255, 255, 255], "outline": [255, 255, 255, 4], "narrow": 0.6},
-  "back_ribbon": {"size": 17, "color": [255, 255, 255], "outline": [16, 62, 57, 1], "narrow": 0.6}
+  "back_ribbon": {"size": 17, "color": [255, 255, 255], "outline": [16, 62, 57, 1], "narrow": 0.6},
+  "offense": {"font": "LiberationSans-Bold.ttf", "size": 19, "color": [255, 255, 255], "outline": [69, 37, 37, 2], "narrow": 0.8},
+  "cg_name": {"size": 16, "color": [255, 255, 255], "outline": [75, 28, 16, 2], "align": "left", "narrow": 0.58}
  },
  "pictures": {
   "0110": [
@@ -57,7 +59,9 @@
    {"fill": [200, 830, 44, 46], "color": [254, 153, 97, 255]},
    {"text": "Sing", "box": [191, 836, 62, 34], "style": "dot"},
    {"fill": [793, 768, 42, 44], "color": [254, 158, 144, 255]},
-   {"text": "Cook", "box": [783, 772, 62, 34], "style": "dot"}
+   {"text": "Cook", "box": [783, 772, 62, 34], "style": "dot"},
+   {"clear": [672, 694, 100, 26]},
+   {"text": "OFFENSE", "box": [673, 696, 97, 22], "style": "offense"}
   ],
   "0118": [
    {"clear": [296, 490, 50, 30]},
@@ -69,7 +73,9 @@
    {"fill": [200, 830, 44, 46], "color": [255, 153, 98, 255]},
    {"text": "Sing", "box": [191, 836, 62, 34], "style": "dot"},
    {"fill": [793, 768, 42, 44], "color": [255, 158, 145, 255]},
-   {"text": "Cook", "box": [783, 772, 62, 34], "style": "dot"}
+   {"text": "Cook", "box": [783, 772, 62, 34], "style": "dot"},
+   {"clear": [672, 694, 100, 26]},
+   {"text": "OFFENSE", "box": [673, 696, 97, 22], "style": "offense"}
   ],
   "0112": [
    {"clear": [584, 330, 420, 104]},
@@ -335,6 +341,36 @@
    {"text": "SOS Brigade", "box": [496, 639, 102, 18], "style": "back_sos_good"},
    {"text": "CARD BATTLE", "box": [485, 654, 124, 28], "style": "back_card_good"},
    {"text": "Costume Change Panic", "box": [496, 681, 102, 15], "style": "back_ribbon", "size": 14}
+  ],
+  "0422": [
+   {"inpaint": [306, 204, 62, 24], "within": [[306, 211], [364, 206], [362, 224], [304, 228]]},
+   {"text": "Haruhi Suzumiya", "box": [306, 206, 60, 20], "style": "cg_name", "size": 15, "rotate": 5},
+   {"inpaint": [460, 336, 84, 48], "within": [[462, 366], [538, 337], [543, 355], [472, 384]]},
+   {"text": "Mikuru", "box": [482, 342, 56, 30], "style": "cg_name", "size": 17, "rotate": 21},
+   {"inpaint": [596, 80, 44, 36], "within": [[601, 81], [640, 103], [636, 114], [597, 92]]},
+   {"text": "Mikuru", "box": [597, 83, 42, 28], "style": "cg_name", "size": 12, "rotate": -30},
+   {"inpaint": [495, 0, 46, 32], "within": [[503, 0], [520, 0], [540, 18], [533, 28], [496, 2]]},
+   {"text": "Nagato", "box": [499, 0, 40, 25], "style": "cg_name", "size": 14, "rotate": -34},
+   {"inpaint": [132, 0, 40, 24], "within": [[133, 12], [156, 0], [171, 0], [144, 22]]},
+   {"text": "Itsuki", "box": [138, 0, 28, 16], "style": "cg_name", "size": 11, "rotate": 28},
+   {"inpaint": [58, 155, 36, 18], "within": [[60, 156], [92, 166], [89, 174], [58, 164]]},
+   {"text": "Tsuruya", "box": [59, 156, 33, 16], "style": "cg_name", "size": 11, "rotate": -17},
+   {"inpaint": [39, 98, 25, 32], "within": [[45, 98], [63, 123], [57, 129], [39, 104]]},
+   {"text": "Haruhi", "box": [39, 100, 24, 28], "style": "cg_name", "size": 10, "rotate": -53},
+   {"inpaint": [391, 9, 32, 11], "within": [[391, 10], [421, 9], [421, 18], [391, 19]]},
+   {"inpaint": [602, 2, 26, 16], "within": [[605, 2], [627, 10], [624, 17], [602, 9]]}
+  ],
+  "0423": [
+   {"inpaint": [47, 17, 65, 45], "within": [[47, 41], [103, 18], [110, 35], [54, 59]]},
+   {"text": "Ryoko Asakura", "box": [47, 21, 61, 31], "style": "cg_name", "size": 14, "rotate": 24},
+   {"inpaint": [22, 301, 62, 24], "within": [[24, 302], [81, 312], [79, 325], [22, 315]]},
+   {"text": "CRS President", "box": [23, 304, 59, 20], "style": "cg_name", "size": 14, "rotate": -11},
+   {"inpaint": [535, 300, 62, 24], "within": [[537, 300], [596, 309], [594, 323], [535, 314]]},
+   {"text": "Kyon's Sister", "box": [536, 302, 60, 20], "style": "cg_name", "size": 15, "rotate": -10},
+   {"inpaint": [442, 0, 34, 14], "within": [[442, 0], [474, 0], [474, 12], [442, 8]]},
+   {"text": "Taniguchi", "box": [442, 0, 34, 11], "style": "cg_name", "size": 11, "rotate": -8},
+   {"inpaint": [604, 178, 22, 16], "within": [[608, 179], [625, 187], [622, 193], [604, 185]]},
+   {"inpaint": [191, 394, 24, 16], "within": [[192, 401], [212, 394], [215, 403], [195, 410]]}
   ]
  }
 }

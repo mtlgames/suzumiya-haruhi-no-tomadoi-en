@@ -20,7 +20,7 @@ CAPTION = 127
 # Nor the preview panel's help line, which puts every glyph 18px apart.
 LETTERS = {"board", "destination", "tutorial", "tutorial_prompt", "eyecatch",
            "srpg_menu", "srpg_name", "srpg_help", "srpg_battle",
-           "lslg_task", "lslg_name", "lslg_full", "lslg_profile", "lslg_confirm", "rpg_battle", "rpg_attack", "rpg_name", "rpg_retro", "rpg_retro_attack", "rpg_retro_name"}
+           "lslg_task", "lslg_name", "lslg_full", "lslg_profile", "lslg_confirm", "rpg_retro", "rpg_retro_attack", "rpg_retro_name"}
 
 
 def group(row):
@@ -83,11 +83,24 @@ def letters(row, en):
                 and any(isinstance(k, tuple) and k[1] != " " and vwf.measure("".join(k)) < 16 for k in atlas.codes))
 
 
+def strip_squeeze(row):
+    """Horizontal scale factor for condensed-font strips."""
+    if squeezed(row):
+        return SQUEEZE
+    key = group(row)
+    if key == "lslg_name":
+        return 0.82
+    if key == "lslg_full":
+        return 0.85
+    return 1
+
+
 def strip(row, en):
     """Too long for two-letter tiles, but it fits as strips of the condensed font (latin.Atlas.encode_strip)."""
     uniform_day = group(row) == "mc_screen" and en.startswith("Week ")
+    lslg_long_name = group(row) == "lslg_name" and len(en) >= 7
     return (not is_vwf(row) and not letters(row, en) and not is_numbered(row) and group(row) not in ("save_title", "clock", "slot") and "{target}" not in row["jp"]
-            and (squeezed(row) or uniform_day or bool(misfits(row, en, limits(row)))) and not misfits(row, en, strip_limits(row)))
+            and (squeezed(row) or uniform_day or lslg_long_name or bool(misfits(row, en, limits(row)))) and not misfits(row, en, strip_limits(row)))
 
 
 def strip_limits(row):

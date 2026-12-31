@@ -1,20 +1,20 @@
 group	wrap	line_max	shot	note	lines	pitch
 dialogue	px	558	work/qa/marker/dialogue/final.png	x22..580 before arrow at 603	2	18
 bubble	px	216	work/qa/marker/bubble/final.png	x271..487 before arrow at 492	3	18
-choice	none	44	work/qa/marker/field/f001900.png	x100..496 four items, inner right 558	1	18
-eyecatch	none	48	work/qa/marker/eye/final.png	x56..488 bottom strip	1	18
-option	none	52	work/qa/marker/options/final.png	x100..568 sample ends before 609	1	18
+choice	px	450	work/qa/marker/field/f001900.png	x100..550 four items, VWF proportional	1	18
+eyecatch	px	432	work/qa/marker/eye/final.png	x56..488 bottom strip, FontObj proportional	1	18
+option	px	468	work/qa/marker/options/final.png	x100..568 sample ends before 609, condensed strip	1	18
 panel	px	522	work/qa/marker/paneltest/f000800.png	x38..560 seeded panel help before scrollbar	1	18
 slot	none	6	work/qa/marker/savefile/f001200.png	x90..144 slot header	1	18
-mc_screen	none	14	work/qa/marker/savefile/f001200.png	x88..214 day in 138px field	1	18
+mc_screen	px	126	work/qa/marker/savefile/f001200.png	x88..214 day in 138px field, centered strip	1	18
 clock	none	4	work/qa/marker/savefile/f001200.png	two sprites per component between date separators	1	14
 mc_dialog	px	504	work/qa/marker/savefile/f000700.png	x72..576 per row, two separate strings	1	18
 credits	px	180	work/qa/marker/credits/f001100.png	x370..550 centered at 460	1	18
 board	px	540	work/qa/marker/board/f002100.png	x10..550 footer	1	18
-destination	none	12	work/qa/marker/board/f002100.png	name fields x36..144 and x510..618	1	18
-card	none	68	work/qa/marker/card/final.png	x0 message strip, 18px pitch, retain numeric positions	1	18
-lslg_name	none	8	work/qa/marker/profile/f002600.png	x348..420 player entry, also prefixed to dialogue	1	18
-lslg_full	none	12	work/qa/marker/fri/f003120.png	phone name x140..248, six sprites incl trailing space	1	18
+destination	px	108	work/qa/marker/board/f002100.png	name fields x36..144 and x510..618, FontObj/strip	1	18
+card	px	612	work/qa/marker/card/final.png	x0 message strip, 18px pitch, retain numeric positions	1	18
+lslg_name	px	72	work/qa/marker/profile/f002600.png	x348..420 player entry, FontObj/strip	1	18
+lslg_full	px	108	work/qa/marker/fri/f003120.png	phone name x140..248, FontObj/strip	1	18
 lslg_gender	none	2	work/qa/marker/profile/f002600.png	center 384, one sprite	1	18
 lslg_blood	none	6	work/qa/marker/profile/f002600.png	center 384, three sprites	1	18
 lslg_confirm	none	38	work/qa/marker/profile/f002600.png	x150..492 inside 390px dialog	1	18
@@ -23,22 +23,22 @@ lslg_task	px	252	work/qa/marker/plan/final.png	x44..296 before button art	1	18
 pslg_text	px	288	work/qa/marker/intro/f002600.png	x274..562 before flower at 570	3	18
 rpg_text	px	414	work/qa/marker/rpgfight/f002400.png	x98..512 before arrow at 525	2	18
 retro_text	px	396	work/qa/marker/retrofight/f002100.png	x98..494 before arrow, retro atlas	2	18
-rpg_battle	none	40	work/qa/marker/rpgfight/f009300.png	x68..428 battle banner	1	18
+rpg_battle	px	360	work/qa/marker/rpgfight/f009300.png	x68..428 battle banner, FontObj/strip	1	18
 rpg_retro	px	360	work/qa/marker/retrofight/f008500.png	x68..428 battle banner	1	18
 rpg_attack	px	432	work/qa/marker/rpgfight/f006000.png	x68..500 including substituted name	1	18
-rpg_retro_attack	none	44	work/qa/marker/retrofight/f006300.png	x68..464 including substituted name	1	18
-rpg_name	none	18	work/qa/marker/rpgfight/f006000.png	x68..230 before attack 19	1	18
-rpg_retro_name	none	12	work/qa/marker/retrofight/f006300.png	x68..176 before attack 10	1	18
+rpg_retro_attack	px	396	work/qa/marker/retrofight/f006300.png	x68..464 including substituted name, FontObj	1	18
+rpg_name	px	162	work/qa/marker/rpgfight/f006000.png	x68..230 before attack 19, FontObj/strip	1	18
+rpg_retro_name	px	108	work/qa/marker/retrofight/f006300.png	x68..176 before attack 10, FontObj	1	18
 srpg_dialogue	px	324	work/qa/marker/srpg/f003500.png	x230..554 leaves last line clear of arrow at 567	3	18
 srpg_opening	none	52	work/qa/marker/srpg/f001700.png	x85..553 scrolling prologue	1	18
 srpg_name	px	144	work/qa/marker/combat/final.png	unit x170..314, shorter skill names and rank cells per sprite_budget	1	18
-tutorial_prompt	none	30	work/qa/marker/help/f001400.png	centered x210..480 above choice graphics	1	18
+tutorial_prompt	px	270	work/qa/marker/help/f001400.png	centered x210..480 above choice graphics, FontObj	1	18
 tutorial	px	540	work/qa/marker/help/f002800.png	x32..572 three separately indexed rows	1	18
-work_menu	none	18	work/qa/marker/tasklist/f001900.png	x458..602 sidebar	1	16
-work_hint	none	58	work/qa/marker/task/f001800.png	x38..560 assignee footer	1	18
-work_detail	none	58	work/qa/marker/task/f001400.png	x38..560 task footer	1	18
-result_name	none	18	work/qa/marker/summary/f001000.png	x200..344 before portrait name at 356, WTFont	1	16
-place	none	6	work/qa/marker/venue/final.png	x293..347 centered on 320, four 8-byte slots	1	18
+work_menu	px	144	work/qa/marker/tasklist/f001900.png	x458..602 sidebar, condensed strip	1	16
+work_hint	px	522	work/qa/marker/task/f001800.png	x38..560 assignee footer, condensed strip	1	18
+work_detail	px	522	work/qa/marker/task/f001400.png	x38..560 task footer, condensed strip	1	18
+result_name	px	144	work/qa/marker/summary/f001000.png	x200..344 before portrait name at 356, WTFont/strip	1	16
+place	px	126	work/qa/marker/venue/final.png	centered on 320, four 16-byte slots at 0x2C0320, condensed strip	1	18
 srpg_battle	px	342	work/qa/marker/showdown/f001600.png	x186..528 beside portrait, three lines above y474	3	18
 srpg_face	none	8	work/qa/marker/showdown/f001600.png	x188..260 in separate nameplate above subtitle	1	18
 srpg_menu	px	90	work/qa/marker/unit/final.png	centered x458..548, shorter support and numeric fields per sprite_budget	2	18
@@ -47,6 +47,6 @@ work_short	none	38	work/qa/marker/catalog/f001500.png	x280..584 before x610 scro
 work_long	px	522	work/qa/marker/catalog/f001500.png	x37..559, two rows at y408 and y432	2	18
 work_notice	stored	50	work/qa/marker/memo/f001300.png	x22..472 before right margin of rewrite notice	2	18
 save_title	px	136	work/qa/marker/cardtitle/f001100.png	BIOS x484..620, eight fullwidth SJIS characters in 18 bytes	1	17
-narration	stored	62	work/qa/marker/prologue/f001800.png	timed lower box x22..580	2	18
-srpg_help	stored	30	work/qa/marker/yuki/final.png	x205..475 after bracket field	2	18
+narration	px	558	work/qa/marker/prologue/f001800.png	timed lower box x22..580, VWF proportional	2	18
+srpg_help	px	270	work/qa/marker/yuki/final.png	x205..475 after bracket field, FontObj proportional	2	18
 lslg_profile	px	162	work/qa/marker/bio/final.png	phone and comments nine sprites, zodiac five at x475..565	1	18

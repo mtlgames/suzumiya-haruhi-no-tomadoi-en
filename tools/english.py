@@ -96,7 +96,7 @@ def plan(probe=False, partial=False):
                 encoded[r["id"]] = atlas.encode_letters(value, layout.slot(r), None, room)
         elif key.endswith("/strip"):
             encoded[r["id"]] = atlas.encode_strip(value, layout.cell(r), layout.limits(r)[0]//2, room,
-                                                  layout.SQUEEZE if layout.squeezed(r) else 1,
+                                                  layout.strip_squeeze(r),
                                                   center=key.startswith("mc_screen"))
         else:
             encoded[r["id"]] = atlas.encode(value, room)

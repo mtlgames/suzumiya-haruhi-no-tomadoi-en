@@ -125,8 +125,11 @@ def main(argv=None):
         hx = f"{idx:05x}"
         grp = layout.group(r)
         str_lines.append(f"{ident}\t{hx}")
-        jp_clean = r["jp"].replace("\t", " ").replace("\n", "\\n")
-        en_clean = r["en"].replace("\t", " ").replace("\n", "\\n")
+        jp_clean = r["jp"].replace("\t", " ").replace("{br}", "\\n").replace("\n", "\\n")
+        wrapped_en = layout.text(r, r["en"]) if grp != "save_title" else "\\n".join(layout.wrap(r, r["en"]))
+        target = "M" * (12 if grp == "rpg_retro_attack" else 18)
+        en_clean = wrapped_en.replace("\t", " ").replace("{br}", "\\n").replace("\n", "\\n").replace("{target}", target)
+        jp_clean = jp_clean.replace("{target}", "Ｍ" * (4 if grp == "rpg_retro_attack" else 8))
         txt_lines.append(f"{ident}\t{grp}\t{jp_clean}\t{en_clean}")
 
         raw = built[ident]

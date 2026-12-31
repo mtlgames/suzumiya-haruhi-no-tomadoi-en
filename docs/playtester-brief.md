@@ -1,4 +1,4 @@
-# Playtester brief - <Game title>
+# Playtester brief - Suzumiya Haruhi no Tomadoi (PS2)
 
 You play a translated build turn by turn and report what a player would trip over. Play only: no edits to the
 repo, no git, no subagents. The moment you find an issue, append its checklist line (format under Report) to
@@ -61,7 +61,14 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   after the last page is a walk or a menu tap, so batch exactly as many taps as there are pages, or tap the hero.
   Tap-to-walk: short legs (a far tap past an obstacle does nothing), tap an NPC twice (walk there, then talk),
   rooms can scroll past the screen edge, and exits are often marked with arrows.
-- <game-specific: controls, menus, where text hides>
+- **Suzumiya Haruhi no Tomadoi (PS2, SLPS-25822) controls & screens:**
+  - Confirm: `circle`. Cancel / back: `cross`. Pause / skip movie or minigame intro: `start`. Navigate: `up`, `down`, `left`, `right`.
+  - Title screen: press `start` to open the menu (`New Game`, `Continue`, `Load`, `Gallery`, `Options`).
+  - Worktable (chalkboard): `d-pad` moves the cursor over the weekly schedule slots; `circle` opens a slot or confirms; `triangle` opens the Task List; `square` toggles task details; `start` opens the "Finish editing?" confirm dialog.
+  - Eyecatch / Interval menu: `d-pad` picks `Proceed`, `Status`, `Progress`, `Preview Panels`, `Save`, `Load`, `Options`; `circle` confirms.
+  - Event dialogue: `circle` advances text (watch for auto-advancing narration lines in prologue). Speech bubbles and bottom boxes use proportional English.
+  - Standing non-bugs (do NOT report these): "Nakato" and odd capitals in the Retro RPG (intentional joke in the Japanese original); Haruhi's armband (`団長`/`超勇者`) and circular `SOS団` emblem art; circled `SE` badge on the chalkboard and `(K)` on Koizumi's chalk notes; Japanese PS2 BIOS OSDSYS labels (`コピー`/`削除`) if ever seen outside the game.
+  - Run `play.py` via `python -X utf8 tools/skill.py play.py ...` from the repo root `H:/translation/suzumiya-haruhi-no-tomadoi-en`. Keep `--wait` generous on PS2 transitions (e.g. `120`–`300` frames; cold boot `--wait 900`).
 
 ## Report
 ### Route
